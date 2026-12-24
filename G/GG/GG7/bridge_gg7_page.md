@@ -1,6 +1,6 @@
 # [044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State
 
-**Status:** Reserved, not run yet (autonomous skeleton script with fixed Lorentzian `O(3, 1)` `{7, 3, 3}` generator prepared in GitHub; no calculations have been executed).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
+**Status:** Reserved, not run yet (autonomous skeleton script with fixed Lorentzian `O(3, 1)` `{7, 3, 3}` generator prepared in GitHub; no calculations have been executed).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)<br>**Empirical input:** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../GG6/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
@@ -19,7 +19,22 @@
 
 ---
 
-## 2. Experimental Design (5 Blocks, Zero Parameter Fitting)
+**Numbering note:** the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (EHT benchmark) became `GG6`, the former `GG6` (this 3D bobber lattice) became `GG7`, and the former `GG7` (synthesis) became `GG8`.
+
+### 1.1 Completed Empirical EHT Findings of Bridge GG6 (commit `99a971b`)
+
+`Bridge GG6` compared the already computed `GG4` / `GG5` outputs with the published EHT data, with zero fitted parameters. Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL).
+
+- **Shadow size and deviation `δ` (PASS):** `GG4` (`δ = 0`) and all ten `GG5` points (`δ ∈ [−0.0603, 0]`) lie inside `1σ` of all three EHT data sets (`M87*`, `Sgr A*` VLTI, `Sgr A*` Keck; `max z = 0.889`), while the Newtonian null (`δ = −0.6151`) is rejected at `3.56σ`–`5.95σ`.
+- **Circularity (PASS):** axis ratio `≥ 0.913` (EHT bound `> 0.75`); at the `M87*` inclination `i = 17°` the deviation from circularity is `≤ 0.0127`.
+- **Polarization angle `∠β_2` (Block 3):** the static `GG4` texture (`∠β_2 = 0°`) is ruled out by all three EHT angle bands (`85°`–`127°` away). The helical `GG5` defect (`∠β_2 = 2 γ_hel`) covers every band, with implied helicity `γ_hel ∈ [−81.5°, −63.5°]` (`M87*`) and `γ_hel ∈ [−84.0°, −42.5°]` (`Sgr A*`, RM-derotated); the as-observed `Sgr A*` band implies `γ_hel ∈ [+62.5°, +79.5°]`.
+- **Bare amplitude gap (Block 3, the reason for PARTIAL):** a single isolated helical defect gives bare `|β_2| = 1.0000000`, above the observed `|β_2| = 0.04–0.07` (`M87*`, factor `14.29`) and `0.14–0.24` (`Sgr A*`, factor `4.17`).
+
+`Bridge GG7` now takes these fixed `GG6` results as an **unfitted external benchmark** in a new diagnostic **Block 4b**, which asks whether a 3D lattice of interacting chiral bobbers, through inter-bobber interference, moves the collective `|β_2|` from the bare value `1` toward the EHT bands while keeping an EHT-consistent angle.
+
+---
+
+## 2. Experimental Design (5 Blocks + Diagnostic Block 4b, Zero Parameter Fitting)
 
 All geometric and minimal-model parameters are fixed from first principles (`t = 1.0`, `J = 1.0`, `chirality = +1`, `bobber_radius = 0.25`, `holonomy_rank = 2`, `n_shell = 3`, `loop_steps = 48`, `β ∈ {0.25, 0.5, 1.0, 2.0, 4.0}`). Every outcome — including Abelian or null results — is recorded honestly.
 
@@ -67,10 +82,24 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
   - **Bipartite free-fermion mutual information:** from the exact Fermi–Dirac correlation matrix `C(β) = (1 + exp(β H))⁻¹`, compute Peschel entropy `S_F(A; β)` and `I_F(A : B; β) = S_F(A; β) + S_F(B; β) − S_F(AB; β) ≥ 0` across a balanced bipartition `(A, B)` of `{7, 3, 3}` vertices.
   - **KMS modular-flow non-commutativity:** `‖[ρ_int(β), ρ_0(β)]‖_F` and `‖[S_z(a), σ_1(S_z(b))]‖_F` under `σ_1(O) = exp(i β H_int) O exp(−i β H_int)`.
 
+### Block 4b — EHT-Linked Collective `β_2` Diagnostic (Unfitted External Input from GG6)
+
+- **External input (read-only):** the script parses [../GG6/bridge_gg6_run.txt](../GG6/bridge_gg6_run.txt) for the bare `|β_2| = 1.0000000`, the implied helicity windows, and the EHT `∠β_2` and `|β_2|` bands, and cross-checks them against verified fallback constants transcribed from the same log (mismatches are reported). No `GG6` value is adjusted.
+- **Helicity input:** `γ_EHT = −72.5°`, the midpoint of the `GG6` `M87*` window `[−81.5°, −63.5°]`, which also lies inside the `Sgr A*` RM-derotated window `[−84.0°, −42.5°]`. Controls: `γ_hel = 0°` (static / radial, the `GG4`-like case ruled out by `GG6`) and two deterministic alternating patterns `±γ_EHT` (by defect index and by `{7, 3, 3}` shell parity).
+- **Texture:** the bobber azimuth `az = φ + γ_hel` is set per bobber only inside Block 4b; the default Bloch-type bobber (`az = φ + chirality · π/2`) of Blocks 2–4 is unchanged.
+- **Configurations:** `single_1` (isolated reference), `pair_2`, `triple_3`, `quad_4`, `lattice_star_5`, `lattice_interior_17`.
+- **Definition (same as GG5 / GG6):** on a ring around each bobber in its local transverse frame, `P = exp(2 i χ)` and `β_2,m = ⟨P exp(−2 i φ)⟩`. Rings lie at three fixed depths `0.25, 0.5, 0.75` of the bobber radius below the Bloch point, at `ρ` equal to the local bobber scale; `144` azimuthal samples.
+- **Collective modes:** coherent lattice average `β_2_lattice = ⟨β_2,m⟩_m` (reported as `|β_2|_lattice` and `∠β_2_lattice`) and incoherent average `⟨|β_2,m|⟩_m`, which separates phase cancellation between bobbers from local amplitude loss by interference.
+- **Comparison:** `|β_2|_lattice` against `M87* |β_2| ∈ [0.04, 0.07]` and `Sgr A* |β_2| ∈ [0.14, 0.24]`; `∠β_2_lattice` against `M87* [−163°, −127°]`, `Sgr A*` RM-derotated `[−168°, −85°]` and as-observed `[125°, 159°]`.
+- **Status:** diagnostic only. It is reported honestly (including a null result if the lattice does not depolarize) and does not change the Block 1–4 criteria.
+
 ### Block 5 — Planned Figures (Generated Only Under `--run`)
 
 - Main 4-panel figure: `bridge_gg7_bobber_lattice_3d.png` (3D Poincaré-ball `{7, 3, 3}` patch; degree/edge/face verification; holonomy commutator norm vs defect count for `SU(2)` and flat `I_2`; `ΔS_KMS(β)` and `I_F(A : B; β)`).
-- Rainbow 4-panel diagnostic figure: `bridge_gg7_rainbow.png` (2D mid-plane Rainbow slice of the bobber lattice; 1-defect `Q_sk(z)` and `Q_BP` control; eigenvalue spectra comparison; Rainbow heatmap of `‖C_ij(β = 1)‖_F`).
+- Rainbow 4-panel diagnostic figure: `bridge_gg7_rainbow.png` (2D Rainbow slice of the bobber lattice at the fixed plane `z = −0.05`, below the central Bloch point; 1-defect `Q_sk(z)` and `Q_BP` control; eigenvalue spectra comparison; Rainbow heatmap of `‖C_ij(β = 1)‖_F`).
+- EHT 4-panel diagnostic figure: `bridge_gg7_eht_beta2.png` (Block 4b: coherent `|β_2|_lattice` vs defect count with the EHT amplitude bands; `∠β_2_lattice` vs the EHT angle bands; depth dependence at `γ_EHT`; coherent vs incoherent averages).
+- Plot hygiene: all figures are saved with a tight bounding box, and the crowded KMS legend of the main figure is placed outside the axes, to avoid the clipped titles and overlapping legends seen earlier in the chain.
+- After the run, the figures will be embedded on this page with `![alt](./file.png)`.
 
 ---
 
@@ -80,6 +109,7 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 - **Reduction control (Block 2):** for `M = 1`, `|Q_BP| ≈ 1` (within `±0.05`) and 2D projection winding `W = +1` (`360°`), Abelian limit.
 - **Non-Abelian monodromy (Block 3):** `‖[W_1, W_2]‖_F > 10⁻⁶` for `M ≥ 2` / 3D lattice, explicitly distinguishing flat `I_2` texture effects from `SU(2)` hyperbolic curvature.
 - **Emergent KMS state (Block 4):** sustained `|ΔS_KMS(β)| > 10⁻⁴`, `I_F(A : B; β) > 0`, and nonzero modular-flow non-commutativity with growing defect count.
+- **EHT-linked diagnostic (Block 4b):** record whether `|β_2|_lattice` decreases with defect count relative to the isolated reference and whether it enters the `M87*` or `Sgr A*` amplitude bands while `∠β_2_lattice` stays in the corresponding EHT angle band. If the multi-bobber lattice keeps `|β_2|_lattice ≈ 1`, the bare amplitude gap of `GG6` is not closed by lattice interference and is recorded honestly as such.
 - **Honest null / falsification:** if the exact `{7, 3, 3}` lattice passes Block 1 yet the flat-connection commutator stays at `10⁻¹⁶` or `ΔS_KMS(β) ≈ 0`, that minimal realization is recorded honestly as null.
 
 ---
@@ -88,7 +118,8 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 
 - Autonomous skeleton script: [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py)
 - Folder overview: [README.md](./README.md)
-- Verified only by `py_compile` and dry import (`IMPORT OK`). No calculations have been executed; `--run` awaits explicit user approval.
+- Planned outputs after the run: [bridge_gg7_run.txt](./bridge_gg7_run.txt), [bridge_gg7_bobber_lattice_3d.png](./bridge_gg7_bobber_lattice_3d.png), [bridge_gg7_rainbow.png](./bridge_gg7_rainbow.png), [bridge_gg7_eht_beta2.png](./bridge_gg7_eht_beta2.png).
+- Verified only by `py_compile`, `--help`, `--dry-check` and dry import (`IMPORT OK`); the read-only parse of the `GG6` log was checked (`0` mismatches, `γ_EHT = −72.5°`). No calculations have been executed; `--run` awaits explicit user approval.
 
 ---
 
@@ -96,6 +127,8 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 
 - [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)
 - [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)
+- [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6/bridge_gg6_page.md)
+- [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)
 - [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G3/bridge_g3_page.md)
 - [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../G2/bridge_g2_page.md)
 - [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../F/F2/bridge_f2_page.md)

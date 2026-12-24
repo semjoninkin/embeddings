@@ -30,6 +30,19 @@ What this script fixes relative to Bridge GG1 (commit 22bd601):
 
 Parent hypothesis: Bridge GG (G/GG/bridge_gg_page.md).
 Predecessor: Bridge GG1 (G/GG/GG1/bridge_gg1_page.md).
+Empirical input: Bridge GG6 (G/GG/GG6/bridge_gg6_run.txt, commit 99a971b), the
+completed EHT benchmark for M87* and Sgr A*. GG6 ruled out the static GG4
+polarization angle (angle(beta_2) = 0 deg, 85-127 deg away from every EHT band),
+found that the helical GG5 defect covers all EHT angle bands with implied
+helicity gamma_hel in [-81.5, -63.5] deg (M87*) and [-84.0, -42.5] deg (Sgr A*,
+RM-derotated), and recorded the bare amplitude gap |beta_2| = 1.000 for a single
+isolated helical defect versus the observed |beta_2| = 0.04-0.07 (M87*) and
+0.14-0.24 (Sgr A*). Block 4b below is a zero-fit EHT-linked diagnostic that asks
+whether a 3D lattice of interacting chiral bobbers moves the collective beta_2
+amplitude from the bare value 1 toward those EHT bands.
+
+Numbering note: the GG chain was cyclically renumbered (former GG8 EHT benchmark
+-> GG6, former GG6 3D bobber lattice -> GG7, former GG7 synthesis -> GG8).
 Reference: Zhao-Yan-Dong, arXiv:2607.04266 (chiral bobber).
 
 Status: SKELETON. Importing this module performs NO computation. Running the
@@ -46,6 +59,7 @@ from __future__ import annotations
 import argparse
 import math
 import os
+import re
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 
@@ -97,10 +111,31 @@ class GG7Config:
     tol_integer: float = 0.05
     tol_commutator: float = 1e-6
     tol_kms_excess: float = 1e-4
+    # Block 4b: EHT-linked collective beta_2 diagnostic (unfitted external input from GG6).
+    gg6_log_relpath: str = os.path.join("..", "GG6", "bridge_gg6_run.txt")
+    # Verified fallback constants transcribed from G/GG/GG6/bridge_gg6_run.txt (commit 99a971b).
+    gg6_bare_beta2_abs: float = 1.0000000
+    gg6_m87_gamma_window_deg: Tuple[float, float] = (-81.5, -63.5)
+    gg6_sgra_derot_gamma_window_deg: Tuple[float, float] = (-84.0, -42.5)
+    gg6_sgra_observed_gamma_window_deg: Tuple[float, float] = (62.5, 79.5)
+    gg6_m87_beta2_angle_deg: Tuple[float, float] = (-163.0, -127.0)
+    gg6_sgra_beta2_angle_observed_deg: Tuple[float, float] = (125.0, 159.0)
+    gg6_sgra_beta2_angle_derotated_deg: Tuple[float, float] = (-168.0, -85.0)
+    gg6_m87_beta2_abs: Tuple[float, float] = (0.04, 0.07)
+    gg6_sgra_beta2_abs: Tuple[float, float] = (0.14, 0.24)
+    parse_tol: float = 5e-6
+    # beta_2 sampling rings around each bobber (fixed geometry, no fitting).
+    beta2_ring_n_phi: int = 144
+    # Ring radius in units of the bobber scale, and depth below the Bloch point
+    # as a fraction of the bobber radius; three fixed depths probe the bobber body.
+    beta2_ring_rho_over_scale: float = 1.0
+    beta2_ring_depths: Tuple[float, ...] = (0.25, 0.5, 0.75)
+    beta2_inplane_min: float = 1e-3   # below this mean in-plane amplitude beta_2 is undefined
     # Planned output artifact names (written only under --run).
     log_name: str = "bridge_gg7_run.txt"
     fig_main_name: str = "bridge_gg7_bobber_lattice_3d.png"
     fig_rainbow_name: str = "bridge_gg7_rainbow.png"
+    fig_eht_name: str = "bridge_gg7_eht_beta2.png"
 
     @property
     def vertex_degree(self) -> int:
@@ -598,8 +633,13 @@ def single_bobber_vectors(
     axis: np.ndarray,
     chirality: int = +1,
     radius: float = 0.25,
+    helicity: Optional[float] = None,
 ) -> np.ndarray:
     """Oriented 3D chiral bobber unit-vector field (Zhao-Yan-Dong minimal model).
+
+    The in-plane azimuth is az = phi + helicity. helicity=None (default) keeps the
+    original Bloch-type bobber az = phi + chirality * pi/2 used by Blocks 2-4;
+    an explicit helicity (radians) is used only by the Block 4b EHT diagnostic.
 
     In the local orthonormal frame (t1, t2, a) centered at 'center':
     - for z_par < 0, each transverse slice carries a Bloch-type skyrmion whose
@@ -622,7 +662,7 @@ def single_bobber_vectors(
     theta = np.pi * np.exp(-((rho / scale) ** 2))
     n_par = np.where(below, np.cos(theta), 1.0)
     n_perp = np.where(below, np.sin(theta), 0.0)
-    az = phi + chirality * math.pi / 2.0
+    az = phi + (chirality * math.pi / 2.0 if helicity is None else float(helicity))
     vec = (
         (n_perp * np.cos(az))[:, None] * t1[None, :]
         + (n_perp * np.sin(az))[:, None] * t2[None, :]
@@ -646,13 +686,23 @@ def multi_bobber_texture(
     centers: Sequence[np.ndarray],
     axes: Sequence[np.ndarray],
     cfg: GG7Config = GG7Config(),
+    helicities: Optional[Sequence[float]] = None,
 ) -> BobberField:
-    """Superpose deviations (n_m - +z) of multiple oriented chiral bobbers."""
+    """Superpose deviations (n_m - +z) of multiple oriented chiral bobbers.
+
+    helicities=None keeps the original texture of Blocks 2-4; otherwise one
+    helicity (radians) per bobber is applied (Block 4b only).
+    """
     p = np.asarray(positions, dtype=float)
     up = np.array([0.0, 0.0, 1.0], dtype=float)
     acc = np.zeros((len(p), 3), dtype=float)
-    for c, a in zip(centers, axes):
-        nm = single_bobber_vectors(p, c, a, chirality=cfg.bobber_chirality, radius=cfg.bobber_radius)
+    hel_list: List[Optional[float]] = (
+        [None] * len(centers) if helicities is None else [float(h) for h in helicities]
+    )
+    for c, a, h in zip(centers, axes, hel_list):
+        nm = single_bobber_vectors(
+            p, c, a, chirality=cfg.bobber_chirality, radius=cfg.bobber_radius, helicity=h,
+        )
         acc += nm - up[None, :]
     vec = acc + up[None, :]
     norms = np.linalg.norm(vec, axis=1, keepdims=True)
@@ -1047,6 +1097,328 @@ def evaluate_configuration(
 
 
 # ---------------------------------------------------------------------------
+# Block 4b - EHT-linked collective beta_2 diagnostic (unfitted external GG6 input)
+# ---------------------------------------------------------------------------
+def _read_text(path: str) -> Optional[str]:
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return fh.read()
+    except OSError:
+        return None
+
+
+def load_gg6_eht_inputs(cfg: GG7Config) -> Dict[str, object]:
+    """Read the completed GG6 EHT log (read-only) and cross-check fallback constants.
+
+    Returns the fixed EHT bands and implied helicity windows recorded by GG6.
+    Nothing here is fitted: the GG6 values are external published-data benchmarks.
+    """
+    fb: Dict[str, object] = {
+        "bare": cfg.gg6_bare_beta2_abs,
+        "gamma_M87*": cfg.gg6_m87_gamma_window_deg,
+        "gamma_Sgr A* (RM derotated)": cfg.gg6_sgra_derot_gamma_window_deg,
+        "gamma_Sgr A* (as observed)": cfg.gg6_sgra_observed_gamma_window_deg,
+        "angle_M87*": cfg.gg6_m87_beta2_angle_deg,
+        "angle_Sgr A* (as observed)": cfg.gg6_sgra_beta2_angle_observed_deg,
+        "angle_Sgr A* (RM derotated)": cfg.gg6_sgra_beta2_angle_derotated_deg,
+        "abs_M87*": cfg.gg6_m87_beta2_abs,
+        "abs_Sgr A*": cfg.gg6_sgra_beta2_abs,
+    }
+    out = dict(fb)
+    notes: List[str] = []
+    mism = 0
+    text = _read_text(os.path.join(HERE, cfg.gg6_log_relpath))
+    if text is None:
+        notes.append("GG6 log not found; verified fallback constants from GG6 (commit 99a971b) used")
+    else:
+        notes.append("GG6 log parsed (read-only): ../GG6/bridge_gg6_run.txt")
+        num = r"([-+]?\d+(?:\.\d+)?)"
+        parsed: Dict[str, object] = {}
+        m = re.search(r"bare GG5 \|beta_2\| = " + num, text)
+        if m:
+            parsed["bare"] = float(m.group(1))
+        for key in ("M87*", "Sgr A* (as observed)", "Sgr A* (RM derotated)"):
+            m = re.search(
+                re.escape(key) + r": angle\(beta_2\) in \[" + num + r", " + num + r"\] deg;.*?implied gamma_hel = \["
+                + num + r", " + num + r"\] deg",
+                text,
+            )
+            if m:
+                parsed["angle_" + key] = (float(m.group(1)), float(m.group(2)))
+                parsed["gamma_" + key] = (float(m.group(3)), float(m.group(4)))
+        m = re.search(r"\|beta_2\| ranges: M87\* \(" + num + r", " + num + r"\), Sgr A\* \(" + num + r", " + num + r"\)", text)
+        if m:
+            parsed["abs_M87*"] = (float(m.group(1)), float(m.group(2)))
+            parsed["abs_Sgr A*"] = (float(m.group(3)), float(m.group(4)))
+        for k, v in fb.items():
+            if k not in parsed:
+                notes.append(f"GG6 field not parsed, fallback used: {k}")
+                continue
+            pv = parsed[k]
+            if isinstance(v, tuple):
+                bad = any(abs(a - b) > cfg.parse_tol for a, b in zip(pv, v))
+            else:
+                bad = abs(float(pv) - float(v)) > cfg.parse_tol
+            mism += int(bad)
+            out[k] = pv
+    out["mismatches"] = mism
+    out["notes"] = notes
+    lo, hi = out["gamma_M87*"]  # type: ignore[misc]
+    out["gamma_eht_deg"] = 0.5 * (float(lo) + float(hi))
+    return out
+
+
+def _wrap_deg(x: float) -> float:
+    return (x + 180.0) % 360.0 - 180.0
+
+
+def _angle_in_band(angle_deg: float, band: Tuple[float, float]) -> bool:
+    a = _wrap_deg(angle_deg)
+    return float(band[0]) - 1e-9 <= a <= float(band[1]) + 1e-9
+
+
+def ring_beta2(
+    centers: Sequence[np.ndarray],
+    axes: Sequence[np.ndarray],
+    helicities: Sequence[float],
+    ring_index: int,
+    depth_frac: float,
+    cfg: GG7Config,
+) -> Dict[str, float]:
+    """beta_2 on a ring around bobber 'ring_index', in that bobber's local frame.
+
+    Same definition as GG5 / GG6: P = exp(2 i chi), beta_2 = mean P exp(-2 i phi),
+    with chi the in-plane texture azimuth in the local frame (t1, t2) of the
+    bobber axis. The ring lies a fraction depth_frac of the bobber radius below
+    the Bloch point, at rho = beta2_ring_rho_over_scale times the local scale.
+    """
+    c = np.asarray(centers[ring_index], dtype=float)
+    t1, t2, a = _orthonormal_axis_frame(np.asarray(axes[ring_index], dtype=float))
+    z_par = -float(depth_frac) * cfg.bobber_radius
+    rho = cfg.beta2_ring_rho_over_scale * cfg.bobber_radius * float(depth_frac)
+    phi = (np.arange(cfg.beta2_ring_n_phi) + 0.5) * 2.0 * math.pi / cfg.beta2_ring_n_phi
+    pts = (
+        c[None, :]
+        + rho * np.cos(phi)[:, None] * t1[None, :]
+        + rho * np.sin(phi)[:, None] * t2[None, :]
+        + z_par * a[None, :]
+    )
+    vec = multi_bobber_texture(pts, centers, axes, cfg, helicities=helicities).vectors
+    nx = vec @ t1
+    ny = vec @ t2
+    inplane = float(np.mean(np.hypot(nx, ny)))
+    chi = np.arctan2(ny, nx)
+    b2 = complex(np.mean(np.exp(2j * chi) * np.exp(-2j * phi)))
+    return {"re": b2.real, "im": b2.imag, "abs": abs(b2),
+            "arg_deg": math.degrees(math.atan2(b2.imag, b2.real)), "inplane": inplane}
+
+
+def helicity_pattern(vertex_indices: Sequence[int], shells: np.ndarray, gamma: float, pattern: str) -> List[float]:
+    """Fixed, deterministic helicity assignments (no randomness, no fitting)."""
+    if pattern == "uniform":
+        return [gamma] * len(vertex_indices)
+    if pattern == "alternating_index":
+        return [gamma * (1.0 if k % 2 == 0 else -1.0) for k in range(len(vertex_indices))]
+    if pattern == "alternating_shell":
+        return [gamma * (1.0 if int(shells[v]) % 2 == 0 else -1.0) for v in vertex_indices]
+    raise ValueError(pattern)
+
+
+def block4b_eht_beta2(lat: HoneycombLattice, configs: Dict[str, List[int]], cfg: GG7Config) -> Dict[str, object]:
+    """Collective / lattice-averaged beta_2 of the multi-bobber {7, 3, 3} lattice vs GG6 EHT bands."""
+    eht = load_gg6_eht_inputs(cfg)
+    g_eht = math.radians(float(eht["gamma_eht_deg"]))  # type: ignore[arg-type]
+    lattice_keys = [k for k in configs if k.startswith("lattice_")]
+    use_keys = [k for k in ("single_1", "pair_2", "triple_3", "quad_4") if k in configs] + lattice_keys
+    cases: List[Tuple[str, str, float]] = []
+    for k in use_keys:
+        cases.append((k, "uniform", 0.0))
+        cases.append((k, "uniform", g_eht))
+        if len(configs[k]) >= 2:
+            cases.append((k, "alternating_index", g_eht))
+            cases.append((k, "alternating_shell", g_eht))
+
+    rows: List[Dict[str, object]] = []
+    for name, pattern, gamma in cases:
+        idxs = configs[name]
+        centers = [lat.poincare[i] for i in idxs]
+        axes = [defect_axis_for_vertex(lat, i) for i in idxs]
+        hels = helicity_pattern(idxs, lat.shells, gamma, pattern)
+        for depth in cfg.beta2_ring_depths:
+            per = [ring_beta2(centers, axes, hels, m, depth, cfg) for m in range(len(idxs))]
+            comp = np.array([complex(p["re"], p["im"]) for p in per])
+            coh = complex(np.mean(comp))
+            rows.append({
+                "config": name,
+                "M": len(idxs),
+                "pattern": pattern,
+                "gamma_deg": math.degrees(gamma),
+                "depth": depth,
+                "per_bobber_mean_abs": float(np.mean([p["abs"] for p in per])),
+                "min_inplane": float(min(p["inplane"] for p in per)),
+                "coh_abs": abs(coh),
+                "coh_arg_deg": math.degrees(math.atan2(coh.imag, coh.real)),
+                "incoh_abs": float(np.mean(np.abs(comp))),
+            })
+
+    ang_bands = {
+        "M87*": eht["angle_M87*"],
+        "Sgr A* (RM derotated)": eht["angle_Sgr A* (RM derotated)"],
+    }
+    abs_bands = {"M87*": eht["abs_M87*"], "Sgr A*": eht["abs_Sgr A*"]}
+    for r in rows:
+        defined = r["min_inplane"] >= cfg.beta2_inplane_min  # type: ignore[operator]
+        r["defined"] = bool(defined)
+        for bk, band in ang_bands.items():
+            r[f"angle_in_{bk}"] = bool(defined and _angle_in_band(float(r["coh_arg_deg"]), band))  # type: ignore[arg-type]
+        for bk, band in abs_bands.items():
+            lo, hi = band  # type: ignore[misc]
+            r[f"abs_in_{bk}"] = bool(defined and float(lo) <= float(r["coh_abs"]) <= float(hi))
+    return {"eht": eht, "rows": rows, "gamma_eht_deg": math.degrees(g_eht)}
+
+
+def format_block4b(b4b: Dict[str, object]) -> List[str]:
+    eht = b4b["eht"]  # type: ignore[index]
+    lines: List[str] = ["Block 4b (EHT-linked collective beta_2 diagnostic; unfitted external GG6 input)"]
+    lines.extend("  " + n for n in eht["notes"])  # type: ignore[index]
+    lines.append(f"  parsed-vs-fallback mismatches (> 5e-06): {eht['mismatches']}")  # type: ignore[index]
+    lines.append(
+        f"  GG6 bare isolated |beta_2| = {eht['bare']:.7f}; EHT |beta_2|: M87* {tuple(eht['abs_M87*'])}, "  # type: ignore[index]
+        f"Sgr A* {tuple(eht['abs_Sgr A*'])}"  # type: ignore[index]
+    )
+    lines.append(
+        f"  GG6 implied gamma_hel windows (deg): M87* {tuple(eht['gamma_M87*'])}, "  # type: ignore[index]
+        f"Sgr A* RM-derotated {tuple(eht['gamma_Sgr A* (RM derotated)'])}; "  # type: ignore[index]
+        f"external input gamma_eht = midpoint(M87*) = {b4b['gamma_eht_deg']:.2f} deg; control gamma = 0 deg"
+    )
+    lines.append(
+        "  table: config, M, pattern, gamma_deg, depth, mean_m |beta_2,m|, |beta_2|_coh, "
+        "angle(beta_2)_coh deg, <|beta_2,m|>_incoh, min in-plane amp, defined, "
+        "angle in M87*, angle in SgrA* derot, |beta_2| in M87*, |beta_2| in SgrA*"
+    )
+    for r in b4b["rows"]:  # type: ignore[union-attr]
+        lines.append(
+            f"    {r['config']}, M={r['M']}, {r['pattern']}, {r['gamma_deg']:+.2f}, d={r['depth']:.2f}, "
+            f"{r['per_bobber_mean_abs']:.5f}, {r['coh_abs']:.5f}, {r['coh_arg_deg']:+.2f}, {r['incoh_abs']:.5f}, "
+            f"{r['min_inplane']:.4f}, {r['defined']}, {r['angle_in_M87*']}, "
+            f"{r['angle_in_Sgr A* (RM derotated)']}, {r['abs_in_M87*']}, {r['abs_in_Sgr A*']}"
+        )
+    rows = b4b["rows"]  # type: ignore[assignment]
+    iso = [r for r in rows if r["config"] == "single_1" and r["pattern"] == "uniform" and r["gamma_deg"] < 0.0]
+    if iso:
+        lines.append(
+            "  isolated-bobber reference (single_1, gamma_eht): |beta_2| = "
+            + ", ".join(f"{r['coh_abs']:.5f}" for r in iso)
+            + "; angle = " + ", ".join(f"{r['coh_arg_deg']:+.2f}" for r in iso) + " deg"
+        )
+    lat_rows = [r for r in rows if str(r["config"]).startswith("lattice_")]
+    moved = [r for r in lat_rows if r["defined"] and (r["abs_in_M87*"] or r["abs_in_Sgr A*"])]
+    lines.append(
+        f"  lattice rows inside an EHT |beta_2| band: {len(moved)} of {len([r for r in lat_rows if r['defined']])} defined"
+    )
+    lines.append(
+        "  Block 4b verdict: DIAGNOSTIC (external benchmark; reported honestly, "
+        "does not alter the Block 1-4 criteria)"
+    )
+    return lines
+
+
+def generate_eht_figure(b4b: Dict[str, object], cfg: GG7Config) -> str:
+    """4-panel Block 4b figure: collective beta_2 amplitude and angle vs the GG6 EHT bands."""
+    path = os.path.join(HERE, cfg.fig_eht_name)
+    eht = b4b["eht"]  # type: ignore[index]
+    rows = b4b["rows"]  # type: ignore[assignment]
+    depth0 = cfg.beta2_ring_depths[len(cfg.beta2_ring_depths) // 2]
+    fig, axes = plt.subplots(2, 2, figsize=(13.5, 10), constrained_layout=True)
+    colors = {"uniform": "#2980b9", "alternating_index": "#c0392b", "alternating_shell": "#27ae60"}
+
+    def series(pattern: str, gamma_neg: bool, key: str, depth: float):
+        sel = [r for r in rows if r["pattern"] == pattern and ((r["gamma_deg"] < 0.0) == gamma_neg) and r["depth"] == depth]
+        sel.sort(key=lambda r: r["M"])
+        return [r["M"] for r in sel], [r[key] for r in sel]
+
+    ax = axes[0, 0]
+    for pattern, gneg, style, lab in [
+        ("uniform", False, "o--", "uniform, γ = 0° (control)"),
+        ("uniform", True, "o-", "uniform, γ = γ_EHT"),
+        ("alternating_index", True, "s-", "alternating index, ±γ_EHT"),
+        ("alternating_shell", True, "^-", "alternating shell, ±γ_EHT"),
+    ]:
+        xs, ys = series(pattern, gneg, "coh_abs", depth0)
+        if xs:
+            ax.plot(xs, ys, style, color=colors[pattern] if gneg else "0.4", label=lab)
+    m87 = eht["abs_M87*"]
+    sgr = eht["abs_Sgr A*"]
+    ax.axhspan(m87[0], m87[1], color="#f1c40f", alpha=0.35, label="EHT M87* |β₂| 0.04–0.07")
+    ax.axhspan(sgr[0], sgr[1], color="#9b59b6", alpha=0.25, label="EHT Sgr A* |β₂| 0.14–0.24")
+    ax.axhline(eht["bare"], color="k", ls=":", lw=0.9, label="GG6 bare isolated |β₂| = 1")
+    ax.set_xlabel("Number of bobbers M")
+    ax.set_ylabel("|β₂| (coherent lattice average)")
+    ax.set_ylim(0.0, 1.08)
+    ax.set_title(f"Block 4b: collective |β₂| vs defect count (depth {depth0:.2f} r_b)")
+    ax.legend(fontsize=7, loc="center left", bbox_to_anchor=(0.0, 0.5), framealpha=0.85)
+
+    ax = axes[0, 1]
+    for pattern, gneg, style, lab in [
+        ("uniform", False, "o--", "uniform, γ = 0° (control)"),
+        ("uniform", True, "o-", "uniform, γ = γ_EHT"),
+        ("alternating_index", True, "s-", "alternating index, ±γ_EHT"),
+        ("alternating_shell", True, "^-", "alternating shell, ±γ_EHT"),
+    ]:
+        xs, ys = series(pattern, gneg, "coh_arg_deg", depth0)
+        if xs:
+            ax.plot(xs, ys, style, color=colors[pattern] if gneg else "0.4", label=lab)
+    for bk, col in [("angle_M87*", "#f1c40f"), ("angle_Sgr A* (RM derotated)", "#9b59b6"),
+                    ("angle_Sgr A* (as observed)", "#1abc9c")]:
+        lo, hi = eht[bk]
+        ax.axhspan(lo, hi, color=col, alpha=0.28, label=f"EHT ∠β₂ {bk.replace('angle_', '')}")
+    ax.axhline(0.0, color="k", ls=":", lw=0.8)
+    ax.set_xlabel("Number of bobbers M")
+    ax.set_ylabel("∠β₂ (coherent lattice average), deg")
+    ax.set_ylim(-185, 185)
+    ax.set_title(f"Block 4b: collective ∠β₂ vs GG6 EHT angle bands (depth {depth0:.2f} r_b)")
+    ax.legend(fontsize=6.8, loc="lower left", ncol=2, framealpha=0.85)
+
+    ax = axes[1, 0]
+    markers = {cfg.beta2_ring_depths[0]: "o", depth0: "s", cfg.beta2_ring_depths[-1]: "^"}
+    for depth in cfg.beta2_ring_depths:
+        for pattern in ("uniform", "alternating_index", "alternating_shell"):
+            sel = [r for r in rows if r["depth"] == depth and r["pattern"] == pattern and r["gamma_deg"] < 0.0]
+            if sel:
+                ax.scatter([r["M"] for r in sel], [r["coh_abs"] for r in sel],
+                           marker=markers[depth], color=colors[pattern], alpha=0.8,
+                           label=f"{pattern}, depth {depth:.2f}")
+    ax.axhspan(m87[0], m87[1], color="#f1c40f", alpha=0.35)
+    ax.axhspan(sgr[0], sgr[1], color="#9b59b6", alpha=0.25)
+    ax.set_xlabel("Number of bobbers M")
+    ax.set_ylabel("|β₂| (coherent lattice average)")
+    ax.set_ylim(0.0, 1.08)
+    ax.set_title("Block 4b: depth dependence at γ = γ_EHT (EHT bands shaded)")
+    ax.legend(fontsize=6.5, loc="center left", ncol=1, framealpha=0.85)
+
+    ax = axes[1, 1]
+    sel = [r for r in rows if r["depth"] == depth0 and r["gamma_deg"] < 0.0]
+    labels = [f"{r['config']}\n{r['pattern'].replace('alternating_', 'alt-')}" for r in sel]
+    x = np.arange(len(sel))
+    w = 0.38
+    ax.bar(x - w / 2, [r["coh_abs"] for r in sel], w, color="#2980b9", label="coherent |⟨β₂,ₘ⟩|")
+    ax.bar(x + w / 2, [r["incoh_abs"] for r in sel], w, color="#e67e22", label="incoherent ⟨|β₂,ₘ|⟩")
+    ax.axhspan(m87[0], m87[1], color="#f1c40f", alpha=0.35)
+    ax.axhspan(sgr[0], sgr[1], color="#9b59b6", alpha=0.25)
+    ax.set_xticks(x)
+    ax.set_xticklabels(labels, rotation=40, ha="right", fontsize=6.5)
+    ax.set_ylabel("|β₂|")
+    ax.set_ylim(0.0, 1.08)
+    ax.set_title(f"Block 4b: coherent vs incoherent average (γ_EHT, depth {depth0:.2f} r_b)")
+    ax.legend(fontsize=7.5, loc="upper right", framealpha=0.85)
+
+    fig.savefig(path, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    return path
+
+
+
+# ---------------------------------------------------------------------------
 # Block 5 — Planned 4-panel main and Rainbow diagnostic figures
 # ---------------------------------------------------------------------------
 def generate_figures(
@@ -1115,7 +1487,7 @@ def generate_figures(
     ax3.set_xticklabels(names, rotation=28, ha="right", fontsize=8)
     ax3.set_ylabel("‖[W₁, W₂]‖_F")
     ax3.set_title("Non-Abelian Holonomy Commutators")
-    ax3.legend(fontsize=7.5)
+    ax3.legend(fontsize=7.5, loc="best", framealpha=0.85)
 
     ax4 = fig.add_subplot(2, 2, 4)
     betas = np.asarray(cfg.beta_grid, dtype=float)
@@ -1129,10 +1501,10 @@ def generate_figures(
     ax4.set_xlabel("β")
     ax4.set_ylabel("ΔS_KMS(β),  I_F(A:B; β)")
     ax4.set_title("Emergent KMS Excess Entropy & Mutual Info")
-    ax4.legend(fontsize=6.8, ncol=2)
+    ax4.legend(fontsize=6.4, ncol=2, loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0)
 
     fig.tight_layout()
-    fig.savefig(main_path, dpi=150)
+    fig.savefig(main_path, dpi=150, bbox_inches="tight")
     plt.close(fig)
 
     # --- 4-panel Rainbow diagnostic figure ---
@@ -1194,7 +1566,7 @@ def generate_figures(
     axes[1, 1].set_ylabel("Vertex index i")
 
     fig2.tight_layout()
-    fig2.savefig(rainbow_path, dpi=150)
+    fig2.savefig(rainbow_path, dpi=150, bbox_inches="tight")
     plt.close(fig2)
     return main_path, rainbow_path
 
@@ -1219,7 +1591,8 @@ def describe_plan(cfg: GG7Config = GG7Config()) -> str:
         "    2. 3D lattice of interacting chiral bobbers (0, 1, 2, 3, 4, star-5, interior-17) + 2D control",
         "    3. Non-Abelian SU(2) spin-connection & Wilson-loop commutators (flat I_2 ablation vs SU(2))",
         "    4. Emergent KMS excess entropy dS_KMS, Peschel mutual info I_F(A:B), modular-flow commutator",
-        f"    5. Figures: {cfg.fig_main_name}, {cfg.fig_rainbow_name}; log: {cfg.log_name}",
+        "    4b. EHT-linked collective beta_2 diagnostic (unfitted external GG6 input: gamma_EHT = midpoint of the GG6 M87* helicity window; controls gamma = 0 and alternating +/- gamma_EHT patterns)",
+        f"    5. Figures: {cfg.fig_main_name}, {cfg.fig_rainbow_name}, {cfg.fig_eht_name}; log: {cfg.log_name}",
         "  Calculations run ONLY when invoked with --run after explicit user approval.",
     ])
 
@@ -1279,10 +1652,17 @@ def run_experiment(cfg: GG7Config = GG7Config()) -> None:
                 + ", ".join(f"{k} = {v:.6g}" for k, v in res.items())
             )
 
+    b4b = block4b_eht_beta2(lat, configs, cfg)
+    lines.extend(format_block4b(b4b))
+
     main_path, rainbow_path = generate_figures(
         lat, configs, results_su2, results_flat, qsk, q_bp, proj, cfg,
     )
-    lines.append(f"Figures: {os.path.basename(main_path)}, {os.path.basename(rainbow_path)}")
+    eht_path = generate_eht_figure(b4b, cfg)
+    lines.append(
+        f"Figures: {os.path.basename(main_path)}, {os.path.basename(rainbow_path)}, "
+        f"{os.path.basename(eht_path)}"
+    )
     text = "\n".join(lines)
     print(text)
     with open(os.path.join(HERE, cfg.log_name), "w", encoding="utf-8") as fh:
