@@ -27,3 +27,23 @@ The goal of the future experiment <code>Bridge JXY2</code> is to test the mechan
 
 - Status: stub / reserved, not run. No scripts have been created yet.
 - Update: the experiment script [`k3_bridge_jxy2_spin_valley_qahe.py`](./k3_bridge_jxy2_spin_valley_qahe.py) is written and awaiting execution (calculations not run yet; no run logs or PNG diagrams yet).
+
+---
+
+## 4. Results (run completed, B_ext = 0, zero parameter fitting)
+
+Script: [`k3_bridge_jxy2_spin_valley_qahe.py`](./k3_bridge_jxy2_spin_valley_qahe.py) · Run log: [`bridge_jxy2_run.txt`](./bridge_jxy2_run.txt) · Summary: [`README.md`](./README.md)
+
+After the first run two code issues were fixed without changing any physics parameter: spin-flip form factors (the two spins of a valley share identical plane-wave states, so the plane-wave overlap alone gave spurious `⟨↑| e^{iGr} |↓⟩` elements) were masked to the same spin, and the Chern number is now computed per spin–valley flavor with non-abelian FHS and reported only for uniform-filling insulators. `LINEAR_MIX = 0.3` was set for convergence, and a third candidate, the spin–valley-polarized state `svp`, was added next to `sym` and the valley-seeded `pol`.
+
+**Block 1 (`V = 0` control):** `C_−(K) = −1`, `C_+(K) = +1`, `C_−(K') = +1`, `C_+(K') = −1`; sum over both valleys = 0.
+
+**Blocks 2–3 (`ε_r = 10`, `Δ_hBN = 15 meV`):**
+
+- `ν = +3`: `E_sym = +11.913426`, `E_pol = +6.516183`, `E_svp = +2.723686` meV/cell; `E_svp − E_sym = −9.189741` meV/cell. The lowest state is not a uniform-filling insulator (occupied states per `k`: 6..8; uniform-filling gap `−19.475 meV`), so `C_total` is not defined and no QAHE plateau is found.
+- `ν = +1`: `E_sym = −30.840469`, `E_pol = −31.203343`, `E_svp = −40.601583` meV/cell; `E_svp − E_sym = −9.761114` meV/cell. The `svp` state is a gapped insulator (gap `19.098 meV`, 5 occupied states at every `k`) with `C_total = +1.000` and Kubo plateau `σ_xy = +1.000 e²/h`; `P_v = +0.200`, `P_s = −0.200`.
+- `ε_r` scan 4…15: at `ν = +1`, `C_total = +1` and a gap of 35.207 → 13.144 meV for all `ε_r`. `(ε_r, Δ_hBN)` map at `ν = +3`: 0 of 30 points gapped.
+
+![Bridge JXY2 main figure](./bridge_jxy2_spin_valley_qahe.png)
+
+![Bridge JXY2 2D rainbow](./bridge_jxy2_rainbow.png)
