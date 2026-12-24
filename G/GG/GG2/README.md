@@ -1,6 +1,6 @@
 # Bridge GG2 — Topological Defect as a 2D Horizon and Holographic Entropy
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).
+**Status:** Run completed after the user's explicit green light (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL.
 
 **Russian Notion page:** [[044] Bridge GG2](https://app.notion.com/p/44090e851bce8114818ff3c6de7a8b53)
 
@@ -11,10 +11,19 @@ The Bloch point of the verified GG1 3D chiral bobber is the tip of a 2D horizon,
 ## Files
 
 - [bridge_gg2_page.md](./bridge_gg2_page.md) — full English hypothesis page (clean Unicode math, no LaTeX).
-- [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) — autonomous skeleton script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
+- [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
+- [bridge_gg2_run.txt](./bridge_gg2_run.txt) — full run log.
+- [bridge_gg2_horizon_2d.png](./bridge_gg2_horizon_2d.png) — skyrmion slice with horizon ring, `S_ent(R)` vs perimeter, `ΔS_H(R)`, modular vs ring spectrum.
+- [bridge_gg2_rainbow.png](./bridge_gg2_rainbow.png) — charge density, mid-gap LDOS, z-profile, `S_KMS(β)` vs `S_ent(R_H)`.
 - [README.md](./README.md) — this overview.
 
-Planned outputs on `--run`: `bridge_gg2_run.txt`, `bridge_gg2_horizon_2d.png`, `bridge_gg2_rainbow.png`.
+## Results (summary)
+
+- **Block 1 — PARTIAL:** `Q_BP = −0.999910`, `A_H = 184.444101`; `R_H` from `4.9953` (`z ≤ −6`) shrinks to `0.4163` (`z = −0.5`) and `0` for `z ≥ 0`; the recorded check `R_H_shrinks_to_BP = False` fails because the implemented monotonicity test has the opposite direction to the shrinkage, while the data themselves shrink toward `z_BP`.
+- **Block 2 — PASS:** skyrmion slice area-law fit `R² = 0.98948` vs volume-law `R² = 0.97048`; `max |ΔS_H| = 0.4755` on the skyrmion slice vs `0.0` on the trivial slice; half filling in all regimes.
+- **Block 3 — PARTIAL:** spectrum correlation `0.9846`; mid-gap LDOS ring/bulk `0.20000 / 0.20649` (no ring localisation); `S_ent(R_H) = 19.819296` vs `S_KMS(β = 1) = 63.727812`.
+
+Full numbers and interpretation: [Results in bridge_gg2_page.md](./bridge_gg2_page.md#6-results).
 
 ## Related
 

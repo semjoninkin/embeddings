@@ -1,6 +1,6 @@
 # [044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Next step (effective metric / Hawking bridge):** [[044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H) — Stub](../GG3/bridge_gg3_page.md)<br>**Black-hole analogues:** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4/bridge_gg4_page.md) · [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 — Stub](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG2](https://app.notion.com/p/44090e851bce8114818ff3c6de7a8b53)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Next step (effective metric / Hawking bridge):** [[044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H) — Stub](../GG3/bridge_gg3_page.md)<br>**Black-hole analogues:** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4/bridge_gg4_page.md) · [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 — Stub](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG2](https://app.notion.com/p/44090e851bce8114818ff3c6de7a8b53)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
@@ -106,7 +106,7 @@ Fixed in advance: `seed = 20261224`, `L = 20`, `t = 1.0`, `J_H = 2.0`, `λ_SO = 
 
 ---
 
-## 4. Planned Outputs (written only on `--run`)
+## 4. Outputs (written on `--run`)
 
 - `bridge_gg2_run.txt`: structured log with `Q_BP`, `Q_sk(z)`, `R_H(z)`, `L_H(z)`, `A_H`, `S_ent(R)` and `ΔS_H(R)` for the four regimes, both scaling fits, the `z`-profile of `ΔS_H`, modular and ring spectra, `S_KMS(β)`, and PASS / PARTIAL / FAIL verdicts per block and overall.
 - `bridge_gg2_horizon_2d.png`: (1) skyrmion slice `n_z(x, y)` with the ring `n_z = 0`; (2) `S_ent(R)` vs perimeter `2π R` for all four regimes; (3) excess entropy `ΔS_H(R)`; (4) modular spectrum `|ξ_k|` vs horizon-ring spectrum `|ε_k|`.
@@ -118,4 +118,55 @@ Running the script without flags only prints the plan and the fixed parameters. 
 
 ## 5. Status
 
-Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light). Only `python3 -m py_compile` and a dry import were performed; no numerical block has been executed. GG1 and GG3–GG7 were not modified.
+Run completed after the user's explicit green light (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL). GG1 and GG3–GG7 were not modified.
+
+---
+
+## 6. Results
+
+**Run:** `python3 G/GG/GG2/k3_bridge_gg2_2d_horizon.py --run`, executed once after the user's explicit green light, exit code 0, script not modified. Fixed parameters as in section 3 (`t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `L = 20`).
+
+**Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL).
+
+**Artifacts:** [bridge_gg2_run.txt](./bridge_gg2_run.txt) (full log) · [bridge_gg2_horizon_2d.png](./bridge_gg2_horizon_2d.png) · [bridge_gg2_rainbow.png](./bridge_gg2_rainbow.png) · [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py)
+
+### 6.1 Block 1 — 3D bobber and 2D horizon slices: PARTIAL
+
+- `Q_BP = −0.999910`; horizon surface area `A_H = 184.444101`.
+- Skyrmion slices: `Q_sk(z) = −0.9977` for `z ≤ −6.0`, `−1.0000` near `z_BP`; at and above `z_BP`: `Q_sk = +0.0000`.
+- Horizon radius: `R_H = 4.9953` (perimeter `L_H = 31.3862`) for `−8.0 ≤ z ≤ −6.0`, then decreasing linearly: `4.5791` (`z = −5.5`), `3.3302` (`z = −4.0`), `1.6651` (`z = −2.0`), `0.4163` (`z = −0.5`), and `0.0000` for `z ≥ 0`. Analytic and measured `R_H` agree to within `0.0001` on every slice.
+- Checks: `Q_BP_is_-1 = True`, `Q_sk_below_-1 = True`, `Q_sk_above_0 = True`, `ring_below_only = True`, `R_H_shrinks_to_BP = False`.
+- Interpretation: the data show the expected behaviour — `R_H(z)` is constant at its maximum on the outer plateau (the bobber profile `s(z)` is clipped at `R_b`), then shrinks monotonically to zero at `z_BP`. However, the implemented monotonicity check tests `np.diff(R_H) ≥ −1e-9` along increasing `z`, i.e. a non-decreasing sequence, which is the opposite direction to "shrinks toward the Bloch point"; it therefore returns False on the correct data. The PARTIAL verdict is recorded as produced by the unchanged script; the script was not edited.
+
+### 6.2 Block 2 — 2D material and area law vs volume law: PASS
+
+| Regime | gap | N_occ | R_H | area-law slope / R² / rms | volume-law slope / R² / rms |
+|---|---|---|---|---|---|
+| uniform control | 0.003946 | 400 | 0.0000 | 0.70283 / 0.98950 / 0.71937 | 0.15252 / 0.96636 / 1.28743 |
+| skyrmion slice `z = −6.0` | 0.007340 | 400 | 4.9953 | 0.71322 / 0.98948 / 0.73066 | 0.15511 / 0.97048 / 1.22374 |
+| Bloch-point slice `z = 0.0` | 0.003946 | 400 | 0.0000 | 0.70283 / 0.98950 / 0.71937 | 0.15252 / 0.96636 / 1.28743 |
+| trivial slice `z = +6.0` | 0.003946 | 400 | 0.0000 | 0.70283 / 0.98950 / 0.71937 | 0.15252 / 0.96636 / 1.28743 |
+
+- `S_ent(R)` on the skyrmion slice, `R = 1.0 … 8.0`: 2.69175, 2.69175, 5.99631, 7.12195, 10.97850, 10.97850, 14.99697, 16.31212, 19.81930, 20.45125, 23.90972, 25.01496, 28.46369, 29.77248, 31.86618.
+- `ΔS_H(R)` on the skyrmion slice: +0.02703, +0.02703, +0.04331, +0.03657, −0.00849, −0.00849, −0.11110, −0.21211, +0.09182, +0.16394, +0.18176, +0.17505, +0.42652, +0.47554, +0.32390. The excess entropy changes sign across the horizon radius and is largest outside it (`R ≈ 7.0–7.5`).
+- Uniform, Bloch-point and trivial regimes: `ΔS_H(R) = +0.00000` at every radius — the null controls behave as predicted in the caveat of section 1.
+- z-profile: at the fixed reference radius, `ΔS_H` is +0.09182 for `z ≤ −6.0`, peaks at +0.26081 (`z = −4.0`), then +0.02455 (`z = −0.5`) and exactly 0 for `z ≥ 0`. At each slice's own `R_H(z)` it oscillates in sign (e.g. −0.09493 at `z = −5.0`, −0.15655 at `z = −3.0`, −0.20669 at `z = −1.0`).
+- Checks: `area_law_preferred_skyrmion = True`, `excess_entropy_significant = True`, `half_filling_all_regimes = True`, `max_abs_dS_skyrmion = 0.4755393104107668`, `max_abs_dS_trivial = 0.0`.
+- Interpretation: on the skyrmion slice the boundary (area) law fits better than the volume law (`R² 0.98948` vs `0.97048`, rms `0.73066` vs `1.22374`), and the defect excess entropy is significant while vanishing in all null regimes. Both PASS conditions hold.
+
+### 6.3 Block 3 — modular KMS state and horizon ring: PARTIAL
+
+- Skyrmion slice: `R_H = 4.9953`, `S_ent(R_H) = 19.819296`, `S_KMS(β = 1) = 63.727812`, ring sites = 92, spectrum correlation = 0.9846, mid-gap LDOS ring/bulk = 0.20000 / 0.20649.
+  - `S_KMS(β)` for `β = 0.25, 0.5, 1.0, 2.0, 4.0`: 117.36616, 97.05084, 63.72781, 33.92006, 16.97988.
+  - Lowest `|ξ_k|`: 0.0450, 0.0450, 0.0978, 0.0978, 0.2068, 0.2068, 0.4994, 0.4994, 0.5221, 0.5221; lowest `|ε_k|`: 0.0458, 0.0458, 0.1147, 0.1147, 0.1877, 0.1877, 0.2131, 0.2131, 0.2189, 0.2189.
+- Bloch-point slice (evaluated at the reference radius `R_ref = 4.9953`, since its own `R_H = 0`): `S_ent = 19.727472`, `S_KMS(β = 1) = 63.092905`, ring sites = 92, spectrum correlation = 0.9761, mid-gap LDOS ring/bulk = 0.20388 / 0.21183; lowest `|ξ_k|` 0.4052 … 0.6690, lowest `|ε_k|` 0.1301 … 0.3333.
+- Checks: `midgap_ldos_on_ring = False`, `modular_vs_ring_shape_corr = True` → PARTIAL.
+- Interpretation: the shapes of the lowest modular levels and the ring levels correlate strongly (0.9846 ≥ 0.9). But the mid-gap LDOS is slightly lower on the ring than off it, so no horizon-localised mid-gap modes are seen. At the natural modular scale `β = 1`, `S_KMS` (63.727812) is about 3.2 times `S_ent(R_H)` (19.819296); the two curves cross only between `β = 2` and `β = 4`. The magnitude correspondence therefore does not hold without rescaling.
+
+### 6.4 Figures
+
+![Bridge GG2: skyrmion slice with horizon ring, entanglement entropy vs perimeter, defect excess entropy, modular vs ring spectrum](./bridge_gg2_horizon_2d.png)
+
+![Bridge GG2: charge density, mid-gap LDOS, z-profile, KMS entropy vs S_ent(R_H)](./bridge_gg2_rainbow.png)
+
+Both figures are clean and readable and agree with the log. One remark: panel (1) of the rainbow figure ("charge density q(x, y) on slice just below z_BP") shows only a small cross-shaped cluster of plaquettes at the centre, consistent with the horizon ring having shrunk to a small radius close to `z_BP`.
