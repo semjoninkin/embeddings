@@ -761,12 +761,16 @@ def generate_figures(cfg: GG4Config, b1: Dict[str, object], b2: Dict[str, object
     ax = axs[0, 0]
     cube = b1["cube"]
     Bc = b1["cube_B"]
-    sel = np.abs(cube[:, 2]) < 1e-9
+    z_vals = np.unique(cube[:, 2])
+    z_eq = float(z_vals[np.argmin(np.abs(z_vals))])
+    if z_eq < 0 and np.any(np.isclose(z_vals, -z_eq)):
+        z_eq = -z_eq
+    sel = np.isclose(cube[:, 2], z_eq)
     sc = ax.scatter(cube[sel, 0], cube[sel, 1], c=np.linalg.norm(Bc[sel], axis=1), cmap="rainbow", s=160, marker="s")
     ax.quiver(cube[sel, 0], cube[sel, 1], Bc[sel, 0], Bc[sel, 1], color="k", alpha=0.6)
-    fig.colorbar(sc, ax=ax, label="|B_em(x, y, 0)|")
+    fig.colorbar(sc, ax=ax, label=f"|B_em(x, y, z={z_eq:+.2f})|")
     ax.set_aspect("equal")
-    ax.set_title("Block 1: emergent monopole field, equatorial slice")
+    ax.set_title(f"Block 1: emergent monopole field, slice z = {z_eq:+.2f}")
 
     ax = axs[0, 1]
     bx, by, img = shadow_image(b2["b_crit"])
