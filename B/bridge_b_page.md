@@ -60,21 +60,7 @@ Consequence for Bridge B: Because <code>dim(V₁) = 3</code>, <code>V₁</code> 
 
 ### Script Source Code (<code>k3_bridge_b_vodd_euler.py</code>)
 
-```py
-# Exact Z[zeta_8] decomposition + F_{p^2} twisted Frobenius point counts
-# Full verified script saved on box at /workspace/k3_bridge_b_vodd_euler.py
-import cmath, math
-import numpy as np
-
-def z8_decompose(T):
-    c = ((T[0]-T[4])//8, (T[7]-T[3])//8, (T[6]-T[2])//8, (T[5]-T[1])//8)
-    z8 = cmath.exp(2j * math.pi / 8.0)
-    V = [sum((z8 ** (-k * j)) * T[k] for k in range(8)) / 8.0 for j in range(8)]
-    return c, V
-
-# Unitarity check for dim(V_j) == 3:
-# e2 = (s1^2 - s2) / 2; for dim 3 unitary with det = eps * p^3, |e2 / (p * conj(s1))| == 1.00000000
-```
+Full source code: [`k3_bridge_b_vodd_euler.py`](./k3_bridge_b_vodd_euler.py)
 
 ---
 
@@ -100,22 +86,7 @@ Status: Verified (<code>p = 17</code> and <code>p = 73</code> over <code>𝔽_{p
 
 ### Script Source Code (<code>k3_bridge_b_kuga_satake_check.py</code>)
 
-```py
-import cmath, math
-import numpy as np
-from k3_bridge_b_vodd_euler import twisted_traces_fp, twisted_traces_fp2, z8_decompose
-
-for p in (17, 73):
-    _, _, V1 = z8_decompose(twisted_traces_fp(p))
-    _, _, V2 = z8_decompose(twisted_traces_fp2(p))
-    for j in (1, 3, 5, 7):
-        s1, s2 = V1[j], V2[j]
-        e2 = (s1 * s1 - s2) / 2.0
-        eps = e2 / (p * s1.conjugate())
-        roots = np.roots([1.0, -s1, e2, -eps * (p ** 3)])
-        sym2_err = min(abs(roots[0]*roots[1] - roots[2]**2), abs(roots[0]*roots[2] - roots[1]**2), abs(roots[1]*roots[2] - roots[0]**2)) / (p * p)
-        print(f"p={p} V_{j}: |eps|={abs(eps):.8f}, |roots|/p={[round(abs(r)/p, 8) for r in roots]}, Sym2_err={sym2_err:.4f}")
-```
+Full source code: [`k3_bridge_b_kuga_satake_check.py`](./k3_bridge_b_kuga_satake_check.py)
 
 ---
 

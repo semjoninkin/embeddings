@@ -56,33 +56,7 @@ Status: Verified (zero free parameters; exit code 0).
 
 ### Script Source Code (<code>k3_bridge_c_sl2z_kms.py</code>)
 
-```py
-import math, cmath
-import numpy as np
-
-def eta_q(tau, N=250):
-    q = cmath.exp(2j * math.pi * tau)
-    pref = cmath.exp(2j * math.pi * tau / 24.0)
-    prod, qn = 1.0 + 0j, q
-    for _ in range(N):
-        prod *= (1.0 - qn)
-        qn *= q
-    return pref * prod
-
-def u1_4_characters(tau, M=80):
-    eta = eta_q(tau)
-    return np.array([
-        sum(cmath.exp(2j * math.pi * tau * ((4 * n + a) ** 2) / 8.0) for n in range(-M, M + 1)) / eta
-        for a in range(4)
-    ], dtype=complex)
-
-S = np.array([[0.5 * cmath.exp(-2j * math.pi * a * b / 4.0) for b in range(4)] for a in range(4)], dtype=complex)
-for beta in (0.4, 0.8, 1.5, 2.0, 2.0 * math.pi, 5.0, 8.0):
-    tau = 1j * beta / (2.0 * math.pi)
-    chi_low, chi_high = u1_4_characters(tau), u1_4_characters(-1.0 / tau)
-    err = np.linalg.norm(chi_low - S @ chi_high) / np.linalg.norm(chi_low)
-    print(f"beta={beta:.3f} rel_S_err={err:.2e}")
-```
+Full source code: [`k3_bridge_c_sl2z_kms.py`](./k3_bridge_c_sl2z_kms.py)
 
 ---
 

@@ -43,43 +43,7 @@
 
 ### Script Source Code (<code>k3_borcherds_kudla_millson.py</code>)
 
-```py
-import cmath, math
-from fractions import Fraction
-import numpy as np
-
-def poly_mul(a, b, n):
-    r = [0] * n
-    for i in range(min(len(a), n)):
-        for j in range(min(len(b), n - i)):
-            r[i + j] += a[i] * b[j]
-    return r
-
-def poly_inv(a, n):
-    inv = [1] + [0] * (n - 1)
-    for k in range(1, n):
-        inv[k] = -sum(a[j] * inv[k - j] for j in range(1, min(len(a), k + 1)))
-    return inv
-
-def sigma_k(n, k):
-    return sum(d**k + (n // d)**k if d * d != n else d**k for d in range(1, int(math.isqrt(n)) + 1) if n % d == 0)
-
-N = 12
-E4 = [1] + [240 * sigma_k(n, 3) for n in range(1, N)]
-E6 = [1] + [-504 * sigma_k(n, 5) for n in range(1, N)]
-E10 = poly_mul(E4, E6, N)
-delta_bar = [1] + [0] * (N - 1)
-for k in range(1, N):
-    for _ in range(24):
-        for i in range(N - 1, k - 1, -1):
-            delta_bar[i] -= delta_bar[i - k]
-inv_d = poly_inv(delta_bar, N)
-f_Z1 = poly_mul(E4, inv_d, N)
-j_ser = poly_mul(poly_mul(poly_mul(E4, E4, N), E4, N), inv_d, N)
-jf1 = poly_mul(j_ser, f_Z1, N)
-f_Z2 = [jf1[p] - (jf1[1] * f_Z1[p - 1] if p >= 1 else 0) for p in range(N)]
-print("c_1(0) + E10[1] =", f_Z1[1] + E10[1], "c_2(0) + E10[2] =", f_Z2[2] + E10[2])
-```
+Full source code: [`k3_borcherds_kudla_millson.py`](./k3_borcherds_kudla_millson.py)
 
 ---
 
@@ -117,30 +81,7 @@ print("c_1(0) + E10[1] =", f_Z1[1] + E10[1], "c_2(0) + E10[2] =", f_Z2[2] + E10[
 
 ### Script Source Code (<code>k3_frobenius_vodd_high.py</code>)
 
-```py
-import cmath, math
-import numpy as np
-
-def twisted_traces_mod_p_fast(p, g):
-    chi = np.full(p, -1, dtype=np.int64); chi[0] = 0
-    xs = np.arange(1, (p + 1) // 2, dtype=np.int64); chi[(xs * xs) % p] = 1
-    x = np.arange(p, dtype=np.int64); x3 = (x * x % p) * x % p
-    n_inf_even = 1 + p + int(np.sum(chi[(x3 + x + 1) % p]))
-    n_inf_odd = 2 * (p + 1) - n_inf_even
-    u_vals = np.power(np.arange(p, dtype=np.int64), 4) % p
-    uniq_u, counts_u = np.unique(u_vals, return_counts=True)
-    u2, u3 = (uniq_u * uniq_u) % p, ((uniq_u * uniq_u) % p * uniq_u) % p
-    traces_H2, g_inv, w = [], pow(g, p - 2, p), 1
-    for k in range(8):
-        a_vec = (w * ((w * u2 - 1) % p)) % p
-        b_vec = (pow(w, 3, p) * u3) % p
-        rhs = (x3[None, :] + a_vec[:, None] * x[None, :] + b_vec[:, None]) % p
-        pts = int(np.sum(counts_u * (1 + p + np.sum(chi[rhs], axis=1))))
-        traces_H2.append(pts + (n_inf_even if k % 2 == 0 else n_inf_odd) - 1 - p * p)
-        w = (w * g_inv) % p
-    z8 = cmath.exp(2j * math.pi / 8.0)
-    return traces_H2, [sum((z8 ** (-k * j)) * traces_H2[k] for k in range(8)) / 8.0 for j in range(8)]
-```
+Full source code: [`k3_frobenius_vodd_high.py`](./k3_frobenius_vodd_high.py)
 
 ---
 
@@ -178,25 +119,7 @@ def twisted_traces_mod_p_fast(p, g):
 
 ### Script Source Code (<code>k3_categorical_commutativity.py</code>)
 
-```py
-import cmath, math
-import numpy as np
-
-m = 4
-S_u14 = np.array([[(1.0 / math.sqrt(m)) * cmath.exp(-2j * math.pi * a * b / m) for b in range(m)] for a in range(m)])
-T_bare = np.diag([cmath.exp(2j * math.pi * (a * a / (2.0 * m))) for a in range(m)])
-S_weil = cmath.exp(-1j * math.pi / 4.0) * S_u14
-
-def check(S_mat, T_mat):
-    Ti = T_mat.conj().T
-    U = S_mat.conj().T @ Ti @ S_mat
-    M1p, M2p = U @ Ti @ U.conj().T, U
-    return U, Ti, np.linalg.norm(M1p @ M2p - U @ Ti), np.linalg.norm(np.linalg.matrix_power(U @ Ti, 12) - np.eye(m))
-
-U1, Ti1, p1, g1 = check(S_u14, T_bare)
-U2, Ti2, p2, g2 = check(S_weil, T_bare)
-print("Intertwining U:", np.linalg.norm(U2 - U1), "Hurwitz:", p1, p2, "24-fiber:", g1, g2)
-```
+Full source code: [`k3_categorical_commutativity.py`](./k3_categorical_commutativity.py)
 
 ---
 
