@@ -25,3 +25,9 @@ python3 J/k3_bridge_j_magic_angle.py --rainbow-only
 - [\[044\] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) — страница эксперимента: `bridge_j1_page.md`
 
 Ранее проверенные файлы этой папки не изменялись; добавлены только эти два текста страниц.
+
+## Subfolders
+
+- [`JX/`](JX/) — Bridge JX & JX1: Realistic Twisted Bilayer Graphene (comparison with Jarillo-Herrero 2018).
+- [`JXY/`](JXY/) — Bridge JXY & JXY1: Topological Chern Insulator & Integer QAHE (`B_ext = 0`), with nested [`JXY2/`](JXY/JXY2/).
+- [`JXZ/`](JXZ/) — Bridge JXZ & JXZ1 `[Failed]`: Spectral Zeta Function & Riemann-Zero Tests on Realistic TBG.
