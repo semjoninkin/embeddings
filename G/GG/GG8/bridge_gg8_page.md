@@ -1,16 +1,22 @@
-# [044] Bridge GG8: Comparison with Published EHT Observations (M87* and Sgr A*) — Photon Ring, Shadow, and Polarization — Stub
+# [044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub
 
-**Status:** Stub / reserved, not run yet.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static Schwarzschild analogue:** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4/bridge_gg4_page.md)<br>**Rotating Kerr analogue:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Synthesis of the GG chain:** [[044] Bridge GG7: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 — Stub](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG8](https://app.notion.com/p/44090e851bce8199802acffdb2aac8a4)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Stub / reserved, not run yet.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Original setup revisited:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**2D horizon and holographic entropy:** [[044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy — Stub](../GG2/bridge_gg2_page.md)<br>**Effective metric, surface gravity, Hawking/KMS temperature:** [[044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H) — Stub](../GG3/bridge_gg3_page.md)<br>**Static Schwarzschild analogue:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Rotating Kerr analogue:** [[044] Bridge GG5](../GG5/bridge_gg5_page.md)<br>**Empirical EHT benchmark (M87* and Sgr A*):** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6/bridge_gg6_page.md)<br>**Defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG8](https://app.notion.com/p/44090e851bce81a489f3dae0af811e50)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
 ## 1. Purpose of the Bridge GG8 Stub
 
-Empirical comparison of the dimensionless observables obtained from the 3D effective metrics of [Bridge GG4](../GG4/bridge_gg4_page.md) (static Schwarzschild black hole) and [Bridge GG5](../GG5/bridge_gg5_page.md) (rotating Kerr black hole) with the open published data of the **Event Horizon Telescope (EHT)** for `M87*` and `Sgr A*` — strictly without fitting dimensional scales:
+Synthesis working hypothesis: return to the original setup of [Bridge GG1](../GG1/bridge_gg1_page.md) — the 3D chiral bobber in the `{7, 3, 3}` honeycomb and its 2D projection — but now incorporating the full `GG2–GG7` chain, without fitted parameters:
 
-- **Photon ring and shadow (from `GG4`):** the dimensionless ratios of the photon-sphere radius `r_ph / r_H = 1.5` and of the apparent shadow radius `r_sh / r_H = 3√3 / 2 ≈ 2.598` (shadow diameter `d / r_g = 2√27 ≈ 10.39`).
-- **Brightness asymmetry and spiral polarization (from `GG5`):** the deviation of the shadow from circularity, the Doppler brightness asymmetry of the ring, and the azimuthal twist of the linear polarization (the `β_2` mode) as a function of the dimensionless spin `a = J / M`.
+- [Bridge GG2](../GG2/bridge_gg2_page.md) — the 2D slice of the defect as a two-dimensional horizon and the holographic entropy `S_H`;
+- [Bridge GG3](../GG3/bridge_gg3_page.md) — the effective metric, the surface gravity `κ`, and Hawking radiation / the KMS temperature `T_H = κ / (2π)`;
+- [Bridge GG4](../GG4/bridge_gg4_page.md) — the static Schwarzschild black hole analogue;
+- [Bridge GG5](../GG5/bridge_gg5_page.md) — the rotating Kerr black hole analogue (spin `a = J / M`, ergosphere, potential `Ω_H`);
+- [Bridge GG6](../GG6/bridge_gg6_page.md) — the empirical benchmark of the dimensionless `GG4` / `GG5` outputs against published Event Horizon Telescope data for `M87*` and `Sgr A*` (shadow diameter, circularity, polarization mode `β_2`);
+- [Bridge GG7](../GG7/bridge_gg7_page.md) — the 3D lattice of interacting chiral bobbers with non-Abelian monodromy and an emergent KMS state.
+
+**Numbering note:** the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (EHT benchmark) became `GG6`, the former `GG6` (3D bobber lattice) became `GG7`, and the former `GG7` (this synthesis) became `GG8`.
 
 ## 2. Status
 
-Stub / reserved, not run yet. It is carried out once the 3D metrics of `GG4` and `GG5` are ready; any run is possible only after separate confirmation by the user.
+Stub / reserved, not run yet. No scripts or calculations have been created so far; any run is possible only after separate confirmation by the user.

@@ -1,6 +1,6 @@
 # [044] Bridge GG5: Topological Defect as a Rotating Kerr Black Hole
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Synthesis:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
@@ -8,7 +8,7 @@
 
 - [Bridge GG4](../GG4/bridge_gg4_page.md) treated the static 3D Bloch point as a microscopic static Schwarzschild black hole: `|Q_BP| = 1`, emergent monopole `B_em = r̂ / r²`, `f(r) = 1 − r_H / r`, photon sphere `r_ph / r_H = 1.5`, shadow `r_sh / r_H = 3√3 / 2 ≈ 2.598076`, `d / r_g = 6√3 ≈ 10.39230`, and a perfectly circular shadow (circularity `1.00000000`).
 - **Bridge GG5** adds **rotation**: an azimuthal helicity `γ_hel` of the Bloch point and a frame-dragging flow. The rotating defect is treated as a microscopic analogue of a **Kerr black hole** with dimensionless spin `a_* = a / M`: two horizons `r_±`, an ergosphere, frame dragging `ω(r, θ)`, and a surface gravity that decreases toward the extremal limit.
-- It prepares the **dimensionless EHT pre-checks** that [Bridge GG8](../GG8/bridge_gg8_page.md) will compare with published EHT data for `M87*` and `Sgr A*`: the prograde / retrograde photon-orbit splitting `r_ph^±`, the D-shaped Bardeen shadow asymmetry, the effective diameter `d / r_g`, and the spiral azimuthal polarization mode `β_2`.
+- It prepares the **dimensionless EHT pre-checks** that [Bridge GG6](../GG6/bridge_gg6_page.md) will compare with published EHT data for `M87*` and `Sgr A*`: the prograde / retrograde photon-orbit splitting `r_ph^±`, the D-shaped Bardeen shadow asymmetry, the effective diameter `d / r_g`, and the spiral azimuthal polarization mode `β_2`.
 
 **Hypothesis GG5.** A helical 3D Bloch point `n = (sin θ cos(φ + γ_hel), sin θ sin(φ + γ_hel), cos θ)` keeps the quantized monopole charge `|Q_BP| = 1` for any helicity (topological invariance under twist / rotation) and, together with an azimuthal frame-dragging flow, behaves as a microscopic rotating Kerr black hole. Its dimensionless geometry must reproduce the Kerr horizons, ergosphere, frame dragging and surface gravity, with `a_* = 0` recovering the static GG4 Schwarzschild results exactly. The null structure must split the photon orbit into prograde `r_ph^− < 3M` and retrograde `r_ph^+ > 3M`, produce a D-shaped shadow whose asymmetry grows with spin at edge-on inclination while `d / r_g` stays inside the EHT window `9.5 ≤ d / r_g ≤ 10.5`, and rotate the polarization pattern from radial (`arg β_2 = 0`) to spiral (`arg β_2 ≠ 0`). In the 3D quantum tight-binding model the rotating defect must carry a non-zero azimuthal probability current `J_φ` (a quantum frame-dragging signature) that vanishes for the static GG4 and uniform controls, while the ball entanglement entropy keeps preferring the area law `4π R²`. All of this is to be tested without fitted parameters.
 
@@ -33,7 +33,7 @@
 - For `a_* > 0`: `r_erg(π/2) = 2M > r_+`, `r_erg(0) = r_+`, `Ω_H > 0`, `ω > 0`; `r_+(a_*)` and `T_H(a_*)` strictly decrease toward the extremal limit `a_* → 1` where `κ → 0`.
 - Null control: uniform field `n = +ẑ` → `Q_BP = 0`, `B_em = 0`.
 
-### Block 2 — photon orbits, 2D Bardeen shadow, spiral polarization `β_2` (dimensionless EHT pre-check for GG8)
+### Block 2 — photon orbits, 2D Bardeen shadow, spiral polarization `β_2` (dimensionless EHT pre-check for GG6)
 
 - Equatorial circular null orbits: prograde `r² − 3Mr + 2a √(Mr) = 0`, retrograde `r² − 3Mr − 2a √(Mr) = 0`, solved by bisection (200 iterations), roots not hard-coded. Targets: `r_ph^− = r_ph^+ = 3M` at `a_* = 0` (GG4: `1.5 r_H`), and `r_ph^− < 3M < r_ph^+` for `a_* > 0`.
 - Bardeen shadow: `ξ(r) = [M(r² − a²) − r Δ] / [a (r − M)]`, `η(r) = r³ [4a²M − r (r − 3M)²] / [a² (r − M)²]`, `α = ξ / sin i`, `β = ±√(η + a² cos²i − ξ² cot²i)`, with `r` running from `r_ph^−` to `r_ph^+`, at inclinations `i = 90°` (edge-on) and `i = 17°` (M87*-like).
@@ -107,7 +107,7 @@ Run completed after the user's explicit green light (exit code 0, single run, sc
 - Checks: `Q_BP_invariant_under_helicity = True`, `schwarzschild_limit_exact = True`, `ergosphere_and_dragging_positive = True`, `T_H_monotone_to_extremal = True`, `uniform_null_control_zero = True`.
 - Interpretation: the helical twist leaves the quantized charge exactly `+1`. At `a_* = 0` the Kerr quantities reproduce the Schwarzschild limit exactly (`r_+ = 2M`, `κ = 0.25`, `T_H = 1 / (8π) ≈ 0.0397887`, the GG4 value in GG5 units). With spin the ergosphere opens (`r_erg(π/2) = 2M > r_+`), frame dragging appears (`Ω_H` grows to `0.3619737` at `a_* = 0.95`), and `κ`, `T_H` fall monotonically toward the extremal limit.
 
-### 6.2 Block 2 — photon orbits, Bardeen shadow and spiral `β_2` (EHT pre-check for GG8): PASS
+### 6.2 Block 2 — photon orbits, Bardeen shadow and spiral `β_2` (EHT pre-check for GG6): PASS
 
 | a_* | r_ph^− | r_ph^+ |
 |---|---|---|
@@ -141,7 +141,7 @@ GG4 reference: `d / r_g = 6√3 = 10.39230`, recovered exactly at `a_* = 0`.
 
 - Checks: `photon_orbit_splitting = True`, `shadow_gg4_limit_and_eht_window = True`, `shadow_asymmetry_grows_with_spin = True`, `beta2_spiral_chirality_and_null = True`.
 
-**Dimensionless Kerr baseline handed to GG8:** photon-orbit splitting `r_ph^− < 3M < r_ph^+` (e.g. `1.5578546` / `3.9102679` at `a_* = 0.9`); at `i = 90°` the D-shape asymmetry grows `0 → 0.117371 → 0.243951 → 0.412112 → 0.455838` and `d / r_g` falls `10.39230 → 9.99784` over `a_* = 0 … 0.95`; at `i = 17°` (M87*-like) the asymmetry is much smaller, `0 → 0.134558`, and `d / r_g` falls to `9.76589`. All values lie inside `9.5 ≤ d / r_g ≤ 10.5`. The spiral mode has `|β_2| = 1` with `arg β_2 = 2 γ_hel` exactly.
+**Dimensionless Kerr baseline handed to GG6:** photon-orbit splitting `r_ph^− < 3M < r_ph^+` (e.g. `1.5578546` / `3.9102679` at `a_* = 0.9`); at `i = 90°` the D-shape asymmetry grows `0 → 0.117371 → 0.243951 → 0.412112 → 0.455838` and `d / r_g` falls `10.39230 → 9.99784` over `a_* = 0 … 0.95`; at `i = 17°` (M87*-like) the asymmetry is much smaller, `0 → 0.134558`, and `d / r_g` falls to `9.76589`. All values lie inside `9.5 ≤ d / r_g ≤ 10.5`. The spiral mode has `|β_2| = 1` with `arg β_2 = 2 γ_hel` exactly.
 
 ### 6.3 Block 3 — 3D `8³` tight-binding rotating defect: PASS
 

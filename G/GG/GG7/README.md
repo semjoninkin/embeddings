@@ -1,21 +1,24 @@
-# Bridge GG7 — Synthesis: 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 (Stub)
+# Bridge GG7 — 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb
 
-**Status:** Stub / reserved, not run yet. No scripts or calculations exist.
+**Status:** Reserved, not run yet. Only syntax (`py_compile`) and dry import have been verified. Calculations require the explicit `--run` flag after user green light.
 
-**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81a489f3dae0af811e50)
+**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)
 
 ## Files
 
-- [bridge_gg7_page.md](./bridge_gg7_page.md) — English stub page (clean Unicode math, no LaTeX).
+- [bridge_gg7_page.md](./bridge_gg7_page.md) — full English hypothesis page (links-not-copies, clean Unicode math, no LaTeX).
+- [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) — autonomous, self-contained Python skeleton (stdlib + `numpy`, `scipy`, `matplotlib` only).
 - [README.md](./README.md) — this overview.
 
-## Related
+## Planned Blocks (Not Executed Yet)
 
-- Parent: [Bridge GG](../bridge_gg_page.md)
-- Original setup revisited: [Bridge GG1](../GG1/bridge_gg1_page.md)
-- 2D horizon and holographic entropy: [Bridge GG2](../GG2/bridge_gg2_page.md)
-- Effective metric, surface gravity, Hawking/KMS temperature: [Bridge GG3](../GG3/bridge_gg3_page.md)
-- Static Schwarzschild analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
-- Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
-- 3D defect lattice: [Bridge GG6](../GG6/bridge_gg6_page.md)
-- Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+1. **Block 1:** Exact Lorentzian `O(3, 1)` Coxeter-reflection `{7, 3, 3}` 3D honeycomb lattice (fixing the 5-vertex BFS/edge/face defect of `Bridge GG1`).
+2. **Block 2:** 3D lattice of interacting chiral bobbers (0, 1, 2, 3, 4, tetrahedral star-5, and full interior lattice) plus 1-defect `Q_BP` / 2D-projection control.
+3. **Block 3:** Non-Abelian `SU(2)` hyperbolic spin-connection Hamiltonian and gauge-invariant Wilson-loop commutators (with flat `I_2` ablation control).
+4. **Block 4:** Emergent KMS diagnostics across `β ∈ {0.25, 0.5, 1.0, 2.0, 4.0}` — excess entropy `ΔS_KMS(β)`, free-fermion Peschel mutual information `I_F(A : B; β)`, and modular-flow non-commutativity.
+5. **Block 5:** Planned 4-panel figures `bridge_gg7_bobber_lattice_3d.png` and `bridge_gg7_rainbow.png`, plus run log `bridge_gg7_run.txt`.
+
+## Usage (Do Not Run `--run` Before Green Light)
+
+- Default / dry check (prints plan only): `python3 k3_bridge_gg7_bobber_lattice_3d.py --dry-check`
+- Full experiment (only after approval): `python3 k3_bridge_gg7_bobber_lattice_3d.py --run`

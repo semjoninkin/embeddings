@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bridge GG6 — 3D lattice of interacting chiral bobbers in the {7, 3, 3} honeycomb.
+"""Bridge GG7 — 3D lattice of interacting chiral bobbers in the {7, 3, 3} honeycomb.
 
 Hypothesis (reserved, not run): replacing the single isolated defect and the
 truncated Coxeter-word generator of Bridge GG1 with a genuine 3D lattice of
@@ -11,18 +11,18 @@ What this script fixes relative to Bridge GG1 (commit 22bd601):
   1. GG1 ran a breadth-first search of depth 3 in the raw Coxeter generators
      {R_0, R_1, R_2, R_3}. Because R_1, R_2, R_3 stabilize v_0 and R_2, R_3
      commute with R_0, depth 3 yielded only 1 -> 2 -> 3 -> 5 vertices and did
-     not even reach the 4 nearest neighbors of v_0. GG6 instead runs BFS by the
+     not even reach the 4 nearest neighbors of v_0. GG7 instead runs BFS by the
      exact 4 graph-neighbor operators g @ (s_k @ R_0) using the order-24
      tetrahedral stabilizer S_4 = <R_1, R_2, R_3>.
   2. GG1 added edges only under raw R_0 @ p (missing conjugated edges and giving
-     edge_length_spread = 0.928). GG6 connects all vertex pairs at exact
+     edge_length_spread = 0.928). GG7 connects all vertex pairs at exact
      hyperbolic distance d_edge = arcosh(-<v_0, R_0 v_0>) and cross-checks
      against the BFS graph edges.
   3. GG1 built faces by alternating R_0, R_1 (which does not step around the
-     heptagon perimeter). GG6 builds the exact simple 7-cycle
+     heptagon perimeter). GG7 builds the exact simple 7-cycle
      [(R_0 R_1)^k v_0 for k in range(7)] and transforms it by g @ s for every
      vertex g and every s in S_4.
-  4. GG6 adds exact geodesic parallel-transport SU(2) spin connections U_ij on
+  4. GG7 adds exact geodesic parallel-transport SU(2) spin connections U_ij on
      {7, 3, 3} edges alongside a flat U_ij = I_2 ablation control, gauge-
      invariant occupied-subspace Wilson loops around distinct 7-gon faces,
      excess KMS entropy vs additive single defects, free-fermion Peschel mutual
@@ -68,8 +68,8 @@ ETA = np.array([-1.0, 1.0, 1.0, 1.0], dtype=float)
 # Fixed configuration (zero fitting parameters)
 # ---------------------------------------------------------------------------
 @dataclass(frozen=True)
-class GG6Config:
-    """Fixed geometric and minimal-model constants for Bridge GG6."""
+class GG7Config:
+    """Fixed geometric and minimal-model constants for Bridge GG7."""
 
     schlafli: Tuple[int, int, int] = (7, 3, 3)
     # Graph-distance BFS shells from v_0. At n_shell = 3:
@@ -98,9 +98,9 @@ class GG6Config:
     tol_commutator: float = 1e-6
     tol_kms_excess: float = 1e-4
     # Planned output artifact names (written only under --run).
-    log_name: str = "bridge_gg6_run.txt"
-    fig_main_name: str = "bridge_gg6_bobber_lattice_3d.png"
-    fig_rainbow_name: str = "bridge_gg6_rainbow.png"
+    log_name: str = "bridge_gg7_run.txt"
+    fig_main_name: str = "bridge_gg7_bobber_lattice_3d.png"
+    fig_rainbow_name: str = "bridge_gg7_rainbow.png"
 
     @property
     def vertex_degree(self) -> int:
@@ -418,7 +418,7 @@ def _build_spin_connections(
     return conn
 
 
-def build_honeycomb_733_lattice(cfg: GG6Config = GG6Config()) -> HoneycombLattice:
+def build_honeycomb_733_lattice(cfg: GG7Config = GG7Config()) -> HoneycombLattice:
     """Construct an exact finite patch of {7, 3, 3} via Lorentzian O(3, 1) reflections.
 
     Uses exact graph-distance BFS under the 4 tetrahedral neighbor operators
@@ -532,7 +532,7 @@ def build_honeycomb_733_lattice(cfg: GG6Config = GG6Config()) -> HoneycombLattic
     )
 
 
-def honeycomb_diagnostics(lat: HoneycombLattice, cfg: GG6Config = GG6Config()) -> Dict[str, float]:
+def honeycomb_diagnostics(lat: HoneycombLattice, cfg: GG7Config = GG7Config()) -> Dict[str, float]:
     """Exact geometric invariants gating downstream Blocks 3 and 4."""
     n = len(lat.poincare)
     deg = np.zeros(n, dtype=int)
@@ -645,7 +645,7 @@ def multi_bobber_texture(
     positions: np.ndarray,
     centers: Sequence[np.ndarray],
     axes: Sequence[np.ndarray],
-    cfg: GG6Config = GG6Config(),
+    cfg: GG7Config = GG7Config(),
 ) -> BobberField:
     """Superpose deviations (n_m - +z) of multiple oriented chiral bobbers."""
     p = np.asarray(positions, dtype=float)
@@ -766,7 +766,7 @@ def test_2d_vortex_projection(
 def build_lattice_hamiltonian(
     lat: HoneycombLattice,
     vertex_indices: Sequence[int],
-    cfg: GG6Config = GG6Config(),
+    cfg: GG7Config = GG7Config(),
     use_spin_connection: bool = True,
     texture_override: Optional[np.ndarray] = None,
 ) -> np.ndarray:
@@ -857,7 +857,7 @@ def compute_parameter_holonomy(
     lat: HoneycombLattice,
     vertex_indices: Sequence[int],
     loop: str,
-    cfg: GG6Config = GG6Config(),
+    cfg: GG7Config = GG7Config(),
     use_spin_connection: bool = True,
 ) -> np.ndarray:
     """Adiabatic Berry-Wilczek-Zee U(2) holonomy in the mid-spectrum subspace.
@@ -979,7 +979,7 @@ def evaluate_configuration(
     name: str,
     vertex_indices: Sequence[int],
     face_loops: Sequence[List[int]],
-    cfg: GG6Config,
+    cfg: GG7Config,
     use_spin_connection: bool,
     rho0_cache: Dict[float, Tuple[np.ndarray, float]],
     single_S_cache: Dict[Tuple[int, float], float],
@@ -1057,7 +1057,7 @@ def generate_figures(
     qsk: Sequence[Tuple[float, float]],
     q_bp: float,
     proj: Dict[str, float],
-    cfg: GG6Config,
+    cfg: GG7Config,
 ) -> Tuple[str, str]:
     """Generate 4-panel main figure and 4-panel Rainbow diagnostic figure."""
     main_path = os.path.join(HERE, cfg.fig_main_name)
@@ -1202,10 +1202,10 @@ def generate_figures(
 # ---------------------------------------------------------------------------
 # Dry-check summary and explicit --run entry point
 # ---------------------------------------------------------------------------
-def describe_plan(cfg: GG6Config = GG6Config()) -> str:
+def describe_plan(cfg: GG7Config = GG7Config()) -> str:
     """Return a text summary of the fixed parameters and planned blocks (no computation)."""
     return "\n".join([
-        "Bridge GG6 — skeleton (reserved, NOT run yet)",
+        "Bridge GG7 — skeleton (reserved, NOT run yet)",
         f"  Schlaefli symbol:       {cfg.schlafli} (exact O(3,1) Coxeter reflection, deg = {cfg.vertex_degree})",
         f"  Graph-distance shells:  n_shell = {cfg.n_shell} (max_vertices = {cfg.max_vertices})",
         f"  Couplings:              t = {cfg.hopping_t}, J = {cfg.coupling_J} (zero fitting)",
@@ -1224,9 +1224,9 @@ def describe_plan(cfg: GG6Config = GG6Config()) -> str:
     ])
 
 
-def run_experiment(cfg: GG6Config = GG6Config()) -> None:
+def run_experiment(cfg: GG7Config = GG7Config()) -> None:
     """Execute all numerical blocks (call ONLY after explicit green light)."""
-    lines: List[str] = ["Bridge GG6 run"]
+    lines: List[str] = ["Bridge GG7 run"]
 
     lat = build_honeycomb_733_lattice(cfg)
     diag = honeycomb_diagnostics(lat, cfg)
@@ -1290,15 +1290,15 @@ def run_experiment(cfg: GG6Config = GG6Config()) -> None:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Bridge GG6 skeleton (reserved, not run yet).")
+    parser = argparse.ArgumentParser(description="Bridge GG7 skeleton (reserved, not run yet).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print plan and fixed parameters only (default)")
     group.add_argument("--run", action="store_true", help="execute numerical blocks (only after green light)")
     args = parser.parse_args(argv)
     if args.run:
-        run_experiment(GG6Config())
+        run_experiment(GG7Config())
     else:
-        print(describe_plan(GG6Config()))
+        print(describe_plan(GG7Config()))
     return 0
 
 

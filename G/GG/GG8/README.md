@@ -1,8 +1,8 @@
-# Bridge GG8 — Comparison with Published EHT Observations (M87* and Sgr A*): Photon Ring, Shadow, and Polarization (Stub)
+# Bridge GG8 — Synthesis: 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 (Stub)
 
 **Status:** Stub / reserved, not run yet. No scripts or calculations exist.
 
-**Russian Notion page:** [[044] Bridge GG8](https://app.notion.com/p/44090e851bce8199802acffdb2aac8a4)
+**Russian Notion page:** [[044] Bridge GG8](https://app.notion.com/p/44090e851bce81a489f3dae0af811e50)
 
 ## Files
 
@@ -12,7 +12,11 @@
 ## Related
 
 - Parent: [Bridge GG](../bridge_gg_page.md)
+- Original setup revisited: [Bridge GG1](../GG1/bridge_gg1_page.md)
+- 2D horizon and holographic entropy: [Bridge GG2](../GG2/bridge_gg2_page.md)
+- Effective metric, surface gravity, Hawking/KMS temperature: [Bridge GG3](../GG3/bridge_gg3_page.md)
 - Static Schwarzschild analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
 - Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
-- Synthesis of the GG chain: [Bridge GG7](../GG7/bridge_gg7_page.md)
+- Empirical EHT benchmark (M87* and Sgr A*): [Bridge GG6](../GG6/bridge_gg6_page.md)
+- 3D defect lattice: [Bridge GG7](../GG7/bridge_gg7_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
