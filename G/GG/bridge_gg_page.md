@@ -37,3 +37,17 @@ Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Se
 - [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md)
 - [[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md)
 - [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+
+---
+
+## 6. Bridge GG Chain Index
+
+1. [Bridge GG1](./GG1/bridge_gg1_page.md) — 3D chiral bobber in `{7, 3, 3}` honeycomb (initial test; partial).
+2. [Bridge GG2](./GG2/bridge_gg2_page.md) — topological defect as a 2D horizon and holographic entropy.
+3. [Bridge GG3](./GG3/bridge_gg3_page.md) — effective metric, surface gravity, and Hawking/KMS temperature.
+4. [Bridge GG4](./GG4/bridge_gg4_page.md) — static Schwarzschild analogue (PARTIAL).
+5. [Bridge GG5](./GG5/bridge_gg5_page.md) — rotating Kerr analogue (PASS 13/13).
+6. [Bridge GG6](./GG6/bridge_gg6_page.md) — empirical benchmark against published EHT data (`M87*` and `Sgr A*`, PARTIAL).
+7. [Bridge GG7](./GG7/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (commit `9e81e09`, Block 1 geometry gate FAIL; preserved untouched).
+8. [Bridge GG7.1](./GG7.1/bridge_gg7_1_page.md) — clean fix skeleton for `GG7`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
+9. [Bridge GG8](./GG8/bridge_gg8_page.md) — synthesis stub revisiting `GG1` with `GG2–GG7` (preserved untouched).
