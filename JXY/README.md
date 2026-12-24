@@ -26,3 +26,7 @@ python3 JXY/k3_bridge_jxy1_topological_insulator.py
 
 Ранее проверенные файлы этой папки не изменялись; добавлены только тексты страниц. Устаревшие упоминания прежнего имени этой ветки (на «X» вместо «Y») в скопированных текстах заменены на JXY.
 - `bridge_jxy1_page.md` — exported Notion page text (hypothesis and results).
+
+## Subfolders
+
+- [`JXY2/`](JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE (experimental hypothesis / stub).

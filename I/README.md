@@ -38,3 +38,7 @@ Notion:
 - `k3_bridge_i2_defect_lattice.py` — скрипт
 - `k3_bridge_i3_kms_dynamics.py` — скрипт
 - `k3_bridge_i4_landau_levels.py` — скрипт
+
+## Subfolders
+
+- [`II/`](II/) — Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking (hypothesis page).

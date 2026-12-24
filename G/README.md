@@ -29,3 +29,7 @@ Notion:
 - `k3_bridge_g2_edge_theta3.py` — скрипт
 - `k3_bridge_g3_monodromy_hamiltonian.py` — скрипт
 - `k3_bridge_g_twisted_bilayer.py` — скрипт
+
+## Subfolders
+
+- [`GG/`](GG/) — Bridge GG: 3D Bulk Defect Geometry (hypothesis page).
