@@ -1,14 +1,14 @@
 # E2/ — Bridge E2: Right-Edge Majorana Mode
 
-Правая майорановская мода γ_R = γ_R⁺ выделена независимо (Experiment 17).
+The right Majorana mode γ_R = γ_R⁺ is isolated independently (Experiment 17).
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_e2_analysis_page.md` — текст страницы Notion
-- `bridge_e2_page.md` — текст страницы Notion
-- `bridge_e2_right_majorana.png` — диаграмма
-- `bridge_e2_right_majorana_run.txt` — лог прогона
-- `k3_bridge_e2_right_majorana.py` — скрипт
+## Files
+- `bridge_e2_analysis_page.md` — Notion page text
+- `bridge_e2_page.md` — Notion page text
+- `bridge_e2_right_majorana.png` — diagram
+- `bridge_e2_right_majorana_run.txt` — run log
+- `k3_bridge_e2_right_majorana.py` — script

@@ -1,13 +1,13 @@
 # I1/ — Bridge I1: Berry Braiding and Direct Level-4 KMS Test
 
-4 дефекта в 2D: неабелевы матрицы Берри; при ν = 1/4 — 4-кратное вырождение U(1)₄. Этот модуль — помощник для I2–I4, J1, JX1, JXY1, JXZ1 (там лежат его локальные копии).
+4 defects in 2D: non-Abelian Berry matrices; at ν = 1/4 — 4-fold U(1)₄ degeneracy. This module is a helper for I2–I4, J1, JX1, JXY1, JXZ1 (local copies of it lie there).
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_i1_defect_configuration.png` — диаграмма
-- `bridge_i1_defect_configuration_run.txt` — лог прогона
-- `bridge_i1_page.md` — текст страницы Notion
-- `k3_bridge_i1_defect_configuration.py` — скрипт
+## Files
+- `bridge_i1_defect_configuration.png` — diagram
+- `bridge_i1_defect_configuration_run.txt` — run log
+- `bridge_i1_page.md` — Notion page text
+- `k3_bridge_i1_defect_configuration.py` — script

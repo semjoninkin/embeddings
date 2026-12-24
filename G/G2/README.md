@@ -1,13 +1,13 @@
 # G2/ — Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer
 
-Краевая KMS-статсумма совпадает с чётным вакуумным характером (Experiment 23).
+The edge KMS partition function coincides with the even vacuum character (Experiment 23).
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_g2_edge_theta3.png` — диаграмма
-- `bridge_g2_edge_theta3_run.txt` — лог прогона
-- `bridge_g2_page.md` — текст страницы Notion
-- `k3_bridge_g2_edge_theta3.py` — скрипт
+## Files
+- `bridge_g2_edge_theta3.png` — diagram
+- `bridge_g2_edge_theta3_run.txt` — run log
+- `bridge_g2_page.md` — Notion page text
+- `k3_bridge_g2_edge_theta3.py` — script

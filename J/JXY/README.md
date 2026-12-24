@@ -1,35 +1,35 @@
-# JXY/ — Bridge JXY1: топологический / черновский изолятор и целочисленный QAHE
+# JXY/ — Bridge JXY1: topological / Chern insulator and integer QAHE
 
-Третий этап цепочки **J/ → JX/ → JXY/**. B_ext = 0, без подгонки.
+The third stage of the chain **J/ → JX/ → JXY/**. B_ext = 0, no fitting.
 
-Файлы этапа JXY1 (теперь в подпапке `JXY1/`):
-- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель JX1 и помощник I1 из локальных копий в `JXY1/` (папка автономна). Отличия от исходника: только `sys.path` и вывод в эту папку.
-- `bridge_jxy1_run.txt` — лог прогона (повторный прогон 2026-12-24).
-- `bridge_jxy1_topological_insulator.png` — Фигура 1, основная 4-панельная диагностика.
-- `bridge_jxy1_rainbow.png` — Фигура 2, 4-панельная 2D-радужная диагностика.
+Files of stage JXY1 (now in the subfolder `JXY1/`):
+- `k3_bridge_jxy1_topological_insulator.py` — script of stage JXY1. Imports the realistic JX1 model and the I1 helper from local copies in `JXY1/` (the folder is self-contained). Differences from the source: only `sys.path` and output to this folder.
+- `bridge_jxy1_run.txt` — run log (repeated run 2026-12-24).
+- `bridge_jxy1_topological_insulator.png` — Figure 1, main 4-panel diagnostics.
+- `bridge_jxy1_rainbow.png` — Figure 2, 4-panel 2D rainbow diagnostics.
 
-Зависимость от JX1: фиксированные κ = 0.75, θ₁ = 1.07647°.
+Dependence on JX1: fixed κ = 0.75, θ₁ = 1.07647°.
 
-Результаты (односторонняя hBN Δ_hBN = 15.0 мэВ): E_gap = 4.2976 мэВ (симметричная hBN 10.2771 мэВ), Δ₀ = 28.4416 мэВ, C₋ = −1.000000, C₊ = +1.000000, плато Кубо σ_xy = −1.000000 · e²/h (откл. 1.83 × 10⁻¹³), W_WCC = ±1.000000, фазовая карта 120 / 132.
+Results (one-sided hBN Δ_hBN = 15.0 meV): E_gap = 4.2976 meV (symmetric hBN 10.2771 meV), Δ₀ = 28.4416 meV, C₋ = −1.000000, C₊ = +1.000000, Kubo plateau σ_xy = −1.000000 · e²/h (dev. 1.83 × 10⁻¹³), W_WCC = ±1.000000, phase map 120 / 132.
 
-Оговорка: результат строго в одной долине K; при равном заселении K и K′ вклады сокращаются.
+Caveat: the result holds strictly in a single valley K; with equal population of K and K′ the contributions cancel.
 
-Запуск из корня репозитория:
+Run from the repository root:
 
 ```bash
 python3 J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py
 ```
 
-## Дополнение: страницы Notion ветки JXY
+## Addendum: Notion pages of the JXY branch
 
-- [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) — тезисная страница гипотезы: `bridge_jxy_page.md`
+- [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) — thesis page of the hypothesis: `bridge_jxy_page.md`
 
-Ранее проверенные файлы этой папки не изменялись; добавлены только тексты страниц. Устаревшие упоминания прежнего имени этой ветки (на «X» вместо «Y») в скопированных текстах заменены на JXY.
+The previously verified files of this folder were not modified; only the page texts were added. Outdated mentions of the former name of this branch (with “X” instead of “Y”) in the copied texts were replaced with JXY.
 - `bridge_jxy1_page.md` — exported Notion page text (hypothesis and results).
 
-## Подпапки
+## Subfolders
 
 - [`JXY1/`](JXY1/) — Bridge JXY1: Topological Chern Insulator & Integer QAHE.
 - [`JXY2/`](JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE (experimental hypothesis / stub).
 
-Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).
+Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).

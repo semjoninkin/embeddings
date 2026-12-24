@@ -1,52 +1,52 @@
 # [044] Bridge JXZ1 Analysis [Failed]: Accuracy, Artifacts Check, and Honest Verdict on JX1 × Riemann Zeta
 
-Статус: проверенный аналитический разбор результатов эксперимента <code>Bridge JXZ1</code> (нуль свободных параметров, <code>B_ext = 0</code>).<br>Формат: чистый Юникод, без LaTeX.<br>Связанные страницы: [[044] Bridge JXZ1 [Failed]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests on Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce81c8aa41d57c71283534) · [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39) · [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [[044] Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d)
+Status: verified analytical examination of the results of the <code>Bridge JXZ1</code> experiment (zero free parameters, <code>B_ext = 0</code>).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [[044] Bridge JXZ1 [Failed]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests on Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce81c8aa41d57c71283534) · [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39) · [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [[044] Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d)
 
 ---
 
-## 1. Главный вывод: артефакт или честная физика?
+## 1. Main conclusion: artifact or honest physics?
 
-Неровность кривой на критической прямой <code>s = 1/2 + i·t</code> и пики в спектре — это НЕ артефакт и НЕ ошибка расчёта.<br>Численная точность расчёта подтверждена напрямую: сходимость спектральной дзета-функции по числу оболочек между <code>N_shell = 5</code> и <code>N_shell = 6</code> составляет <code>1.715 × 10⁻⁸</code> (<code>9.808 × 10⁻⁸</code> по полному спектру).
+The unevenness of the curve on the critical line <code>s = 1/2 + i·t</code> and the peaks in the spectrum are NOT an artifact and NOT a computational error.<br>The numerical accuracy of the computation was confirmed directly: the convergence of the spectral zeta function with respect to the number of shells between <code>N_shell = 5</code> and <code>N_shell = 6</code> is <code>1.715 × 10⁻⁸</code> (<code>9.808 × 10⁻⁸</code> over the full spectrum).
 
-Эксперимент <code>Bridge JXZ1</code> дал чёткое, фальсифицируемое разделение на две части:
+The <code>Bridge JXZ1</code> experiment gave a clear, falsifiable separation into two parts:
 
-1. Что сработало точно и без подгонки (ДА): спектральная дзета-функция <code>ζ_BM(s, θ)</code> и термодинамическая KMS-связка с <code>Z_CM(β) = ζ(β)·ζ(β − 1)</code>.
-2. Что честно не совпало (НЕТ): статистика уровней GUE и прямое попадание в нетривиальные нули дзета-функции Римана <code>γ_n</code> на критической прямой.
-
----
-
-## 2. Подробный разбор четырёх тестов
-
-### 2.1. Спектральная дзета-функция <code>ζ_BM(s, θ)</code> — ДА (высокая точность)
-
-- На магическом угле <code>θ₁ = 1.07647°</code> (<code>κ = 0.75</code>, <code>B_ext = 0</code>) коллапс двух плоских зон вызывает острый резонансный пик в <code>ζ_BM(s, θ)</code>:
-  - <code>s = 2.0</code>: усиление <code>8,422.45×</code> относительно <code>θ = 1.30°</code> (<code>99.9998%</code> вклада дают именно плоские зоны).
-  - <code>s = 2.5</code>: усиление <code>77,115.62×</code>.
-  - <code>s = 3.0</code>: усиление <code>641,521.60×</code>.
-- Положение максимума по углу скручивания: <code>θ_peak = 1.06667°</code> — строго внутри экспериментального окна Пабло Харильо-Эрреро (<code>1.05°–1.16°</code>).
-
-### 2.2. Связка с KMS-мерой Конна–Марколли <code>Z_CM(β) = ζ(β)·ζ(β − 1)</code> — ДА
-
-- Совместный KMS-отклик <code>R_KMS(θ, β) = ζ_BM(β, θ) · Z_CM(β)</code> сохраняет вертикальную долину магического угла <code>1.0667°</code> на всём диапазоне <code>β ∈ [2.05, 4.00]</code> рядом с горизонтальной стеной K3-полюса при <code>β_c = 2.0</code> (<code>Z_CM(2.05) = 32.9381 → ∞</code>).
-- Топологические инварианты при этом полностью сохраняются: число Черна <code>C_+ = +1.000000</code>, намотка реальных муаровых AB-вихрей <code>winding = +1.0000</code> (<code>B_ext = 0</code>).
-
-### 2.3. Статистика интервалов уровней <code>⟨r⟩</code> — НЕТ (честный нулевой результат)
-
-- Контрольная проверка на первых 100 точных нулях Римана <code>γ₁…γ₁₀₀</code> дала <code>⟨r⟩ = 0.6098 ± 0.0193</code> — точный класс GUE (эталон <code>0.5996</code>).
-- Реалистичный гамильтониан <code>H_BM(k)</code> (100 общих <code>k</code>-точек, <code>13,200</code> интервалов) дал:
-  - при <code>Δ_hBN = 0 meV</code>: <code>⟨r⟩ = 0.4148 ± 0.0024</code>;
-  - при <code>Δ_hBN = 15 meV</code>: <code>⟨r⟩ = 0.4149 ± 0.0024</code>.
-- Это около-пуассоновская статистика (эталон <code>0.3863</code>), а не GUE. Причина физически прозрачна: чистый периодический континуальный гамильтониан Бистритцера–Макдональда без беспорядка и без хаотической геометрии не обладает квантовым хаосом с нарушенной <code>T</code>-симметрией, поэтому уровни в нём не испытывают GUE-отталкивания.
-
-### 2.4. Критическая прямая <code>s = 1/2 + i·t</code> — НЕТ (честный нулевой результат)
-
-- Неровная осциллирующая кривая <code>|D_BM(t)|</code> на панели 4 — это естественные интерференционные биения конечной суммы фаз <code>|E_n(k) / w₁|^(−i·t)</code>, а не шум кода.
-- Корреляция Пирсона с <code>|ζ(1/2 + i·t)|</code> на <code>t ∈ [10, 60]</code>: <code>r_corr = −0.1239</code> (полный спектр) и <code>−0.1902</code> (только плоские зоны).
-- Среднее <code>|D_BM|</code> в точках первых 13 нулей Римана <code>γ₁…γ₁₃</code> равно <code>0.00773</code> против <code>0.00820 ± 0.00402</code> на равномерной сетке (<code>z = −0.42</code>, статистически неотличимо от случайного фона).
+1. What worked exactly and without fitting (YES): the spectral zeta function <code>ζ_BM(s, θ)</code> and the thermodynamic KMS link to <code>Z_CM(β) = ζ(β)·ζ(β − 1)</code>.
+2. What honestly did not match (NO): GUE level statistics and direct hitting of the nontrivial zeros of the Riemann zeta function <code>γ_n</code> on the critical line.
 
 ---
 
-## 3. Итоговое резюме для следующего шага
+## 2. Detailed examination of the four tests
 
-- Что можно уверенно брать дальше: спектрально-дзета и KMS-связку <code>Bridge JX1 × Z_CM(β)</code> — она численно безупречна (<code>10⁻⁸</code>), без свободных параметров, точно попадает в окно Пабло Харильо-Эрреро (<code>1.067°</code>) и сохраняет <code>C = +1</code> и вихри.
-- Что не стоит приписывать текущей модели: прямое воспроизведение нетривиальных нулей Римана <code>γ_n</code> или GUE-статистики из чистого периодического <code>H_BM(k)</code> (для GUE-хаоса в будущем потребовались бы нарушение трансляционной инвариантности / конечный хаотический бильярд или внешнее нарушение <code>T</code>-симметрии).
+### 2.1. Spectral zeta function <code>ζ_BM(s, θ)</code> — YES (high accuracy)
+
+- At the magic angle <code>θ₁ = 1.07647°</code> (<code>κ = 0.75</code>, <code>B_ext = 0</code>), the collapse of the two flat bands causes a sharp resonant peak in <code>ζ_BM(s, θ)</code>:
+  - <code>s = 2.0</code>: enhancement <code>8,422.45×</code> relative to <code>θ = 1.30°</code> (<code>99.9998%</code> of the contribution comes precisely from the flat bands).
+  - <code>s = 2.5</code>: enhancement <code>77,115.62×</code>.
+  - <code>s = 3.0</code>: enhancement <code>641,521.60×</code>.
+- Position of the maximum in twist angle: <code>θ_peak = 1.06667°</code> — strictly inside the experimental window of Pablo Jarillo-Herrero (<code>1.05°–1.16°</code>).
+
+### 2.2. Link to the Connes–Marcolli KMS measure <code>Z_CM(β) = ζ(β)·ζ(β − 1)</code> — YES
+
+- The joint KMS response <code>R_KMS(θ, β) = ζ_BM(β, θ) · Z_CM(β)</code> preserves the vertical magic-angle valley at <code>1.0667°</code> over the entire range <code>β ∈ [2.05, 4.00]</code>, next to the horizontal wall of the K3 pole at <code>β_c = 2.0</code> (<code>Z_CM(2.05) = 32.9381 → ∞</code>).
+- The topological invariants are fully preserved in the process: Chern number <code>C_+ = +1.000000</code>, winding of the real moiré AB vortices <code>winding = +1.0000</code> (<code>B_ext = 0</code>).
+
+### 2.3. Level-spacing statistics <code>⟨r⟩</code> — NO (honest null result)
+
+- A control check on the first 100 exact Riemann zeros <code>γ₁…γ₁₀₀</code> gave <code>⟨r⟩ = 0.6098 ± 0.0193</code> — the exact GUE class (benchmark <code>0.5996</code>).
+- The realistic Hamiltonian <code>H_BM(k)</code> (100 generic <code>k</code>-points, <code>13,200</code> spacings) gave:
+  - at <code>Δ_hBN = 0 meV</code>: <code>⟨r⟩ = 0.4148 ± 0.0024</code>;
+  - at <code>Δ_hBN = 15 meV</code>: <code>⟨r⟩ = 0.4149 ± 0.0024</code>.
+- This is near-Poissonian statistics (benchmark <code>0.3863</code>), not GUE. The reason is physically transparent: a clean periodic continuum Bistritzer–MacDonald Hamiltonian without disorder and without chaotic geometry does not possess quantum chaos with broken <code>T</code>-symmetry, so its levels do not experience GUE repulsion.
+
+### 2.4. Critical line <code>s = 1/2 + i·t</code> — NO (honest null result)
+
+- The uneven oscillating curve <code>|D_BM(t)|</code> in panel 4 consists of natural interference beats of a finite sum of phases <code>|E_n(k) / w₁|^(−i·t)</code>, not code noise.
+- Pearson correlation with <code>|ζ(1/2 + i·t)|</code> on <code>t ∈ [10, 60]</code>: <code>r_corr = −0.1239</code> (full spectrum) and <code>−0.1902</code> (flat bands only).
+- The mean <code>|D_BM|</code> at the points of the first 13 Riemann zeros <code>γ₁…γ₁₃</code> is <code>0.00773</code> versus <code>0.00820 ± 0.00402</code> on a uniform grid (<code>z = −0.42</code>, statistically indistinguishable from a random background).
+
+---
+
+## 3. Final summary for the next step
+
+- What can confidently be carried forward: the spectral-zeta and KMS link <code>Bridge JX1 × Z_CM(β)</code> — it is numerically flawless (<code>10⁻⁸</code>), without free parameters, falls exactly into the Pablo Jarillo-Herrero window (<code>1.067°</code>), and preserves <code>C = +1</code> and the vortices.
+- What should not be attributed to the current model: direct reproduction of the nontrivial Riemann zeros <code>γ_n</code> or of GUE statistics from the clean periodic <code>H_BM(k)</code> (for GUE chaos, future work would require breaking translational invariance / a finite chaotic billiard, or external breaking of <code>T</code>-symmetry).

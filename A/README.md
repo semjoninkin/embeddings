@@ -2,21 +2,21 @@
 
 Notion: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)
 
-Страница Bridge A объединяет три направления (Direction 1–3), все со статусом Verified, нуль свободных параметров:
+The Bridge A page combines three directions (Direction 1–3), all with the status Verified, zero free parameters:
 
-- **Direction 1 — Bridge A** (`k3_borcherds_kudla_millson.py`, Experiment 7): точная группа дискриминанта A_M ≅ ℤ/4ℤ (det G_M = 4); представление Вейля ρ_(T_M) совпадает с модулярными матрицами U(1)₄ (ошибка ≤ 1.6 × 10⁻¹⁶); точные соотношения Борчердса / Кудлы–Милсона c_d(0) + a_d = 0 для d = 1, 2, 3.
-- **Direction 2** (`k3_frobenius_vodd_high.py`, Experiment 8): следы Фробениуса по 45 простым p ≡ 1 (mod 8), p ≤ 1201; V₄/p = +1 на всех 45 простых; p = 41 — единственное суперсингулярное простое (Tr(V_odd) = 0).
-- **Direction 3** (`k3_categorical_commutativity.py`, Experiment 9): машинно проверенная коммутативность категориальной диаграммы (интертвайнинг ≈ 10⁻¹⁶) и проверка моментов Хаара U(2); диаграмма `k3_categorical_diagram.png`.
+- **Direction 1 — Bridge A** (`k3_borcherds_kudla_millson.py`, Experiment 7): exact discriminant group A_M ≅ ℤ/4ℤ (det G_M = 4); the Weyl representation ρ_(T_M) coincides with the modular matrices of U(1)₄ (error ≤ 1.6 × 10⁻¹⁶); exact Borcherds / Kudla–Millson relations c_d(0) + a_d = 0 for d = 1, 2, 3.
+- **Direction 2** (`k3_frobenius_vodd_high.py`, Experiment 8): Frobenius traces over 45 primes p ≡ 1 (mod 8), p ≤ 1201; V₄/p = +1 at all 45 primes; p = 41 is the only supersingular prime (Tr(V_odd) = 0).
+- **Direction 3** (`k3_categorical_commutativity.py`, Experiment 9): machine-verified commutativity of the categorical diagram (intertwining ≈ 10⁻¹⁶) and a check of the U(2) Haar moments; diagram `k3_categorical_diagram.png`.
 
 
-Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
-## Файлы
-- `borcherds_kudla_millson_run.txt` — лог прогона
-- `categorical_commutativity_run.txt` — лог прогона
-- `frobenius_vodd_high_run.txt` — лог прогона
-- `k3_borcherds_kudla_millson.py` — скрипт
-- `k3_categorical_commutativity.py` — скрипт
-- `k3_categorical_diagram.png` — диаграмма
-- `k3_frobenius_vodd_high.py` — скрипт
+## Files
+- `borcherds_kudla_millson_run.txt` — run log
+- `categorical_commutativity_run.txt` — run log
+- `frobenius_vodd_high_run.txt` — run log
+- `k3_borcherds_kudla_millson.py` — script
+- `k3_categorical_commutativity.py` — script
+- `k3_categorical_diagram.png` — diagram
+- `k3_frobenius_vodd_high.py` — script
 - `bridge_a_page.md` — exported Notion page text (hypothesis and results).

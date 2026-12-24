@@ -1,13 +1,13 @@
 # F1/ — Bridge F1: Theta Series from Jacobi Identities
 
-Тождества Якоби (≤ 1.4 × 10⁻¹⁵), намотка θ₁ = +1 (Experiment 19).
+Jacobi identities (≤ 1.4 × 10⁻¹⁵), winding of θ₁ = +1 (Experiment 19).
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_f1_jacobi_theta.png` — диаграмма
-- `bridge_f1_jacobi_theta_run.txt` — лог прогона
-- `bridge_f1_page.md` — текст страницы Notion
-- `k3_bridge_f1_jacobi_theta.py` — скрипт
+## Files
+- `bridge_f1_jacobi_theta.png` — diagram
+- `bridge_f1_jacobi_theta_run.txt` — run log
+- `bridge_f1_page.md` — Notion page text
+- `k3_bridge_f1_jacobi_theta.py` — script

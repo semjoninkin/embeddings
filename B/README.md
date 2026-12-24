@@ -2,17 +2,17 @@
 
 Notion: [\[044\] Bridge B: V_odd Galois Motive and Automorphic Form](https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2)
 
-Статус: проверено (Verified), нуль свободных параметров.
-- `k3_bridge_b_vodd_euler.py` (Experiment 10): точное поле a_p(V₁) в ℤ[ζ₈] и локальные эйлеровы множители; тест над 𝔽_(p²) опроверг dim(V₁) = 2 и доказал dim(V₁) = 3 (dim(V_odd) = 12) и точное 22-мерное разложение H²(K3).
-- `k3_bridge_b_kuga_satake_check.py` (Experiment 11): независимая проверка при p = 17 и p = 73 над 𝔽_(p²) и 6-й момент Хаара по 45 простым p ≤ 1201. Импортирует `k3_bridge_b_vodd_euler` из этой же папки.
+Status: verified (Verified), zero free parameters.
+- `k3_bridge_b_vodd_euler.py` (Experiment 10): exact field a_p(V₁) in ℤ[ζ₈] and local Euler factors; a test over 𝔽_(p²) ruled out dim(V₁) = 2 and proved dim(V₁) = 3 (dim(V_odd) = 12) and the exact 22-dimensional decomposition of H²(K3).
+- `k3_bridge_b_kuga_satake_check.py` (Experiment 11): independent check at p = 17 and p = 73 over 𝔽_(p²) and the 6th Haar moment over 45 primes p ≤ 1201. Imports `k3_bridge_b_vodd_euler` from this same folder.
 
-Диаграмм PNG для Bridge B в Notion и на диске нет.
+There are no PNG diagrams for Bridge B in Notion or on disk.
 
-Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
-## Файлы
-- `bridge_b_kuga_satake_check_run.txt` — лог прогона
-- `bridge_b_page.md` — текст страницы Notion
-- `bridge_b_vodd_euler_run.txt` — лог прогона
-- `k3_bridge_b_kuga_satake_check.py` — скрипт
-- `k3_bridge_b_vodd_euler.py` — скрипт
+## Files
+- `bridge_b_kuga_satake_check_run.txt` — run log
+- `bridge_b_page.md` — Notion page text
+- `bridge_b_vodd_euler_run.txt` — run log
+- `k3_bridge_b_kuga_satake_check.py` — script
+- `k3_bridge_b_vodd_euler.py` — script

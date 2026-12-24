@@ -1,31 +1,31 @@
 # [044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy
 
-Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Series <code>G</code>; no scripts or numerical verification yet).<br>Naming: Две буквы <code>GG</code> обозначают выход в более высокую размерность (3D-объём) по сравнению с 2D-серией <code>G</code>.<br>Format: Clean Unicode math, no LaTeX.<br>Cross-References: [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) · [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) · [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)
+Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Series <code>G</code>; no scripts or numerical verification yet).<br>Naming: The two letters <code>GG</code> denote going to a higher dimension (3D bulk) compared with the 2D series <code>G</code>.<br>Format: Clean Unicode math, no LaTeX.<br>Cross-References: [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) · [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) · [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)
 
 ---
 
-> Статус: тезисный мост без вычислительных скриптов. Все положения ниже являются непроверенными рабочими гипотезами, сформулированными как продолжение результатов и честной фальсификации из [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) (где один невзаимодействующий 2D-слой дал строго абелеву <code>U(1)</code>-голономию ранга 1).
+> Status: a thesis bridge without computational scripts. All statements below are unverified working hypotheses, formulated as a continuation of the results and honest falsification from [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) (where a single non-interacting 2D layer gave a strictly Abelian rank-1 <code>U(1)</code> holonomy).
 
 ---
 
-## 1. Переход в 3D-объём: киральный боббер и соты <code>{7, 3, 3}</code>
+## 1. Transition to the 3D bulk: the chiral bobber and the <code>{7, 3, 3}</code> honeycomb
 
-- Киральный боббер (<code>chiral bobber</code>, Zhao–Yan–Dong, <code>arXiv:2607.04266</code>) и трёхмерные гиперболические соты с символом Шлефли <code>{7, 3, 3}</code> рассматриваются как возможное 3D-продолжение единичного вихря <code>+1</code> (<code>unit defect</code>), найденного вокруг точки AB в [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) (и ранее в [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) и [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)).
-- При проекции в 2D киральный боббер схлопывается в обычный 2D-вихрь: фаза делает один полный оборот <code>360°</code> (<code>winding = +1</code>) вокруг оси, однако третья координата и внутренняя точечная сингулярность — точка Блоха (Bloch point), делающие дефект именно боббером, — в 2D пропадают.
-- Геометрия <code>{7, 3, 3}</code> рассматривается как кандидат на геометрию 3D-объёма, в которой киральный боббер мог бы существовать целиком, а не только как двумерная проекция.
+- The chiral bobber (<code>chiral bobber</code>, Zhao–Yan–Dong, <code>arXiv:2607.04266</code>) and the three-dimensional hyperbolic honeycomb with Schläfli symbol <code>{7, 3, 3}</code> are considered as a possible 3D continuation of the unit vortex <code>+1</code> (<code>unit defect</code>) found around the AB point in [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) (and earlier in [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) and [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)).
+- When projected into 2D, the chiral bobber collapses into an ordinary 2D vortex: the phase makes one full turn of <code>360°</code> (<code>winding = +1</code>) around the axis; however, the third coordinate and the internal point singularity — the Bloch point, which makes the defect a bobber as such — disappear in 2D.
+- The <code>{7, 3, 3}</code> geometry is considered as a candidate for the geometry of the 3D bulk in which the chiral bobber could exist in its entirety, and not only as a two-dimensional projection.
 
-## 2. Несколько дефектов и унитарная переменная
+## 2. Several defects and a unitary variable
 
-- Конфигурация нескольких дефектов, встроенных в общую 3D-геометрическую структуру, может порождать унитарную переменную, задающую неабелеву монодромию следующего уровня.
-- Одного изолированного дефекта принципиально недостаточно для суждения об унитарности и неабелевой монодромии (что согласуется с прямым отрицательным результатом для одиночного 2D-слоя в [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad)).
+- A configuration of several defects embedded in a common 3D geometric structure may generate a unitary variable that defines a non-Abelian monodromy of the next level.
+- A single isolated defect is fundamentally insufficient for judging unitarity and non-Abelian monodromy (which is consistent with the direct negative result for a single 2D layer in [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad)).
 
-## 3. Происхождение KMS-состояния и неабелевой статистики
+## 3. Origin of the KMS state and non-Abelian statistics
 
-- KMS-состояние и неабелева статистика должны рождаться из взаимодействия дефектов, а не наоборот (не постулироваться извне поверх одиночного невзаимодействующего гамильтониана).
+- The KMS state and non-Abelian statistics should arise from the interaction of defects, and not the other way around (they should not be postulated from outside on top of a single non-interacting Hamiltonian).
 
-## 4. Первичность неабелевости
+## 4. Primacy of non-Abelianness
 
-- Неабелевость должна возникать первой на уровне полной многодефектной 3D-структуры, а коммутативность (абелева <code>U(1)</code>-картина) — появляться уже как следствие (например, при редукции к одному дефекту или при проекции в 2D-сечение).
+- Non-Abelianness should arise first at the level of the full multi-defect 3D structure, while commutativity (the Abelian <code>U(1)</code> picture) should appear only as a consequence (for example, upon reduction to a single defect or upon projection onto a 2D section).
 
 ---
 

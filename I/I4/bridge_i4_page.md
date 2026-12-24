@@ -4,71 +4,71 @@
 
 ---
 
-## 1. Тезис и протокол эксперимента `Bridge I4`
+## 1. Thesis and protocol of the `Bridge I4` experiment
 
-Чистый эксперимент с **нулём свободных параметров**, **нулём подгонки** и **нулевым внешним магнитным полем (`B_ext = 0`)**: проверяем, возникают ли в спектрах уже существующих модельных гамильтонианов из `Bridge G3 / I1 / I2 / I3` (хиральный скрученный бислой `θ₁ = 1.06326°`, `α₁ = 0.58566356`; периодическая 2D-решётка `4 × 4` из `16` единичных вихрей `+1`; цилиндр `N_y = 24`; взаимодействующий сектор `ν = 1/4` `U(1)₄` и KMS-состояние) плоские зоны / уровни Ландау как следствие спонтанного нарушения симметрии вакуума.
+A clean experiment with **zero free parameters**, **zero fitting**, and **zero external magnetic field (`B_ext = 0`)**: we check whether flat bands / Landau levels arise in the spectra of the already existing model Hamiltonians from `Bridge G3 / I1 / I2 / I3` (chiral twisted bilayer `θ₁ = 1.06326°`, `α₁ = 0.58566356`; periodic 2D lattice `4 × 4` of `16` unit vortices `+1`; cylinder `N_y = 24`; interacting sector `ν = 1/4` `U(1)₄` and the KMS state) as a consequence of spontaneous symmetry breaking of the vacuum.
 
 ---
 
-## 2. 4-панельная диагностика и честный физический вердикт
+## 2. 4-panel diagnostics and honest physical verdict
 
 ![](bridge_i4_landau_levels.png)
 
-### Честный вердикт (нуль подгонки)
-1. **ДА для `n = 0` (точный аналог нулевого уровня Ландау при `B_ext = 0`):**
-   - В хиральном скрученном бислое при магическом угле `α₁ = 0.58566356` (`θ₁ = 1.06326°`) без внешнего поля `B_ext = 0` дираковская зона `n = 0` схлопывается в **`1.731 × 10⁷` раз** — от `W₀(α = 0) = 1.000000` до `W₀(α₁) = 5.7768 × 10⁻⁸`, отделяясь от верхних зон глобальной щелью `Δ₀ = 0.547143` (коэффициент плоскости `W₀ / Δ₀ = 1.0558 × 10⁻⁷`) и создавая острый пик плотности состояний `DOS(0) = 2.5000` (против `0.0174` при `α = 0`).
-   - Спонтанное нарушение хиральной / подрешёточной симметрии (`⟨σ_z⟩ = +1` в секторе A против `−1` в секторе B, тогда как для всех удалённых зон `n ≥ 1` поляризация строго нулевая `⟨σ_z⟩ = −1.475 × 10⁻¹⁶`) порождает строго положительную кривизну Берри `Ω(k) > 0` на **`100.00%`** муаровой зоны Бриллюэна с точно квантованным потоком Черна **`C = +0.9999999951`** (эмерджентное псевдомагнитное поле при `B_ext = 0`). Именно в этом поляризованном секторе `C = +1` реализуется взаимодействующее KMS-состояние `ν = 1/4` `U(1)₄` (`d_gs = 4`, `Δ_mb = 0.047285`, `Z_lowT = 4.000000`, `S_lowT = 1.386294 = ln 4`, ошибка алгебры `W₁W₂ = (−i)W₂W₁` равна `6.460 × 10⁻¹⁶`).
-   - **Важное отличие от идеального уровня Ландау:** при постоянном внешнем поле `B_ext` кривизна Берри строго однородна (`std(Ω) / |mean(Ω)| = 0`), тогда как здесь она пространственно модулирована: **`std(Ω) / |mean(Ω)| = 0.374049`** (`min = 1.506484`, `mean = 2.418399`, `max = 5.150380`).
-2. **НЕТ для полной равномерной лестницы уровней Ландау (`n ≥ 1`) и НЕТ для решётки `4 × 4` / цилиндра `N_y = 24`:**
-   - Удалённые зоны хирального бислоя `n = 1..5` **дисперсионны** (`W_n = 0.051..0.583`) и **перекрываются / касаются по энергии** (`gap_above ≤ 0` для всех `n ≥ 1`), то есть **не** являются плоскими уровнями Ландау.
-   - Отношения центров удалённых зон `E_n / E₁` отклоняются от линейной лестницы `n` в среднем на **`48.96%`**, а от дираковской лестницы `√n` — на **`8.71%`** (причём `E₂ / E₁ = 1.0995` против `√2 = 1.4142`, ошибка `22.25%`, так как зоны `n = 1, 2` образуют вырожденный дублет). Приближённое следование центров `n = 3..5` кривой `√n` объясняется законом Вейля для свёрнутого 2D-конуса Дирака (`N(E) ∝ E²`), а не квантованием Ландау.
-   - Периодическая 2D-решётка `4 × 4` из `16` вихрей `+1` (`π`-потоковый майорановский спектр) имеет `4` безщелевых дираковских узла, полуширину зоны `2√2 = 2.828427`, `DOS(0) = 0.0069` и лишь логарифмические пики ван Хова при `E = ±2.0` (`DOS = 0.8417`) — **плоских зон и уровней Ландау нет**.
-   - Открытый цилиндр `N_y = 24` имеет дисперсионные объёмные зоны (полная ширина `5.989191`, объёмная щель при `k_u = 0` равна `2.000000`) и `2` хиральные краевые моды при `E = 0` (`−1.247 × 10⁻¹⁸, 0`) — **объёмной лестницы Ландау нет**.
+### Honest verdict (zero fitting)
+1. **YES for `n = 0` (an exact analogue of the zeroth Landau level at `B_ext = 0`):**
+   - In the chiral twisted bilayer at the magic angle `α₁ = 0.58566356` (`θ₁ = 1.06326°`), without an external field `B_ext = 0`, the Dirac band `n = 0` collapses by a factor of **`1.731 × 10⁷`** — from `W₀(α = 0) = 1.000000` to `W₀(α₁) = 5.7768 × 10⁻⁸`, separating from the upper bands by a global gap `Δ₀ = 0.547143` (flatness ratio `W₀ / Δ₀ = 1.0558 × 10⁻⁷`) and producing a sharp density-of-states peak `DOS(0) = 2.5000` (vs `0.0174` at `α = 0`).
+   - Spontaneous breaking of the chiral / sublattice symmetry (`⟨σ_z⟩ = +1` in sector A vs `−1` in sector B, whereas for all remote bands `n ≥ 1` the polarization is strictly zero, `⟨σ_z⟩ = −1.475 × 10⁻¹⁶`) generates a strictly positive Berry curvature `Ω(k) > 0` over **`100.00%`** of the moiré Brillouin zone with an exactly quantized Chern flux **`C = +0.9999999951`** (an emergent pseudomagnetic field at `B_ext = 0`). It is in this polarized sector `C = +1` that the interacting KMS state `ν = 1/4` `U(1)₄` is realized (`d_gs = 4`, `Δ_mb = 0.047285`, `Z_lowT = 4.000000`, `S_lowT = 1.386294 = ln 4`, the error of the algebra `W₁W₂ = (−i)W₂W₁` is `6.460 × 10⁻¹⁶`).
+   - **Important difference from an ideal Landau level:** in a constant external field `B_ext` the Berry curvature is strictly uniform (`std(Ω) / |mean(Ω)| = 0`), whereas here it is spatially modulated: **`std(Ω) / |mean(Ω)| = 0.374049`** (`min = 1.506484`, `mean = 2.418399`, `max = 5.150380`).
+2. **NO for the full uniform ladder of Landau levels (`n ≥ 1`) and NO for the `4 × 4` lattice / the cylinder `N_y = 24`:**
+   - The remote bands of the chiral bilayer `n = 1..5` are **dispersive** (`W_n = 0.051..0.583`) and **overlap / touch in energy** (`gap_above ≤ 0` for all `n ≥ 1`), i.e. they are **not** flat Landau levels.
+   - The ratios of the remote-band centers `E_n / E₁` deviate from the linear ladder `n` by **`48.96%`** on average, and from the Dirac ladder `√n` by **`8.71%`** (with `E₂ / E₁ = 1.0995` vs `√2 = 1.4142`, error `22.25%`, since the bands `n = 1, 2` form a degenerate doublet). The approximate following of the `√n` curve by the centers `n = 3..5` is explained by the Weyl law for the folded 2D Dirac cone (`N(E) ∝ E²`), not by Landau quantization.
+   - The periodic 2D lattice `4 × 4` of `16` vortices `+1` (`π`-flux Majorana spectrum) has `4` gapless Dirac nodes, a half-bandwidth `2√2 = 2.828427`, `DOS(0) = 0.0069`, and only logarithmic van Hove peaks at `E = ±2.0` (`DOS = 0.8417`) — **there are no flat bands or Landau levels**.
+   - The open cylinder `N_y = 24` has dispersive bulk bands (total width `5.989191`, bulk gap at `k_u = 0` equal to `2.000000`) and `2` chiral edge modes at `E = 0` (`−1.247 × 10⁻¹⁸, 0`) — **there is no bulk Landau ladder**.
 
 ---
 
-## 3. Проверенные численные результаты (нуль свободных параметров)
+## 3. Verified Numerical Results (zero free parameters)
 
-### Блок 1: Сканирование спектров и DOS (`B_ext = 0`)
+### Block 1: Scanning of spectra and DOS (`B_ext = 0`)
 
-| Модель (`B_ext = 0`) | `DOS(0)` | Главный пик DOS | Ширина / щель | Наличие плоской зоны / уровня Ландау |
+| Model (`B_ext = 0`) | `DOS(0)` | Main DOS peak | Width / gap | Presence of a flat band / Landau level |
 | --- | --- | --- | --- | --- |
-| Хиральный бислой (`α₁ = 0.58566356`) | `2.5000` | `E ≈ 0` (`2.5000`) | `W₀ = 5.777 × 10⁻⁸`, `Δ₀ = 0.547143` | **ДА для `n = 0`** (аналог LLL); **НЕТ** для `n ≥ 1` |
-| Невозмущённый Дирак (`α = 0`) | `0.0174` | континуум | `W₀ = 1.000000`, без щели | **НЕТ** |
-| 2D-решётка `4 × 4` (`16` вихрей `+1`, `π`-поток) | `0.0069` | vHs `E = ±2.0` (`0.8417`) | `W/2 = 2.828427`, `4` узла Дирака | **НЕТ** |
-| Открытый цилиндр `N_y = 24` | краевые моды | объёмный континуум | `Δ_bulk(0) = 2.000000`, `W_tot = 5.989191` | **НЕТ** (только 2 хиральные краевые моды) |
+| Chiral bilayer (`α₁ = 0.58566356`) | `2.5000` | `E ≈ 0` (`2.5000`) | `W₀ = 5.777 × 10⁻⁸`, `Δ₀ = 0.547143` | **YES for `n = 0`** (LLL analogue); **NO** for `n ≥ 1` |
+| Unperturbed Dirac (`α = 0`) | `0.0174` | continuum | `W₀ = 1.000000`, no gap | **NO** |
+| 2D lattice `4 × 4` (`16` vortices `+1`, `π`-flux) | `0.0069` | vHs `E = ±2.0` (`0.8417`) | `W/2 = 2.828427`, `4` Dirac nodes | **NO** |
+| Open cylinder `N_y = 24` | edge modes | bulk continuum | `Δ_bulk(0) = 2.000000`, `W_tot = 5.989191` | **NO** (only 2 chiral edge modes) |
 
-### Блок 2: Спонтанное нарушение симметрии вакуума и эмерджентный поток Берри (`B_ext = 0`)
+### Block 2: Spontaneous symmetry breaking of the vacuum and emergent Berry flux (`B_ext = 0`)
 
-- Точная хиральная симметрия гамильтониана: `‖{H_TBG(k), σ_z}‖_F = 0.000 × 10⁰`.
-- Подрешёточная поляризация `⟨σ_z⟩`:
-  - плоская зона `n = 0`, сектор A: `⟨σ_z⟩ = +1.000000000000`, невязка `‖H |ψ_A⟩‖ = 3.984 × 10⁻¹⁰`;
-  - плоская зона `n = 0`, сектор B: `⟨σ_z⟩ = −1.000000000000`;
-  - удалённая зона `n = 1`: `⟨σ_z⟩ = −1.475 × 10⁻¹⁶` (строго неполяризована).
-- Квантованный поток Берри (метод Фукуи–Хацугаи–Судзуки на сетке `24 × 24` муаровой ЗБ, площадь ЗБ `2.598076`):
-  - `Chern(сектор A) = +0.9999999951`, `Chern(сектор B) = −0.9999999951`;
-  - статистика `Ω(k)` в секторе `C = +1`: `mean = 2.418399`, `std = 0.904601`, `min = 1.506484`, `max = 5.150380`;
-  - однородность: `std(Ω) / |mean(Ω)| = 0.374049` (идеальный уровень Ландау: `0.000000`);
-  - знакопостоянство: `Ω(k) > 0` на **`100.00%`** зоны Бриллюэна.
-- Взаимодействующий сектор `ν = 1/4` `U(1)₄` / KMS в поляризованной плоской зоне `C = +1` (`B_ext = 0`):
-  - `d_gs = 4`, `Δ_mb = 0.047285`, `Z_lowT = 4.000000`, `S_lowT = 1.386294 = ln 4`, ошибка алгебры `W₁W₂ = (−i)W₂W₁` равна `6.460 × 10⁻¹⁶`.
+- Exact chiral symmetry of the Hamiltonian: `‖{H_TBG(k), σ_z}‖_F = 0.000 × 10⁰`.
+- Sublattice polarization `⟨σ_z⟩`:
+  - flat band `n = 0`, sector A: `⟨σ_z⟩ = +1.000000000000`, residual `‖H |ψ_A⟩‖ = 3.984 × 10⁻¹⁰`;
+  - flat band `n = 0`, sector B: `⟨σ_z⟩ = −1.000000000000`;
+  - remote band `n = 1`: `⟨σ_z⟩ = −1.475 × 10⁻¹⁶` (strictly unpolarized).
+- Quantized Berry flux (Fukui–Hatsugai–Suzuki method on a `24 × 24` grid of the moiré BZ, BZ area `2.598076`):
+  - `Chern(sector A) = +0.9999999951`, `Chern(sector B) = −0.9999999951`;
+  - statistics of `Ω(k)` in the `C = +1` sector: `mean = 2.418399`, `std = 0.904601`, `min = 1.506484`, `max = 5.150380`;
+  - uniformity: `std(Ω) / |mean(Ω)| = 0.374049` (ideal Landau level: `0.000000`);
+  - sign constancy: `Ω(k) > 0` over **`100.00%`** of the Brillouin zone.
+- Interacting sector `ν = 1/4` `U(1)₄` / KMS in the polarized flat band `C = +1` (`B_ext = 0`):
+  - `d_gs = 4`, `Δ_mb = 0.047285`, `Z_lowT = 4.000000`, `S_lowT = 1.386294 = ln 4`, the error of the algebra `W₁W₂ = (−i)W₂W₁` is `6.460 × 10⁻¹⁶`.
 
-### Блок 3: Параметры зон `n = 0..5` и тест скейлинга `n` против `√n`
+### Block 3: Parameters of the bands `n = 0..5` and the scaling test `n` vs `√n`
 
-| Зона `n` | `E_min` | `E_max` | `E_mean` | Ширина `W_n` | Щель выше `Δ_n` | `W_n / Δ_n` | `E_n / E₁` | vs `n` (лин.) | vs `√n` (Дирак) |
+| Band `n` | `E_min` | `E_max` | `E_mean` | Width `W_n` | Gap above `Δ_n` | `W_n / Δ_n` | `E_n / E₁` | vs `n` (lin.) | vs `√n` (Dirac) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `0` | `0.000000` | `0.000000` | `0.000000` | `5.7768 × 10⁻⁸` | `+0.547143` | `1.0558 × 10⁻⁷` | — | — | — |
-| `1` | `0.547143` | `0.788087` | `0.680639` | `2.4094 × 10⁻¹` | `−0.240944` | перекрытие | `1.000000` | `1.0000` (`0.00%`) | `1.0000` (`0.00%`) |
-| `2` | `0.547143` | `0.902910` | `0.748385` | `3.5577 × 10⁻¹` | `−0.001780` | перекрытие | `1.099533` | `2.0000` (`45.02%`) | `1.4142` (`22.25%`) |
-| `3` | `0.901130` | `1.484256` | `1.094606` | `5.8313 × 10⁻¹` | `−0.287902` | перекрытие | `1.608204` | `3.0000` (`46.39%`) | `1.7321` (`7.15%`) |
-| `4` | `1.196354` | `1.550537` | `1.338501` | `3.5418 × 10⁻¹` | `+0.000000` | касание | `1.966536` | `4.0000` (`50.84%`) | `2.0000` (`1.67%`) |
-| `5` | `1.550537` | `1.601755` | `1.579108` | `5.1217 × 10⁻²` | `−0.025716` | перекрытие | `2.320038` | `5.0000` (`53.60%`) | `2.2361` (`3.76%`) |
+| `1` | `0.547143` | `0.788087` | `0.680639` | `2.4094 × 10⁻¹` | `−0.240944` | overlap | `1.000000` | `1.0000` (`0.00%`) | `1.0000` (`0.00%`) |
+| `2` | `0.547143` | `0.902910` | `0.748385` | `3.5577 × 10⁻¹` | `−0.001780` | overlap | `1.099533` | `2.0000` (`45.02%`) | `1.4142` (`22.25%`) |
+| `3` | `0.901130` | `1.484256` | `1.094606` | `5.8313 × 10⁻¹` | `−0.287902` | overlap | `1.608204` | `3.0000` (`46.39%`) | `1.7321` (`7.15%`) |
+| `4` | `1.196354` | `1.550537` | `1.338501` | `3.5418 × 10⁻¹` | `+0.000000` | touching | `1.966536` | `4.0000` (`50.84%`) | `2.0000` (`1.67%`) |
+| `5` | `1.550537` | `1.601755` | `1.579108` | `5.1217 × 10⁻²` | `−0.025716` | overlap | `2.320038` | `5.0000` (`53.60%`) | `2.2361` (`3.76%`) |
 
-Среднее относительное отклонение для `n = 2..5`: против линейной лестницы `n` — **`48.96%`**, против дираковской лестницы `√n` — **`8.71%`**.
+Mean relative deviation for `n = 2..5`: against the linear ladder `n` — **`48.96%`**, against the Dirac ladder `√n` — **`8.71%`**.
 
 ---
 
-## 4. Полный исходный код (`/workspace/k3_bridge_i4_landau_levels.py`, verbatim)
+## 4. Full source code (`/workspace/k3_bridge_i4_landau_levels.py`, verbatim)
 
 ```python
 #!/usr/bin/env python3

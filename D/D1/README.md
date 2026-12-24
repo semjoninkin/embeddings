@@ -1,14 +1,14 @@
 # D1/ — Bridge D1: Cylinder Edge Test
 
-Открытый цилиндр Хофштадтера (Experiment 13): киральность краёв ±1 = |C₀| — точное соответствие объём–край. Файлы `k3_bridge_d_cylinder_edge.*` относятся к D1.
+Open Hofstadter cylinder (Experiment 13): edge chirality ±1 = |C₀| — exact bulk–edge correspondence. The files `k3_bridge_d_cylinder_edge.*` belong to D1.
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_d1_analysis_page.md` — текст страницы Notion
-- `bridge_d1_page.md` — текст страницы Notion
-- `bridge_d_cylinder_edge.png` — диаграмма
-- `bridge_d_cylinder_edge_run.txt` — лог прогона
-- `k3_bridge_d_cylinder_edge.py` — скрипт
+## Files
+- `bridge_d1_analysis_page.md` — Notion page text
+- `bridge_d1_page.md` — Notion page text
+- `bridge_d_cylinder_edge.png` — diagram
+- `bridge_d_cylinder_edge_run.txt` — run log
+- `k3_bridge_d_cylinder_edge.py` — script

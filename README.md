@@ -1,61 +1,61 @@
 # massgap
 
-MassGap — лаборатория серии **Bridges** ([\[043\] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)): мосты от арифметики поверхности K3 (произведения Борчердса, мотив V_odd, KMS-состояния) к плоским зонам Хофштадтера, дробному квантовому эффекту Холла, майорановским модам и скрученному двухслойному графену (TBG). Все расчёты — без подгоночных параметров.
+MassGap is the laboratory of the **Bridges** series ([\[043\] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
 
-Разделение ролей: **GitHub** хранит всё — код, логи прогонов, диаграммы и тексты страниц; **Notion** — витрина с гипотезами и результатами.
+Division of roles: **GitHub** stores everything — code, run logs, diagrams, and page texts; **Notion** is the showcase with hypotheses and results.
 
-## Правило структуры
+## Structure rule
 
-- В корне репозитория лежат **только 10 однобуквенных папок** верхнего уровня: `A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`. Кроме папок, в корне только `README.md`, `requirements.txt` и `.gitignore`.
-- Каждый нумерованный подмост лежит в собственной подпапке внутри своей родительской буквенной папки (`D/D1/`, `I/I4/`, `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/`, …). Ветки `JX`, `JXY`, `JXZ` вложены в `J/`; `GG` — в `G/`, `II` — в `I/`.
-- Одностраничные мосты без подмостов (`A`, `B`, `C`, `H`) хранят файлы прямо в своей папке.
-- Каждая папка автономна: вспомогательные модули, которые импортирует скрипт, скопированы локально в ту же папку, и `sys.path` указывает на каталог самого скрипта.
-- Пути вывода в скриптах мостов A–I и JXZ по-прежнему указывают на `/workspace/galois_k3`; логи и PNG в папках — результаты уже выполненных прогонов.
+- The repository root contains **only 10 single-letter top-level folders**: `A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`. Apart from the folders, the root contains only `README.md`, `requirements.txt` and `.gitignore`.
+- Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`D/D1/`, `I/I4/`, `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `J/`; `GG` — in `G/`, `II` — in `I/`.
+- Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
+- Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
+- Output paths in the scripts of bridges A–I and JXZ still point to `/workspace/galois_k3`; the logs and PNG files in the folders are the results of runs already performed.
 
-## Индекс мостов
+## Bridge index
 
-| Папка | Мосты | Основной результат / статус |
+| Folder | Bridges | Main result / status |
 | --- | --- | --- |
-| [A/](A/) | Bridge A (направления 1–3) | Представление Вейля ρ_(T_M) = U(1)₄ (≤ 1.6 × 10⁻¹⁶); Борчердс / Кудла–Милсон c_d(0) + a_d = 0; следы Фробениуса по 45 простым; коммутативность категориальной диаграммы. Verified. |
-| [B/](B/) | Bridge B | Тест над 𝔽_(p²) доказал dim(V₁) = 3 (dim(V_odd) = 12) и 22-мерное разложение H²(K3); проверка Куги–Сатакэ при p = 17, 73. Verified. PNG нет. |
-| [C/](C/) | Bridge C | SL(2, ℤ) KMS-двойственность, γ = ln 2, полюс Конна–Марколли при β_c = 2; объёмная Z_Hof(β) целая. Verified. PNG нет. |
-| [D/](D/) | Bridge D, D1 (+D1 Analysis), D2, D3 (+D3 Analysis) | D1: киральность краёв ±1 = \|C₀\|; D2: γ_free ≈ 0 (U(1)₁, не ln 2); D3: счёт Ли–Халдейна 1, 1, 2, 3, 5, 7, 11. Все три теста завершены. |
-| [E/](E/) | Bridge E, E1, E2, E3 (+Analysis) | Майорановские нулевые моды: пфаффиан ℤ₂ = −1; γ_R = γ_R⁺; обмен даёт U² → −I (неабелева статистика). Completed. |
-| [F/](F/) | Bridge F, F1, F2, F3 | Тождества Якоби (≤ 1.4 × 10⁻¹⁵), намотка θ₁ = +1; F3: 24 параболические матрицы и B₂₄ (алгебраически). Completed. |
-| [G/](G/) | Bridge G, G1 (+G1 Analysis), G2, G3, GG | G1: α₁ = 0.58566356 (θ₁ = 1.06326°), плоская зона, намотка +1; G2: краевая KMS = чётный характер; G3: честный отрицательный результат для одиночного слоя; GG — гипотеза без скриптов. |
-| [H/](H/) | Bridge H | Справочный раздел («не мост») по тождествам Якоби и тета-функциям. Скриптов и PNG нет. |
-| [I/](I/) | Bridge I, I1, I2, I3, I4 (+I4 Analysis), II | Неабелево плетение Берри и уровень 4 U(1)₄ (d_gs = 4) для многодефектных 2D-конфигураций; I4: нулевой уровень Ландау есть, полной лестницы нет; II — гипотеза без скриптов. |
-| [J/](J/) | Bridge J, J1 | α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738, α₃ = 3.7514055591; C = +1, намотка AB +1. Completed. |
-| [J/JX/](J/JX/) | Bridge JX, JX1 | Реалистичный TBG: κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² см⁻², C = +1; согласуется с Jarillo-Herrero (2018). Completed. |
-| [J/JXY/](J/JXY/) | Bridge JXY, JXY1, JXY2 (заглушка) | Односторонняя hBN: E_gap = 4.2976 мэВ, C∓ = ∓1, Кубо σ_xy = −1 · e²/h — черновский изолятор в одной долине K. JXY2 не запускался. |
-| [J/JXZ/](J/JXZ/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Спектральная дзета и связка с Конном–Марколли — да; статистика ⟨r⟩ и критическая прямая не отслеживают нули Римана — **[Failed]**. |
+| [A/](A/) | Bridge A (directions 1–3) | Weyl representation ρ_(T_M) = U(1)₄ (≤ 1.6 × 10⁻¹⁶); Borcherds / Kudla–Millson c_d(0) + a_d = 0; Frobenius traces over 45 primes; commutativity of the categorical diagram. Verified. |
+| [B/](B/) | Bridge B | A test over 𝔽_(p²) proved dim(V₁) = 3 (dim(V_odd) = 12) and the 22-dimensional decomposition of H²(K3); Kuga–Satake check at p = 17, 73. Verified. No PNG. |
+| [C/](C/) | Bridge C | SL(2, ℤ) KMS duality, γ = ln 2, Connes–Marcolli pole at β_c = 2; bulk Z_Hof(β) is entire. Verified. No PNG. |
+| [D/](D/) | Bridge D, D1 (+D1 Analysis), D2, D3 (+D3 Analysis) | D1: edge chirality ±1 = \|C₀\|; D2: γ_free ≈ 0 (U(1)₁, not ln 2); D3: Lee–Haldane counting 1, 1, 2, 3, 5, 7, 11. All three tests completed. |
+| [E/](E/) | Bridge E, E1, E2, E3 (+Analysis) | Majorana zero modes: Pfaffian ℤ₂ = −1; γ_R = γ_R⁺; exchange gives U² → −I (non-Abelian statistics). Completed. |
+| [F/](F/) | Bridge F, F1, F2, F3 | Jacobi identities (≤ 1.4 × 10⁻¹⁵), winding of θ₁ = +1; F3: 24 parabolic matrices and B₂₄ (algebraically). Completed. |
+| [G/](G/) | Bridge G, G1 (+G1 Analysis), G2, G3, GG | G1: α₁ = 0.58566356 (θ₁ = 1.06326°), flat band, winding +1; G2: edge KMS = even character; G3: honest negative result for a single layer; GG — hypothesis without scripts. |
+| [H/](H/) | Bridge H | Reference section (“not a bridge”) on Jacobi identities and theta functions. No scripts or PNG. |
+| [I/](I/) | Bridge I, I1, I2, I3, I4 (+I4 Analysis), II | Non-Abelian Berry braiding and level 4 U(1)₄ (d_gs = 4) for multi-defect 2D configurations; I4: a zero Landau level exists, but no full ladder; II — hypothesis without scripts. |
+| [J/](J/) | Bridge J, J1 | α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738, α₃ = 3.7514055591; C = +1, AB winding +1. Completed. |
+| [J/JX/](J/JX/) | Bridge JX, JX1 | Realistic TBG: κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with Jarillo-Herrero (2018). Completed. |
+| [J/JXY/](J/JXY/) | Bridge JXY, JXY1, JXY2 (stub) | One-sided hBN: E_gap = 4.2976 meV, C∓ = ∓1, Kubo σ_xy = −1 · e²/h — a Chern insulator in a single valley K. JXY2 has not been run. |
+| [J/JXZ/](J/JXZ/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Spectral zeta and the link to Connes–Marcolli — yes; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros — **[Failed]**. |
 
-## Цепочка J → JX → JXY
+## Chain J → JX → JXY
 
 **J/J1/ (Bridge J1) → J/JX/JX1/ (Bridge JX1) → J/JXY/JXY1/ (Bridge JXY1)**
 
-- В каждой из папок `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/` лежит локальная копия `k3_bridge_i1_defect_configuration.py` — помощник геометрии решётки и вихревой монодромии (Bridge I1).
-- `J/JX/JX1/` (JX1) опирается на результат J1: эталон кирального предела α₁ = 0.5856635584 (θ₁ = 1.06326°), который JX1 воспроизводит при κ = 0 с точностью 1.023 × 10⁻¹¹ мэВ.
-- `J/JXY/JXY1/` (JXY1) импортирует локальную копию `k3_bridge_jx1_real_graphene.py` из своей папки и берёт из JX1 фиксированные параметры κ = 0.75, θ₁ = 1.07647°.
-- `J/JXZ/JXZ1/` (JXZ1, [Failed]) использует те же JX1 и I1 из локальных копий внутри `J/JXZ/JXZ1/`.
+- Each of the folders `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/` contains a local copy of `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
+- `J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
+- `J/JXY/JXY1/` (JXY1) imports the local copy of `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
+- `J/JXZ/JXZ1/` (JXZ1, [Failed]) uses the same JX1 and I1 from local copies inside `J/JXZ/JXZ1/`.
 
 ### J/J1/ — Bridge J1
 - α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ = 0.28035°), α₃ = 3.7514055591 (θ₃ = 0.16599°)
-- \|α₁ − 0.58566356\| = 1.610 × 10⁻⁹; шаги Δα₁₂ = 1.6355186154, Δα₂₃ = 1.5302233852
-- На всех трёх магических углах: C(A) = +1, winding(ψ₂) = +1, кривизна Берри строго положительна
+- \|α₁ − 0.58566356\| = 1.610 × 10⁻⁹; steps Δα₁₂ = 1.6355186154, Δα₂₃ = 1.5302233852
+- At all three magic angles: C(A) = +1, winding(ψ₂) = +1, Berry curvature strictly positive
 
 ### J/JX/JX1/ — Bridge JX1
-- κ = 0: θ₁ = 1.06326°; κ = 0.75: θ₁ = 1.07647°, W₀ = 0.5856 мэВ, Δ₀ = 34.9179 мэВ, n_s = 2.6940 × 10¹² см⁻², C = +1.0000
-- κ = 0.80: θ₁ = 1.07836°; κ = 1.00: C = 0 (щель закрыта)
-- Эксперимент Jarillo-Herrero 2018: θ₁ = 1.05–1.16°, n_s = 2.56–3.10 × 10¹² см⁻²
+- κ = 0: θ₁ = 1.06326°; κ = 0.75: θ₁ = 1.07647°, W₀ = 0.5856 meV, Δ₀ = 34.9179 meV, n_s = 2.6940 × 10¹² cm⁻², C = +1.0000
+- κ = 0.80: θ₁ = 1.07836°; κ = 1.00: C = 0 (gap closed)
+- Jarillo-Herrero experiment 2018: θ₁ = 1.05–1.16°, n_s = 2.56–3.10 × 10¹² cm⁻²
 
 ### J/JXY/JXY1/ — Bridge JXY1
-- E_gap = 4.2976 мэВ (симметричная hBN: 10.2771 мэВ), Δ₀ = 28.4410 мэВ
-- C₋ = −1.000000, C₊ = +1.000000; плато Кубо σ_xy = −1.000000 · e²/h (макс. отклонение 1.83 × 10⁻¹³)
-- Петля Вильсона / WCC: ±1.000000; фазовая карта (κ, Δ_hBN): 120 / 132 ячеек — черновский изолятор
-- Оговорка: результат строго в одной долине K; при равном заселении K и K′ вклады сокращаются.
+- E_gap = 4.2976 meV (symmetric hBN: 10.2771 meV), Δ₀ = 28.4410 meV
+- C₋ = −1.000000, C₊ = +1.000000; Kubo plateau σ_xy = −1.000000 · e²/h (max. deviation 1.83 × 10⁻¹³)
+- Wilson loop / WCC: ±1.000000; phase map (κ, Δ_hBN): 120 / 132 cells — Chern insulator
+- Caveat: the result holds strictly in a single valley K; with equal population of K and K′ the contributions cancel.
 
-## Дерево каталогов
+## Directory tree
 
 ```
 massgap/
@@ -97,14 +97,14 @@ massgap/
         └── JXZ1/
 ```
 
-В каждой папке есть `README.md` и текстовые копии соответствующих страниц Notion.
+Each folder contains a `README.md` and text copies of the corresponding Notion pages.
 
-## Установка и запуск
+## Installation and running
 
 `
 pip install -r requirements.txt
 `
 
-Зависимости: numpy, scipy, matplotlib; для `J/JXZ/JXZ1/` дополнительно mpmath.
+Dependencies: numpy, scipy, matplotlib; for `J/JXZ/JXZ1/` additionally mpmath.
 
-При переносе всех мостов ни один расчёт не перезапускался.
+During the transfer of all bridges, no calculation was rerun.

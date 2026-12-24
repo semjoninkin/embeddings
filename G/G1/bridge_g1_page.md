@@ -6,13 +6,13 @@
 
 ## 1. Experiment Setup (Zero Free Parameters)
 
-Построен минимальный хиральный гамильтониан двух скрученных слоёв гексагональной решётки (модель Бистритцера–Макдональда / Тарнопольского–Кручкова–Вишваната на гексагональном муаровом торе `τ = e^{2πi/3}`):
-- `H_chiral(k) = [[0, D†(k)], [D(k), 0]]` на 61 векторе обратной муаровой решётки (оболочка `R = 4`, размерность `D`: `122 × 122`, размерность `H`: `244 × 244`).
-- Единственный внешний физический параметр — угол скручивания `θ` (входящий через безразмерную межслойную связь `α(θ) = w₁ / (ℏ v_F k_θ)`, `k_θ = 2 k_D sin(θ / 2)`, стандартные константы графена `a = 2.46 Å`, `ℏ v_F = 5.944 eV·Å`, `w₁ = 110 meV`, **ноль подгоночных параметров**).
-- Проверены три вопроса:
-  1. Появляется ли точная плоская зона при сканировании `θ` (магический угол `α₁`)?
-  2. Несёт ли блоховская волновая функция плоской зоны `ψ_K(r)` нуль и вихревой обход фазы типа нечётной функции Якоби `ϑ₁(z | e^{2πi/3})`?
-  3. Что происходит при наложении теплового KMS-состояния `ρ_β = e^{−β H} / Z(β)` на спектр скрученного бислоя в сравнении с `Θ_{⟨v⟩}(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2` из [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)?
+A minimal chiral Hamiltonian of two twisted layers of a hexagonal lattice was constructed (the Bistritzer–MacDonald / Tarnopolsky–Kruchkov–Vishwanath model on the hexagonal moiré torus `τ = e^{2πi/3}`):
+- `H_chiral(k) = [[0, D†(k)], [D(k), 0]]` on 61 reciprocal moiré lattice vectors (shell `R = 4`, dimension of `D`: `122 × 122`, dimension of `H`: `244 × 244`).
+- The only external physical parameter is the twist angle `θ` (entering through the dimensionless interlayer coupling `α(θ) = w₁ / (ℏ v_F k_θ)`, `k_θ = 2 k_D sin(θ / 2)`, standard graphene constants `a = 2.46 Å`, `ℏ v_F = 5.944 eV·Å`, `w₁ = 110 meV`, **zero fitting parameters**).
+- Three questions were checked:
+  1. Does an exact flat band appear when scanning `θ` (magic angle `α₁`)?
+  2. Does the Bloch wave function of the flat band `ψ_K(r)` carry a zero and a vortex phase winding of the type of the odd Jacobi function `ϑ₁(z | e^{2πi/3})`?
+  3. What happens when the thermal KMS state `ρ_β = e^{−β H} / Z(β)` is imposed on the spectrum of the twisted bilayer, in comparison with `Θ_{⟨v⟩}(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2` from [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)?
 
 ---
 
@@ -20,18 +20,18 @@
 
 ![](bridge_g_twisted_bilayer.png)
 
-### А. Извлечение плоской зоны при магическом угле и вихревой нуль типа `ϑ₁`
+### A. Extraction of the flat band at the magic angle and the `ϑ₁`-type vortex zero
 
-- Первая магическая связь: **`α₁ = 0.58566356`** (физический угол скручивания **`θ₁ = 1.06326°`**).
-- Максимальная энергия плоской зоны по всей сетке `12 × 12` зоны Бриллюэна: **`max E₀(k) = 2.968 × 10⁻⁸`**.
-- Щель до первой удалённой зоны: **`Δ_remote = 0.547143`** (в единицах `ℏ v_F k_θ`), отношение плоскостности **`Δ_remote / max E₀ = 1.843 × 10⁷`**.
-- Невязка нулевого вектора `‖D(K₁) v₀‖ = 6.051 × 10⁻¹³`.
-- Одновременный нуль обеих спинорных компонент в точке AB-укладки `(u, v) = (1/3, 2/3)`: **`|ψ₁| = 1.690 × 10⁻⁸`**, **`|ψ₂| = 2.452 × 10⁻⁸`**, отношение **`min |ψ| / max |ψ| = 1.837 × 10⁻⁸`**.
-- Топологическое число обхода фазы `arg ψ₂(r)` вокруг нуля в `(1/3, 2/3)`: **`+1.000000000000`** (точный `+1` вихрь, совпадающий со структурой нечётной `ϑ₁(z | e^{2πi/3})` из `Bridge F1`).
+- First magic coupling: **`α₁ = 0.58566356`** (physical twist angle **`θ₁ = 1.06326°`**).
+- Maximum energy of the flat band over the entire `12 × 12` Brillouin-zone grid: **`max E₀(k) = 2.968 × 10⁻⁸`**.
+- Gap to the first remote band: **`Δ_remote = 0.547143`** (in units of `ℏ v_F k_θ`), flatness ratio **`Δ_remote / max E₀ = 1.843 × 10⁷`**.
+- Residual of the null vector `‖D(K₁) v₀‖ = 6.051 × 10⁻¹³`.
+- Simultaneous zero of both spinor components at the AB-stacking point `(u, v) = (1/3, 2/3)`: **`|ψ₁| = 1.690 × 10⁻⁸`**, **`|ψ₂| = 2.452 × 10⁻⁸`**, ratio **`min |ψ| / max |ψ| = 1.837 × 10⁻⁸`**.
+- Topological winding number of the phase `arg ψ₂(r)` around the zero at `(1/3, 2/3)`: **`+1.000000000000`** (an exact `+1` vortex, coinciding with the structure of the odd `ϑ₁(z | e^{2πi/3})` from `Bridge F1`).
 
-### Б. Честная сверка KMS-состояния `Z(β)` с `Θ_{⟨v⟩}(i β / 2π) = (ϑ₃ + ϑ₄)/2` из `Bridge F1`
+### B. Honest comparison of the KMS state `Z(β)` with `Θ_{⟨v⟩}(i β / 2π) = (ϑ₃ + ϑ₄)/2` from `Bridge F1`
 
-| `β` | `Z_flat(β)` на ячейку | `S_flat(β)` на ячейку | `Z_12band(β)` на ячейку | `Bridge F1`: `Θ_{⟨v⟩}(i β / 2π)` | `Z_flat / (2 · Θ_{⟨v⟩})` |
+| `β` | `Z_flat(β)` per cell | `S_flat(β)` per cell | `Z_12band(β)` per cell | `Bridge F1`: `Θ_{⟨v⟩}(i β / 2π)` | `Z_flat / (2 · Θ_{⟨v⟩})` |
 | --- | --- | --- | --- | --- | --- |
 | `0.50` | `2.000000` | `0.693147` (`= ln 2`) | `13.6993` | `1.7726372048` | `0.56413123` |
 | `1.00` | `2.000000` | `0.693147` (`= ln 2`) | `19.5935` | `1.2713415222` | `0.78657071` |
@@ -40,24 +40,24 @@
 | `6.00` | `2.000000` | `0.693147` (`= ln 2`) | `17897.9875` | `1.0000122884` | `0.99998771` |
 | `10.00` | `2.000000` | `0.693147` (`= ln 2`) | `8449432.4086` | `1.0000000041` | `1.00000000` |
 
-### Честный итог проверки (граница между тем, что родилось, и тем, что нет)
+### Honest outcome of the check (the boundary between what emerged and what did not)
 
-1. **Что точно родилось без подгонки:**
-   - Точная плоская зона (`max E₀ = 2.97 × 10⁻⁸`) при магическом угле `α₁ = 0.58566` (`θ₁ = 1.063°`).
-   - В самой плоской зоне KMS-состояние даёт точную вырожденную энтропию **`S_flat = ln(2) = 0.693147`** на муаровую ячейку для всех `β` (прямой отголосок `ln(2)` из `Bridge D2` и `Bridge E`).
-   - В блоховской волновой функции плоской зоны на гексагональном торе `τ = e^{2πi/3}` рождается **точный вихревой нуль типа нечётной `ϑ₁`** (обход фазы **`+1.000000000000`** в точке AB-укладки `(1/3, 2/3)`).
-2. **Честная граница (что НЕ рождается само в 2D-объёме):**
-   - Объёмная 2D-статсумма `Z_TBG(β) = ∑ 2 cosh(β E_n(k))` — целая сумма гиперболических косинусов (как 2D-объём Хофштадтера в [Bridge C](https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7)), поэтому она **сама по себе не порождает** модулярный числитель `ϑ₃(0 | 4τ) = (ϑ₃ + ϑ₄)/2 = 1 + 2 q² + 2 q⁸ + …` при конечных `β` (при `β → ∞` оба стремятся к вакуумной константе `1`, но при малых `β` ведут себя по-разному).
-   - Картина точно повторяет разделение из `Bridge C` и `Bridge D`: **нечётная `ϑ₁(z | τ)` живёт прямо в 2D блоховской волновой функции плоской Черн-зоны (`C = ±1`)**, а **чётный ряд `ϑ₃` (`Θ_{⟨v⟩} = (ϑ₃ + ϑ₄)/2`) принадлежит 1D киральной границе**, если вырезать край этого топологического материала.
+1. **What exactly emerged without fitting:**
+   - An exact flat band (`max E₀ = 2.97 × 10⁻⁸`) at the magic angle `α₁ = 0.58566` (`θ₁ = 1.063°`).
+   - In the flat band itself, the KMS state gives the exact degenerate entropy **`S_flat = ln(2) = 0.693147`** per moiré cell for all `β` (a direct echo of `ln(2)` from `Bridge D2` and `Bridge E`).
+   - In the Bloch wave function of the flat band on the hexagonal torus `τ = e^{2πi/3}`, an **exact vortex zero of the odd `ϑ₁` type** emerges (phase winding **`+1.000000000000`** at the AB-stacking point `(1/3, 2/3)`).
+2. **Honest boundary (what does NOT emerge by itself in the 2D bulk):**
+   - The bulk 2D partition function `Z_TBG(β) = ∑ 2 cosh(β E_n(k))` is an entire sum of hyperbolic cosines (like the 2D Hofstadter bulk in [Bridge C](https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7)), so **by itself it does not generate** the modular numerator `ϑ₃(0 | 4τ) = (ϑ₃ + ϑ₄)/2 = 1 + 2 q² + 2 q⁸ + …` at finite `β` (as `β → ∞` both tend to the vacuum constant `1`, but at small `β` they behave differently).
+   - The picture exactly repeats the separation from `Bridge C` and `Bridge D`: **the odd `ϑ₁(z | τ)` lives directly in the 2D Bloch wave function of the flat Chern band (`C = ±1`)**, while **the even series `ϑ₃` (`Θ_{⟨v⟩} = (ϑ₃ + ϑ₄)/2`) belongs to the 1D chiral boundary**, if an edge of this topological material is cut out.
 
 ---
 
-## 3. Непроверенная рабочая гипотеза: связь с эллиптической K3 и группой кос `B₂₄`
+## 3. Unverified working hypothesis: connection with the elliptic K3 and the braid group `B₂₄`
 
-> **Статус: непроверенная рабочая гипотеза. Монодромия эллиптической K3 и группа кос `B₂₄` НЕ выведены из гамильтониана скрученного бислоя в этом эксперименте.**
+> **Status: unverified working hypothesis. The monodromy of the elliptic K3 and the braid group `B₂₄` are NOT derived from the Hamiltonian of the twisted bilayer in this experiment.**
 
-- В текущем тесте скрученный бислой дал гексагональный тор `τ = e^{2πi/3}`, плоскую зону `C = ±1` с нулём типа `ϑ₁` и энтропию `ln(2)` — но сам по себе он ещё не порождает 24 особых слоя `I₁`, группу кос `B₂₄` и решётку Пикара `H²(K3, ℤ)` из [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768).
-- Вопрос о том, можно ли получить многослойную / взаимодействующую (дробно-черновскую) реализацию уровня `m = 4` (`U(1)₄`) и связать её модулярную структуру с монодромией `B₂₄` эллиптической K3, остаётся открытой непроверенной гипотезой для следующих тестов.
+- In the current test, the twisted bilayer gave the hexagonal torus `τ = e^{2πi/3}`, a flat band `C = ±1` with a `ϑ₁`-type zero, and the entropy `ln(2)` — but by itself it does not yet generate the 24 singular fibers `I₁`, the braid group `B₂₄`, and the Picard lattice `H²(K3, ℤ)` from [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768).
+- The question of whether a multilayer / interacting (fractional-Chern) realization of level `m = 4` (`U(1)₄`) can be obtained and its modular structure connected with the `B₂₄` monodromy of the elliptic K3 remains an open, unverified hypothesis for the next tests.
 
 ---
 

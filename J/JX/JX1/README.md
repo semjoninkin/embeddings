@@ -1,17 +1,17 @@
 # JX1/ — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018)
 
-κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² см⁻², C = +1; согласуется с экспериментом 2018.
+κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with the 2018 experiment.
 
-Зависимости: импортирует `k3_bridge_i1_defect_configuration` — локальная копия лежит в этой папке. Запуск: `python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py`.
+Dependencies: imports `k3_bridge_i1_defect_configuration` — a local copy lies in this folder. Run: `python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py`.
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_jx1_page.md` — текст страницы Notion
-- `bridge_jx1_rainbow.png` — диаграмма
-- `bridge_jx1_real_graphene.png` — диаграмма
-- `bridge_jx1_real_graphene_run.txt` — лог прогона
-- `k3_bridge_i1_defect_configuration.py` — скрипт
-- `k3_bridge_jx1_real_graphene.py` — скрипт
+## Files
+- `bridge_jx1_page.md` — Notion page text
+- `bridge_jx1_rainbow.png` — diagram
+- `bridge_jx1_real_graphene.png` — diagram
+- `bridge_jx1_real_graphene_run.txt` — run log
+- `k3_bridge_i1_defect_configuration.py` — script
+- `k3_bridge_jx1_real_graphene.py` — script

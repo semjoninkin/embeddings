@@ -1,43 +1,43 @@
-**Статус:** выполнено и проверено (`B_ext = 0`, нуль свободных параметров / нуль подгонки).
-**Формат:** чистый Юникод, без LaTeX.
-**Связанные страницы:** [Bridge JXY: From Magic-Angle Graphene to Topological Insulators and Quantum Anomalous Hall Effect — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis](https://app.notion.com/p/43f90e851bce810ca3aaedfbb42b5de2) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](https://app.notion.com/p/43f90e851bce810b8654ddf6cec96fdf) · [Bridge G3](https://app.notion.com/p/43e90e851bce8189a328d806801abbad)
+**Status:** completed and verified (`B_ext = 0`, zero free parameters / zero fitting).
+**Format:** clean Unicode, no LaTeX.
+**Related pages:** [Bridge JXY: From Magic-Angle Graphene to Topological Insulators and Quantum Anomalous Hall Effect — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis](https://app.notion.com/p/43f90e851bce810ca3aaedfbb42b5de2) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](https://app.notion.com/p/43f90e851bce810b8654ddf6cec96fdf) · [Bridge G3](https://app.notion.com/p/43e90e851bce8189a328d806801abbad)
 
 ---
 
-## 1. Итоговый вердикт (честно, без подгонки параметров)
+## 1. Final verdict (honest, without parameter fitting)
 
-Гипотеза `Bridge JXY` **численно подтверждена** на всей нашей реалистичной модели скрученного двухслойного графена из `Bridge JX1` (`a₀ = 2.46 Å`, `ℏv_F = 5.944 eV·Å`, `w₁ = 110 meV`, `κ = w₀ / w₁ = 0.75`, `θ₁ = 1.07647°`, **`B_ext = 0`**):
+The `Bridge JXY` hypothesis is **numerically confirmed** on our full realistic model of twisted bilayer graphene from `Bridge JX1` (`a₀ = 2.46 Å`, `ℏv_F = 5.944 eV·Å`, `w₁ = 110 meV`, `κ = w₀ / w₁ = 0.75`, `θ₁ = 1.07647°`, **`B_ext = 0`**):
 
-1. **Открытие топологической щели (`Δ_hBN · σ_z`):** нарушение подрешёточной симметрии `C_2z` (и тем самым `C_2T`) подложкой hBN открывает чистую глобальную (непрямую = прямую) щель между нижней `E_−(k)` и верхней `E_+(k)` плоскими зонами при `B_ext = 0`:
-   - **Реалистичная односторонняя подложка hBN** (`Δ_hBN · σ_z ⊗ P_top`, выравнивание с верхним слоем графена, эталон `Δ_hBN = 15 meV`, `N_shell = 6`, сетка `24×24 BZ`):
-     - `E_gap = 4.2976 meV` (интервал щели `[−2.149, +2.149] meV`), щель до удалённых зон `Δ₀ = 28.4416 meV`, ширина плоских зон `W_− = W_+ = 3.6152 meV`;
-     - сходимость по оболочкам: `|E_gap(N=6) − E_gap(N=5)| = 0.00000 meV` (полная сходимость `< 10⁻⁵ meV`).
-   - **Симметричная масса hBN на обоих слоях** (`Δ_hBN · σ_z ⊗ I_layer`, `Δ_hBN = 15 meV`, `N_shell = 6`, `24×24 BZ`):
+1. **Opening of a topological gap (`Δ_hBN · σ_z`):** breaking of the sublattice symmetry `C_2z` (and thereby `C_2T`) by the hBN substrate opens a clean global (indirect = direct) gap between the lower `E_−(k)` and upper `E_+(k)` flat bands at `B_ext = 0`:
+   - **Realistic one-sided hBN substrate** (`Δ_hBN · σ_z ⊗ P_top`, alignment with the top graphene layer, benchmark `Δ_hBN = 15 meV`, `N_shell = 6`, `24×24 BZ` grid):
+     - `E_gap = 4.2976 meV` (gap interval `[−2.149, +2.149] meV`), gap to remote bands `Δ₀ = 28.4416 meV`, flat-band widths `W_− = W_+ = 3.6152 meV`;
+     - shell convergence: `|E_gap(N=6) − E_gap(N=5)| = 0.00000 meV` (full convergence `< 10⁻⁵ meV`).
+   - **Symmetric hBN mass on both layers** (`Δ_hBN · σ_z ⊗ I_layer`, `Δ_hBN = 15 meV`, `N_shell = 6`, `24×24 BZ`):
      - `E_gap = 10.2771 meV`, `Δ₀ = 22.8407 meV`.
-2. **Точный черновский изолятор (`C = ∓1`) и квантованное плато целочисленного QAHE (`B_ext = 0`):**
-   - Калибровочно-инвариантный метод Фукуи–Хацугаи–Судзуки (FHS) на сетке `24×24 BZ` даёт **`C_− = −1.000000`**, **`C_+ = +1.000000`** (сумма `C_− + C_+ = −2.22 × 10⁻¹⁶`, средние поляризации подрешёток `⟨σ_z⟩_− = −0.3905`, `⟨σ_z⟩_+ = +0.3905`).
-   - Прямой расчёт аномальной проводимости Холла по формуле Кубо `σ_xy(E_F)` даёт **абсолютно плоское квантованное плато `σ_xy = −1.000000 · (e² / h)`** по всей ширине топологической щели при `B_ext = 0` (максимальное отклонение от точного целого: `1.83 × 10⁻¹³` для односторонней hBN и `1.81 × 10⁻¹³` для симметричной hBN).
-3. **Соответствие «объём–граница» (поток центров Ваннье / петля Вильсона):**
-   - На сетке `36×36` вдоль `k_y ∈ [0, 2π)` центр заряда Ваннье `x̄(k_y) / a_m` изолированной нижней плоской зоны наматывается ровно на **`W_WCC(E_−) = +1.000000`**, верхней плоской зоны — на **`W_WCC(E_+) = −1.000000`**, а суммарная двухзонная петля Вильсона даёт **`W_WCC(E_− + E_+) = +0.000000`**.
-   - Это строго доказывает топологическое препятствие (Wannier obstruction) и гарантирует **ровно `|C| = 1` киральную краевую моду**, пересекающую топологическую щель на любой открытой границе образца при `B_ext = 0`.
-4. **Фазовая диаграмма `(κ, Δ_hBN)`:** из `132` ячеек сетки с `Δ_hBN > 0` (`κ ∈ [0.00, 1.00]`, `Δ_hBN ∈ [2.5, 30] meV`) ровно **`120 / 132`** находятся в фазе черновского изолятора (`E_gap > 0`, `|C| = 1`, максимальная щель `27.719 meV` в хиральном пределе `κ = 0`).
+2. **Exact Chern insulator (`C = ∓1`) and quantized integer-QAHE plateau (`B_ext = 0`):**
+   - The gauge-invariant Fukui–Hatsugai–Suzuki (FHS) method on a `24×24 BZ` grid gives **`C_− = −1.000000`**, **`C_+ = +1.000000`** (sum `C_− + C_+ = −2.22 × 10⁻¹⁶`, mean sublattice polarizations `⟨σ_z⟩_− = −0.3905`, `⟨σ_z⟩_+ = +0.3905`).
+   - A direct calculation of the anomalous Hall conductivity by the Kubo formula `σ_xy(E_F)` gives an **absolutely flat quantized plateau `σ_xy = −1.000000 · (e² / h)`** over the entire width of the topological gap at `B_ext = 0` (maximum deviation from the exact integer: `1.83 × 10⁻¹³` for one-sided hBN and `1.81 × 10⁻¹³` for symmetric hBN).
+3. **Bulk–boundary correspondence (Wannier charge center flow / Wilson loop):**
+   - On a `36×36` grid along `k_y ∈ [0, 2π)`, the Wannier charge center `x̄(k_y) / a_m` of the isolated lower flat band winds by exactly **`W_WCC(E_−) = +1.000000`**, that of the upper flat band by **`W_WCC(E_+) = −1.000000`**, and the combined two-band Wilson loop gives **`W_WCC(E_− + E_+) = +0.000000`**.
+   - This strictly proves the topological obstruction (Wannier obstruction) and guarantees **exactly `|C| = 1` chiral edge mode** crossing the topological gap at any open boundary of the sample at `B_ext = 0`.
+4. **Phase diagram `(κ, Δ_hBN)`:** of the `132` grid cells with `Δ_hBN > 0` (`κ ∈ [0.00, 1.00]`, `Δ_hBN ∈ [2.5, 30] meV`), exactly **`120 / 132`** are in the Chern-insulator phase (`E_gap > 0`, `|C| = 1`, maximum gap `27.719 meV` in the chiral limit `κ = 0`).
 
-### Честная физическая оговорка: одна долина `K` vs долинный эффект Холла и эксперимент
+### Honest physical caveat: a single valley `K` vs the valley Hall effect and experiment
 
-- В **одной долине `K`** нарушение симметрии `C_2T` массой `Δ_hBN · σ_z` даёт изолированные черновские зоны `C_− = −1, C_+ = +1` и квантованный вклад `σ_xy = −1 · (e² / h)` при `B_ext = 0`.
-- Если в системе сохранена симметрия обращения времени `T` и **обе долины `K` и `K'` заселены одинаково**, то вклады долин взаимно сокращаются: `C(K) + C(K') = (−1) + (+1) = 0`. В этом случае реализуется **долинный холловский изолятор (Valley Hall Insulator)** с нулевым суммарным `σ_xy`, но ненулевой долинной проводимостью Холла.
-- Для перехода от долинного изолятора к **наблюдаемому суммарному целочисленному QAHE (`σ_xy = ±1 · e² / h` при `B_ext = 0`)** необходима спонтанная спин-долинная поляризация на нечётном целочисленном заполнении (например, `ν = +3` или `ν = +1`), когда остаётся нескомпенсированной одна долина — именно этот механизм экспериментально реализован в TBG/hBN в работах **Sharpe et al., *Science* 365, 605 (2019)** (орбитальный ферромагнетизм при `ν = +3`) и **Serlin et al., *Science* 367, 900 (2020)** (точное квантование `R_xy = h / e²` при `B_ext = 0`, `ν = +3`).
-- При `Δ_hBN = 0` плоские зоны касаются в дираковских точках (`E_gap = 0`), поэтому число Черна отдельной энергетической зоны `E_−` или `E_+` не определено (в `Bridge JX1` при `Δ_hBN = 0` использовался подрешёточный базис `σ_z`). При любом `Δ_hBN > 0` энергетические собственные состояния сами изолируются с точным `C = ∓1`.
+- In a **single valley `K`**, breaking of the `C_2T` symmetry by the mass `Δ_hBN · σ_z` gives isolated Chern bands `C_− = −1, C_+ = +1` and a quantized contribution `σ_xy = −1 · (e² / h)` at `B_ext = 0`.
+- If time-reversal symmetry `T` is preserved in the system and **both valleys `K` and `K'` are equally populated**, the valley contributions cancel each other: `C(K) + C(K') = (−1) + (+1) = 0`. In this case a **valley Hall insulator (Valley Hall Insulator)** is realized, with zero net `σ_xy` but nonzero valley Hall conductivity.
+- To pass from the valley insulator to an **observable net integer QAHE (`σ_xy = ±1 · e² / h` at `B_ext = 0`)**, spontaneous spin-valley polarization at odd integer filling is required (for example, `ν = +3` or `ν = +1`), when one valley remains uncompensated — precisely this mechanism is realized experimentally in TBG/hBN in the works of **Sharpe et al., *Science* 365, 605 (2019)** (orbital ferromagnetism at `ν = +3`) and **Serlin et al., *Science* 367, 900 (2020)** (exact quantization `R_xy = h / e²` at `B_ext = 0`, `ν = +3`).
+- At `Δ_hBN = 0` the flat bands touch at the Dirac points (`E_gap = 0`), so the Chern number of an individual energy band `E_−` or `E_+` is undefined (in `Bridge JX1` at `Δ_hBN = 0` the sublattice basis `σ_z` was used). For any `Δ_hBN > 0`, the energy eigenstates themselves become isolated with exact `C = ∓1`.
 
 ---
 
-## 2. Таблицы проверенных результатов (`κ = 0.75`, `θ₁ = 1.07647°`, `B_ext = 0`)
+## 2. Tables of verified results (`κ = 0.75`, `θ₁ = 1.07647°`, `B_ext = 0`)
 
-### Блок 1А: Односторонняя подложка hBN (`Δ_hBN · σ_z ⊗ P_top`, `N_shell = 5`, `18×18 BZ`)
+### Block 1A: One-sided hBN substrate (`Δ_hBN · σ_z ⊗ P_top`, `N_shell = 5`, `18×18 BZ`)
 
 | Δ_hBN [meV] | E_gap_direct [meV] | E_gap_global [meV] | Δ₀ [meV] | W_− [meV] | W_+ [meV] | C_− | C_+ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.0 | 0.000 | 0.000 | 33.538 | 0.293 | 0.293 | n/a (касание Дирака) | n/a (касание Дирака) |
+| 0.0 | 0.000 | 0.000 | 33.538 | 0.293 | 0.293 | n/a (Dirac touching) | n/a (Dirac touching) |
 | 2.0 | 0.574 | 0.574 | 33.018 | 0.535 | 0.535 | −1.0000 | +1.0000 |
 | 5.0 | 1.435 | 1.435 | 31.949 | 1.224 | 1.224 | −1.0000 | +1.0000 |
 | 10.0 | 2.868 | 2.868 | 30.223 | 2.416 | 2.416 | −1.0000 | +1.0000 |
@@ -46,7 +46,7 @@
 | 25.0 | 7.140 | 7.140 | 25.714 | 6.022 | 6.022 | −1.0000 | +1.0000 |
 | 30.0 | 8.549 | 8.549 | 24.194 | 7.228 | 7.228 | −1.0000 | +1.0000 |
 
-### Блок 1Б: Симметричная масса hBN (`Δ_hBN · σ_z ⊗ I_layer`, `N_shell = 5`, `18×18 BZ`)
+### Block 1B: Symmetric hBN mass (`Δ_hBN · σ_z ⊗ I_layer`, `N_shell = 5`, `18×18 BZ`)
 
 | Δ_hBN [meV] | E_gap_direct [meV] | E_gap_global [meV] | Δ₀ [meV] | W_− [meV] | W_+ [meV] | C_− | C_+ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,41 +59,41 @@
 | 25.0 | 17.298 | 17.298 | 15.704 | 10.573 | 10.573 | — | — |
 | 30.0 | 20.904 | 20.904 | 12.422 | 12.618 | 12.618 | −1.0000 | +1.0000 |
 
-### Блоки 2–3: Высокоточный эталон (`Δ_hBN = 15.0 meV`, `24×24 BZ`), сходимость `N_shell = 5 vs 6` и петля Вильсона (`36×36`)
+### Blocks 2–3: High-precision benchmark (`Δ_hBN = 15.0 meV`, `24×24 BZ`), convergence `N_shell = 5 vs 6`, and Wilson loop (`36×36`)
 
-| Конфигурация | E_gap [meV] | Δ₀ [meV] | C_− / C_+ | Плато Кубо σ_xy [e²/h] | Откл. от целого | Намотка петли Вильсона W_WCC |
+| Configuration | E_gap [meV] | Δ₀ [meV] | C_− / C_+ | Kubo plateau σ_xy [e²/h] | Dev. from integer | Wilson loop winding W_WCC |
 | --- | --- | --- | --- | --- | --- | --- |
-| Top-layer hBN (`N_shell = 5`) | 4.2976 | 28.4416 | −1.000000 / +1.000000 | −1.000000 | — | `W(E_−) = +1.000000`, `W(E_+) = −1.000000`, сумма `0.000000` |
-| **Top-layer hBN (`N_shell = 6`)** | **4.2976** | **28.4416** | **−1.000000 / +1.000000** | **−1.000000** | **1.83 × 10⁻¹³** | `|C| = 1` киральная краевая мода |
-| **Symmetric hBN (`N_shell = 6`)** | **10.2771** | **22.8407** | **−1.000000 / +1.000000** | **−1.000000** | **1.81 × 10⁻¹³** | `|C| = 1` киральная краевая мода |
+| Top-layer hBN (`N_shell = 5`) | 4.2976 | 28.4416 | −1.000000 / +1.000000 | −1.000000 | — | `W(E_−) = +1.000000`, `W(E_+) = −1.000000`, sum `0.000000` |
+| **Top-layer hBN (`N_shell = 6`)** | **4.2976** | **28.4416** | **−1.000000 / +1.000000** | **−1.000000** | **1.83 × 10⁻¹³** | `|C| = 1` chiral edge mode |
+| **Symmetric hBN (`N_shell = 6`)** | **10.2771** | **22.8407** | **−1.000000 / +1.000000** | **−1.000000** | **1.81 × 10⁻¹³** | `|C| = 1` chiral edge mode |
 
 ---
 
-## 3. Графики и 2D-радужная диагностика (`B_ext = 0`)
+## 3. Plots and 2D rainbow diagnostics (`B_ext = 0`)
 
-### Фигура 1: 4-панельная диагностика топологического изолятора и QAHE
+### Figure 1: 4-panel diagnostics of the topological insulator and QAHE
 
 <image source="file-upload://43f90e85-1bce-8183-afbf-00b2e7a9fe7e" />
 
-*Подпись к Фигуре 1 (`bridge_jxy1_topological_insulator.png`):*
-1. **Панель 1:** зонная структура `E(k)` вдоль `Γ_m → K_m → M_m → Γ_m` при `κ = 0.75, θ₁ = 1.076°`: пунктир — `Δ_hBN = 0` (касание Дирака), сплошные линии — `Δ_hBN = 15 meV` (открытая топологическая щель `E_gap = 4.30 meV`, `C_− = −1`, `C_+ = +1`).
-2. **Панель 2:** прямое квантованное плато целочисленного QAHE `σ_xy(E_F) = −1.0000 · (e² / h)` при `B_ext = 0` (сетка `24×24 BZ`) для односторонней и симметричной hBN.
-3. **Панель 3:** соответствие «объём–граница» — поток центров заряда Ваннье `x̄(k_y) / a_m` по петле Вильсона вдоль `k_y ∈ [0, 2π)` с намоткой `+1.0000` (нижняя зона), `−1.0000` (верхняя зона) и `0.0000` (сумма двух зон), доказывающий существование ровно `1` киральной краевой моды.
-4. **Панель 4:** рост глобальной и прямой топологической щели `E_gap(Δ_hBN)` и поведение удалённой щели `Δ₀(Δ_hBN)` при `Δ_hBN ∈ [0, 30] meV`.
+*Caption to Figure 1 (`bridge_jxy1_topological_insulator.png`):*
+1. **Panel 1:** band structure `E(k)` along `Γ_m → K_m → M_m → Γ_m` at `κ = 0.75, θ₁ = 1.076°`: dashed line — `Δ_hBN = 0` (Dirac touching), solid lines — `Δ_hBN = 15 meV` (opened topological gap `E_gap = 4.30 meV`, `C_− = −1`, `C_+ = +1`).
+2. **Panel 2:** direct quantized integer-QAHE plateau `σ_xy(E_F) = −1.0000 · (e² / h)` at `B_ext = 0` (`24×24 BZ` grid) for one-sided and symmetric hBN.
+3. **Panel 3:** bulk–boundary correspondence — the flow of Wannier charge centers `x̄(k_y) / a_m` from the Wilson loop along `k_y ∈ [0, 2π)` with winding `+1.0000` (lower band), `−1.0000` (upper band), and `0.0000` (sum of the two bands), proving the existence of exactly `1` chiral edge mode.
+4. **Panel 4:** growth of the global and direct topological gap `E_gap(Δ_hBN)` and the behavior of the remote gap `Δ₀(Δ_hBN)` for `Δ_hBN ∈ [0, 30] meV`.
 
-### Фигура 2: 4-панельная 2D-радужная диагностика (вихрь, кривизна Берри, фазовая карта, веер QAHE)
+### Figure 2: 4-panel 2D rainbow diagnostics (vortex, Berry curvature, phase map, QAHE fan)
 
 <image source="file-upload://43f90e85-1bce-819f-87fb-00b2f0b1d96d" />
 
-*Подпись к Фигуре 2 (`bridge_jxy1_rainbow.png`):*
-1. **Панель 1:** 2D HSV-радуга фазы `arg(ψ_B(r))` в реальном муаровом пространстве (`2 × 2` ячейки) для изолированной черновской зоны `C_− = −1` при `κ = 0.75, Δ_hBN = 15 meV` — чёткие AB-вихри с обходом `w_AB = +1.00`.
-2. **Панель 2:** 2D-радуга (`turbo`) кривизны Берри `Ω_−(k)` по зоне Бриллюэна (`24×24 BZ`, `C_− = −1.0000`, `B_ext = 0`).
-3. **Панель 3:** 2D-радужная фазовая диаграмма глобальной топологической щели `E_gap(κ, Δ_hBN)` в плоскости `(κ = w₀ / w₁, Δ_hBN)` с границей `E_gap = 0` и отметкой нашего реалистичного эталона (`κ = 0.75, Δ_hBN = 15 meV`).
-4. **Панель 4:** 2D-карта `σ_xy(E_F, Δ_hBN)` в единицах `e² / h` при `κ = 0.75, B_ext = 0`, наглядно показывающая линейное раскрытие квантованного плато QAHE (`−1 · e² / h`) внутри границ щели `E_−^max, E_+^min`.
+*Caption to Figure 2 (`bridge_jxy1_rainbow.png`):*
+1. **Panel 1:** 2D HSV rainbow of the phase `arg(ψ_B(r))` in real moiré space (`2 × 2` cells) for the isolated Chern band `C_− = −1` at `κ = 0.75, Δ_hBN = 15 meV` — clear AB vortices with winding `w_AB = +1.00`.
+2. **Panel 2:** 2D rainbow (`turbo`) of the Berry curvature `Ω_−(k)` over the Brillouin zone (`24×24 BZ`, `C_− = −1.0000`, `B_ext = 0`).
+3. **Panel 3:** 2D rainbow phase diagram of the global topological gap `E_gap(κ, Δ_hBN)` in the `(κ = w₀ / w₁, Δ_hBN)` plane, with the boundary `E_gap = 0` and a marker of our realistic benchmark (`κ = 0.75, Δ_hBN = 15 meV`).
+4. **Panel 4:** 2D map of `σ_xy(E_F, Δ_hBN)` in units of `e² / h` at `κ = 0.75, B_ext = 0`, clearly showing the linear opening of the quantized QAHE plateau (`−1 · e² / h`) within the gap boundaries `E_−^max, E_+^min`.
 
 ---
 
-## 4. Полный исходный код (`/workspace/k3_bridge_jxy1_topological_insulator.py`)
+## 4. Full source code (`/workspace/k3_bridge_jxy1_topological_insulator.py`)
 
 ```python
 #!/usr/bin/env python3

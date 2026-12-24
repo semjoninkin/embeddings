@@ -4,13 +4,13 @@
 
 ---
 
-## 1. Тезис эксперимента `Bridge I3`
+## 1. Thesis of the `Bridge I3` experiment
 
-Проверка взаимодействия 2D-конфигурации дефектов (`16` единичных вихрей `+1` на периодической решётке `4 × 4` из `Bridge I2`, нуль свободных параметров) с **KMS-состоянием в реальном времени (в динамике)** — не только в статическом адиабатическом обмене:
+Checking the interaction of the 2D defect configuration (`16` unit vortices `+1` on the periodic `4 × 4` lattice from `Bridge I2`, zero free parameters) with the **KMS state in real time (in dynamics)** — not only in the static adiabatic exchange:
 
-1. Точная унитарная временна́я эволюция взаимодействующей системы `ν = 1/4` (`N_b = 2, N_φ = 8, dim = 36`) под циклическим динамическим сдвигом 2D-решётки `L_x / L_y : 1.00 → 1.25 → 1.00` (медленный режим `T = 400` против быстрого квенча `T = 20`).
-2. Прямой отклик KMS-статсуммы `Z_conf(β, t)` и прямое численное измерение граничного условия KMS `|C_AB(t) − C_BA(t + iβ)|` (для некоммутирующих наблюдаемых `A = H(1.25)` и локальной плотности `B = n_{j=0}`, без вставки тета-рядов).
-3. Проверка сохранения уровня `U(1)₄` (`d_gs = 4`, верность подпространства `F_4(t)`, `4 × 4` алгебра `W₁ W₂ = (−i) W₂ W₁`) и неабелевых `2 × 2` матриц Берри при **реальной шрёдингеровской эволюции конечной длительности `T`** (без искусственной SVD-проекции).
+1. Exact unitary time evolution of the interacting system at `ν = 1/4` (`N_b = 2, N_φ = 8, dim = 36`) under a cyclic dynamic deformation of the 2D lattice `L_x / L_y : 1.00 → 1.25 → 1.00` (slow regime `T = 400` vs fast quench `T = 20`).
+2. Direct response of the KMS partition function `Z_conf(β, t)` and direct numerical measurement of the KMS boundary condition `|C_AB(t) − C_BA(t + iβ)|` (for the non-commuting observables `A = H(1.25)` and the local density `B = n_{j=0}`, without inserting theta series).
+3. Checking the preservation of the level `U(1)₄` (`d_gs = 4`, subspace fidelity `F_4(t)`, the `4 × 4` algebra `W₁ W₂ = (−i) W₂ W₁`) and of the non-Abelian `2 × 2` Berry matrices under **real Schrödinger evolution of finite duration `T`** (without artificial SVD projection).
 
 ---
 
@@ -20,41 +20,41 @@
 
 ![](bridge_i3_rainbow_dynamics.png)
 
-**2D-диагностика «Радуга» (`bridge_i3_rainbow_dynamics.png`, стиль фазового портрета `Bridge I2`, нуль свободных параметров):**
-1. **Панель 1 (`t = 0`, `L_x / L_y = 1.00`):** 2D-фазовый портрет `arg(Ψ(x, y))` (цветовая шкала HSV `[-π, π]`) квадратной решётки `4 × 4` из `16` единичных вихрей `+1` с контурами амплитуды и отмеченными ядрами (`16/16` ядер, `w = +1.000`).
-2. **Панель 2 (пиковый сдвиг `t = T/2`, `L_x / L_y = 1.25`):** 2D-фазовый портрет той же решётки при сохранении площади элементарной ячейки (`a_x · a_y = 1`); все `16` вихрей и ветви фазы плавно растягиваются без аннигиляции (`16/16` ядер сохраняют накрутку `w = +1`, макс. ошибка `2.220 × 10⁻¹⁶`).
-3. **Панель 3 (2D-карта отклика KMS `ΔZ_conf(β, t/T)`):** радужная тепловая карта `Z_conf(β, t/T) − Z_conf(β, 0)` в плоскости `(t/T, β)` — наглядно видно тёмную полосу полной фиксации в низкотемпературном пределе (`low-T`, `Z = 4`, `δZ = 0`) и симметричный обратимый отклик при конечных `β` (`τ = e^{2πi/3}`, `τ = 1.0i`, `τ = 2.0i`).
-4. **Панель 4 (2D-карта реального шрёдингеровского 2D-плетения Берри):** норма неабелева коммутатора `‖[U_x(s; T), U_y(s; T)]‖_F` в плоскости `(прогресс по 3-лучевому контуру s = t/T, полная длительность T)` — видно переход от диабатических осцилляций при малых `T` к устойчивому неабелеву плато `√2 = 1.4142` при `T → 128`.
+**2D “Rainbow” diagnostics (`bridge_i3_rainbow_dynamics.png`, in the style of the `Bridge I2` phase portrait, zero free parameters):**
+1. **Panel 1 (`t = 0`, `L_x / L_y = 1.00`):** 2D phase portrait `arg(Ψ(x, y))` (HSV color scale `[-π, π]`) of the square `4 × 4` lattice of `16` unit vortices `+1` with amplitude contours and marked cores (`16/16` cores, `w = +1.000`).
+2. **Panel 2 (peak deformation `t = T/2`, `L_x / L_y = 1.25`):** 2D phase portrait of the same lattice with the area of the unit cell preserved (`a_x · a_y = 1`); all `16` vortices and phase branches stretch smoothly without annihilation (`16/16` cores retain the winding `w = +1`, max. error `2.220 × 10⁻¹⁶`).
+3. **Panel 3 (2D map of the KMS response `ΔZ_conf(β, t/T)`):** a rainbow heat map of `Z_conf(β, t/T) − Z_conf(β, 0)` in the `(t/T, β)` plane — a dark band of complete pinning in the low-temperature limit (`low-T`, `Z = 4`, `δZ = 0`) and a symmetric reversible response at finite `β` (`τ = e^{2πi/3}`, `τ = 1.0i`, `τ = 2.0i`) are clearly visible.
+4. **Panel 4 (2D map of real Schrödinger 2D Berry braiding):** the norm of the non-Abelian commutator `‖[U_x(s; T), U_y(s; T)]‖_F` in the plane `(progress along the 3-ray contour s = t/T, total duration T)` — the transition from diabatic oscillations at small `T` to a stable non-Abelian plateau `√2 = 1.4142` as `T → 128` is visible.
 
-### 0) Переиспользованный базис (`Bridge G3` и `Bridge I2`)
-- Хиральный бислой (`α₁ = 0.58566356`, `θ₁ = 1.06326°`): `E₀(K) = 3.720 × 10⁻¹⁵`, `Δ_remote = 0.788087`, `AB winding = +1.000000000000`, цилиндр `N_y = 24` → `2` моды.
-- Периодическая 2D-решётка `4 × 4` (`16` вихрей `+1`): макс. ошибка накрутки `2.220 × 10⁻¹⁶`, 2D-дифракция — `8` пиков Брэгга (`> 1%`), изотропия `1.000000`.
+### 0) Reused baseline (`Bridge G3` and `Bridge I2`)
+- Chiral bilayer (`α₁ = 0.58566356`, `θ₁ = 1.06326°`): `E₀(K) = 3.720 × 10⁻¹⁵`, `Δ_remote = 0.788087`, `AB winding = +1.000000000000`, cylinder `N_y = 24` → `2` modes.
+- Periodic 2D lattice `4 × 4` (`16` vortices `+1`): max. winding error `2.220 × 10⁻¹⁶`, 2D diffraction — `8` Bragg peaks (`> 1%`), isotropy `1.000000`.
 
-### 1) Блок 1: Временна́я эволюция при циклическом сдвиге 2D-решётки (`1.00 → 1.25 → 1.00`)
-- Мгновенное вырождение основного состояния на всех `25` шагах: **`d_gs(t) = 4`** постоянно; мгновенная щель `Δ_mb(t)` меняется обратимо от `0.047285` (квадрат) до `0.040062` (`1.25`).
+### 1) Block 1: Time evolution under a cyclic deformation of the 2D lattice (`1.00 → 1.25 → 1.00`)
+- Instantaneous ground-state degeneracy at all `25` steps: **`d_gs(t) = 4`** constantly; the instantaneous gap `Δ_mb(t)` changes reversibly from `0.047285` (square) to `0.040062` (`1.25`).
 
-| Динамический режим | `min F_4(t)` | Конечная `F_4(T)` | Макс. поглощение `|ΔE|` | Ошибка переносимой алгебры `W₁ W₂ = (−i) W₂ W₁` |
+| Dynamic regime | `min F_4(t)` | Final `F_4(T)` | Max. absorption `|ΔE|` | Error of the transported algebra `W₁ W₂ = (−i) W₂ W₁` |
 | --- | --- | --- | --- | --- |
-| Медленный драйв (`T = 400`) | **`0.999586`** | **`0.999986`** | `4.709 × 10⁻⁵` | **`1.838 × 10⁻¹³`** |
-| Быстрый квенч (`T = 20`) | `0.941309` | `0.941309` | `6.599 × 10⁻³` | **`1.790 × 10⁻¹³`** |
+| Slow drive (`T = 400`) | **`0.999586`** | **`0.999986`** | `4.709 × 10⁻⁵` | **`1.838 × 10⁻¹³`** |
+| Fast quench (`T = 20`) | `0.941309` | `0.941309` | `6.599 × 10⁻³` | **`1.790 × 10⁻¹³`** |
 
-### 2) Блок 2: Прямой отклик KMS-статсуммы `Z_conf(β, t)` и граничное условие KMS (без тета-рядов)
+### 2) Block 2: Direct response of the KMS partition function `Z_conf(β, t)` and the KMS boundary condition (without theta series)
 
-| Режим `β` | `Z_conf(t=0)` | `Z_conf(1.25)` | Отклик `δZ` | Энтропия `S_mid` |
+| Regime `β` | `Z_conf(t=0)` | `Z_conf(1.25)` | Response `δZ` | Entropy `S_mid` |
 | --- | --- | --- | --- | --- |
 | `τ = 1.0i` (`β = 2π = 6.283`) | `23.516261` | `23.644034` | `0.127774` | `3.558558` |
 | `τ = e^{2πi/3}` (`β = 5.441`) | `24.839654` | `24.941980` | `0.102327` | `3.564975` |
 | `τ = 2.0i` (`β = 4π = 12.566`) | `16.034577` | `16.349664` | `0.315087` | `3.477710` |
 | `low-T (20 / Δ_mb)` (`β = 422.970`) | **`4.000000`** | **`4.000000`** | **`0.000000`** | **`1.386295 = ln(4)`** |
 
-- **Прямая проверка граничного условия KMS `max |C_AB(t) − C_BA(t + iβ)|` при `β = 4π` (для некоммутирующих `A = H(1.25)`, `B = n_{j=0}`):**
-  - Равновесное KMS-состояние `ρ₀`: **`3.576 × 10⁻¹⁸`** (точное KMS!).
-  - После медленного драйва (`T = 400`): **`1.715 × 10⁻⁵`** (KMS-условие почти точно сохраняется).
-  - После быстрого квенча (`T = 20`): **`1.091 × 10⁻³`** (чистый неравновесный динамический отклик KMS, в `63` раза сильнее).
+- **Direct check of the KMS boundary condition `max |C_AB(t) − C_BA(t + iβ)|` at `β = 4π` (for non-commuting `A = H(1.25)`, `B = n_{j=0}`):**
+  - Equilibrium KMS state `ρ₀`: **`3.576 × 10⁻¹⁸`** (exact KMS!).
+  - After the slow drive (`T = 400`): **`1.715 × 10⁻⁵`** (the KMS condition is preserved almost exactly).
+  - After the fast quench (`T = 20`): **`1.091 × 10⁻³`** (a clean non-equilibrium dynamic KMS response, `63` times stronger).
 
-### 3) Блок 3: Реальная шрёдингеровская динамика 2D-плетения Берри (без SVD-проекции)
+### 3) Block 3: Real Schrödinger dynamics of 2D Berry braiding (without SVD projection)
 
-| Длительность обмена `T` (`Δ = 2`) | Коммутатор `‖[U_x(T), U_y(T)]‖_F` (цель `√2 = 1.414214`) | Ошибка Артина | Утечка из подпространства `d = 2` |
+| Exchange duration `T` (`Δ = 2`) | Commutator `‖[U_x(T), U_y(T)]‖_F` (target `√2 = 1.414214`) | Artin error | Leakage from the `d = 2` subspace |
 | --- | --- | --- | --- |
 | `0.5` | `0.004435` | `7.219 × 10⁻²` | `4.360 × 10⁻²` |
 | `2.0` | `0.716953` | `1.610 × 10⁻¹` | `3.416 × 10⁻¹` |
@@ -63,8 +63,8 @@
 | `64.0` | `1.410235` | `2.735 × 10⁻³` | `1.135 × 10⁻³` |
 | **`128.0`** | **`1.414862`** | **`1.779 × 10⁻³`** | **`3.149 × 10⁻⁴`** |
 
-### 4) Честный вердикт `Bridge I3`
-- **Подтверждено напрямую:** (а) прямое граничное условие KMS `|C_AB(t) − C_BA(t + iβ)|` выполняется в равновесии до `3.576 × 10⁻¹⁸`, устойчиво сохраняется после медленной динамики (`1.715 × 10⁻⁵`) и даёт чистый измеримый неравновесный отклик (`1.091 × 10⁻³`) при быстром квенче; (б) в низкотемпературном пределе прямая статсумма остаётся жёстко зафиксированной на `Z_conf = 4.000000`, `S = ln(4)` на всём пути сдвига 2D-решётки (`δZ = 0`), тогда как при конечных `β` обратимо откликается (`δZ = 0.315` при `β = 4π`); (в) уровень `U(1)₄` (`d_gs = 4`, `F_4 ≥ 0.999586` при медленном драйве, ошибка алгебры `W₁ W₂ = (−i) W₂ W₁` не выше `1.838 × 10⁻¹³`) и неабелевы `2 × 2` матрицы Берри в реальной шрёдингеровской эволюции (при `T = 128`: коммутатор `1.414862`, ошибка Артина `1.779 × 10⁻³`, утечка `3.149 × 10⁻⁴`) сохраняются в динамике.
+### 4) Honest verdict of `Bridge I3`
+- **Confirmed directly:** (a) the direct KMS boundary condition `|C_AB(t) − C_BA(t + iβ)|` holds in equilibrium to `3.576 × 10⁻¹⁸`, is stably preserved after slow dynamics (`1.715 × 10⁻⁵`), and gives a clean measurable non-equilibrium response (`1.091 × 10⁻³`) under a fast quench; (b) in the low-temperature limit, the direct partition function remains rigidly pinned at `Z_conf = 4.000000`, `S = ln(4)` along the entire deformation path of the 2D lattice (`δZ = 0`), whereas at finite `β` it responds reversibly (`δZ = 0.315` at `β = 4π`); (c) the level `U(1)₄` (`d_gs = 4`, `F_4 ≥ 0.999586` under the slow drive, error of the algebra `W₁ W₂ = (−i) W₂ W₁` no higher than `1.838 × 10⁻¹³`) and the non-Abelian `2 × 2` Berry matrices in real Schrödinger evolution (at `T = 128`: commutator `1.414862`, Artin error `1.779 × 10⁻³`, leakage `3.149 × 10⁻⁴`) are preserved in dynamics.
 
 ---
 

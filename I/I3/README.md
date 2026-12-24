@@ -1,18 +1,18 @@
 # I3/ — Bridge I3: KMS Dynamics
 
-Граничное условие KMS в равновесии до 3.6 × 10⁻¹⁸; Z_conf = 4, S = ln 4; 2D-радуга 16/16 вихрей с намоткой +1.
+KMS boundary condition in equilibrium down to 3.6 × 10⁻¹⁸; Z_conf = 4, S = ln 4; 2D rainbow of 16/16 vortices with winding +1.
 
-Зависимости: импортирует I1 и I2 — локальные копии `k3_bridge_i1_defect_configuration.py` и `k3_bridge_i2_defect_lattice.py` лежат в этой папке.
+Dependencies: imports I1 and I2 — local copies of `k3_bridge_i1_defect_configuration.py` and `k3_bridge_i2_defect_lattice.py` lie in this folder.
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_i3_kms_dynamics.png` — диаграмма
-- `bridge_i3_kms_dynamics_run.txt` — лог прогона
-- `bridge_i3_page.md` — текст страницы Notion
-- `bridge_i3_rainbow_dynamics.png` — диаграмма
-- `k3_bridge_i1_defect_configuration.py` — скрипт
-- `k3_bridge_i2_defect_lattice.py` — скрипт
-- `k3_bridge_i3_kms_dynamics.py` — скрипт
+## Files
+- `bridge_i3_kms_dynamics.png` — diagram
+- `bridge_i3_kms_dynamics_run.txt` — run log
+- `bridge_i3_page.md` — Notion page text
+- `bridge_i3_rainbow_dynamics.png` — diagram
+- `k3_bridge_i1_defect_configuration.py` — script
+- `k3_bridge_i2_defect_lattice.py` — script
+- `k3_bridge_i3_kms_dynamics.py` — script

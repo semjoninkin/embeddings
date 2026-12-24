@@ -4,20 +4,20 @@
 
 ---
 
-## 1. Уточнение терминологии: многообразия Шимуры (Shimura Varieties)
+## 1. Clarification of terminology: Shimura varieties
 
-Упоминавшиеся в разговоре «Шамуро / Шамура varieties» — это **многообразия Шимуры (Shimura varieties)**, зафиксированные на нашей базовой странице [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098):
+The “Shamuro / Shamura varieties” mentioned in conversation are **Shimura varieties**, as fixed on our base page [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098):
 
-- Пространство модулей решёточно-поляризованных K3-поверхностей — ортогональное многообразие Шимуры `Sh(SO(2, n))` (а через конструкцию Куги–Сатаке — спинорное многообразие Шимуры, куда вкладывается представление Галуа на `H²_ét(K3)`).
-- По Конну–Марколли, на многообразиях Шимуры обобщается квантово-статистическая система Боста–Конна: **KMS-состояния** управляются дзета- и `L`-функциями (`β_c = 1` для `H⁰`, `β_c = 2` порядка `ρ(ℚ) = 3` для `H²_alg`, `β_c = 3` для `H⁴`), а группа Галуа `Gal(ℚ̄/ℚ)` действует на низкотемпературных KMS-состояниях.
-- Для нашей эллиптической K3 `y² = x³ + (t⁸ − 1)x + t¹²` дискриминант `D(t) = 31 t²⁴ − 12 t¹⁶ + 12 t⁸ − 4` задаёт **24 особых слоя типа `I₁`** с 24 параболическими матрицами монодромии в `SL(2, ℤ)` (чередующимися `U = [[1, 0], [1, 1]]` и `T⁻¹ = [[1, −1], [0, 1]]`), глобальным тождеством `(U T⁻¹)¹² = I` и действием группы кос `B₂₄` через ходы Гурвица.
+- The moduli space of lattice-polarized K3 surfaces is an orthogonal Shimura variety `Sh(SO(2, n))` (and, via the Kuga–Satake construction, a spinor Shimura variety into which the Galois representation on `H²_ét(K3)` embeds).
+- According to Connes–Marcolli, the Bost–Connes quantum statistical system is generalized on Shimura varieties: **KMS states** are governed by zeta and `L`-functions (`β_c = 1` for `H⁰`, `β_c = 2` of order `ρ(ℚ) = 3` for `H²_alg`, `β_c = 3` for `H⁴`), and the Galois group `Gal(ℚ̄/ℚ)` acts on the low-temperature KMS states.
+- For our elliptic K3 `y² = x³ + (t⁸ − 1)x + t¹²`, the discriminant `D(t) = 31 t²⁴ − 12 t¹⁶ + 12 t⁸ − 4` defines **24 singular fibers of type `I₁`** with 24 parabolic monodromy matrices in `SL(2, ℤ)` (alternating `U = [[1, 0], [1, 1]]` and `T⁻¹ = [[1, −1], [0, 1]]`), the global identity `(U T⁻¹)¹² = I`, and the action of the braid group `B₂₄` via Hurwitz moves.
 
 ---
 
-## 2. Тезис `Bridge F3` и честная граница
+## 2. Thesis of `Bridge F3` and the honest boundary
 
-1. **Алгебраико-модулярная часть (проверена численно ниже, ноль свободных параметров):** производная нечётного дефекта Якоби `∂_z ϑ₁(0 | τ) = 2π η(τ)³` задаёт эта-функцию Дедекинда `η(τ)` в знаменателе KMS-вектора характеров `χ_a(τ) = θ_a(τ) / η(τ)` (`a = 0, 1, 2, 3`, `U(1)₄`), а её 8-я степень — **модулярный дискриминант веса 12**: `Δ(τ) = η(τ)²⁴ = (∂_z ϑ₁(0 | τ) / (2π))⁸`. Именно 24 параболических скручивания `(U T⁻¹)¹²` снимают аномалию фрейминга `−I₄` на 12 слоях (`dP₉`) обратно в `+I₄` на полной K3 и сохраняют действие группы кос `B₂₄` (ходы Гурвица и соотношения Артина) на живом KMS-векторе `χ(τ)`.
-2. **Честная граница (НЕ доказано):** физический переход от единичного дефекта (`unit defect`, вихрь `+1` на одном слое) в 2D скрученном бислое при `θ₁ = 1.06326°` к 24 особым слоям реального материала **явно остаётся непроверенной рабочей гипотезой** — тест `Bridge F3` проверяет исключительно точную алгебраико-модулярную конструкцию.
+1. **Algebraic-modular part (verified numerically below, zero free parameters):** the derivative of the odd Jacobi defect `∂_z ϑ₁(0 | τ) = 2π η(τ)³` defines the Dedekind eta function `η(τ)` in the denominator of the KMS character vector `χ_a(τ) = θ_a(τ) / η(τ)` (`a = 0, 1, 2, 3`, `U(1)₄`), and its 8th power is the **modular discriminant of weight 12**: `Δ(τ) = η(τ)²⁴ = (∂_z ϑ₁(0 | τ) / (2π))⁸`. It is precisely the 24 parabolic twists `(U T⁻¹)¹²` that remove the framing anomaly `−I₄` at 12 layers (`dP₉`) back to `+I₄` on the full K3 and preserve the action of the braid group `B₂₄` (Hurwitz moves and Artin relations) on the live KMS vector `χ(τ)`.
+2. **Honest boundary (NOT proven):** the physical transition from the unit defect (`unit defect`, vortex `+1` on a single layer) in the 2D twisted bilayer at `θ₁ = 1.06326°` to the 24 singular fibers of a real material **explicitly remains an unverified working hypothesis** — the `Bridge F3` test checks exclusively the exact algebraic-modular construction.
 
 ---
 
@@ -25,36 +25,36 @@
 
 ![](bridge_f3_shimura_b24.png)
 
-### А. Цепочка дефекта `ϑ₁ → η³ → Δ = η²⁴` и живая модулярность KMS-вектора `χ(τ)` во всех 6 точках `Bridge F1/F2`
+### A. The defect chain `ϑ₁ → η³ → Δ = η²⁴` and the live modularity of the KMS vector `χ(τ)` at all 6 points of `Bridge F1/F2`
 
-| Модуль `τ` | Отн. ошибка `∂_z ϑ₁(0) = 2π η³` | Отн. ошибка `Δ = η²⁴ = (∂_z ϑ₁(0)/(2π))⁸` | Отн. ошибка `χ(τ + 1) = T_framed χ(τ)` | Отн. ошибка `χ(−1/τ) = S χ(τ)` |
+| Modulus `τ` | Rel. error `∂_z ϑ₁(0) = 2π η³` | Rel. error `Δ = η²⁴ = (∂_z ϑ₁(0)/(2π))⁸` | Rel. error `χ(τ + 1) = T_framed χ(τ)` | Rel. error `χ(−1/τ) = S χ(τ)` |
 | --- | --- | --- | --- | --- |
 | `0.3i` | `6.368 × 10⁻¹⁶` | `7.328 × 10⁻¹⁵` | `3.604 × 10⁻¹⁶` | `2.933 × 10⁻¹⁶` |
 | `0.5i` | `1.443 × 10⁻¹⁵` | `1.117 × 10⁻¹⁴` | `3.513 × 10⁻¹⁶` | `4.826 × 10⁻¹⁶` |
 | `1.0i` | `3.118 × 10⁻¹⁶` | `2.551 × 10⁻¹⁵` | `3.201 × 10⁻¹⁶` | `1.132 × 10⁻¹⁶` |
 | `2.0i` | `5.100 × 10⁻¹⁶` | `3.279 × 10⁻¹⁵` | `1.951 × 10⁻¹⁶` | `4.488 × 10⁻¹⁶` |
 | `0.25 + 0.3i` | `4.852 × 10⁻¹⁶` | `3.044 × 10⁻¹⁵` | `5.130 × 10⁻¹⁶` | `1.765 × 10⁻¹⁶` |
-| `e^{2πi/3}` (гексагональный тор) | `8.712 × 10⁻¹⁶` | `7.234 × 10⁻¹⁵` | `3.096 × 10⁻¹⁶` | `2.310 × 10⁻¹⁶` |
+| `e^{2πi/3}` (hexagonal torus) | `8.712 × 10⁻¹⁶` | `7.234 × 10⁻¹⁵` | `3.096 × 10⁻¹⁶` | `2.310 × 10⁻¹⁶` |
 
-- **Максимальные ошибки по всем 6 точкам:** `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**, `Δ = η²⁴`: **`1.117 × 10⁻¹⁴`**, `T_framed` на живом `χ(τ)`: **`5.130 × 10⁻¹⁶`**, `S` на живом `χ(τ)`: **`4.826 × 10⁻¹⁶`**.
+- **Maximum errors over all 6 points:** `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**, `Δ = η²⁴`: **`1.117 × 10⁻¹⁴`**, `T_framed` on the live `χ(τ)`: **`5.130 × 10⁻¹⁶`**, `S` on the live `χ(τ)`: **`4.826 × 10⁻¹⁶`**.
 
-### Б. Аномалия фрейминга до и после 24 параболических скручиваний (`6`, `12` и `24` слоя)
+### B. Framing anomaly before and after the 24 parabolic twists (`6`, `12`, and `24` layers)
 
-- **В голом представлении `U(1)₄` (до фазы фрейминга `η⁻¹`, только `θ_a`):**
-  - **6 слоёв (`k = 3`):** `(U T⁻¹)³ = −i C` (`C = S²`), ошибка `1.175 × 10⁻¹⁵`.
-  - **12 слоёв (`k = 6`, половина K3 / `dP₉`):** `(U T⁻¹)⁶ = −I₄`, ошибка `2.610 × 10⁻¹⁵` (на живом `χ(τ)` по всем 6 точкам: макс. ошибка `1.224 × 10⁻¹⁵`) — **аномалия фрейминга равна `−1`**.
-  - **24 слоя (`k = 12`, полная K3):** `(U T⁻¹)¹² = +I₄`, ошибка `5.219 × 10⁻¹⁵` (на живом `χ(τ)` по всем 6 точкам: макс. ошибка `2.336 × 10⁻¹⁵`) — **аномалия полностью снята, возврат к `+1`**.
-- **В полном KMS-представлении (`χ_a = θ_a / η`, множитель `e^{−2πi/24}` в `T_framed` для `c = 1`):**
-  - Каждая пара `(U T⁻¹)` несёт скалярную фазу фрейминга `e^{+2πi · 2/24} = e^{+iπ/6}`: на 12 слоях она даёт `e^{+iπ} = −1` (компенсируя `−I₄` в `+I₄`, ошибка `6.169 × 10⁻¹⁵`), а на 24 слоях даёт полную фазу `e^{+2πi} = +1` (сохраняя `+I₄`, ошибка `1.232 × 10⁻¹⁴`).
+- **In the bare `U(1)₄` representation (before the framing phase `η⁻¹`, only `θ_a`):**
+  - **6 layers (`k = 3`):** `(U T⁻¹)³ = −i C` (`C = S²`), error `1.175 × 10⁻¹⁵`.
+  - **12 layers (`k = 6`, half of K3 / `dP₉`):** `(U T⁻¹)⁶ = −I₄`, error `2.610 × 10⁻¹⁵` (on the live `χ(τ)` over all 6 points: max. error `1.224 × 10⁻¹⁵`) — **the framing anomaly equals `−1`**.
+  - **24 layers (`k = 12`, full K3):** `(U T⁻¹)¹² = +I₄`, error `5.219 × 10⁻¹⁵` (on the live `χ(τ)` over all 6 points: max. error `2.336 × 10⁻¹⁵`) — **the anomaly is completely removed, return to `+1`**.
+- **In the full KMS representation (`χ_a = θ_a / η`, factor `e^{−2πi/24}` in `T_framed` for `c = 1`):**
+  - Each pair `(U T⁻¹)` carries a scalar framing phase `e^{+2πi · 2/24} = e^{+iπ/6}`: on 12 layers it gives `e^{+iπ} = −1` (compensating `−I₄` to `+I₄`, error `6.169 × 10⁻¹⁵`), and on 24 layers it gives the full phase `e^{+2πi} = +1` (preserving `+I₄`, error `1.232 × 10⁻¹⁴`).
 
-### В. Проверка действия группы кос `B₂₄` (ходы Гурвица и соотношения Артина)
+### C. Check of the action of the braid group `B₂₄` (Hurwitz moves and Artin relations)
 
-- **Сохранение глобального произведения `M₁ … M₂₄ = +I₄` для всех 23 генераторов `σ₁, …, σ₂₃ ∈ B₂₄`:** `5.864 × 10⁻¹⁵` (голое `U(1)₄`) / `1.243 × 10⁻¹⁴` (полное KMS `c = 1`).
-- **После слова длиной 200 ходов Гурвица в `B₂₄`:** матричная ошибка `1.003 × 10⁻¹⁴` (голое) / `1.465 × 10⁻¹⁴` (полное); на живом KMS-векторе `χ(τ)` по всем 6 точкам: **`4.625 × 10⁻¹⁵`**.
-- **Соотношения кос Артина `σ_i σ_{i+1} σ_i = σ_{i+1} σ_i σ_{i+1}` (все 22 соседние пары):** `8.629 × 10⁻¹⁶` (голое) / `8.328 × 10⁻¹⁶` (полное).
-- **Дальняя коммутативность `σ_i σ_j = σ_j σ_i` (`|i − j| ≥ 2`, все 231 пара):** **`0.000`** (точно).
+- **Preservation of the global product `M₁ … M₂₄ = +I₄` for all 23 generators `σ₁, …, σ₂₃ ∈ B₂₄`:** `5.864 × 10⁻¹⁵` (bare `U(1)₄`) / `1.243 × 10⁻¹⁴` (full KMS `c = 1`).
+- **After a word of 200 Hurwitz moves in `B₂₄`:** matrix error `1.003 × 10⁻¹⁴` (bare) / `1.465 × 10⁻¹⁴` (full); on the live KMS vector `χ(τ)` over all 6 points: **`4.625 × 10⁻¹⁵`**.
+- **Artin braid relations `σ_i σ_{i+1} σ_i = σ_{i+1} σ_i σ_{i+1}` (all 22 adjacent pairs):** `8.629 × 10⁻¹⁶` (bare) / `8.328 × 10⁻¹⁶` (full).
+- **Far commutativity `σ_i σ_j = σ_j σ_i` (`|i − j| ≥ 2`, all 231 pairs):** **`0.000`** (exact).
 
-> **Честный итог:** вся алгебраическая цепочка `ϑ₁ → η³ → Δ = η²⁴ → (U T⁻¹)¹² = +I₄` и действие группы кос `B₂₄` на живом KMS-векторе `χ(τ)` выполняются до `10⁻¹⁴–10⁻¹⁶` без свободных параметров во всех 6 точках. Физический механизм реализации 24 слоёв в 2D скрученном материале при `1.06326°` остаётся **непроверенной гипотезой**.
+> **Honest summary:** the entire algebraic chain `ϑ₁ → η³ → Δ = η²⁴ → (U T⁻¹)¹² = +I₄` and the action of the braid group `B₂₄` on the live KMS vector `χ(τ)` hold to `10⁻¹⁴–10⁻¹⁶` without free parameters at all 6 points. The physical mechanism realizing 24 layers in a 2D twisted material at `1.06326°` remains an **unverified hypothesis**.
 
 ---
 

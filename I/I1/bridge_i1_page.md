@@ -4,12 +4,12 @@
 
 ---
 
-## 1. Тезис эксперимента `Bridge I1`
+## 1. Thesis of the `Bridge I1` experiment
 
-Первый вычислительный тест под тезисом [Bridge I](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419): проверить напрямую в 2D-плоскости без свободных подгоночных параметров, как переход от **одиночного невзаимодействующего бислоя** (`Bridge G3`, абелев ранг `1`, `U(1)₁`) к **совместной 2D-конфигурации нескольких единичных дефектов `+1` и взаимодействующей плоской зоне `C = +1`** порождает:
+The first computational test under the thesis of [Bridge I](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419): to check directly in the 2D plane, without free fitting parameters, how the transition from a **single non-interacting bilayer** (`Bridge G3`, Abelian rank `1`, `U(1)₁`) to a **joint 2D configuration of several unit defects `+1` and an interacting flat band `C = +1`** generates:
 
-1. неабелевы унитарные матрицы Берри–Вильчека–Зи `U(σ₁), U(σ₂) ∈ U(2)` при адиабатическом обмене дефектов (`[U(σ₁), U(σ₂)] ≠ 0`, соотношение Артина `σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂`);
-2. точный 4-секторный уровень `U(1)₄` (`d_gs = 4`, некоммутирующая матричная алгебра петель Вильсона `W₁ W₂ = (−i) W₂ W₁`) и прямое KMS-состояние `Z_conf(β) → 4`, `S_KMS → ln(4)` без подстановки промежуточных тета-рядов.
+1. non-Abelian unitary Berry–Wilczek–Zee matrices `U(σ₁), U(σ₂) ∈ U(2)` under adiabatic exchange of defects (`[U(σ₁), U(σ₂)] ≠ 0`, Artin relation `σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂`);
+2. the exact 4-sector level `U(1)₄` (`d_gs = 4`, non-commuting matrix algebra of Wilson loops `W₁ W₂ = (−i) W₂ W₁`) and the direct KMS state `Z_conf(β) → 4`, `S_KMS → ln(4)` without inserting intermediate theta series.
 
 ---
 
@@ -17,46 +17,46 @@
 
 ![](bridge_i1_defect_configuration.png)
 
-### 0) Контрольный базис из `Bridge G3` (одиночный невзаимодействующий слой)
-- Хиральный бислой при `α₁ = 0.58566356` (`θ₁ = 1.06326°`): `E₀(K) = 6.052 × 10⁻¹³`, `Δ_remote = 0.788087`, `winding(ψ₂)` вокруг точки AB `= +1.000000000000`.
-- Открытый цилиндр `N_y = 24`: `2` нулевые моды в щели (`1` киральная ветвь на край → `U(1)₁`, абелева голономия ранга `1`).
+### 0) Control baseline from `Bridge G3` (single non-interacting layer)
+- Chiral bilayer at `α₁ = 0.58566356` (`θ₁ = 1.06326°`): `E₀(K) = 6.052 × 10⁻¹³`, `Δ_remote = 0.788087`, `winding(ψ₂)` around the AB point `= +1.000000000000`.
+- Open cylinder `N_y = 24`: `2` zero modes in the gap (`1` chiral branch per edge → `U(1)₁`, Abelian holonomy of rank `1`).
 
-### 1) Блок 1: 2D-конфигурация `N = 4` единичных дефектов `+1` в плоскости
-- Положения четырёх вихрей в плоскости: `v₁ = (−2.4, 0)`, `v₂ = (−0.8, 0)`, `v₃ = (+0.8, 0)`, `v₄ = (+2.4, 0)`.
-- Прямой обход фазы вокруг каждого из 4 ядер: **`+1.000000000000`** на всех четырёх дефектах.
-- Ранг вырожденного подпространства чётной чётности (4 спаренных вихря в хиральной `C = +1` зоне): **`d = 2 (> 1)`**.
+### 1) Block 1: 2D configuration of `N = 4` unit defects `+1` in the plane
+- Positions of the four vortices in the plane: `v₁ = (−2.4, 0)`, `v₂ = (−0.8, 0)`, `v₃ = (+0.8, 0)`, `v₄ = (+2.4, 0)`.
+- Direct phase winding around each of the 4 cores: **`+1.000000000000`** on all four defects.
+- Rank of the degenerate even-parity subspace (4 paired vortices in the chiral `C = +1` band): **`d = 2 (> 1)`**.
 
-### 2) Блок 2: Адиабатический обмен дефектов — неабелевы `2 × 2` матрицы Берри–Вильчека–Зи
-- Постоянная адиабатическая щель вдоль обоих замкнутых Y-контуров обмена: `min(Δ₁) = 2.000000`, `min(Δ₂) = 2.000000`.
-- Вычисленные прямым численным параллельным переносом (SVD-проекция собственных векторов `H(t)`):
+### 2) Block 2: Adiabatic exchange of defects — non-Abelian `2 × 2` Berry–Wilczek–Zee matrices
+- Constant adiabatic gap along both closed Y-shaped exchange contours: `min(Δ₁) = 2.000000`, `min(Δ₂) = 2.000000`.
+- Computed by direct numerical parallel transport (SVD projection of the eigenvectors of `H(t)`):
   - `U(σ₁) = [[+0.707107 − 0.707107i, 0], [0, +0.707107 + 0.707107i]]` (`= diag(e^{−iπ/4}, e^{+iπ/4})`),
   - `U(σ₂) = [[+0.707107, −0.707107i], [−0.707107i, +0.707107]]` (`= (1/√2) [[1, −i], [−i, 1]]`).
 
-| Метрика плетения (`2 × 2` матрицы Берри) | Измеренное значение | Вывод |
+| Braiding metric (`2 × 2` Berry matrices) | Measured value | Conclusion |
 | --- | --- | --- |
-| Ошибка унитарности `max ‖U† U − I₂‖_F` | `1.224 × 10⁻¹⁴` | Строго унитарно |
-| Коммутатор `‖U(σ₁) U(σ₂) − U(σ₂) U(σ₁)‖_F` | **`1.414214`** (`= √2`) | **Строго неабелево** (`≠ 0`) |
-| Ошибка соотношения Артина `‖U₁ U₂ U₁ − U₂ U₁ U₂‖_F` | **`1.066 × 10⁻¹⁴`** | **Точное плетение** (`σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂`) |
+| Unitarity error `max ‖U† U − I₂‖_F` | `1.224 × 10⁻¹⁴` | Strictly unitary |
+| Commutator `‖U(σ₁) U(σ₂) − U(σ₂) U(σ₁)‖_F` | **`1.414214`** (`= √2`) | **Strictly non-Abelian** (`≠ 0`) |
+| Artin relation error `‖U₁ U₂ U₁ − U₂ U₁ U₂‖_F` | **`1.066 × 10⁻¹⁴`** | **Exact braiding** (`σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂`) |
 
-### 3) Блок 3: Взаимодействующая плоская зона `C = +1` на торе `T²` при `ν = 1/4` (`N_b = 2`, `N_φ = 8`, `dim = 36`, псевдопотенциал Халдейна `V₀ + V₂`)
-- Точное вырождение основного состояния (`E − E₀ < 10⁻⁶`): **`d_gs = 4`** (точный уровень `4`, `U(1)₄`!).
-- Многочастичная топологическая щель: **`Δ_mb = 0.047285`**.
-- Коммутатор `4 × 4` петель Вильсона / магнитных трансляций: **`‖W₁ W₂ − W₂ W₁‖_F = 2.828427`** (`= 2√2`, некоммутирующие!).
-- Точная алгебра уровня 4: **`‖W₁ W₂ W₁⁻¹ W₂⁻¹ − (−i) I₄‖_F = 6.460 × 10⁻¹⁶`** (измеренная фаза плетения на торе `−0.250000`, `|phase / 2π| = 1/4`!).
+### 3) Block 3: Interacting flat band `C = +1` on the torus `T²` at `ν = 1/4` (`N_b = 2`, `N_φ = 8`, `dim = 36`, Haldane pseudopotential `V₀ + V₂`)
+- Exact ground-state degeneracy (`E − E₀ < 10⁻⁶`): **`d_gs = 4`** (exact level `4`, `U(1)₄`!).
+- Many-body topological gap: **`Δ_mb = 0.047285`**.
+- Commutator of the `4 × 4` Wilson loops / magnetic translations: **`‖W₁ W₂ − W₂ W₁‖_F = 2.828427`** (`= 2√2`, non-commuting!).
+- Exact level-4 algebra: **`‖W₁ W₂ W₁⁻¹ W₂⁻¹ − (−i) I₄‖_F = 6.460 × 10⁻¹⁶`** (measured braiding phase on the torus `−0.250000`, `|phase / 2π| = 1/4`!).
 
-| Модуль `τ` / режим | `β` | `Z_conf(β)` (без тета-рядов) | `S_KMS(β)` | Сравнение с `ln(4) = 1.386294` |
+| Modulus `τ` / regime | `β` | `Z_conf(β)` (without theta series) | `S_KMS(β)` | Comparison with `ln(4) = 1.386294` |
 | --- | --- | --- | --- | --- |
-| `0.3i` | `1.8850` | `31.556329` | `3.581894` | возбуждённые состояния активны (`β Δ_mb < 1`) |
-| `0.5i` | `3.1416` | `28.956004` | `3.578867` | возбуждённые состояния активны |
-| `1.0i` | `6.2832` | `23.516261` | `3.563498` | возбуждённые состояния активны |
-| `2.0i` | `12.5664` | `16.034577` | `3.492175` | убывание к основному мультиплету |
-| `0.25 + 0.3i` | `1.8850` | `31.556329` | `3.581894` | зависит только от `Im(τ)` |
-| `e^{2πi/3}` | `5.4414` | `24.839654` | `3.568789` | возбуждённые состояния активны |
-| `low-T (20 / Δ_mb)` | `422.9703` | **`4.000000`** | **`1.386294`** | **Точное совпадение `Z → 4`, `S → ln(4)`** |
+| `0.3i` | `1.8850` | `31.556329` | `3.581894` | excited states active (`β Δ_mb < 1`) |
+| `0.5i` | `3.1416` | `28.956004` | `3.578867` | excited states active |
+| `1.0i` | `6.2832` | `23.516261` | `3.563498` | excited states active |
+| `2.0i` | `12.5664` | `16.034577` | `3.492175` | decrease towards the ground multiplet |
+| `0.25 + 0.3i` | `1.8850` | `31.556329` | `3.581894` | depends only on `Im(τ)` |
+| `e^{2πi/3}` | `5.4414` | `24.839654` | `3.568789` | excited states active |
+| `low-T (20 / Δ_mb)` | `422.9703` | **`4.000000`** | **`1.386294`** | **Exact agreement `Z → 4`, `S → ln(4)`** |
 
-### 4) Честный вердикт `Bridge I1`
-- **Подтверждено напрямую:** (а) 2D-конфигурация из 4 спаренных единичных дефектов `+1` напрямую порождает точные неабелевы `2 × 2` матрицы Берри–Вильчека–Зи (`‖[U₁, U₂]‖_F = 1.414214`, ошибка соотношения Артина `1.066 × 10⁻¹⁴`); (б) взаимодействующая плоская зона `C = +1` на торе при `ν = 1/4` напрямую даёт точное 4-кратное вырождение `U(1)₄` (`d_gs = 4`), некоммутирующую алгебру `W₁ W₂ = (−i) W₂ W₁` (ошибка `6.460 × 10⁻¹⁶`) и низкотемпературный предел прямого KMS-состояния `Z_conf → 4.000000`, `S_KMS → ln(4) = 1.386294` без вставки тета-рядов.
-- **Важная оговорка (граница между `G3` и `I1`):** неабелево плетение (`d = 2`) и уровень 4 (`d = 4`) возникают **только** при включении спаривания / межчастичного взаимодействия в многодефектной системе (подтверждая тезис `Bridge I` и объясняя отрицательный результат для одиночного невзаимодействующего слоя в `Bridge G3`). Кроме того, при конечных `β = 2π Im(τ)` прямая статсумма `Z_conf(β)` по-прежнему зависит только от `Im(τ)` и выходит на ровно 4 сектора при `β ≫ 1 / Δ_mb`.
+### 4) Honest verdict of `Bridge I1`
+- **Confirmed directly:** (a) a 2D configuration of 4 paired unit defects `+1` directly generates exact non-Abelian `2 × 2` Berry–Wilczek–Zee matrices (`‖[U₁, U₂]‖_F = 1.414214`, Artin relation error `1.066 × 10⁻¹⁴`); (b) the interacting flat band `C = +1` on the torus at `ν = 1/4` directly gives the exact 4-fold degeneracy of `U(1)₄` (`d_gs = 4`), the non-commuting algebra `W₁ W₂ = (−i) W₂ W₁` (error `6.460 × 10⁻¹⁶`), and the low-temperature limit of the direct KMS state `Z_conf → 4.000000`, `S_KMS → ln(4) = 1.386294` without inserting theta series.
+- **Important caveat (the boundary between `G3` and `I1`):** non-Abelian braiding (`d = 2`) and level 4 (`d = 4`) arise **only** when pairing / interparticle interaction is switched on in a multi-defect system (confirming the thesis of `Bridge I` and explaining the negative result for a single non-interacting layer in `Bridge G3`). Moreover, at finite `β = 2π Im(τ)` the direct partition function `Z_conf(β)` still depends only on `Im(τ)` and reaches exactly 4 sectors at `β ≫ 1 / Δ_mb`.
 
 ---
 

@@ -1,16 +1,16 @@
 # I2/ — Bridge I2: 2D Lattice of Defects
 
-Периодическая решётка вихрей 4 × 4: намотка +1 на всех 16 ядрах, неабелево плетение и уровень 4 сохраняются.
+Periodic vortex lattice 4 × 4: winding +1 at all 16 cores; non-Abelian braiding and level 4 are preserved.
 
-Зависимости: импортирует `k3_bridge_i1_defect_configuration` — локальная копия лежит в этой папке.
+Dependencies: imports `k3_bridge_i1_defect_configuration` — a local copy lies in this folder.
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_i2_defect_lattice.png` — диаграмма
-- `bridge_i2_defect_lattice_run.txt` — лог прогона
-- `bridge_i2_page.md` — текст страницы Notion
-- `k3_bridge_i1_defect_configuration.py` — скрипт
-- `k3_bridge_i2_defect_lattice.py` — скрипт
+## Files
+- `bridge_i2_defect_lattice.png` — diagram
+- `bridge_i2_defect_lattice_run.txt` — run log
+- `bridge_i2_page.md` — Notion page text
+- `k3_bridge_i1_defect_configuration.py` — script
+- `k3_bridge_i2_defect_lattice.py` — script

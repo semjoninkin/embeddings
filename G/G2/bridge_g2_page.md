@@ -4,15 +4,15 @@
 
 ---
 
-## 1. Тезис `Bridge G2` (замыкание петли «`ϑ₁` в 2D-объёме ↔ `ϑ₃` на 1D-крае» через KMS)
+## 1. Thesis of `Bridge G2` (closing the loop “`ϑ₁` in the 2D bulk ↔ `ϑ₃` on the 1D edge” via KMS)
 
-В [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) и [Bridge F2](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) подтверждено, что в двумерной плоской зоне скрученного бислоя на магическом угле `θ₁ = 1.06326°` (`α₁ = 0.58566356`, гексагональный тор `τ = e^{2πi/3}`) живёт **нечётный единичный дефект** (`unit defect`, вихрь `+1` типа `ϑ₁` в точке AB-укладки `(1/3, 2/3)`), а сама 2D объёмная статсумма `Z_TBG(β)` не рождает чётный ряд `ϑ₃`.
+In [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) and [Bridge F2](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) it was confirmed that in the two-dimensional flat band of the twisted bilayer at the magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`, hexagonal torus `τ = e^{2πi/3}`) there lives an **odd unit defect** (`unit defect`, a `ϑ₁`-type vortex `+1` at the AB-stacking point `(1/3, 2/3)`), while the 2D bulk partition function `Z_TBG(β)` itself does not generate the even series `ϑ₃`.
 
-В `Bridge G2` без свободных параметров проверены:
-1. Число Черна плоской зоны `C = +1` непосредственно из гамильтониана скрученного бислоя `dim H = 244` (`α₁ = 0.58566356`, `θ₁ = 1.06326°`) и удалённая щель `Δ_remote` в точке `K`.
-2. Локализация и экспоненциальное затухание 1D киральной краевой моды в секторе `C = +1` на открытом цилиндре (`N_y = 24` муаровых слоёв, масштаб щели `Δ_remote`, ноль подгоночных параметров).
-3. Совпадение 1D краевой KMS-статсуммы `Z_edge(τ)` с чётным вакуумным характером `χ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / (2 η(τ))` во всех 6 точках `Bridge F1/F2/F3` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, `e^{2πi/3}`).
-4. Прямая корреляция на 1D-границе `v = 0` между блоховской волновой функцией `|ψ₂(u, 0)|` из `Bridge G1` и сдвинутой на полупериод `|ϑ₃(z − z_AB + (1 + τ)/2 | τ)|`.
+In `Bridge G2`, without free parameters, the following were checked:
+1. The Chern number of the flat band `C = +1` directly from the twisted-bilayer Hamiltonian `dim H = 244` (`α₁ = 0.58566356`, `θ₁ = 1.06326°`) and the remote gap `Δ_remote` at the `K` point.
+2. Localization and exponential decay of the 1D chiral edge mode in the `C = +1` sector on an open cylinder (`N_y = 24` moiré layers, gap scale `Δ_remote`, zero fitting parameters).
+3. Agreement of the 1D edge KMS partition function `Z_edge(τ)` with the even vacuum character `χ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / (2 η(τ))` at all 6 points of `Bridge F1/F2/F3` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, `e^{2πi/3}`).
+4. Direct correlation on the 1D boundary `v = 0` between the Bloch wave function `|ψ₂(u, 0)|` from `Bridge G1` and the half-period-shifted `|ϑ₃(z − z_AB + (1 + τ)/2 | τ)|`.
 
 ---
 
@@ -20,42 +20,42 @@
 
 ![](bridge_g2_edge_theta3.png)
 
-> **Примечание к Панели 1:** киральный перекрёсток на спектре цилиндра восстановлен окраской ветвей по стороне пространственной локализации `⟨y⟩` (синяя — левый край `y ≈ 0`, красная — правый край `y ≈ N_y − 1`), с сохранением цвета через `E = 0` и без изменения физических собственных значений (конечная щель гибридизации `2 |E_edge(0)| ≈ 7.05 × 10⁻⁸` при `N_y = 24` оставлена нетронутой).
+> **Note to Panel 1:** the chiral crossing in the cylinder spectrum was reconstructed by coloring the branches according to the side of spatial localization `⟨y⟩` (blue — left edge `y ≈ 0`, red — right edge `y ≈ N_y − 1`), keeping the color across `E = 0` and without changing the physical eigenvalues (the finite hybridization gap `2 |E_edge(0)| ≈ 7.05 × 10⁻⁸` at `N_y = 24` was left untouched).
 
-### А. 2D-объём `Bridge G1` и локализация 1D киральной краевой моды (`N_y = 24`)
+### A. 2D bulk of `Bridge G1` and localization of the 1D chiral edge mode (`N_y = 24`)
 
-- **Точный 2D-объём скрученного бислоя (`α₁ = 0.58566356`, `θ₁ = 1.06326°`):**
-  - Энергия плоской зоны в `K`: `E₀(K) = 6.052 × 10⁻¹³`.
-  - Щель до удалённых зон в `K`: `Δ_remote = 0.788087`.
-  - Топологическое число Черна (метод плакетов Фукуи–Хацугаи–Судзуки): **`C = +1.000000`** (точное целое `+1`).
-- **1D киральная краевая мода на открытом цилиндре (`N_y = 24` муаровых слоёв, `C = +1`, щель `Δ_remote = 0.788087`):**
-  - Энергия нулевой моды при `k_u = 0`: `|E_edge(0)| = 3.523 × 10⁻⁸`.
-  - Вес на самом крайнем слое (`y = 0`): **`75.00%`** (`0.750000`); в первых 3 слоях (`y = 0..2`): **`98.44%`** (`0.984375`).
-  - Длина экспоненциального затухания вглубь 2D-объёма: **`ξ_edge = 1.442695`** (`= 1 / ln 2`) муаровых периодов, **`R² = 1.000000000000`**.
+- **Exact 2D bulk of the twisted bilayer (`α₁ = 0.58566356`, `θ₁ = 1.06326°`):**
+  - Flat-band energy at `K`: `E₀(K) = 6.052 × 10⁻¹³`.
+  - Gap to remote bands at `K`: `Δ_remote = 0.788087`.
+  - Topological Chern number (Fukui–Hatsugai–Suzuki plaquette method): **`C = +1.000000`** (exact integer `+1`).
+- **1D chiral edge mode on an open cylinder (`N_y = 24` moiré layers, `C = +1`, gap `Δ_remote = 0.788087`):**
+  - Zero-mode energy at `k_u = 0`: `|E_edge(0)| = 3.523 × 10⁻⁸`.
+  - Weight on the outermost layer (`y = 0`): **`75.00%`** (`0.750000`); in the first 3 layers (`y = 0..2`): **`98.44%`** (`0.984375`).
+  - Exponential decay length into the 2D bulk: **`ξ_edge = 1.442695`** (`= 1 / ln 2`) moiré periods, **`R² = 1.000000000000`**.
 
-### Б. 1D краевая KMS-статсумма `Z_edge(τ)` vs чётный вакуумный характер `χ₀(τ) = (ϑ₃ + ϑ₄) / (2η)` во всех 6 точках `F1/F2/F3`
+### B. 1D edge KMS partition function `Z_edge(τ)` vs the even vacuum character `χ₀(τ) = (ϑ₃ + ϑ₄) / (2η)` at all 6 points of `F1/F2/F3`
 
-| Модуль `τ` | Отн. ошибка `Z_edge` (сход.) | Отн. ошибка (`N_cut = 12`) | Отн. ошибка (`N_cut = 24`) | Сдвиг `ϑ₃ ↔ ϑ₁` | `∂_z ϑ₁(0) = 2π η³` |
+| Modulus `τ` | Rel. error `Z_edge` (conv.) | Rel. error (`N_cut = 12`) | Rel. error (`N_cut = 24`) | Shift `ϑ₃ ↔ ϑ₁` | `∂_z ϑ₁(0) = 2π η³` |
 | --- | --- | --- | --- | --- | --- |
 | `0.3i` | `3.238 × 10⁻¹⁶` | `2.688 × 10⁻¹¹` | `3.238 × 10⁻¹⁶` | `2.409 × 10⁻¹⁶` | `6.368 × 10⁻¹⁶` |
 | `0.5i` | `0.000` | `0.000` | `0.000` | `4.118 × 10⁻¹⁶` | `1.443 × 10⁻¹⁵` |
 | `1.0i` | `0.000` | `0.000` | `0.000` | `4.518 × 10⁻¹⁶` | `3.118 × 10⁻¹⁶` |
 | `2.0i` | `1.315 × 10⁻¹⁶` | `1.315 × 10⁻¹⁶` | `1.315 × 10⁻¹⁶` | `3.652 × 10⁻¹⁶` | `5.100 × 10⁻¹⁶` |
 | `0.25 + 0.3i` | `2.226 × 10⁻¹⁶` | `2.254 × 10⁻¹¹` | `2.226 × 10⁻¹⁶` | `6.048 × 10⁻¹⁶` | `4.852 × 10⁻¹⁶` |
-| `e^{2πi/3}` (гексагональный тор) | `1.778 × 10⁻¹⁶` | `1.778 × 10⁻¹⁶` | `1.778 × 10⁻¹⁶` | `3.778 × 10⁻¹⁶` | `8.712 × 10⁻¹⁶` |
+| `e^{2πi/3}` (hexagonal torus) | `1.778 × 10⁻¹⁶` | `1.778 × 10⁻¹⁶` | `1.778 × 10⁻¹⁶` | `3.778 × 10⁻¹⁶` | `8.712 × 10⁻¹⁶` |
 
-- **Максимальные ошибки по всем 6 точкам:** `Z_edge` vs `χ₀`: **`3.238 × 10⁻¹⁶`** (при конечной обрезке `N_cut = 12` ошибка в `0.3i` составляет `2.688 × 10⁻¹¹`, а при `N_cut = 24` уже достигает машинной точности `3.238 × 10⁻¹⁶`); полупериодный мост `ϑ₃ ↔ ϑ₁`: **`6.048 × 10⁻¹⁶`**; знаменатель `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**.
+- **Maximum errors over all 6 points:** `Z_edge` vs `χ₀`: **`3.238 × 10⁻¹⁶`** (with a finite cutoff `N_cut = 12` the error at `0.3i` is `2.688 × 10⁻¹¹`, while at `N_cut = 24` it already reaches machine precision `3.238 × 10⁻¹⁶`); half-period bridge `ϑ₃ ↔ ϑ₁`: **`6.048 × 10⁻¹⁶`**; denominator `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**.
 
-### В. Корреляция с единичным дефектом (`+1`) и честный итог по петле «объём–граница»
+### C. Correlation with the unit defect (`+1`) and the honest outcome for the “bulk–boundary” loop
 
-- На 1D-границе `v = 0` муаровой ячейки `Bridge G1` (`θ₁ = 1.06326°`):
-  - `corr(|ψ₂(u, 0)|, ковариантная |ϑ₁(z − z_AB)|) = +0.993745` (`99.37%`),
-  - `corr(|ψ₂(u, 0)|, сдвинутая на полупериод |ϑ₃|) = +0.993745` (`99.37%`),
-  - относительное расхождение между ними вдоль границы: **`6.322 × 10⁻¹⁶`**.
+- On the 1D boundary `v = 0` of the moiré cell of `Bridge G1` (`θ₁ = 1.06326°`):
+  - `corr(|ψ₂(u, 0)|, covariant |ϑ₁(z − z_AB)|) = +0.993745` (`99.37%`),
+  - `corr(|ψ₂(u, 0)|, half-period-shifted |ϑ₃|) = +0.993745` (`99.37%`),
+  - relative discrepancy between them along the boundary: **`6.322 × 10⁻¹⁶`**.
 
-> **Unit defect from F2 confirmed numerically as a consequence of G2:** единичный дефект (`unit defect`, вихрь `+1`) из [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) численно подтверждён как следствие эксперимента `Bridge G2`: граничная корреляция `+0.993745` (`99.37%`) с ковариантной `|ϑ₁(z − z_AB)|` показывает, что единичный дефект, предсказанный в `F2`, возникает из расчёта «объём–граница» в `G2` не как входное условие, а как выведенный результат.
-- **Итог:** петля соответствия «объём–граница» под KMS **замкнута численно без свободных параметров**: 2D-объём скрученного бислоя даёт точное `C = +1` и единичный дефект `+1` типа `ϑ₁`, а 1D киральный край этого же сектора `C = +1` экспоненциально локализован (`ξ_edge = 1.4427 L_M`, `R² = 1.0`) и воспроизводит чётный KMS-характер `χ₀ = (ϑ₃ + ϑ₄)/(2η)` до `3.2 × 10⁻¹⁶` во всех 6 точках.
-- **Честная методическая оговорка:** открытый цилиндр (`N_y = 24`) в данном тесте моделирует эффективный сектор `C = +1` плоской зоны с точной щелью `Δ_remote = 0.788087` из `Bridge G1` (а не полную континуальную задачу с микроскопическим краем муаровой сверхрешётки), а переход к реальному нехиральному графену (`w₀ > 0`) и `tMoTe₂` вынесен в зарезервированные эксперименты `G4` и `G5`.
+> **Unit defect from F2 confirmed numerically as a consequence of G2:** the unit defect (`unit defect`, vortex `+1`) from [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) was confirmed numerically as a consequence of the `Bridge G2` experiment: the boundary correlation `+0.993745` (`99.37%`) with the covariant `|ϑ₁(z − z_AB)|` shows that the unit defect predicted in `F2` arises from the “bulk–boundary” calculation in `G2` not as an input condition, but as a derived result.
+- **Outcome:** the “bulk–boundary” correspondence loop under KMS is **closed numerically without free parameters**: the 2D bulk of the twisted bilayer gives exact `C = +1` and a `ϑ₁`-type unit defect `+1`, while the 1D chiral edge of this same `C = +1` sector is exponentially localized (`ξ_edge = 1.4427 L_M`, `R² = 1.0`) and reproduces the even KMS character `χ₀ = (ϑ₃ + ϑ₄)/(2η)` to `3.2 × 10⁻¹⁶` at all 6 points.
+- **Honest methodological caveat:** the open cylinder (`N_y = 24`) in this test models the effective `C = +1` sector of the flat band with the exact gap `Δ_remote = 0.788087` from `Bridge G1` (rather than the full continuum problem with a microscopic edge of the moiré superlattice), and the transition to real non-chiral graphene (`w₀ > 0`) and `tMoTe₂` is moved to the reserved experiments `G4` and `G5`.
 
 ---
 

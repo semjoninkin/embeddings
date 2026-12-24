@@ -4,14 +4,14 @@
 
 ---
 
-## 1. Рабочая гипотеза и постановка чистого теста (ноль свободных параметров)
+## 1. Working hypothesis and setup of the clean test (zero free parameters)
 
-В [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60) вакуумный тета-ряд `Θ_{⟨v⟩}(q)` из [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) был разложен как `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, а в [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) в плоской зоне скрученного бислоя на проверенном магическом угле `θ₁ = 1.06326°` (`α₁ = 0.58566356`) был найден вихревой нуль с обходом фазы `+1` в точке AB-укладки `(1/3, 2/3)`.
+In [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60), the vacuum theta series `Θ_{⟨v⟩}(q)` from [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) was decomposed as `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, and in [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa), in the flat band of the twisted bilayer at the verified magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`), a vortex zero with phase winding `+1` was found at the AB-stacking point `(1/3, 2/3)`.
 
-В `Bridge F2` без единого свободного параметра проверены:
-1. Сохраняются ли разложения нечётного и дополняющего секторов `U(1)₄` — `θ₂(τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2`, `θ₁(τ) = θ₃(τ) = ϑ₂(0 | τ) / 2`, полупериодный сдвиг `ϑ₃(z + (1 + τ)/2 | τ) = i q^{−1/8} e^{−iπ z} ϑ₁(z | τ)` и тождество `∂_z ϑ₁(0 | τ) = 2π η(τ)³` — во всех **шести точках верхней полуплоскости** из `Bridge F1` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, и гексагональный тор `τ = e^{2πi/3}`).
-2. Каково поведение нулей и обхода фазы `ϑ₁(z | e^{2πi/3})` и `ϑ₂(z | e^{2πi/3})` на границе и в особых точках шестиугольного тора.
-3. Как сдвинутая нечётная функция `ϑ₁(z − z_AB | e^{2πi/3})` соотносится с блоховской волновой функцией `ψ₂(r)` из `Bridge G1` (`α₁ = 0.58566356`, `θ₁ = 1.06326°`) — на границе ячейки и по всему 2D-объёму, и даёт ли нечётный сектор прямой выход на монодромию `B₂₄`.
+In `Bridge F2`, with not a single free parameter, the following were checked:
+1. Whether the decompositions of the odd and complementary `U(1)₄` sectors — `θ₂(τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2`, `θ₁(τ) = θ₃(τ) = ϑ₂(0 | τ) / 2`, the half-period shift `ϑ₃(z + (1 + τ)/2 | τ) = i q^{−1/8} e^{−iπ z} ϑ₁(z | τ)`, and the identity `∂_z ϑ₁(0 | τ) = 2π η(τ)³` — hold at all **six points of the upper half-plane** from `Bridge F1` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, and the hexagonal torus `τ = e^{2πi/3}`).
+2. What the behavior of the zeros and the phase winding of `ϑ₁(z | e^{2πi/3})` and `ϑ₂(z | e^{2πi/3})` is on the boundary and at the special points of the hexagonal torus.
+3. How the shifted odd function `ϑ₁(z − z_AB | e^{2πi/3})` relates to the Bloch wave function `ψ₂(r)` from `Bridge G1` (`α₁ = 0.58566356`, `θ₁ = 1.06326°`) — on the cell boundary and over the entire 2D bulk — and whether the odd sector gives direct access to the `B₂₄` monodromy.
 
 ---
 
@@ -19,37 +19,37 @@
 
 ![](bridge_f2_odd_sector.png)
 
-### А. Сверка секторов `θ₂`, `θ₁` и сдвига `ϑ₃ → ϑ₁` во всех 6 точках `Bridge F1`
+### A. Comparison of the sectors `θ₂`, `θ₁` and of the shift `ϑ₃ → ϑ₁` at all 6 points of `Bridge F1`
 
-| Модуль `τ` | Отн. ошибка `θ₂ = (ϑ₃ − ϑ₄)/2` | Отн. ошибка `θ₁ = ϑ₂/2` | Отн. ошибка сдвига `ϑ₃ → ϑ₁` | Отн. ошибка `∂_z ϑ₁(0) = 2π η³` |
+| Modulus `τ` | Rel. error `θ₂ = (ϑ₃ − ϑ₄)/2` | Rel. error `θ₁ = ϑ₂/2` | Rel. error of the shift `ϑ₃ → ϑ₁` | Rel. error `∂_z ϑ₁(0) = 2π η³` |
 | --- | --- | --- | --- | --- |
 | `0.3i` | `2.848 × 10⁻¹⁶` | `0.000` | `2.409 × 10⁻¹⁶` | `6.368 × 10⁻¹⁶` |
 | `0.5i` | `1.335 × 10⁻¹⁶` | `1.576 × 10⁻¹⁶` | `4.118 × 10⁻¹⁶` | `1.443 × 10⁻¹⁵` |
 | `1.0i` | `1.606 × 10⁻¹⁵` | `0.000` | `4.518 × 10⁻¹⁶` | `3.118 × 10⁻¹⁶` |
 | `2.0i` | `1.881 × 10⁻¹⁴` | `1.335 × 10⁻¹⁶` | `3.652 × 10⁻¹⁶` | `5.100 × 10⁻¹⁶` |
 | `0.25 + 0.3i` | `0.000` | `1.390 × 10⁻¹⁶` | `6.048 × 10⁻¹⁶` | `4.852 × 10⁻¹⁶` |
-| `e^{2πi/3}` (гексагональный тор) | `7.274 × 10⁻¹⁶` | `0.000` | `3.778 × 10⁻¹⁶` | `8.712 × 10⁻¹⁶` |
+| `e^{2πi/3}` (hexagonal torus) | `7.274 × 10⁻¹⁶` | `0.000` | `3.778 × 10⁻¹⁶` | `8.712 × 10⁻¹⁶` |
 
-- **Максимальные относительные ошибки по всем 6 точкам:** `θ₂`: **`1.881 × 10⁻¹⁴`**, `θ₁`: **`1.576 × 10⁻¹⁶`**, сдвиг `ϑ₃ → ϑ₁`: **`6.048 × 10⁻¹⁶`**, `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**. Все разложения выполняются до машинной точности без единой поправки.
-- На гексагональном торе `τ = e^{2πi/3}`: `|θ₀| = 1.00003756`, `|θ₂| = 0.13165744`, `|θ₁| = |θ₃| = 0.50433342` (отношения `|θ₂ / θ₀| = 0.13165250`, `|θ₁ / θ₀| = 0.50431448`).
+- **Maximum relative errors over all 6 points:** `θ₂`: **`1.881 × 10⁻¹⁴`**, `θ₁`: **`1.576 × 10⁻¹⁶`**, shift `ϑ₃ → ϑ₁`: **`6.048 × 10⁻¹⁶`**, `∂_z ϑ₁(0) = 2π η³`: **`1.443 × 10⁻¹⁵`**. All decompositions hold to machine precision without a single correction.
+- On the hexagonal torus `τ = e^{2πi/3}`: `|θ₀| = 1.00003756`, `|θ₂| = 0.13165744`, `|θ₁| = |θ₃| = 0.50433342` (ratios `|θ₂ / θ₀| = 0.13165250`, `|θ₁ / θ₀| = 0.50431448`).
 
-### Б. Граничное и дефектное поведение на гексагональном торе `τ = e^{2πi/3}` и сверка с `Bridge G1` (`θ₁ = 1.06326°`)
+### B. Boundary and defect behavior on the hexagonal torus `τ = e^{2πi/3}` and comparison with `Bridge G1` (`θ₁ = 1.06326°`)
 
-- **Точные нули в особых точках тора:**
-  - `ϑ₁` зануляется в начале координат AA `(0, 0)`: `|ϑ₁(0)| = 2.55 × 10⁻¹⁷`, обход фазы вокруг `z = 0`: **`+1.000000000000`**.
-  - `ϑ₂` зануляется в полупериоде `(1/2, 0)`: `|ϑ₂(1/2)| = 9.31 × 10⁻¹⁷`.
-  - `ϑ₃` зануляется в полупериоде `(1/2, 1/2)`: `|ϑ₃((1+τ)/2)| = 1.36 × 10⁻¹⁶`.
-- **Сверка в точке AB-укладки `(1/3, 2/3)` на магическом угле `Bridge G1` (`θ₁ = 1.06326°`, `α₁ = 0.58566356`):**
-  - И сдвинутая `ϑ₁(z − z_AB | e^{2πi/3})`, и блоховская волновая функция `ψ₂(r)` из `Bridge G1` (`|ψ₂(AB)| = 2.452 × 10⁻⁸`) дают идентичный топологический вихрь **`+1.000000000000`** в точке AB.
-  - **Вдоль границы муаровой ячейки `v = 0`:** корреляция нормированного профиля `|ψ₂(u, 0)|` с ковариантной `|ϑ₁(z − z_AB | e^{2πi/3})| · exp(−π Im(z)² / Im(τ))` равна **`+0.993749`** (`99.4%`).
-  - **Честная поправка в 2D-объёме:** по всей двумерной муаровой ячейке корреляция `|ψ₂(u, v)|` с «голой» ковариантной `|ϑ₁(z − z_AB)|` равна **`+0.550027`**. Причина физически и математически точна: `ϑ₁(z − z_AB)` задаёт **точный голоморфный нуль и вихрь `+1`**, но сама блоховская функция `ψ_K(r)` содержит ещё гладкую необращающуюся в нуль периодическую модуляцию (локализацию плотности в области AA-укладки), которая сокращается только в отношении `ψ_k(r) / ψ_K(r)`.
+- **Exact zeros at the special points of the torus:**
+  - `ϑ₁` vanishes at the AA origin `(0, 0)`: `|ϑ₁(0)| = 2.55 × 10⁻¹⁷`, phase winding around `z = 0`: **`+1.000000000000`**.
+  - `ϑ₂` vanishes at the half-period `(1/2, 0)`: `|ϑ₂(1/2)| = 9.31 × 10⁻¹⁷`.
+  - `ϑ₃` vanishes at the half-period `(1/2, 1/2)`: `|ϑ₃((1+τ)/2)| = 1.36 × 10⁻¹⁶`.
+- **Comparison at the AB-stacking point `(1/3, 2/3)` at the magic angle of `Bridge G1` (`θ₁ = 1.06326°`, `α₁ = 0.58566356`):**
+  - Both the shifted `ϑ₁(z − z_AB | e^{2πi/3})` and the Bloch wave function `ψ₂(r)` from `Bridge G1` (`|ψ₂(AB)| = 2.452 × 10⁻⁸`) give the identical topological vortex **`+1.000000000000`** at the AB point.
+  - **Along the boundary of the moiré cell `v = 0`:** the correlation of the normalized profile `|ψ₂(u, 0)|` with the covariant `|ϑ₁(z − z_AB | e^{2πi/3})| · exp(−π Im(z)² / Im(τ))` is **`+0.993749`** (`99.4%`).
+  - **Honest correction in the 2D bulk:** over the entire two-dimensional moiré cell, the correlation of `|ψ₂(u, v)|` with the “bare” covariant `|ϑ₁(z − z_AB)|` is **`+0.550027`**. The reason is physically and mathematically exact: `ϑ₁(z − z_AB)` defines the **exact holomorphic zero and the vortex `+1`**, but the Bloch function `ψ_K(r)` itself also contains a smooth non-vanishing periodic modulation (density localization in the AA-stacking region), which cancels only in the ratio `ψ_k(r) / ψ_K(r)`.
 
-### В. Честный вывод о связи с монодромией `B₂₄`
+### C. Honest conclusion on the connection with the `B₂₄` monodromy
 
-> **Статус: связь с `B₂₄` НЕ доказана и НЕ выведена из нечётного сектора.**
+> **Status: the connection with `B₂₄` is NOT proven and NOT derived from the odd sector.**
 
-- Нечётный сектор (`θ₂`, `θ₁ = θ₃`, `ϑ₁`) с машинной точностью (`10⁻¹⁴–10⁻¹⁶`) фиксирует структуру уровня 4 (`U(1)₄`) и точный вихревой дефект `+1` в точке AB-укладки плоской зоны `Bridge G1`.
-- Однако сам по себе нечётный сектор **не порождает** 24 особых слоя `I₁` эллиптической K3 и действие группы кос `B₂₄` — эта связь остаётся непроверенной рабочей гипотезой (зарезервированной за `Bridge G3`).
+- The odd sector (`θ₂`, `θ₁ = θ₃`, `ϑ₁`), to machine precision (`10⁻¹⁴–10⁻¹⁶`), fixes the level-4 structure (`U(1)₄`) and the exact vortex defect `+1` at the AB-stacking point of the `Bridge G1` flat band.
+- However, the odd sector by itself **does not generate** the 24 singular fibers `I₁` of the elliptic K3 or the action of the braid group `B₂₄` — this connection remains an unverified working hypothesis (reserved for `Bridge G3`).
 
 ---
 

@@ -1,13 +1,13 @@
 # F2/ — Bridge F2: Odd Sector Theta 2 and Theta 1
 
-Поведение θ₂/θ₁ у границы и дефекта; намотка +1 (Experiment 21).
+Behavior of θ₂/θ₁ near the boundary and the defect; winding +1 (Experiment 21).
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_f2_odd_sector.png` — диаграмма
-- `bridge_f2_odd_sector_run.txt` — лог прогона
-- `bridge_f2_page.md` — текст страницы Notion
-- `k3_bridge_f2_odd_sector.py` — скрипт
+## Files
+- `bridge_f2_odd_sector.png` — diagram
+- `bridge_f2_odd_sector_run.txt` — run log
+- `bridge_f2_page.md` — Notion page text
+- `k3_bridge_f2_odd_sector.py` — script

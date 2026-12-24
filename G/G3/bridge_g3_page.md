@@ -4,9 +4,9 @@
 
 ---
 
-## 1. Тезис `Bridge G3` (прямая фальсификационная проверка без промежуточных тета-рядов и без K3)
+## 1. Thesis of `Bridge G3` (direct falsification check without intermediate theta series and without K3)
 
-Проверялся главный открытый вопрос серии `G`: порождает ли **сама динамика одиночного модельного гамильтониана** хирального скрученного бислоя `H_TBG` (`θ₁ = 1.06326°`, `α₁ = 0.58566356`, плоская 2D евклидова гексагональная решётка, муаровый тор `τ = e^{2πi/3}`, цилиндр `N_y = 24`) напрямую **монодромию группы кос `B₂₄`, 24 параболические матрицы Пикара–Лефшеца и уровень `U(1)₄`** — без подстановки промежуточных тета-рядов и без внешней K3-поверхности?
+The main open question of the `G` series was checked: does **the dynamics of a single model Hamiltonian itself**, that of the chiral twisted bilayer `H_TBG` (`θ₁ = 1.06326°`, `α₁ = 0.58566356`, flat 2D Euclidean hexagonal lattice, moiré torus `τ = e^{2πi/3}`, cylinder `N_y = 24`), directly generate **the monodromy of the braid group `B₂₄`, the 24 Picard–Lefschetz parabolic matrices, and the level `U(1)₄`** — without inserting intermediate theta series and without an external K3 surface?
 
 ---
 
@@ -14,36 +14,36 @@
 
 ![](bridge_g3_monodromy_hamiltonian.png)
 
-> **Примечание к Панели 4 (`2D Phase Portrait of psi_2 Around AB`):** циклическая цветовая карта фазы `arg(ψ₂)` (`−π…+π`), линии уровня амплитуды `|ψ₂|` вокруг нуля в точке `AB = (1/3, 2/3)` (белая звезда) и нормированные стрелки поля `(Re ψ₂, Im ψ₂) / |ψ₂|` наглядно показывают один полный оборот (`360°`, `winding = +1`) всех цветов и стрелок вокруг точки AB.
+> **Note to Panel 4 (`2D Phase Portrait of psi_2 Around AB`):** the cyclic color map of the phase `arg(ψ₂)` (`−π…+π`), the contour lines of the amplitude `|ψ₂|` around the zero at the point `AB = (1/3, 2/3)` (white star), and the normalized arrows of the field `(Re ψ₂, Im ψ₂) / |ψ₂|` clearly show one full turn (`360°`, `winding = +1`) of all colors and arrows around the AB point.
 
-### 1) Прямая монодромия вокруг точки AB `(1/3, 2/3)` из `H_TBG` (`dim D = 122`, `dim H_TBG = 244`)
+### 1) Direct monodromy around the AB point `(1/3, 2/3)` from `H_TBG` (`dim D = 122`, `dim H_TBG = 244`)
 
-- Число нулевых мод оператора `D` в точке `K`: `1` (в полном `H_TBG`: `2`), `E₀(K) = 6.052 × 10⁻¹³`, щель до удалённых зон `Δ_remote = 0.788087`.
+- Number of zero modes of the operator `D` at the `K` point: `1` (in the full `H_TBG`: `2`), `E₀(K) = 6.052 × 10⁻¹³`, gap to remote bands `Δ_remote = 0.788087`.
 
-| Радиус обхода `r` (доля муаровой ячейки) | Обход `winding(ψ₁)` | Обход `winding(ψ₂)` | `min |ψ₂|` на контуре |
+| Loop radius `r` (fraction of the moiré cell) | Winding `winding(ψ₁)` | Winding `winding(ψ₂)` | `min |ψ₂|` on the contour |
 | --- | --- | --- | --- |
 | `0.02` | `0.000000000000` | `+1.000000000000` | `3.015 × 10⁻²` |
 | `0.05` | `0.000000000000` | `+1.000000000000` | `7.537 × 10⁻²` |
 | `0.10` | `0.000000000000` | `+1.000000000000` | `1.507 × 10⁻¹` |
 | `0.15` | `0.000000000000` | `+1.000000000000` | `2.256 × 10⁻¹` |
 
-Линейный рост `min |ψ₂| ∝ r` и стабильный обход `+1.000000000000` на всех четырёх радиусах подтверждают простой единичный вихрь (`unit defect` `+1`) на слое 2 напрямую из `H_TBG`.
+The linear growth `min |ψ₂| ∝ r` and the stable winding `+1.000000000000` at all four radii confirm a simple unit vortex (`unit defect` `+1`) on layer 2 directly from `H_TBG`.
 
-### 2) Прямые петли Вильсона `W(γ₁)`, `W(γ₂)` и их коммутатор на торе Бриллюэна `T²`
+### 2) Direct Wilson loops `W(γ₁)`, `W(γ₂)` and their commutator on the Brillouin torus `T²`
 
-- Число Черна (плакеты Фукуи–Хацугаи–Судзуки): **`C = +1.000000`**.
-- Спектральный поток петли Вильсона `d(W₁)/dk₂`: **`−1.000000`** (`|поток| = 1`, совпадает с `|C| = 1`).
-- Ранг расслоения плоской зоны в одной долине: **`1`** (строго абелева `U(1)`-голономия).
-- Коммутатор `|W₁ W₂ W₁⁻¹ W₂⁻¹ − 1|`: **`4.441 × 10⁻¹⁶`** (ноль в пределах машинной точности).
+- Chern number (Fukui–Hatsugai–Suzuki plaquettes): **`C = +1.000000`**.
+- Spectral flow of the Wilson loop `d(W₁)/dk₂`: **`−1.000000`** (`|flow| = 1`, coincides with `|C| = 1`).
+- Rank of the flat-band bundle in a single valley: **`1`** (strictly Abelian `U(1)` holonomy).
+- Commutator `|W₁ W₂ W₁⁻¹ W₂⁻¹ − 1|`: **`4.441 × 10⁻¹⁶`** (zero within machine precision).
 
-### 3) Прямой подсчёт числа краевых ветвей на цилиндре `N_y = 24`
+### 3) Direct count of the number of edge branches on the cylinder `N_y = 24`
 
-- Нулевых мод внутри щели при `k_u = 0` (на обоих краях суммарно): **`2`** (то есть ровно **`1`** киральная ветвь на каждый край → `c = 1`, уровень `k = 1`, сектор `U(1)₁`).
-- Для уровня `U(1)₄` требуются **4** независимых топологических сектора (4-кратное вырождение основного состояния на `T²`), а для монодромии K3 / `B₂₄` — **24** особых слоя `I₁` (23 образующих Гурвица `σ₁…σ₂₃`).
+- Zero modes inside the gap at `k_u = 0` (on both edges combined): **`2`** (that is, exactly **`1`** chiral branch per edge → `c = 1`, level `k = 1`, sector `U(1)₁`).
+- For the level `U(1)₄`, **4** independent topological sectors are required (4-fold ground-state degeneracy on `T²`), and for the K3 / `B₂₄` monodromy — **24** singular fibers `I₁` (23 Hurwitz generators `σ₁…σ₂₃`).
 
-### 4) Прямое KMS-состояние `Z_H(β) = Tr(e^{−β H})` без промежуточных тета-рядов
+### 4) Direct KMS state `Z_H(β) = Tr(e^{−β H})` without intermediate theta series
 
-| Модуль `τ` | `β = 2π Im(τ)` | `Z_TBG(β)` | `Z_rib(|E|, β)` |
+| Modulus `τ` | `β = 2π Im(τ)` | `Z_TBG(β)` | `Z_rib(|E|, β)` |
 | --- | --- | --- | --- |
 | `0.3i` | `1.8850` | `4.045578` | `12.611662` |
 | `0.5i` | `3.1416` | `2.505525` | `6.557988` |
@@ -52,21 +52,21 @@
 | `0.25 + 0.3i` | `1.8850` | `4.045578` | `12.611662` |
 | `e^{2πi/3}` | `5.4414` | `2.061112` | `3.192146` |
 
-Прямая статсумма `Z_H(β)` зависит только от `Im(τ)` (точки `0.3i` и `0.25 + 0.3i` дают тождественные значения), монотонно сходится к `2.0` при `β → ∞` и сама по себе не генерирует модулярное действие `SL(2, ℤ)` или `U(1)₄`.
+The direct partition function `Z_H(β)` depends only on `Im(τ)` (the points `0.3i` and `0.25 + 0.3i` give identical values), converges monotonically to `2.0` as `β → ∞`, and by itself does not generate the modular action of `SL(2, ℤ)` or `U(1)₄`.
 
-### 5) Честный фальсификационный вердикт `Bridge G3`
+### 5) Honest falsification verdict of `Bridge G3`
 
-- **Подтверждено напрямую из динамики `H_TBG`:** `C = +1.000000`, единичный дефект `+1` вокруг AB (`winding = +1.000000000000`), спектральный поток Вильсона `|dW₁/dk₂| = 1`, и ровно `1` киральная ветвь на край цилиндра (`c = 1`, `U(1)₁`).
-- **Опровергнуто для одиночного невзаимодействующего бислоя:** сама по себе динамика одного гамильтониана `H_TBG` (без промежуточных тета-рядов и без внешней K3-поверхности) даёт **строго абелеву `U(1)`-голономию ранга 1** (`|W₁ W₂ W₁⁻¹ W₂⁻¹ − 1| = 4.441 × 10⁻¹⁶`) и **НЕ порождает** ни неабелеву группу кос `B₂₄`, ни 24 параболические матрицы Пикара–Лефшеца, ни 4-секторный уровень `U(1)₄`.
-- **Что необходимо физически для выхода на `U(1)₄` и `B₂₄`:** дополнительная структура сверх одного невзаимодействующего слоя — межэлектронные взаимодействия / дробное заполнение `ν = 1/4` (дробный изолятор Черна, зарезервировано в `G5`) и/или семейство из 24 независимых дефектов (как в алгебраической конструкции [Bridge F3](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)).
+- **Confirmed directly from the dynamics of `H_TBG`:** `C = +1.000000`, the unit defect `+1` around AB (`winding = +1.000000000000`), the Wilson spectral flow `|dW₁/dk₂| = 1`, and exactly `1` chiral branch per edge of the cylinder (`c = 1`, `U(1)₁`).
+- **Ruled out for a single non-interacting bilayer:** the dynamics of the single Hamiltonian `H_TBG` by itself (without intermediate theta series and without an external K3 surface) gives a **strictly Abelian rank-1 `U(1)` holonomy** (`|W₁ W₂ W₁⁻¹ W₂⁻¹ − 1| = 4.441 × 10⁻¹⁶`) and **does NOT generate** the non-Abelian braid group `B₂₄`, the 24 Picard–Lefschetz parabolic matrices, or the 4-sector level `U(1)₄`.
+- **What is physically required to reach `U(1)₄` and `B₂₄`:** additional structure beyond a single non-interacting layer — electron–electron interactions / fractional filling `ν = 1/4` (fractional Chern insulator, reserved in `G5`) and/or a family of 24 independent defects (as in the algebraic construction of [Bridge F3](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)).
 
-### 6) Непроверенные гипотезы (ремарка)
+### 6) Unverified hypotheses (remark)
 
-> **Статус: непроверенная рабочая гипотеза (не выведена и не проверена численно в `Bridge G3`).**
+> **Status: unverified working hypothesis (not derived and not verified numerically in `Bridge G3`).**
 >
-> - **Переход в 3D-объём, киральный боббер и `{7, 3, 3}`:** киральный боббер (`chiral bobber`, Zhao–Yan–Dong, `arXiv:2607.04266`) и символ Шлефли `{7, 3, 3}` (трёхмерные гиперболические соты) могут быть связаны с единичным вихрем `+1` из `Bridge G3` через переход в 3D-объём. В 2D боббер схлопывается в обычный вихрь (фаза делает один полный оборот `360°` вокруг оси), но третья координата и точка Блоха, делающие дефект боббером, пропадают. Геометрия `{7, 3, 3}` рассматривается как кандидат на геометрию 3D-объёма, в которой боббер мог бы существовать целиком, а не как двумерная проекция.
-> - **Взаимодействие нескольких дефектов и неабелева монодромия:** конфигурация нескольких дефектов, встроенных в геометрическую структуру, может порождать унитарную переменную, задающую неабелеву монодромию следующего уровня; одного изолированного дефекта недостаточно для суждения об унитарности.
-> - **Направление причинности:** KMS-состояние и неабелева статистика должны рождаться из взаимодействия дефектов, а не наоборот.
+> - **Transition to the 3D bulk, the chiral bobber, and `{7, 3, 3}`:** the chiral bobber (`chiral bobber`, Zhao–Yan–Dong, `arXiv:2607.04266`) and the Schläfli symbol `{7, 3, 3}` (three-dimensional hyperbolic honeycomb) may be connected with the unit vortex `+1` from `Bridge G3` through a transition to the 3D bulk. In 2D, the bobber collapses into an ordinary vortex (the phase makes one full turn of `360°` around the axis), but the third coordinate and the Bloch point, which make the defect a bobber, disappear. The `{7, 3, 3}` geometry is considered as a candidate for the geometry of the 3D bulk in which the bobber could exist in its entirety, rather than as a two-dimensional projection.
+> - **Interaction of several defects and non-Abelian monodromy:** a configuration of several defects embedded in a geometric structure may generate a unitary variable that defines a non-Abelian monodromy of the next level; a single isolated defect is insufficient for judging unitarity.
+> - **Direction of causality:** the KMS state and non-Abelian statistics should arise from the interaction of defects, and not the other way around.
 
 ---
 

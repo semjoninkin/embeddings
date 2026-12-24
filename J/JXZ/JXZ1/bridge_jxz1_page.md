@@ -1,78 +1,78 @@
-**Статус:** выполнено и проверено (`B_ext = 0`, нуль свободных параметров, время расчёта `66.58 с`).
-**Формат:** чистый Юникод, без LaTeX.
-**Связанные страницы:** [Bridge JXZ: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [Bridge JXY: [Pre-Zeta] Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d)
+**Status:** completed and verified (`B_ext = 0`, zero free parameters, computation time `66.58 s`).
+**Format:** clean Unicode, no LaTeX.
+**Related pages:** [Bridge JXZ: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [Bridge JXY: [Pre-Zeta] Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d)
 
 ---
 
-## 1. Честный итоговый вердикт (нуль подгонки)
+## 1. Honest final verdict (zero fitting)
 
-Эксперимент `Bridge JXZ1` напрямую и без единого подгоночного параметра связал верифицированную реалистичную модель скрученного двухслойного графена из `Bridge JX1` (`a₀ = 2.46 Å`, `ℏv_F = 5.944 eV·Å`, `w₁ = 110 meV`, `κ = w₀/w₁ = 0.75`, `θ₁ = 1.07647°`, `B_ext = 0`, совпадает с экспериментальным окном Пабло Харильо-Эрреро `1.05°–1.16°`, *Nature* 2018) с дзета-функцией Римана `ζ(s)` и KMS-статсуммой Конна–Марколли `Z_CM(β) = ζ(β) · ζ(β − 1)` из `Bridge C`.
+The `Bridge JXZ1` experiment directly, and with not a single fitting parameter, coupled the verified realistic model of twisted bilayer graphene from `Bridge JX1` (`a₀ = 2.46 Å`, `ℏv_F = 5.944 eV·Å`, `w₁ = 110 meV`, `κ = w₀/w₁ = 0.75`, `θ₁ = 1.07647°`, `B_ext = 0`, consistent with the experimental window of Pablo Jarillo-Herrero `1.05°–1.16°`, *Nature* 2018) with the Riemann zeta function `ζ(s)` and the Connes–Marcolli KMS partition function `Z_CM(β) = ζ(β) · ζ(β − 1)` from `Bridge C`.
 
-### Что ПОДТВЕРДИЛОСЬ (положительная структурная связка)
+### What WAS CONFIRMED (positive structural link)
 
-1. **Резкий резонанс спектральной дзета-функции `ζ_BM(s, θ)` ровно на магическом угле (Блок 1 — ДА):** при `s = 2.0` спектральная дзета-функция взлетает в **`8,422.45×`** в точке `θ₁ = 1.07647°` по сравнению с немагическим углом `1.30°` (при `s = 2.5` — в **`77,115.62×`**, при `s = 3.0` — в **`641,521.60×`**). Пик скана лежит на `θ_peak = 1.06667°` — строго внутри экспериментального окна Харильо-Эрреро `1.05°–1.16°`, причём `99.9998%` пика дают именно две плоские зоны. Сходимость по оболочкам `N_shell = 5 → 6` составляет `|ζ_flat(6) − ζ_flat(5)| / ζ_flat(6) = 1.715 × 10⁻⁸`.
-2. **Чистая KMS-связка с `Z_CM(β) = ζ(β) · ζ(β − 1)` и сохранение топологии (Блок 2 — ДА):** совместный KMS-функционал `Z_total(θ, β) = Z_BM(θ, β) · Z_CM(β)` и отклик `R_KMS(θ, β) = ζ_BM(β, θ) · Z_CM(β)` формируют двумерный ландшафт, в котором одновременно видны **вертикальная долина магического угла** `θ₁ ≈ 1.067°–1.076°` (усиление от `12,922×` при `β = 2.05` до `1.19 × 10⁸×` при `β = 4.00`) и **горизонтальная стена K3-полюса Конна–Марколли** при `β_c = 2.0` (`Z_CM(2.05) = 32.94 → ∞`). Топологические инварианты при `B_ext = 0` сохраняются точно: число Черна Фукуи–Хацугаи–Судзуки `C_+ = +1.000000` (`W₀ = 0.5718 meV`, удалённая щель `Δ₀ = 33.5702 meV`) и обход AB-вихрей в реальном пространстве `winding = +1.0000` (`‖ψ_B‖ = 0.8210`).
+1. **Sharp resonance of the spectral zeta function `ζ_BM(s, θ)` exactly at the magic angle (Block 1 — YES):** at `s = 2.0` the spectral zeta function soars by a factor of **`8,422.45×`** at the point `θ₁ = 1.07647°` compared with the non-magic angle `1.30°` (at `s = 2.5` — by **`77,115.62×`**, at `s = 3.0` — by **`641,521.60×`**). The peak of the scan lies at `θ_peak = 1.06667°` — strictly inside the Jarillo-Herrero experimental window `1.05°–1.16°`, and `99.9998%` of the peak comes precisely from the two flat bands. The shell convergence `N_shell = 5 → 6` is `|ζ_flat(6) − ζ_flat(5)| / ζ_flat(6) = 1.715 × 10⁻⁸`.
+2. **Clean KMS link to `Z_CM(β) = ζ(β) · ζ(β − 1)` and preservation of topology (Block 2 — YES):** the joint KMS functional `Z_total(θ, β) = Z_BM(θ, β) · Z_CM(β)` and the response `R_KMS(θ, β) = ζ_BM(β, θ) · Z_CM(β)` form a two-dimensional landscape in which both the **vertical magic-angle valley** `θ₁ ≈ 1.067°–1.076°` (enhancement from `12,922×` at `β = 2.05` to `1.19 × 10⁸×` at `β = 4.00`) and the **horizontal wall of the Connes–Marcolli K3 pole** at `β_c = 2.0` (`Z_CM(2.05) = 32.94 → ∞`) are visible simultaneously. The topological invariants at `B_ext = 0` are preserved exactly: the Fukui–Hatsugai–Suzuki Chern number `C_+ = +1.000000` (`W₀ = 0.5718 meV`, remote gap `Δ₀ = 33.5702 meV`) and the real-space winding of the AB vortices `winding = +1.0000` (`‖ψ_B‖ = 0.8210`).
 
-### Что НЕ ПОДТВЕРДИЛОСЬ (честные отрицательные результаты)
+### What WAS NOT CONFIRMED (honest negative results)
 
-3. **Статистика межъуровневых интервалов `⟨r⟩` НЕ является GUE (Блок 3A — НЕТ):** контрольный расчёт на первых `100` точных нетривиальных нулях Римана `γ₁…γ₁₀₀` даёт **`⟨r⟩ = 0.6098 ± 0.0193`** (точное совпадение с GUE `0.5996`). Сам же чистый периодический гамильтониан `H_BM(k)` (усреднение по `100` общим бессимметрийным `k`-точкам зоны Бриллюэна, `n = 13,200` интервалов) даёт **`⟨r⟩ = 0.4148 ± 0.0024`** при `Δ_hBN = 0` и **`⟨r⟩ = 0.4149 ± 0.0024`** при `Δ_hBN = 15 meV` — это **близкий к пуассоновскому** (`0.3863`) спектр регулярной периодической блоховской системы, а не квантово-хаотический GUE.
-4. **Прямая сумма `D_BM(t)` на критической прямой `s = 1/2 + i·t` НЕ отслеживает нули Римана `γ_n` (Блок 3B — НЕТ):** на интервале `t ∈ [10, 60]` (содержащем первые 13 нулей `γ₁…γ₁₃`) корреляция Пирсона между `|D_BM(t)|` и `|ζ(1/2 + i·t)|` равна **`r_corr = −0.1239`** (полный спектр) и **`−0.1902`** (плоские зоны). Среднее значение `|D_BM|` в 13 нулях Римана составляет `0.00773` против `0.00820 ± 0.00402` на равномерной сетке (`z = −0.42`, статистически неотличимо от шума).
+3. **The level-spacing statistics `⟨r⟩` is NOT GUE (Block 3A — NO):** a control computation on the first `100` exact nontrivial Riemann zeros `γ₁…γ₁₀₀` gives **`⟨r⟩ = 0.6098 ± 0.0193`** (exact agreement with GUE `0.5996`). The clean periodic Hamiltonian `H_BM(k)` itself (averaging over `100` generic symmetry-free `k`-points of the Brillouin zone, `n = 13,200` spacings) gives **`⟨r⟩ = 0.4148 ± 0.0024`** at `Δ_hBN = 0` and **`⟨r⟩ = 0.4149 ± 0.0024`** at `Δ_hBN = 15 meV` — this is a **near-Poissonian** (`0.3863`) spectrum of a regular periodic Bloch system, not quantum-chaotic GUE.
+4. **The direct sum `D_BM(t)` on the critical line `s = 1/2 + i·t` does NOT track the Riemann zeros `γ_n` (Block 3B — NO):** on the interval `t ∈ [10, 60]` (containing the first 13 zeros `γ₁…γ₁₃`), the Pearson correlation between `|D_BM(t)|` and `|ζ(1/2 + i·t)|` is **`r_corr = −0.1239`** (full spectrum) and **`−0.1902`** (flat bands). The mean value of `|D_BM|` at the 13 Riemann zeros is `0.00773` versus `0.00820 ± 0.00402` on a uniform grid (`z = −0.42`, statistically indistinguishable from noise).
 
-**Научный вывод:** связка `Bridge JX1 × ζ(s)` работает как **термодинамическая и спектрально-дзета KMS-связка** (магический резонанс плоских зон + полюс Конна–Марколли `β_c = 2` + сохранённый `C = +1`), но чистый трансляционно-инвариантный континуальный `H_BM(k)` **не** порождает сам по себе статистику GUE и нули Римана `γ_n` без нарушения регулярности / включения арифметического или хаотического оператора.
+**Scientific conclusion:** the coupling `Bridge JX1 × ζ(s)` works as a **thermodynamic and spectral-zeta KMS coupling** (magic resonance of the flat bands + Connes–Marcolli pole `β_c = 2` + preserved `C = +1`), but the clean translation-invariant continuum `H_BM(k)` does **not** by itself generate GUE statistics or the Riemann zeros `γ_n` without breaking regularity / including an arithmetic or chaotic operator.
 
 ---
 
-## 2. Таблицы проверенных результатов
+## 2. Tables of verified results
 
-### 2.1. Блок 1 — Спектральная дзета-функция `ζ_BM(s, θ)` (`κ = 0.75`, `B_ext = 0`, `N_shell = 5`, `20 × 20 BZ`)
+### 2.1. Block 1 — Spectral zeta function `ζ_BM(s, θ)` (`κ = 0.75`, `B_ext = 0`, `N_shell = 5`, `20 × 20 BZ`)
 
-| Показатель `s` | `ζ_BM(s, θ₁ = 1.07647°)` (всего) | Вклад плоских зон `ζ_flat` | Вклад удалённых зон `ζ_rem` | `ζ_BM(s, 1.30°)` | Усиление `θ₁ / 1.30°` |
+| Exponent `s` | `ζ_BM(s, θ₁ = 1.07647°)` (total) | Flat-band contribution `ζ_flat` | Remote-band contribution `ζ_rem` | `ζ_BM(s, 1.30°)` | Enhancement `θ₁ / 1.30°` |
 | --- | --- | --- | --- | --- | --- |
 | `2.0` | `6,757,215.87` | `6,757,200.52` | `15.3540` | `802.29` | **`8,422.45×`** |
 | `2.5` | `444,128,537.43` | `444,128,523.51` | `13.9142` | `5,759.26` | **`77,115.62×`** |
 | `3.0` | `32,662,193,695.39` | `32,662,193,679.52` | `15.8633` | `50,913.63` | **`641,521.60×`** |
 
-- **Сходимость по оболочкам (`14 × 14 BZ`, `s = 2.0`, `θ₁ = 1.07647°`):** `N_shell = 5` даёт `7,028,919.71` (`flat = 7,028,904.36`), `N_shell = 6` даёт `7,028,920.40` (`flat = 7,028,904.48`), относительная погрешность **`1.715 × 10⁻⁸`** (`9.808 × 10⁻⁸` по полному спектру).
-- **Устойчивость к ИК-обрезанию (`s = 2.0`, `θ₁`):** `ε_min = 10⁻⁵ → 5.267 × 10⁷`, `ε_min = 10⁻⁴ → 6.757 × 10⁶`, `ε_min = 10⁻³ → 4.533 × 10⁵`, `ε_min = 5 × 10⁻³ → 15.354` (при `ε_min = 5 × 10⁻³` плоская зона полностью ниже порога, остаётся чистый вклад удалённых зон).
-- **Пик скана по углу `θ ∈ [0.85°, 1.35°]`:** `θ_peak = 1.06667°` для всех `s ∈ {2.0, 2.5, 3.0}` — строго внутри экспериментального окна Пабло Харильо-Эрреро (`1.05°–1.16°`).
+- **Shell convergence (`14 × 14 BZ`, `s = 2.0`, `θ₁ = 1.07647°`):** `N_shell = 5` gives `7,028,919.71` (`flat = 7,028,904.36`), `N_shell = 6` gives `7,028,920.40` (`flat = 7,028,904.48`), relative error **`1.715 × 10⁻⁸`** (`9.808 × 10⁻⁸` over the full spectrum).
+- **Robustness to the IR cutoff (`s = 2.0`, `θ₁`):** `ε_min = 10⁻⁵ → 5.267 × 10⁷`, `ε_min = 10⁻⁴ → 6.757 × 10⁶`, `ε_min = 10⁻³ → 4.533 × 10⁵`, `ε_min = 5 × 10⁻³ → 15.354` (at `ε_min = 5 × 10⁻³` the flat band lies entirely below the threshold, leaving the pure remote-band contribution).
+- **Peak of the scan over the angle `θ ∈ [0.85°, 1.35°]`:** `θ_peak = 1.06667°` for all `s ∈ {2.0, 2.5, 3.0}` — strictly inside the experimental window of Pablo Jarillo-Herrero (`1.05°–1.16°`).
 
-### 2.2. Блок 2 — KMS-связка Конна–Марколли `Z_total(θ, β) = Z_BM(θ, β) · Z_CM(β)`
+### 2.2. Block 2 — Connes–Marcolli KMS coupling `Z_total(θ, β) = Z_BM(θ, β) · Z_CM(β)`
 
-| Обратная температура `β` | `Z_CM(β) = ζ(β)·ζ(β−1)` | `F_total(θ₁, β)` | Тепловой вес плоских зон `p_flat(θ₁)` | Пик `R_KMS(θ, β)` | Усиление `R_KMS(θ₁ / 1.30°)` |
+| Inverse temperature `β` | `Z_CM(β) = ζ(β)·ζ(β−1)` | `F_total(θ₁, β)` | Thermal weight of the flat bands `p_flat(θ₁)` | Peak of `R_KMS(θ, β)` | Enhancement `R_KMS(θ₁ / 1.30°)` |
 | --- | --- | --- | --- | --- | --- |
-| `2.05` (вблизи полюса `β_c = 2`) | `32.9381` | `−2.2314` | `0.6776` | `1.0667°` | **`12,922.4×`** |
+| `2.05` (near the pole `β_c = 2`) | `32.9381` | `−2.2314` | `0.6776` | `1.0667°` | **`12,922.4×`** |
 | `2.20` | `8.3345` | `−1.4352` | `0.7071` | `1.0667°` | **`26,469.2×`** |
 | `2.50` | `3.5045` | `−0.8887` | `0.7576` | `1.0667°` | **`109,830.9×`** |
 | `3.00` | `1.9773` | `−0.5225` | `0.8217` | `1.0667°` | **`1,147,483.2×`** |
 | `4.00` | `1.3010` | `−0.2639` | `0.9009` | `1.0667°` | **`118,884,042.2×`** |
 
-- **Сохранение топологии (`B_ext = 0`, `κ = 0.75`, `θ₁ = 1.07647°`, `16 × 16 BZ`):** число Черна Фукуи–Хацугаи–Судзуки `C_+ = +1.000000`, ширина плоской зоны `W₀ = 0.5718 meV`, удалённая щель `Δ₀ = 33.5702 meV`, поляризация подрешёток `⟨|σ_z|⟩ = 0.3900`, монодромия AB-вихря в реальном пространстве (`N_shell = 6`) `winding = +1.0000` (`‖ψ_B‖ = 0.8210`).
+- **Preservation of topology (`B_ext = 0`, `κ = 0.75`, `θ₁ = 1.07647°`, `16 × 16 BZ`):** Fukui–Hatsugai–Suzuki Chern number `C_+ = +1.000000`, flat-band width `W₀ = 0.5718 meV`, remote gap `Δ₀ = 33.5702 meV`, sublattice polarization `⟨|σ_z|⟩ = 0.3900`, real-space AB-vortex monodromy (`N_shell = 6`) `winding = +1.0000` (`‖ψ_B‖ = 0.8210`).
 
-### 2.3. Блок 3 — Честные тесты против нулей Римана и GUE
+### 2.3. Block 3 — Honest tests against the Riemann zeros and GUE
 
-| Тест | Измеренное значение | Эталон / контроль | Честный вердикт |
+| Test | Measured value | Benchmark / control | Honest verdict |
 | --- | --- | --- | --- |
-| **3A. Контроль:** первые 100 нулей Римана `γ₁…γ₁₀₀` | `⟨r⟩ = 0.6098 ± 0.0193` | GUE = `0.5996` | **GUE (контроль пройден)** |
-| **3A. `H_BM(k)`, `Δ_hBN = 0 meV`** (`100` общих `k`, `n = 13,200`) | `⟨r⟩ = 0.4148 ± 0.0024` | Poisson = `0.3863`, GOE = `0.5307`, GUE = `0.5996` | **НЕТ (близко к Пуассону)** |
-| **3A. `H_BM(k)`, `Δ_hBN = 15 meV`** (`100` общих `k`, `n = 13,200`) | `⟨r⟩ = 0.4149 ± 0.0024` | GUE = `0.5996` | **НЕТ (близко к Пуассону)** |
-| **3B. Критическая прямая `s = 1/2 + i·t`** (`t ∈ [10, 60]`) | `r_corr = −0.1239` (полный), `−0.1902` (плоские) | `|ζ(1/2 + i·t)|` | **НЕТ (не отслеживает `γ_n`)** |
-| **3B. Среднее `|D_BM|` в 13 нулях `γ₁…γ₁₃`** | `0.00773` vs `0.00820 ± 0.00402` (`z = −0.42`) | Ожидалось `z < −2.0` | **НЕТ (статистически нуль)** |
+| **3A. Control:** first 100 Riemann zeros `γ₁…γ₁₀₀` | `⟨r⟩ = 0.6098 ± 0.0193` | GUE = `0.5996` | **GUE (control passed)** |
+| **3A. `H_BM(k)`, `Δ_hBN = 0 meV`** (`100` generic `k`, `n = 13,200`) | `⟨r⟩ = 0.4148 ± 0.0024` | Poisson = `0.3863`, GOE = `0.5307`, GUE = `0.5996` | **NO (close to Poisson)** |
+| **3A. `H_BM(k)`, `Δ_hBN = 15 meV`** (`100` generic `k`, `n = 13,200`) | `⟨r⟩ = 0.4149 ± 0.0024` | GUE = `0.5996` | **NO (close to Poisson)** |
+| **3B. Critical line `s = 1/2 + i·t`** (`t ∈ [10, 60]`) | `r_corr = −0.1239` (full), `−0.1902` (flat) | `|ζ(1/2 + i·t)|` | **NO (does not track `γ_n`)** |
+| **3B. Mean `|D_BM|` at the 13 zeros `γ₁…γ₁₃`** | `0.00773` vs `0.00820 ± 0.00402` (`z = −0.42`) | Expected `z < −2.0` | **NO (statistically null)** |
 
 ---
 
-## 3. Графики (обе 4-панельные фигуры)
+## 3. Plots (both 4-panel figures)
 
-### Фигура 1 — Количественная диагностика `Bridge JXZ1`
+### Figure 1 — Quantitative diagnostics of `Bridge JXZ1`
 ![](bridge_jxz1_zeta_graphene.png)
-*Подпись к Фигуре 1:* (1) Резонанс спектральной дзета-функции `log₁₀(ζ_BM(s, θ))` на магическом угле `θ₁ = 1.076°` внутри окна Пабло Харильо-Эрреро (`1.05°–1.16°`, усиление `8,422×` при `s = 2.0`). (2) Сравнение `ζ_BM(s, θ₁)` с дзета-функцией Римана `ζ(s)` и статсуммой Конна–Марколли `Z_CM(s) = ζ(s)·ζ(s − 1)` у критического полюса `β_c = 2`. (3) Распределение отношений интервалов `P(r)`: `H_BM(k)` (`⟨r⟩ = 0.415`, близко к Пуассону) против точных нулей Римана (`⟨r⟩ = 0.610`, GUE). (4) Критическая прямая `s = 1/2 + i·t`: нормированный `|ζ(1/2 + i·t)|` с нулями `γ₁…γ₁₃` против `|D_BM(t)|` (`r_corr = −0.124`, честный нулевой результат).
+*Caption to Figure 1:* (1) Resonance of the spectral zeta function `log₁₀(ζ_BM(s, θ))` at the magic angle `θ₁ = 1.076°` inside the Pablo Jarillo-Herrero window (`1.05°–1.16°`, enhancement `8,422×` at `s = 2.0`). (2) Comparison of `ζ_BM(s, θ₁)` with the Riemann zeta function `ζ(s)` and the Connes–Marcolli partition function `Z_CM(s) = ζ(s)·ζ(s − 1)` near the critical pole `β_c = 2`. (3) Distribution of spacing ratios `P(r)`: `H_BM(k)` (`⟨r⟩ = 0.415`, close to Poisson) versus the exact Riemann zeros (`⟨r⟩ = 0.610`, GUE). (4) Critical line `s = 1/2 + i·t`: normalized `|ζ(1/2 + i·t)|` with the zeros `γ₁…γ₁₃` versus `|D_BM(t)|` (`r_corr = −0.124`, honest null result).
 
-### Фигура 2 — 4-панельная 2D-радуга `Bridge JXZ1`
+### Figure 2 — 4-panel 2D rainbow of `Bridge JXZ1`
 ![](bridge_jxz1_rainbow.png)
-*Подпись к Фигуре 2:* (1) 2D HSV-радуга фазы `arg(ζ(σ + i·t))` в комплексной `s`-плоскости с отмеченным полюсом `s = 1` и первыми пятью нулями Римана `γ₁…γ₅` на прямой `Re(s) = 1/2`. (2) 2D HSV-радуга фазы `arg(ζ_BM(σ + i·t, θ₁))` спектральной дзета-функции реалистичного графена на той же комплексной плоскости (визуально подчёркивает отличие от `ζ(s)`). (3) 2D-карта (`turbo`) совместного KMS-отклика `log₁₀(ζ_BM(β, θ)·Z_CM(β))` в плоскости `(θ, β)` с вертикальным резонансом магического угла `θ₁ = 1.076°` и горизонтальной стеной K3-полюса `β_c = 2`. (4) 2D HSV-радуга фазы `arg(ψ_B(r))` на `2 × 2` муаровых ячейках (`θ₁ = 1.076°`, `κ = 0.75`, `B_ext = 0`) с четырьмя AB-вихрями (`winding = +1.000`, `C_+ = +1.0000`).
+*Caption to Figure 2:* (1) 2D HSV rainbow of the phase `arg(ζ(σ + i·t))` in the complex `s`-plane, with the pole `s = 1` and the first five Riemann zeros `γ₁…γ₅` marked on the line `Re(s) = 1/2`. (2) 2D HSV rainbow of the phase `arg(ζ_BM(σ + i·t, θ₁))` of the spectral zeta function of realistic graphene on the same complex plane (visually emphasizing the difference from `ζ(s)`). (3) 2D map (`turbo`) of the joint KMS response `log₁₀(ζ_BM(β, θ)·Z_CM(β))` in the `(θ, β)` plane, with the vertical magic-angle resonance `θ₁ = 1.076°` and the horizontal wall of the K3 pole `β_c = 2`. (4) 2D HSV rainbow of the phase `arg(ψ_B(r))` on `2 × 2` moiré cells (`θ₁ = 1.076°`, `κ = 0.75`, `B_ext = 0`) with four AB vortices (`winding = +1.000`, `C_+ = +1.0000`).
 
 ---
 
-## 4. Полный исходный код `/workspace/k3_bridge_jxz1_zeta_graphene.py`
+## 4. Full source code `/workspace/k3_bridge_jxz1_zeta_graphene.py`
 
 ```python
 #!/usr/bin/env python3

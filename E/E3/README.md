@@ -1,14 +1,14 @@
 # E3/ — Bridge E3 (E1 + E2): Majorana Braiding
 
-Адиабатический обмен майорановских мод: U_braid² → −I (Experiment 18), неабелева статистика.
+Adiabatic exchange of Majorana modes: U_braid² → −I (Experiment 18), non-Abelian statistics.
 
-Родительская папка: [`../`](../).
+Parent folder: [`../`](../).
 
-Никакие расчёты при переносе не перезапускались; Notion не изменялся.
+No calculations were rerun during the transfer; Notion was not modified.
 
-## Файлы
-- `bridge_e3_analysis_page.md` — текст страницы Notion
-- `bridge_e3_majorana_braiding.png` — диаграмма
-- `bridge_e3_majorana_braiding_run.txt` — лог прогона
-- `bridge_e3_page.md` — текст страницы Notion
-- `k3_bridge_e3_majorana_braiding.py` — скрипт
+## Files
+- `bridge_e3_analysis_page.md` — Notion page text
+- `bridge_e3_majorana_braiding.png` — diagram
+- `bridge_e3_majorana_braiding_run.txt` — run log
+- `bridge_e3_page.md` — Notion page text
+- `k3_bridge_e3_majorana_braiding.py` — script
