@@ -8,7 +8,6 @@ Notion: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](htt
 - **Direction 2** (`k3_frobenius_vodd_high.py`, Experiment 8): следы Фробениуса по 45 простым p ≡ 1 (mod 8), p ≤ 1201; V₄/p = +1 на всех 45 простых; p = 41 — единственное суперсингулярное простое (Tr(V_odd) = 0).
 - **Direction 3** (`k3_categorical_commutativity.py`, Experiment 9): машинно проверенная коммутативность категориальной диаграммы (интертвайнинг ≈ 10⁻¹⁶) и проверка моментов Хаара U(2); диаграмма `k3_categorical_diagram.png`.
 
-Полный текст Notion-страницы Bridge A не удалось получить целиком: и экспорт от 2026-12-24, и коннектор Notion обрезают её примерно на 20 КБ. Поэтому текст страницы сюда не включён (обрезанная версия не выдаётся за полную); код, лог и диаграммы этого моста лежат в папке.
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
@@ -20,3 +19,4 @@ Notion: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](htt
 - `k3_categorical_commutativity.py` — скрипт
 - `k3_categorical_diagram.png` — диаграмма
 - `k3_frobenius_vodd_high.py` — скрипт
+- `bridge_a_page.md` — exported Notion page text (hypothesis and results).
