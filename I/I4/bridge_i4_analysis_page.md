@@ -1,6 +1,6 @@
 # [044] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0
 
-Status: completed (analysis of the verified results of <code>Bridge I4</code> at <code>B_ext = 0</code>, zero free parameters).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [Bridge I4: 2D Multi-Defect Configuration — Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43e90e851bce812ea890f83b8ecaf252) · [[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce8158b6d6d0ca86480aad) · [Bridge I](https://app.notion.com/p/43e90e851bce81449c13c5d48a4bd419) · [Bridge I3](https://app.notion.com/p/43e90e851bce81118da1c97c3db37983) · [Bridge G3](https://app.notion.com/p/43e90e851bce8189a328d806801abbad) · [Bridge GG](https://app.notion.com/p/43e90e851bce818b9dbee6f1b7131dc5)
+Status: completed (analysis of the verified results of <code>Bridge I4</code> at <code>B_ext = 0</code>, zero free parameters).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [Bridge I4: 2D Multi-Defect Configuration — Landau Levels from Vacuum Symmetry Breaking](bridge_i4_page.md) · [[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../II/bridge_ii_page.md) · [Bridge I](../bridge_i_page.md) · [Bridge I3](../I3/bridge_i3_page.md) · [Bridge G3](../../G/G3/bridge_g3_page.md) · [Bridge GG](../../G/GG/bridge_gg_page.md)
 
 ---
 

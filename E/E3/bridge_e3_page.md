@@ -1,6 +1,6 @@
 # [044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange
 
-> <b>Status: Completed — Experiment 18 (Bridge E3 = E1 + E2, Zero Free Parameters: </b><b><code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code></b><b>)</b><br />Adiabatic braiding of the Left Majorana zero mode <code>γ_L</code> (<mention url="https://app.notion.com/p/43e90e851bce819aa781f19da27a8739">[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search</mention>) and the Right Majorana zero mode <code>γ_R</code> (<mention url="https://app.notion.com/p/43e90e851bce81569e0dfd19f1e1ca1b">[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator</mention>) across the gapped Class D Harper–Hofstadter bulk via the canonical 3-step T-junction domain-wall exchange (<code>D_x = +Δ, D_y = +i Δ</code>).
+> <b>Status: Completed — Experiment 18 (Bridge E3 = E1 + E2, Zero Free Parameters: </b><b><code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code></b><b>)</b><br />Adiabatic braiding of the Left Majorana zero mode <code>γ_L</code> ([[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)) and the Right Majorana zero mode <code>γ_R</code> ([[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)) across the gapped Class D Harper–Hofstadter bulk via the canonical 3-step T-junction domain-wall exchange (<code>D_x = +Δ, D_y = +i Δ</code>).
 
 ---
 
@@ -294,15 +294,13 @@ if __name__ == "__main__":
 
 ## 5. Related Pages
 
-- <mention url="https://app.notion.com/p/43e90e851bce815f814ef88d8248021e">[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396">[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568">[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce819aa781f19da27a8739">[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce814aaeb4cfe08a221126">[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce81569e0dfd19f1e1ca1b">[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3">[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90">[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones</mention>
+- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
+- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)
+- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
+- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)
+- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](../E1/bridge_e1_analysis_page.md)
+- [[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)
+- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../E2/bridge_e2_analysis_page.md)
+- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
 
-<page url="https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396">
-\[044\] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding
-</page>
+- [\[044\] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)

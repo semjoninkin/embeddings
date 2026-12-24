@@ -1,12 +1,12 @@
 **Status:** Completed — Executed with Zero Free Parameters (`k3_bridge_i1_defect_configuration.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent Thesis / Cross-References:** [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad) · [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](https://app.notion.com/p/43f90e851bce818b9dbee6f1b7131dc5)
+**Parent Thesis / Cross-References:** [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../bridge_i_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../G/G2/bridge_g2_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md)
 
 ---
 
 ## 1. Thesis of the `Bridge I1` experiment
 
-The first computational test under the thesis of [Bridge I](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419): to check directly in the 2D plane, without free fitting parameters, how the transition from a **single non-interacting bilayer** (`Bridge G3`, Abelian rank `1`, `U(1)₁`) to a **joint 2D configuration of several unit defects `+1` and an interacting flat band `C = +1`** generates:
+The first computational test under the thesis of [Bridge I](../bridge_i_page.md): to check directly in the 2D plane, without free fitting parameters, how the transition from a **single non-interacting bilayer** (`Bridge G3`, Abelian rank `1`, `U(1)₁`) to a **joint 2D configuration of several unit defects `+1` and an interacting flat band `C = +1`** generates:
 
 1. non-Abelian unitary Berry–Wilczek–Zee matrices `U(σ₁), U(σ₂) ∈ U(2)` under adiabatic exchange of defects (`[U(σ₁), U(σ₂)] ≠ 0`, Artin relation `σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂`);
 2. the exact 4-sector level `U(1)₄` (`d_gs = 4`, non-commuting matrix algebra of Wilson loops `W₁ W₂ = (−i) W₂ W₁`) and the direct KMS state `Z_conf(β) → 4`, `S_KMS → ln(4)` without inserting intermediate theta series.
@@ -660,10 +660,10 @@ if __name__ == "__main__":
 
 ## 4. Related Pages (Cross-References)
 
-- [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419)
-- [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43f90e851bce8189a328d806801abbad)
-- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c)
-- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)
-- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)
-- [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](https://app.notion.com/p/43f90e851bce818b9dbee6f1b7131dc5)
+- [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../bridge_i_page.md)
+- [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md)
+- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../G/G2/bridge_g2_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md)
+- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md)
+- [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

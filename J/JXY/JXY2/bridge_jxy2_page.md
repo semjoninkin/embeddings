@@ -1,6 +1,6 @@
 # [044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub
 
-Status: stub / reserved, not run (postponed for later — we move on to the branch linking to the Riemann zeta function).<br>Format: clean Unicode, no LaTeX.<br>Backlinks: [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [[044] Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d) · [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b)
+Status: stub / reserved, not run (postponed for later — we move on to the branch linking to the Riemann zeta function).<br>Format: clean Unicode, no LaTeX.<br>Backlinks: [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](../bridge_jxy_page.md) · [[044] Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](../JXY1/bridge_jxy1_page.md) · [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](../../JX/JX1/bridge_jx1_page.md)
 
 ---
 

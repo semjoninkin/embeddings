@@ -1,11 +1,11 @@
 # I/ — Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics
 
 Notion:
-- [\[044\] Bridge I (hub)](https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419)
-- [\[044\] Bridge I1: Berry Braiding and Direct Level-4 KMS Test](https://app.notion.com/p/43f90e851bce81bbab21f3accbdfdefa)
-- [\[044\] Bridge I2: 2D Lattice of Defects](https://app.notion.com/p/43f90e851bce81d49f6ee194a3b162dc)
-- [\[044\] Bridge I3: KMS Dynamics](https://app.notion.com/p/43f90e851bce81118da1c97c3db37983)
-- [\[044\] Bridge I4: Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce812ea890f83b8ecaf252)
+- [\[044\] Bridge I (hub)](bridge_i_page.md)
+- [\[044\] Bridge I1: Berry Braiding and Direct Level-4 KMS Test](I1/bridge_i1_page.md)
+- [\[044\] Bridge I2: 2D Lattice of Defects](I2/bridge_i2_page.md)
+- [\[044\] Bridge I3: KMS Dynamics](I3/bridge_i3_page.md)
+- [\[044\] Bridge I4: Landau Levels from Vacuum Symmetry Breaking](I4/bridge_i4_page.md)
 
 Results (zero free parameters):
 - **I1**: 4 unit defects in 2D give non-Abelian rank-2 Wilczek–Zee Berry matrices (‖[U₁, U₂]‖_F = 1.414214); at ν = 1/4 — exact 4-fold U(1)₄ degeneracy (d_gs = 4), W₁W₂ = (−i)W₂W₁.

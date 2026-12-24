@@ -1,6 +1,6 @@
 # B/ — Bridge B: V_odd Galois Motive and Automorphic Form
 
-Notion: [\[044\] Bridge B: V_odd Galois Motive and Automorphic Form](https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2)
+Notion: [\[044\] Bridge B: V_odd Galois Motive and Automorphic Form](bridge_b_page.md)
 
 Status: verified (Verified), zero free parameters.
 - `k3_bridge_b_vodd_euler.py` (Experiment 10): exact field a_p(V₁) in ℤ[ζ₈] and local Euler factors; a test over 𝔽_(p²) ruled out dim(V₁) = 2 and proved dim(V₁) = 3 (dim(V_odd) = 12) and the exact 22-dimensional decomposition of H²(K3).

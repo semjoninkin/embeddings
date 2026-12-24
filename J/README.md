@@ -21,8 +21,8 @@ Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) uses α₁ of this stage as the ch
 
 ## Addendum: Notion pages of the J branch
 
-- [\[044\] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](https://app.notion.com/p/43f90e851bce819984dbf8a9a07c9277) — thesis page of the hypothesis: `bridge_j_page.md`
-- [\[044\] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) — experiment page: `bridge_j1_page.md`
+- [\[044\] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](bridge_j_page.md) — thesis page of the hypothesis: `bridge_j_page.md`
+- [\[044\] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) — experiment page: `bridge_j1_page.md`
 
 The previously verified files of this folder were not modified; only these two page texts were added.
 

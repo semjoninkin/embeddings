@@ -22,7 +22,7 @@ python3 J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py
 
 ## Addendum: Notion pages of the JXY branch
 
-- [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) — thesis page of the hypothesis: `bridge_jxy_page.md`
+- [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](bridge_jxy_page.md) — thesis page of the hypothesis: `bridge_jxy_page.md`
 
 The previously verified files of this folder were not modified; only the page texts were added. Outdated mentions of the former name of this branch (with “X” instead of “Y”) in the copied texts were replaced with JXY.
 - `bridge_jxy1_page.md` — exported Notion page text (hypothesis and results).

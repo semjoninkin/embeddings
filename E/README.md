@@ -1,10 +1,10 @@
 # E/ — Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry
 
 Notion:
-- [\[044\] Bridge E (hub)](https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568)
-- [\[044\] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder](https://app.notion.com/p/43e90e851bce819aa781f19da27a8739)
-- [\[044\] Bridge E2: Right-Edge Majorana Mode](https://app.notion.com/p/43e90e851bce81569e0dfd19f1e1ca1b)
-- [\[044\] Bridge E3 (E1 + E2): Majorana Braiding](https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17)
+- [\[044\] Bridge E (hub)](bridge_e_page.md)
+- [\[044\] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder](E1/bridge_e1_page.md)
+- [\[044\] Bridge E2: Right-Edge Majorana Mode](E2/bridge_e2_page.md)
+- [\[044\] Bridge E3 (E1 + E2): Majorana Braiding](E3/bridge_e3_page.md)
 
 Results (zero free parameters):
 - **E1** (Experiment 16): class D, Δ = 1, Φ = 1/4, μ = −1.85 — spectral ℤ₂ Pfaffian ν_1D(0) = ν_1D(π) = −1 (topological), zero modes E₀ ≈ 10⁻¹⁵; the Δ = 0 control is trivial (+1).

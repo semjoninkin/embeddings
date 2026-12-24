@@ -1,6 +1,6 @@
 **Status:** Completed — First Clean Test (Zero Free Parameters Except External Twist Angle `θ`; `k3_bridge_g_twisted_bilayer.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e) · [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60) · [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f) · [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+**Parent / Reference:** [Bridge F](../../F/bridge_f_page.md) · [Bridge F1](../../F/F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 
 ---
 
@@ -12,7 +12,7 @@ A minimal chiral Hamiltonian of two twisted layers of a hexagonal lattice was co
 - Three questions were checked:
   1. Does an exact flat band appear when scanning `θ` (magic angle `α₁`)?
   2. Does the Bloch wave function of the flat band `ψ_K(r)` carry a zero and a vortex phase winding of the type of the odd Jacobi function `ϑ₁(z | e^{2πi/3})`?
-  3. What happens when the thermal KMS state `ρ_β = e^{−β H} / Z(β)` is imposed on the spectrum of the twisted bilayer, in comparison with `Θ_{⟨v⟩}(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2` from [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)?
+  3. What happens when the thermal KMS state `ρ_β = e^{−β H} / Z(β)` is imposed on the spectrum of the twisted bilayer, in comparison with `Θ_{⟨v⟩}(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2` from [Bridge F1](../../F/F1/bridge_f1_page.md)?
 
 ---
 
@@ -47,7 +47,7 @@ A minimal chiral Hamiltonian of two twisted layers of a hexagonal lattice was co
    - In the flat band itself, the KMS state gives the exact degenerate entropy **`S_flat = ln(2) = 0.693147`** per moiré cell for all `β` (a direct echo of `ln(2)` from `Bridge D2` and `Bridge E`).
    - In the Bloch wave function of the flat band on the hexagonal torus `τ = e^{2πi/3}`, an **exact vortex zero of the odd `ϑ₁` type** emerges (phase winding **`+1.000000000000`** at the AB-stacking point `(1/3, 2/3)`).
 2. **Honest boundary (what does NOT emerge by itself in the 2D bulk):**
-   - The bulk 2D partition function `Z_TBG(β) = ∑ 2 cosh(β E_n(k))` is an entire sum of hyperbolic cosines (like the 2D Hofstadter bulk in [Bridge C](https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7)), so **by itself it does not generate** the modular numerator `ϑ₃(0 | 4τ) = (ϑ₃ + ϑ₄)/2 = 1 + 2 q² + 2 q⁸ + …` at finite `β` (as `β → ∞` both tend to the vacuum constant `1`, but at small `β` they behave differently).
+   - The bulk 2D partition function `Z_TBG(β) = ∑ 2 cosh(β E_n(k))` is an entire sum of hyperbolic cosines (like the 2D Hofstadter bulk in [Bridge C](../../C/bridge_c_page.md)), so **by itself it does not generate** the modular numerator `ϑ₃(0 | 4τ) = (ϑ₃ + ϑ₄)/2 = 1 + 2 q² + 2 q⁸ + …` at finite `β` (as `β → ∞` both tend to the vacuum constant `1`, but at small `β` they behave differently).
    - The picture exactly repeats the separation from `Bridge C` and `Bridge D`: **the odd `ϑ₁(z | τ)` lives directly in the 2D Bloch wave function of the flat Chern band (`C = ±1`)**, while **the even series `ϑ₃` (`Θ_{⟨v⟩} = (ϑ₃ + ϑ₄)/2`) belongs to the 1D chiral boundary**, if an edge of this topological material is cut out.
 
 ---
@@ -427,16 +427,16 @@ if __name__ == "__main__":
 
 ## 5. Related Pages (Full Bridge Spine)
 
-- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e)
-- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)
-- [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
+- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md)
+- [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
 - [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
-- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)
-- [Bridge B: V_odd Galois Motive and Automorphic Form](https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2)
-- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7)
-- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90)
-- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568)
-- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17)
-- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
+- [Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../../E/bridge_e_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../../E/E3/bridge_e3_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../../E/E3/bridge_e3_analysis_page.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 - [Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201)

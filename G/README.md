@@ -1,10 +1,10 @@
 # G/ — Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure
 
 Notion:
-- [\[044\] Bridge G (hub)](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4)
-- [\[044\] Bridge G1: Twisted Bilayer Hexagonal Lattice](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa)
-- [\[044\] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c)
-- [\[044\] Bridge G3: Direct Hamiltonian Monodromy](https://app.notion.com/p/43f90e851bce8189a328d806801abbad)
+- [\[044\] Bridge G (hub)](bridge_g_page.md)
+- [\[044\] Bridge G1: Twisted Bilayer Hexagonal Lattice](G1/bridge_g1_page.md)
+- [\[044\] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](G2/bridge_g2_page.md)
+- [\[044\] Bridge G3: Direct Hamiltonian Monodromy](G3/bridge_g3_page.md)
 
 Results (zero free parameters, apart from the physical twist angle θ):
 - **G1** (`k3_bridge_g_twisted_bilayer.py`, Experiment 20): first magic angle α₁ = 0.58566356 (θ₁ = 1.06326°), flat band max E₀(k) = 2.968 × 10⁻⁸; winding of ψ₂ around AB = +1; KMS entropy of the flat band = ln 2.

@@ -1,6 +1,6 @@
 # [044] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)
 
-Status: the hypothesis was tested in the experiment [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [[044] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](https://app.notion.com/p/43f90e851bce810b8654ddf6cec96fdf) · [[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce8158b6d6d0ca86480aad) · [Bridge G3](https://app.notion.com/p/43e90e851bce8189a328d806801abbad)
+Status: the hypothesis was tested in the experiment [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](../J1/bridge_j1_page.md) · [[044] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../../I/I4/bridge_i4_analysis_page.md) · [[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../../I/II/bridge_ii_page.md) · [Bridge G3](../../G/G3/bridge_g3_page.md)
 
 ---
 
@@ -21,12 +21,12 @@ What exactly is to be checked in the future experiment <code>Bridge JX1</code> (
 ## 2. Status
 
 - Status: the hypothesis is quantitatively confirmed without fitting under realistic graphene relaxation (<code>κ = w₀ / w₁ ≈ 0.75–0.80</code>).
-- Completed experiment: [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) (<code>/workspace/k3_bridge_jx1_real_graphene.py</code>).
+- Completed experiment: [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) (<code>/workspace/k3_bridge_jx1_real_graphene.py</code>).
 
-- [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b)
+- [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md)
 
-- [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2)
+- [[044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](../JXY/bridge_jxy_page.md)
 
-- [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](https://app.notion.com/p/43f90e851bce8178acf0f33a39c8f532)
+- [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](../JXY/JXY2/bridge_jxy2_page.md)
 
-- [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39)
+- [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](../JXZ/bridge_jxz_page.md)

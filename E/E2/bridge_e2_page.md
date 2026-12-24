@@ -1,6 +1,6 @@
 # [044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator
 
-> Status: Completed — Experiment 17 (Bridge E2, Zero Free Parameters: <code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code>)<br>Independent experimental isolation of the Right-edge Majorana zero mode <code>γ_R = γ_R†</code> on the Class D Harper–Hofstadter cylinder of [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](https://app.notion.com/p/43e90e851bce819aa781f19da27a8739), without combining <code>γ_L</code> and <code>γ_R</code> into a Dirac operator.
+> Status: Completed — Experiment 17 (Bridge E2, Zero Free Parameters: <code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code>)<br>Independent experimental isolation of the Right-edge Majorana zero mode <code>γ_R = γ_R†</code> on the Class D Harper–Hofstadter cylinder of [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md), without combining <code>γ_L</code> and <code>γ_R</code> into a Dirac operator.
 
 ---
 
@@ -10,7 +10,7 @@
 
 Left: Exponential localization of the isolated Right-edge Majorana zero mode <code>|ψ_R(x)|²</code> (<code>L_x = 80</code>, Right edge at <code>x = 79</code>) at <code>k_y = 0</code> (blue) and <code>k_y = π</code> (red), dropping below <code>10⁻¹⁷</code> already at the cylinder midpoint <code>x = 40</code> with period-4 magnetic modulation (<code>Φ = 1/4</code>) and zero Left-half contamination. Right: Direct spinor verification of <code>γ_R = γ_R†</code> (<code>u_R(x) = v_R*(x)</code> point-for-point on sites <code>x ∈ [68, 79]</code>, residual <code>2.42 × 10⁻¹⁵</code>).
 
-Analysis of independent self-adjointness and the physical origin of the Right-edge oscillation is recorded on [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3).
+Analysis of independent self-adjointness and the physical origin of the Right-edge oscillation is recorded on [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](bridge_e2_analysis_page.md).
 
 ---
 
@@ -223,13 +223,13 @@ if __name__ == "__main__":
 
 ## 5. Related Pages
 
-- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3)
-- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17)
-- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568)
-- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](https://app.notion.com/p/43e90e851bce819aa781f19da27a8739)
-- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](https://app.notion.com/p/43e90e851bce814aaeb4cfe08a221126)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90)
+- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](bridge_e2_analysis_page.md)
+- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E3/bridge_e3_page.md)
+- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E3/bridge_e3_analysis_page.md)
+- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
+- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)
+- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](../E1/bridge_e1_analysis_page.md)
+- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md)
+- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
 
-- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3)
+- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](bridge_e2_analysis_page.md)

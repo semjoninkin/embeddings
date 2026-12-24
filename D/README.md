@@ -1,10 +1,10 @@
 # D/ — Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones
 
 Notion:
-- [\[044\] Bridge D (hub)](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90) — all three tests completed
-- [\[044\] Bridge D1: Cylinder Edge Test](https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f)
-- [\[044\] Bridge D2: Edge Entropy vs SL(2, Z) KMS](https://app.notion.com/p/43e90e851bce8163b6ebe5d3bf730483)
-- [\[044\] Bridge D3: Lee-Haldane Entanglement Spectrum](https://app.notion.com/p/43e90e851bce8199b9f2ce2d2869373b)
+- [\[044\] Bridge D (hub)](bridge_d_page.md) — all three tests completed
+- [\[044\] Bridge D1: Cylinder Edge Test](D1/bridge_d1_page.md)
+- [\[044\] Bridge D2: Edge Entropy vs SL(2, Z) KMS](D2/bridge_d2_page.md)
+- [\[044\] Bridge D3: Lee-Haldane Entanglement Spectrum](D3/bridge_d3_page.md)
 
 Results (zero free parameters):
 - **D1** (`k3_bridge_d_cylinder_edge.py`, Experiment 13): open Hofstadter cylinder, Φ = 1/4 and 1/8; edge chirality ±1 = |C₀| (exact bulk–edge correspondence); IR SL(2, ℤ) S-duality of the chiral edge down to ~10⁻¹⁵.

@@ -1,6 +1,6 @@
 # [044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary
 
-> Status: Bridge C — Experiment 12 Verified (<code>SL(2, ℤ)</code> Modular KMS Duality, Kitaev–Preskill TEE <code>γ = ln(2)</code>, Connes–Marcolli <code>GL₂</code> Pole at <code>β_c = 2</code>, and Honest Bulk Hofstadter Boundary)<br>This page tracks Bridge C (the second dashed arrow on our [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)):<br><code>K3 Picard / Hasse–Weil KMS —(Bridge C: SL(2, ℤ) → KMS / spectral boundary)→ Hofstadter Flat Bands & FQH</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code>.
+> Status: Bridge C — Experiment 12 Verified (<code>SL(2, ℤ)</code> Modular KMS Duality, Kitaev–Preskill TEE <code>γ = ln(2)</code>, Connes–Marcolli <code>GL₂</code> Pole at <code>β_c = 2</code>, and Honest Bulk Hofstadter Boundary)<br>This page tracks Bridge C (the second dashed arrow on our [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)):<br><code>K3 Picard / Hasse–Weil KMS —(Bridge C: SL(2, ℤ) → KMS / spectral boundary)→ Hofstadter Flat Bands & FQH</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code>.
 
 ---
 
@@ -88,14 +88,14 @@ for beta in (0.4, 0.8, 1.5, 2.0, 2.0 * math.pi, 5.0, 8.0):
 
 ## 4. Related Pages
 
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90)
-- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](https://app.notion.com/p/43e90e851bce8190b59acdebd758788c)
-- [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](https://app.notion.com/p/43e90e851bce81c38d00d0311cd360f2)
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f)
-- [[044] Bridge B: V_odd Galois Motive and Automorphic Form](https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2)
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)
+- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../D/D3/bridge_d3_analysis_page.md)
+- [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)
+- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
+- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md)
+- [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
+- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
 - [[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 - [[042] Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201)
 - [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

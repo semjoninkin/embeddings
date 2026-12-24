@@ -1,8 +1,8 @@
 # JXZ/ — Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
 
 Notion:
-- [\[044\] Bridge JXZ \[Failed\] (hypothesis)](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39)
-- [\[044\] Bridge JXZ1 \[Failed\]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests](https://app.notion.com/p/43f90e851bce81c8aa41d57c71283534)
+- [\[044\] Bridge JXZ \[Failed\] (hypothesis)](bridge_jxz_page.md)
+- [\[044\] Bridge JXZ1 \[Failed\]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests](JXZ1/bridge_jxz1_page.md)
 
 **Status: [Failed]** — the connection of realistic magic-angle graphene (JX1) with the zeros of the Riemann zeta function is not confirmed.
 

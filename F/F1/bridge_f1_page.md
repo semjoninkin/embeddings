@@ -1,12 +1,12 @@
 # [044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition
 
-<b>Status:</b> Completed — Zero Free Parameters (<code>k3_bridge_f1_jacobi_theta.py</code>, precision <code>10⁻¹⁶</code>–<code>10⁻¹⁵</code>).<br /><b>Format:</b> Clean Unicode math, no LaTeX.<br /><b>Parent / Reference:</b> <mention url="https://app.notion.com/p/43e90e851bce815f814ef88d8248021e">[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series</mention> · <mention url="https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f">[044] Bridge H: Jacobi Identities and Theta Functions</mention> · <mention url="https://app.notion.com/p/43e90e851bce81babc54d77c13df4768">[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy</mention>
+<b>Status:</b> Completed — Zero Free Parameters (<code>k3_bridge_f1_jacobi_theta.py</code>, precision <code>10⁻¹⁶</code>–<code>10⁻¹⁵</code>).<br /><b>Format:</b> Clean Unicode math, no LaTeX.<br /><b>Parent / Reference:</b> [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [[044] Bridge H: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 
 ---
 
 ## 1. Experiment Setup (Zero Free Parameters)
 
-From <mention url="https://app.notion.com/p/43e90e851bce81babc54d77c13df4768">[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy</mention> we take the even rank-1 lattice <code>Λ = ⟨v⟩</code> (<code>v = P − S − 2F</code>, <code>|v²| = 4</code>, discriminant group <code>A_M ≅ ℤ/4ℤ</code>) of our elliptic K3 surface <code>y² = x³ + (t⁸ − 1)x + t¹²</code> with the vacuum theta series:
+From [[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) we take the even rank-1 lattice <code>Λ = ⟨v⟩</code> (<code>v = P − S − 2F</code>, <code>|v²| = 4</code>, discriminant group <code>A_M ≅ ℤ/4ℤ</code>) of our elliptic K3 surface <code>y² = x³ + (t⁸ − 1)x + t¹²</code> with the vacuum theta series:
 
 - <code>Θ_{⟨v⟩}(τ) = ∑_{n ∈ ℤ} q^{2 n²} = 1 + 2 q² + 2 q⁸ + 2 q¹⁸ + …</code> (<code>q = e^{2πi τ}</code>)
 

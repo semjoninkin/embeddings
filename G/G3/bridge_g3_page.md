@@ -1,6 +1,6 @@
 **Status:** Completed — Clean Falsification Test Executed (Zero Free Parameters; `k3_bridge_g3_monodromy_hamiltonian.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) · [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md) · [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../G2/bridge_g2_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 
 ---
 
@@ -58,7 +58,7 @@ The direct partition function `Z_H(β)` depends only on `Im(τ)` (the points `0.
 
 - **Confirmed directly from the dynamics of `H_TBG`:** `C = +1.000000`, the unit defect `+1` around AB (`winding = +1.000000000000`), the Wilson spectral flow `|dW₁/dk₂| = 1`, and exactly `1` chiral branch per edge of the cylinder (`c = 1`, `U(1)₁`).
 - **Ruled out for a single non-interacting bilayer:** the dynamics of the single Hamiltonian `H_TBG` by itself (without intermediate theta series and without an external K3 surface) gives a **strictly Abelian rank-1 `U(1)` holonomy** (`|W₁ W₂ W₁⁻¹ W₂⁻¹ − 1| = 4.441 × 10⁻¹⁶`) and **does NOT generate** the non-Abelian braid group `B₂₄`, the 24 Picard–Lefschetz parabolic matrices, or the 4-sector level `U(1)₄`.
-- **What is physically required to reach `U(1)₄` and `B₂₄`:** additional structure beyond a single non-interacting layer — electron–electron interactions / fractional filling `ν = 1/4` (fractional Chern insulator, reserved in `G5`) and/or a family of 24 independent defects (as in the algebraic construction of [Bridge F3](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)).
+- **What is physically required to reach `U(1)₄` and `B₂₄`:** additional structure beyond a single non-interacting layer — electron–electron interactions / fractional filling `ν = 1/4` (fractional Chern insulator, reserved in `G5`) and/or a family of 24 independent defects (as in the algebraic construction of [Bridge F3](../../F/F3/bridge_f3_page.md)).
 
 ### 6) Unverified hypotheses (remark)
 
@@ -507,11 +507,11 @@ if __name__ == "__main__":
 
 ## 4. Related Pages (Full Bridge Spine)
 
-- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4)
-- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa)
-- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c)
-- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)
-- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)
-- [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f)
+- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md)
+- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md)
+- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../G2/bridge_g2_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md)
+- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md)
+- [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
 - [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

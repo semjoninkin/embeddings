@@ -1,6 +1,6 @@
 **Status:** completed and verified (`B_ext = 0`, zero free parameters, computation time `66.58 s`).
 **Format:** clean Unicode, no LaTeX.
-**Related pages:** [Bridge JXZ: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](https://app.notion.com/p/43f90e851bce81fba360e08f539d1e39) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [Bridge JXY: [Pre-Zeta] Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) · [Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d)
+**Related pages:** [Bridge JXZ: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](../bridge_jxz_page.md) · [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](../../JX/JX1/bridge_jx1_page.md) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](../../J1/bridge_j1_page.md) · [Bridge JXY: [Pre-Zeta] Hypothesis](../../JXY/bridge_jxy_page.md) · [Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE](../../JXY/JXY1/bridge_jxy1_page.md)
 
 ---
 

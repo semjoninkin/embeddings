@@ -23,8 +23,8 @@ Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses a local copy of th
 
 ## Addendum: Notion pages of the JX branch
 
-- [\[044\] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](https://app.notion.com/p/43f90e851bce810ca3aaedfbb42b5de2) — thesis page of the hypothesis: `bridge_jx_page.md`
-- [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) — experiment page: `bridge_jx1_page.md`
+- [\[044\] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](bridge_jx_page.md) — thesis page of the hypothesis: `bridge_jx_page.md`
+- [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) — experiment page: `bridge_jx1_page.md`
 
 The previously verified files of this folder were not modified; only these two page texts were added.
 

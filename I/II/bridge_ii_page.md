@@ -1,6 +1,6 @@
 # [044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking
 
-Status: hypothesis, not run, no scripts.<br>Format: clean Unicode, no LaTeX.<br>Cross-references: [Bridge I3: 2D Multi-Defect Configuration — KMS Dynamics](https://app.notion.com/p/43e90e851bce81118da1c97c3db37983) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](https://app.notion.com/p/43e90e851bce8189a328d806801abbad) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](https://app.notion.com/p/43e90e851bce818b9dbee6f1b7131dc5) · [Bridge I](https://app.notion.com/p/43e90e851bce81449c13c5d48a4bd419) · [Bridge I4 (reserved)](https://app.notion.com/p/43e90e851bce812ea890f83b8ecaf252)
+Status: hypothesis, not run, no scripts.<br>Format: clean Unicode, no LaTeX.<br>Cross-references: [Bridge I3: 2D Multi-Defect Configuration — KMS Dynamics](../I3/bridge_i3_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md) · [Bridge I](../bridge_i_page.md) · [Bridge I4 (reserved)](../I4/bridge_i4_page.md)
 
 ---
 

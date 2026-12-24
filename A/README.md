@@ -1,6 +1,6 @@
 # A/ — Bridge A: Borcherds Products and Kudla-Millson Theta on K3
 
-Notion: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)
+Notion: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](bridge_a_page.md)
 
 The Bridge A page combines three directions (Direction 1–3), all with the status Verified, zero free parameters:
 

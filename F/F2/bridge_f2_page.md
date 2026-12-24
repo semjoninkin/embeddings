@@ -1,12 +1,12 @@
 **Status:** Completed — Clean Test Executed (Zero Free Parameters; `k3_bridge_f2_odd_sector.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60) · [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 
 ---
 
 ## 1. Working hypothesis and setup of the clean test (zero free parameters)
 
-In [Bridge F1](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60), the vacuum theta series `Θ_{⟨v⟩}(q)` from [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) was decomposed as `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, and in [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa), in the flat band of the twisted bilayer at the verified magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`), a vortex zero with phase winding `+1` was found at the AB-stacking point `(1/3, 2/3)`.
+In [Bridge F1](../F1/bridge_f1_page.md), the vacuum theta series `Θ_{⟨v⟩}(q)` from [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) was decomposed as `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, and in [Bridge G1](../../G/G1/bridge_g1_page.md), in the flat band of the twisted bilayer at the verified magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`), a vortex zero with phase winding `+1` was found at the AB-stacking point `(1/3, 2/3)`.
 
 In `Bridge F2`, with not a single free parameter, the following were checked:
 1. Whether the decompositions of the odd and complementary `U(1)₄` sectors — `θ₂(τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2`, `θ₁(τ) = θ₃(τ) = ϑ₂(0 | τ) / 2`, the half-period shift `ϑ₃(z + (1 + τ)/2 | τ) = i q^{−1/8} e^{−iπ z} ϑ₁(z | τ)`, and the identity `∂_z ϑ₁(0 | τ) = 2π η(τ)³` — hold at all **six points of the upper half-plane** from `Bridge F1` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, and the hexagonal torus `τ = e^{2πi/3}`).
@@ -387,28 +387,28 @@ if __name__ == "__main__":
 
 ## 4. Related Pages (Full Bridge Spine)
 
-- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e)
-- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)
-- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4)
-- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa)
-- [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](https://app.notion.com/p/43e90e851bce81c88c70feb31daee014)
-- [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f)
-- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568)
-- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](https://app.notion.com/p/43e90e851bce819aa781f19da27a8739)
-- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](https://app.notion.com/p/43e90e851bce814aaeb4cfe08a221126)
-- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](https://app.notion.com/p/43e90e851bce81569e0dfd19f1e1ca1b)
-- [Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3)
-- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17)
-- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396)
-- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90)
-- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f)
-- [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](https://app.notion.com/p/43e90e851bce81c38d00d0311cd360f2)
-- [Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](https://app.notion.com/p/43e90e851bce8163b6ebe5d3bf730483)
-- [Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](https://app.notion.com/p/43e90e851bce8199b9f2ce2d2869373b)
-- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](https://app.notion.com/p/43e90e851bce8190b59acdebd758788c)
-- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7)
-- [Bridge B: V_odd Galois Motive and Automorphic Form](https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2)
-- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md)
+- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F1/bridge_f1_page.md)
+- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../../G/bridge_g_page.md)
+- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../../G/G1/bridge_g1_page.md)
+- [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](../../G/G1/bridge_g1_analysis_page.md)
+- [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../../E/bridge_e_page.md)
+- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../../E/E1/bridge_e1_page.md)
+- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](../../E/E1/bridge_e1_analysis_page.md)
+- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../../E/E2/bridge_e2_page.md)
+- [Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../../E/E2/bridge_e2_analysis_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../../E/E3/bridge_e3_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../../E/E3/bridge_e3_analysis_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md)
+- [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../../D/D1/bridge_d1_analysis_page.md)
+- [Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](../../D/D2/bridge_d2_page.md)
+- [Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](../../D/D3/bridge_d3_page.md)
+- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../../D/D3/bridge_d3_analysis_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
+- [Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
 - [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 - [Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201)

@@ -202,5 +202,5 @@ print("Intertwining U:", np.linalg.norm(U2 - U1), "Hurwitz:", p1, p2, "24-fiber:
 
 ## Related Pages
 
-- <mention url="https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f">[044] Bridge H: Jacobi Identities and Theta Functions</mention>
-- <mention url="https://app.notion.com/p/43e90e851bce815f814ef88d8248021e">[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series</mention>
+- [[044] Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md)
+- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)

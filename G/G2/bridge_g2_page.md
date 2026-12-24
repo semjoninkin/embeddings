@@ -1,12 +1,12 @@
 **Status:** Completed — Clean Test Executed (Zero Free Parameters; `k3_bridge_g2_edge_theta3.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md) · [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 
 ---
 
 ## 1. Thesis of `Bridge G2` (closing the loop “`ϑ₁` in the 2D bulk ↔ `ϑ₃` on the 1D edge” via KMS)
 
-In [Bridge G1](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa) and [Bridge F2](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) it was confirmed that in the two-dimensional flat band of the twisted bilayer at the magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`, hexagonal torus `τ = e^{2πi/3}`) there lives an **odd unit defect** (`unit defect`, a `ϑ₁`-type vortex `+1` at the AB-stacking point `(1/3, 2/3)`), while the 2D bulk partition function `Z_TBG(β)` itself does not generate the even series `ϑ₃`.
+In [Bridge G1](../G1/bridge_g1_page.md) and [Bridge F2](../../F/F2/bridge_f2_page.md) it was confirmed that in the two-dimensional flat band of the twisted bilayer at the magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`, hexagonal torus `τ = e^{2πi/3}`) there lives an **odd unit defect** (`unit defect`, a `ϑ₁`-type vortex `+1` at the AB-stacking point `(1/3, 2/3)`), while the 2D bulk partition function `Z_TBG(β)` itself does not generate the even series `ϑ₃`.
 
 In `Bridge G2`, without free parameters, the following were checked:
 1. The Chern number of the flat band `C = +1` directly from the twisted-bilayer Hamiltonian `dim H = 244` (`α₁ = 0.58566356`, `θ₁ = 1.06326°`) and the remote gap `Δ_remote` at the `K` point.
@@ -53,7 +53,7 @@ In `Bridge G2`, without free parameters, the following were checked:
   - `corr(|ψ₂(u, 0)|, half-period-shifted |ϑ₃|) = +0.993745` (`99.37%`),
   - relative discrepancy between them along the boundary: **`6.322 × 10⁻¹⁶`**.
 
-> **Unit defect from F2 confirmed numerically as a consequence of G2:** the unit defect (`unit defect`, vortex `+1`) from [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506) was confirmed numerically as a consequence of the `Bridge G2` experiment: the boundary correlation `+0.993745` (`99.37%`) with the covariant `|ϑ₁(z − z_AB)|` shows that the unit defect predicted in `F2` arises from the “bulk–boundary” calculation in `G2` not as an input condition, but as a derived result.
+> **Unit defect from F2 confirmed numerically as a consequence of G2:** the unit defect (`unit defect`, vortex `+1`) from [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) was confirmed numerically as a consequence of the `Bridge G2` experiment: the boundary correlation `+0.993745` (`99.37%`) with the covariant `|ϑ₁(z − z_AB)|` shows that the unit defect predicted in `F2` arises from the “bulk–boundary” calculation in `G2` not as an input condition, but as a derived result.
 - **Outcome:** the “bulk–boundary” correspondence loop under KMS is **closed numerically without free parameters**: the 2D bulk of the twisted bilayer gives exact `C = +1` and a `ϑ₁`-type unit defect `+1`, while the 1D chiral edge of this same `C = +1` sector is exponentially localized (`ξ_edge = 1.4427 L_M`, `R² = 1.0`) and reproduces the even KMS character `χ₀ = (ϑ₃ + ϑ₄)/(2η)` to `3.2 × 10⁻¹⁶` at all 6 points.
 - **Honest methodological caveat:** the open cylinder (`N_y = 24`) in this test models the effective `C = +1` sector of the flat band with the exact gap `Δ_remote = 0.788087` from `Bridge G1` (rather than the full continuum problem with a microscopic edge of the moiré superlattice), and the transition to real non-chiral graphene (`w₀ > 0`) and `tMoTe₂` is moved to the reserved experiments `G4` and `G5`.
 
@@ -486,15 +486,15 @@ if __name__ == "__main__":
 
 ## 4. Related Pages (Full Bridge Spine)
 
-- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4)
-- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa)
-- [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](https://app.notion.com/p/43e90e851bce81c88c70feb31daee014)
-- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](https://app.notion.com/p/43e90e851bce815f814ef88d8248021e)
-- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60)
-- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506)
-- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](https://app.notion.com/p/43f90e851bce818da495df8969cf815a)
-- [Reference: Jacobi Identities and Theta Functions](https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f)
-- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90)
+- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md)
+- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md)
+- [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](../G1/bridge_g1_analysis_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
+- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md)
+- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md)
+- [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
 - [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 - [Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201)

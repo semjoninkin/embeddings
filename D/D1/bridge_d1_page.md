@@ -1,6 +1,6 @@
 # [044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes
 
-> <b>Status: Bridge D — Experiment 13 (Test 1) Verified (Open-Boundary Hofstadter Cylinder </b><b><code>Φ = 1/4, 1/8</code></b><b>, Exact Bulk–Edge Chirality </b><b><code>±1 = |C₀|</code></b><b>, and IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> </b><b><code>S</code></b><b>-Duality to </b><b><code>10⁻¹⁵</code></b><b>; Zero Free Parameters)</b><br />This page deepens <mention url="https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7">[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary</mention> into the physical mechanism of <b>bulk–edge correspondence</b>: how the exact <code>SL(2, ℤ)</code> modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.
+> <b>Status: Bridge D — Experiment 13 (Test 1) Verified (Open-Boundary Hofstadter Cylinder </b><b><code>Φ = 1/4, 1/8</code></b><b>, Exact Bulk–Edge Chirality </b><b><code>±1 = |C₀|</code></b><b>, and IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> </b><b><code>S</code></b><b>-Duality to </b><b><code>10⁻¹⁵</code></b><b>; Zero Free Parameters)</b><br />This page deepens [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md) into the physical mechanism of <b>bulk–edge correspondence</b>: how the exact <code>SL(2, ℤ)</code> modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.
 
 ---
 
