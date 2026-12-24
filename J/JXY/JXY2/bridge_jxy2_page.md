@@ -26,3 +26,4 @@ The goal of the future experiment <code>Bridge JXY2</code> is to test the mechan
 ## 3. Status
 
 - Status: stub / reserved, not run. No scripts have been created yet.
+- Update: the experiment script [`k3_bridge_jxy2_spin_valley_qahe.py`](./k3_bridge_jxy2_spin_valley_qahe.py) is written and awaiting execution (calculations not run yet; no run logs or PNG diagrams yet).
