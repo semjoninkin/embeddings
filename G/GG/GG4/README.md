@@ -15,4 +15,5 @@
 - Predecessor: [Bridge GG1](../GG1/bridge_gg1_page.md)
 - Rotating extension: [Bridge GG5](../GG5/bridge_gg5_page.md)
 - Effective metric / Hawking bridge: [Bridge GG3](../GG3/bridge_gg3_page.md)
+- Comparison with EHT observations: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

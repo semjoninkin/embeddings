@@ -14,4 +14,5 @@
 - Parent: [Bridge GG](../bridge_gg_page.md)
 - Predecessor: [Bridge GG1](../GG1/bridge_gg1_page.md)
 - Static counterpart: [Bridge GG4](../GG4/bridge_gg4_page.md)
+- Comparison with EHT observations: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
