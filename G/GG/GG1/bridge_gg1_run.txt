@@ -1,0 +1,7 @@
+Bridge GG1 run
+Block 1: n_vertices = 5, n_edges = 2, n_faces = 1, interior_degree4_fraction = 0, face7_fraction = 1, edge_length_mean = 1.3661, edge_length_spread = 0.928014
+Block 2: Q_BP = -0.999910; Q_sk(z) = (-0.266, -1.000), (-0.180, -1.000), (-0.093, -1.000), (-0.007, -1.000), (0.080, 0.000), (0.166, 0.000), (0.253, 0.000), (0.339, 0.000), (0.426, 0.000)
+Block 2 projection: winding_W = 1, u1_holonomy_phase_over_pi = 1, holonomy_rank = 1, abelian_commutator_norm = 0
+Block 3 (1 defects): commutator_norm_F = 5.20232e-16, non_abelian = 0, kms_entropy_beta_0.25 = 2.24802, kms_entropy_beta_0.5 = 2.10237, kms_entropy_beta_1 = 1.7007, kms_entropy_beta_2 = 1.10211, kms_entropy_beta_4 = 0.747416
+Block 3 (2 defects): commutator_norm_F = 3.5846e-16, non_abelian = 0, kms_entropy_beta_0.25 = 2.24852, kms_entropy_beta_0.5 = 2.10884, kms_entropy_beta_1 = 1.75281, kms_entropy_beta_2 = 1.2332, kms_entropy_beta_4 = 0.660881
+Figures: bridge_gg1_bobber_3d.png, bridge_gg1_rainbow.png

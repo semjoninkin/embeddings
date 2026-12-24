@@ -1,6 +1,6 @@
 # [044] Bridge GG1: 3D Chiral Bobber in \{7, 3, 3\} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy
 
-**Status:** Reserved, not run yet (script skeleton prepared in GitHub; no calculations have been run).<br>**Format:** clean Unicode, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG1](https://app.notion.com/p/44090e851bce816ab2f0d2dbadcee19c)
+**Status:** Run completed (exit code 0). Verdict: partial / null — the single bobber (`Q_BP = −0.999910`, `Q_sk(z)` jump `−1 → 0`) and the 2D projection (`W = +1`, Abelian `U(1)`) pass, but the `{7, 3, 3}` patch was not built correctly (5 vertices, 2 edges, 1 face), the 3-defect case was not computed, and `‖[U_1, U_2]‖_F ≈ 10⁻¹⁶` for 1 and 2 defects (Abelian / null). See section 8.<br>**Format:** clean Unicode, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG1](https://app.notion.com/p/44090e851bce816ab2f0d2dbadcee19c)
 
 ---
 
@@ -61,9 +61,44 @@ All parameters are fixed geometric or minimal-model definitions, **with zero par
 
 ## 6. Files in GitHub (`semjoninkin/massgap`, `G/GG/GG1/`)
 
-- Script (skeleton): [k3_bridge_gg1_bobber_3d.py](./k3_bridge_gg1_bobber_3d.py)
+- Script: [k3_bridge_gg1_bobber_3d.py](./k3_bridge_gg1_bobber_3d.py)
+- Run log: [bridge_gg1_run.txt](./bridge_gg1_run.txt)
+- Main figure: [bridge_gg1_bobber_3d.png](./bridge_gg1_bobber_3d.png)
+- Rainbow diagnostic: [bridge_gg1_rainbow.png](./bridge_gg1_rainbow.png)
 - Folder README: [README.md](./README.md)
-- Only the syntax (`py_compile`) and the module import have been checked; no calculations have been run. A run happens only after a green light.
+
+---
+
+## 8. Run results (honest summary)
+
+Sources: [bridge_gg1_run.txt](./bridge_gg1_run.txt), [k3_bridge_gg1_bobber_3d.py](./k3_bridge_gg1_bobber_3d.py).
+
+![Bridge GG1 main four-panel figure](./bridge_gg1_bobber_3d.png)
+
+![Bridge GG1 rainbow diagnostic](./bridge_gg1_rainbow.png)
+
+### Block 1 — `{7, 3, 3}` patch: failed
+
+`n_vertices = 5`, `n_edges = 2`, `n_faces = 1`, `interior_degree4_fraction = 0`, `face7_fraction = 1`, `edge_length_mean = 1.3661`, `edge_length_spread = 0.928014` (`N_shell = 3`). The orbit construction produced only 5 vertices and 2 edges; no interior vertex has degree 4 and the hyperbolic edge lengths are not equal. Panel (a) shows this small fragment, and panel (b) shows the bobber field sampled on its 5 vertices. The Block 1 confirmation criterion is not met, so the graph-based parts of Blocks 2–3 rest on a defective geometry.
+
+### Block 2 — single bobber: passed; 2D projection: passed
+
+- `Q_BP = −0.999910`: `|Q_BP| = 1` within tolerance `0.05`; the measured sign is negative for the set chirality `+1`.
+- `Q_sk(z)`: `(−0.266, −1.000)`, `(−0.180, −1.000)`, `(−0.093, −1.000)`, `(−0.007, −1.000)`, `(0.080, 0.000)`, `(0.166, 0.000)`, `(0.253, 0.000)`, `(0.339, 0.000)`, `(0.426, 0.000)` — `−1` below `z_BP` and `0` above, with the expected jump (panel c).
+- 2D projection: `winding_W = 1`, `u1_holonomy_phase_over_pi = 1`, `holonomy_rank = 1`, `abelian_commutator_norm = 0`. Caveat: the projection rank and commutator are fixed constants in the script (a rank-1 phase is Abelian by construction), not independently measured.
+- The additional control without a Bloch point (uniform tube, `Q_BP = 0`) is not in the run output.
+- Rainbow diagnostic: slices `z − z_BP = −0.20` and `−0.05` show the skyrmion colour wheel with a dark core shrinking toward the Bloch point; slices `+0.05` and `+0.20` show the uniform `n = +ẑ` region, where the in-plane component vanishes and the azimuth (hue) is undefined, giving a two-tone split.
+
+### Block 3 — 1 and 2 defects: Abelian / null; 3 defects: not computed
+
+- 1 defect: `‖[U_1, U_2]‖_F = 5.20232e-16`, `non_abelian = 0`.
+- 2 defects: `‖[U_1, U_2]‖_F = 3.5846e-16`, `non_abelian = 0`.
+- 3 defects: not computed, because the central vertex has only one edge neighbour in the defective patch (the script adds this case only when there are at least two neighbours).
+- KMS von Neumann entropy `S(ρ(β))` for `β = 0.25, 0.5, 1, 2, 4`: 1 defect `2.24802, 2.10237, 1.7007, 1.10211, 0.747416`; 2 defects `2.24852, 2.10884, 1.75281, 1.2332, 0.660881`. The planned comparison with decoupled single defects (factorization / mutual information) and the decoupled control are not in the output, so the emergence of a KMS state from the defect-defect interaction is not tested.
+
+### Verdict
+
+The constructed field is a bobber (`|Q_BP| = 1`, skyrmion jump), and its 2D projection collapses into a vortex with `W = +1` and an Abelian `U(1)` holonomy. Non-Abelian monodromy is **not** observed: the commutator norms are at round-off level. Because the `{7, 3, 3}` patch failed its diagnostics and the 3-defect case is missing, this null result does not yet conclusively test the `Bridge GG` thesis on the primacy of non-Abelianness in 3D. No parameters were changed after the run.
 
 ---
 
