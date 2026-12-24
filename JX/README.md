@@ -3,7 +3,7 @@
 Второй этап цепочки **J/ → JX/ → JXY/**. Полная модель Бистрицера–Макдональда, B_ext = 0, без подгонки.
 
 Файлы:
-- `k3_bridge_jx1_real_graphene.py` — скрипт этапа JX1. Импортирует `../shared/`. Отличия от исходника: только repo-relative `sys.path` и вывод в эту папку.
+- `k3_bridge_jx1_real_graphene.py` — скрипт этапа JX1. Импортирует `../lattice/`. Отличия от исходника: только repo-relative `sys.path` и вывод в эту папку.
 - `bridge_jx1_real_graphene_run.txt` — лог прогона (повторный прогон 2026-12-24).
 - `bridge_jx1_real_graphene.png` — основная 4-панельная диагностика.
 - `bridge_jx1_rainbow.png` — 4-панельная 2D-радужная диагностика.
