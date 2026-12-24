@@ -38,7 +38,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 _REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
-sys.path.insert(0, os.path.join(_REPO_DIR, "lattice"))  # lattice / vortex-monodromy helper
+sys.path.insert(0, os.path.join(_REPO_DIR, "."))  # lattice / vortex-monodromy helper
 
 # Reused verbatim from Bridge G3 / I1-I4 (zero free parameters):
 from k3_bridge_i1_defect_configuration import (

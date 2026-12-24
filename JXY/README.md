@@ -3,7 +3,7 @@
 Третий этап цепочки **J/ → JX/ → JXY/**. B_ext = 0, без подгонки.
 
 Файлы:
-- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель из `../JX/k3_bridge_jx1_real_graphene.py` и помощник из `../lattice/` через repo-relative `sys.path`. Отличия от исходника: только `sys.path` и вывод в эту папку.
+- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель из `../JX/k3_bridge_jx1_real_graphene.py` и помощник из локальной папке через repo-relative `sys.path`. Отличия от исходника: только `sys.path` и вывод в эту папку.
 - `bridge_jxy1_run.txt` — лог прогона (повторный прогон 2026-12-24).
 - `bridge_jxy1_topological_insulator.png` — Фигура 1, основная 4-панельная диагностика.
 - `bridge_jxy1_rainbow.png` — Фигура 2, 4-панельная 2D-радужная диагностика.
