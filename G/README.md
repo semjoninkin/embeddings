@@ -5,7 +5,6 @@ Notion:
 - [\[044\] Bridge G1: Twisted Bilayer Hexagonal Lattice](https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa)
 - [\[044\] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c)
 - [\[044\] Bridge G3: Direct Hamiltonian Monodromy](https://app.notion.com/p/43f90e851bce8189a328d806801abbad)
-- [\[044\] Bridge GG: 3D Bulk Defect Geometry](https://app.notion.com/p/43f90e851bce818b9dbee6f1b7131dc5)
 
 Результаты (нуль свободных параметров, кроме физического угла скрутки θ):
 - **G1** (`k3_bridge_g_twisted_bilayer.py`, Experiment 20): первый магический угол α₁ = 0.58566356 (θ₁ = 1.06326°), плоская зона max E₀(k) = 2.968 × 10⁻⁸; намотка ψ₂ вокруг AB = +1; энтропия KMS плоской зоны = ln 2.
@@ -27,7 +26,6 @@ Notion:
 - `bridge_g_page.md` — текст страницы Notion
 - `bridge_g_twisted_bilayer.png` — диаграмма
 - `bridge_g_twisted_bilayer_run.txt` — лог прогона
-- `bridge_gg_page.md` — текст страницы Notion
 - `k3_bridge_g2_edge_theta3.py` — скрипт
 - `k3_bridge_g3_monodromy_hamiltonian.py` — скрипт
 - `k3_bridge_g_twisted_bilayer.py` — скрипт

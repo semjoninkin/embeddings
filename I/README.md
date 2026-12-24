@@ -6,7 +6,6 @@ Notion:
 - [\[044\] Bridge I2: 2D Lattice of Defects](https://app.notion.com/p/43f90e851bce81d49f6ee194a3b162dc)
 - [\[044\] Bridge I3: KMS Dynamics](https://app.notion.com/p/43f90e851bce81118da1c97c3db37983)
 - [\[044\] Bridge I4: Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce812ea890f83b8ecaf252)
-- [\[044\] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce8158b6d6d0ca86480aad)
 
 Результаты (нуль свободных параметров):
 - **I1**: 4 единичных дефекта в 2D дают неабелевы матрицы Берри Вильчека–Зи ранга 2 (‖[U₁, U₂]‖_F = 1.414214); при ν = 1/4 — точное 4-кратное вырождение U(1)₄ (d_gs = 4), W₁W₂ = (−i)W₂W₁.
@@ -35,7 +34,6 @@ Notion:
 - `bridge_i4_landau_levels_run.txt` — лог прогона
 - `bridge_i4_page.md` — текст страницы Notion
 - `bridge_i_page.md` — текст страницы Notion
-- `bridge_ii_page.md` — текст страницы Notion
 - `k3_bridge_i1_defect_configuration.py` — скрипт
 - `k3_bridge_i2_defect_lattice.py` — скрипт
 - `k3_bridge_i3_kms_dynamics.py` — скрипт
