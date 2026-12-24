@@ -1,0 +1,50 @@
+Bridge GG6 run (empirical benchmark against published EHT data: M87* and Sgr A*)
+Inputs: GG4 log parsed: ../GG4/bridge_gg4_run.txt
+Inputs: GG5 log parsed: ../GG5/bridge_gg5_run.txt (10 shadow rows)
+Inputs: parsed-vs-fallback mismatches (> 5e-06): 0
+GG4 inputs: d / r_g = 10.39230, r_ph / r_H = 1.5000000, circularity = 1.00000000
+Published EHT delta bounds (68%):
+  M87*: delta = -0.01 +0.17 -0.17 -> 1sigma [-0.18, +0.16]  (Psaltis et al. 2020, PRL 125, 141104 (68%); quoted as delta = -0.01 +- 0.17 in Kocherlakota et al. 2021)
+  Sgr A* (VLTI): delta = -0.08 +0.09 -0.09 -> 1sigma [-0.17, +0.01]  (EHT Sgr A* Paper VI, ApJL 930, L17 (2022), 68%)
+  Sgr A* (Keck): delta = -0.04 +0.09 -0.10 -> 1sigma [-0.14, +0.05]  (EHT Sgr A* Paper VI, ApJL 930, L17 (2022), 68%)
+Block 1 Schwarzschild reference d / r_g = 6 sqrt3 = 10.39230
+Block 1 table: model, d / r_g, delta, z(M87*), z(Sgr A* VLTI), z(Sgr A* Keck), chi2(3 datasets), inside all 1sigma
+  GG4 static: d / r_g = 10.39230, delta = -0.00000, z(M87*) = 0.059, z(Sgr A* (VLTI)) = 0.889, z(Sgr A* (Keck)) = 0.444, chi2 = 0.9911, inside all = True
+  GG5 a_*=0.00 i=17: d / r_g = 10.39230, delta = -0.00000, z(M87*) = 0.059, z(Sgr A* (VLTI)) = 0.889, z(Sgr A* (Keck)) = 0.444, chi2 = 0.9911, inside all = True
+  GG5 a_*=0.30 i=17: d / r_g = 10.34096, delta = -0.00494, z(M87*) = 0.030, z(Sgr A* (VLTI)) = 0.834, z(Sgr A* (Keck)) = 0.390, chi2 = 0.8482, inside all = True
+  GG5 a_*=0.60 i=17: d / r_g = 10.17756, delta = -0.02066, z(M87*) = 0.063, z(Sgr A* (VLTI)) = 0.659, z(Sgr A* (Keck)) = 0.215, chi2 = 0.4848, inside all = True
+  GG5 a_*=0.90 i=17: d / r_g = 9.84880, delta = -0.05230, z(M87*) = 0.249, z(Sgr A* (VLTI)) = 0.308, z(Sgr A* (Keck)) = 0.123, chi2 = 0.1718, inside all = True
+  GG5 a_*=0.95 i=17: d / r_g = 9.76589, delta = -0.06028, z(M87*) = 0.296, z(Sgr A* (VLTI)) = 0.219, z(Sgr A* (Keck)) = 0.203, chi2 = 0.1766, inside all = True
+  GG5 a_*=0.00 i=90: d / r_g = 10.39230, delta = -0.00000, z(M87*) = 0.059, z(Sgr A* (VLTI)) = 0.889, z(Sgr A* (Keck)) = 0.444, chi2 = 0.9911, inside all = True
+  GG5 a_*=0.30 i=90: d / r_g = 10.36556, delta = -0.00257, z(M87*) = 0.044, z(Sgr A* (VLTI)) = 0.860, z(Sgr A* (Keck)) = 0.416, chi2 = 0.9149, inside all = True
+  GG5 a_*=0.60 i=90: d / r_g = 10.27612, delta = -0.01118, z(M87*) = 0.007, z(Sgr A* (VLTI)) = 0.765, z(Sgr A* (Keck)) = 0.320, chi2 = 0.6873, inside all = True
+  GG5 a_*=0.90 i=90: d / r_g = 10.06638, delta = -0.03136, z(M87*) = 0.126, z(Sgr A* (VLTI)) = 0.540, z(Sgr A* (Keck)) = 0.096, chi2 = 0.3171, inside all = True
+  GG5 a_*=0.95 i=90: d / r_g = 9.99784, delta = -0.03796, z(M87*) = 0.164, z(Sgr A* (VLTI)) = 0.467, z(Sgr A* (Keck)) = 0.023, chi2 = 0.2458, inside all = True
+  Newtonian null: d / r_g = 4.00000, delta = -0.61510, z(M87*) = 3.559, z(Sgr A* (VLTI)) = 5.946, z(Sgr A* (Keck)) = 5.751, chi2 = 81.0930, inside all = False
+Block 1 GG5 delta range: [-0.06028, -0.00000]
+Block 1 checks: gg4_within_m87_1sigma = True, gg4_within_sgra_1sigma = True, gg5_all_spins_within_eht_1sigma = True, newtonian_null_rejected_by_eht = True
+Block 1 verdict: PASS
+Block 2 EHT M87* bounds: axial ratio < 4:3 (axis ratio > 0.7500), deviation from circularity <~ 0.10
+Block 2 table: i, a_*, axis ratio, axial ratio, 1 - axis ratio, D-shape asymmetry
+  i = 17 deg, a_* = 0.00: axis ratio = 1.000000, axial ratio = 1.000000, 1 - axis ratio = 0.000000, asymmetry = 0.000000
+  i = 17 deg, a_* = 0.30: axis ratio = 0.997328, axial ratio = 1.002679, 1 - axis ratio = 0.002672, asymmetry = 0.035081
+  i = 17 deg, a_* = 0.60: axis ratio = 0.995138, axial ratio = 1.004886, 1 - axis ratio = 0.004862, asymmetry = 0.071960
+  i = 17 deg, a_* = 0.90: axis ratio = 0.991265, axial ratio = 1.008812, 1 - axis ratio = 0.008735, asymmetry = 0.122503
+  i = 17 deg, a_* = 0.95: axis ratio = 0.987329, axial ratio = 1.012834, 1 - axis ratio = 0.012671, asymmetry = 0.134558
+  i = 90 deg, a_* = 0.00: axis ratio = 1.000000, axial ratio = 1.000000, 1 - axis ratio = 0.000000, asymmetry = 0.000000
+  i = 90 deg, a_* = 0.30: axis ratio = 0.994405, axial ratio = 1.005626, 1 - axis ratio = 0.005595, asymmetry = 0.117371
+  i = 90 deg, a_* = 0.60: axis ratio = 0.976074, axial ratio = 1.024512, 1 - axis ratio = 0.023926, asymmetry = 0.243951
+  i = 90 deg, a_* = 0.90: axis ratio = 0.931145, axial ratio = 1.073947, 1 - axis ratio = 0.068855, asymmetry = 0.412112
+  i = 90 deg, a_* = 0.95: axis ratio = 0.913234, axial ratio = 1.095010, 1 - axis ratio = 0.086766, asymmetry = 0.455838
+Block 2 max D-shape asymmetry: i = 17 deg 0.134558, i = 90 deg 0.455838, ratio = 3.3877
+Block 2 checks: gg4_circularity_passes_eht = True, gg5_m87_inclination_asymmetry_suppressed = True, gg5_edge_on_stronger_than_m87_inclination = True
+Block 2 verdict: PASS
+Block 3 bare GG5 |beta_2| = 1.0000000; static GG4 angle(beta_2) = 0.0 deg
+  M87*: angle(beta_2) in [-163, -127] deg; static GG4 inside = False, distance of 0 deg to band = 127.0 deg; implied gamma_hel = [-81.5, -63.5] deg
+  Sgr A* (as observed): angle(beta_2) in [125, 159] deg; static GG4 inside = False, distance of 0 deg to band = 125.0 deg; implied gamma_hel = [62.5, 79.5] deg
+  Sgr A* (RM derotated): angle(beta_2) in [-168, -85] deg; static GG4 inside = False, distance of 0 deg to band = 85.0 deg; implied gamma_hel = [-84.0, -42.5] deg
+Block 3 |beta_2| ranges: M87* (0.04, 0.07), Sgr A* (0.14, 0.24); bare / max: M87* 14.29, Sgr A* 4.17
+Block 3 checks: static_gg4_radial_ruled_out_by_eht_angle = True, gg5_helical_covers_m87_and_sgra_angle = True, bare_beta2_magnitude_gap_identified = True
+Block 3 verdict: PARTIAL (bare |beta_2| gap expected: vacuum texture lacks Faraday scrambling and beam dilution)
+Overall verdict: PARTIAL (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL)
+Figures: bridge_gg6_eht.png, bridge_gg6_rainbow.png

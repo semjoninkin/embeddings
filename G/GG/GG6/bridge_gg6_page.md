@@ -1,6 +1,6 @@
 # [044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static Schwarzschild analogue:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Rotating Kerr analogue:** [[044] Bridge GG5](../GG5/bridge_gg5_page.md)<br>**3D defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG7/bridge_gg7_page.md)<br>**Synthesis of the GG chain:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG6](https://app.notion.com/p/44090e851bce8199802acffdb2aac8a4)<br>**Skeleton script:** [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) · [README.md](./README.md)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL: expected bare `\|β_2\|` magnitude gap).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static Schwarzschild analogue:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Rotating Kerr analogue:** [[044] Bridge GG5](../GG5/bridge_gg5_page.md)<br>**3D defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG7/bridge_gg7_page.md)<br>**Synthesis of the GG chain:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG6](https://app.notion.com/p/44090e851bce8199802acffdb2aac8a4)<br>**Script:** [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) · **Run log:** [bridge_gg6_run.txt](./bridge_gg6_run.txt) · **Figures:** [bridge_gg6_eht.png](./bridge_gg6_eht.png) · [bridge_gg6_rainbow.png](./bridge_gg6_rainbow.png) · [README.md](./README.md)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 **Numbering note:** at the user's request the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (this EHT benchmark) became `GG6`, the former `GG6` (3D bobber lattice) became `GG7`, and the former `GG7` (synthesis) became `GG8`.
 
@@ -94,6 +94,71 @@ EHT convention (M87* Paper VIII): `∠β_2 = 0°` is a radial EVPA pattern, `∠
 - **Magnitude gap:** the bare `\|β_2\| = 1` of the vacuum texture is expected to exceed the observed `\|β_2\|`, because EHT images include plasma Faraday scrambling and finite (`≈ 20 μas`) VLBI beam dilution that `GG5` does not model.
 - **Circularity definitions:** the `GG5` D-shape asymmetry, the axis ratio and the EHT fractional diameter spread are related but not identical measures; comparisons are made with the published axial-ratio and `≲ 10%` bounds.
 
-## 5. Status
+## 5. Results (single unedited run after the user's green light)
 
-Hypothesis and autonomous skeleton script ready; calculation NOT run yet. Only `py_compile` and a dry import were verified. The run (`--run`) is possible only after an explicit green light from the user.
+**Run:** `python3 G/GG/GG6/k3_bridge_gg6_eht_benchmark.py --run`, executed once without edits; exit code `0`, empty stderr; script SHA-256 unchanged (`eacf9491…97f66`); [bridge_gg6_run.txt](./bridge_gg6_run.txt) identical to stdout. Inputs: GG4 and GG5 logs parsed, parsed-vs-fallback mismatches (`> 5e-06`): `0`. Full numbers: [bridge_gg6_run.txt](./bridge_gg6_run.txt).
+
+**Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL).
+
+### Block 1 — shadow deviation δ vs EHT: PASS (4/4 checks)
+
+| Model | `d / r_g` | `δ` | `z` (M87\*) | `z` (Sgr A\*, VLTI) | `z` (Sgr A\*, Keck) | `χ²` (3 datasets) | Inside all 1σ |
+|---|---|---|---|---|---|---|---|
+| GG4 static | 10.39230 | −0.00000 | 0.059 | 0.889 | 0.444 | 0.9911 | yes |
+| GG5 `a_* = 0.00`, `i = 17°` | 10.39230 | −0.00000 | 0.059 | 0.889 | 0.444 | 0.9911 | yes |
+| GG5 `a_* = 0.30`, `i = 17°` | 10.34096 | −0.00494 | 0.030 | 0.834 | 0.390 | 0.8482 | yes |
+| GG5 `a_* = 0.60`, `i = 17°` | 10.17756 | −0.02066 | 0.063 | 0.659 | 0.215 | 0.4848 | yes |
+| GG5 `a_* = 0.90`, `i = 17°` | 9.84880 | −0.05230 | 0.249 | 0.308 | 0.123 | 0.1718 | yes |
+| GG5 `a_* = 0.95`, `i = 17°` | 9.76589 | −0.06028 | 0.296 | 0.219 | 0.203 | 0.1766 | yes |
+| GG5 `a_* = 0.00`, `i = 90°` | 10.39230 | −0.00000 | 0.059 | 0.889 | 0.444 | 0.9911 | yes |
+| GG5 `a_* = 0.30`, `i = 90°` | 10.36556 | −0.00257 | 0.044 | 0.860 | 0.416 | 0.9149 | yes |
+| GG5 `a_* = 0.60`, `i = 90°` | 10.27612 | −0.01118 | 0.007 | 0.765 | 0.320 | 0.6873 | yes |
+| GG5 `a_* = 0.90`, `i = 90°` | 10.06638 | −0.03136 | 0.126 | 0.540 | 0.096 | 0.3171 | yes |
+| GG5 `a_* = 0.95`, `i = 90°` | 9.99784 | −0.03796 | 0.164 | 0.467 | 0.023 | 0.2458 | yes |
+| Newtonian null | 4.00000 | −0.61510 | 3.559 | 5.946 | 5.751 | 81.0930 | no |
+
+- GG5 `δ` range: `[−0.06028, −0.00000]`; all GG4 / GG5 entries lie inside all three EHT 1σ intervals.
+- Newtonian null rejected at `z = 3.559` (M87\*), `5.946` (Sgr A\* VLTI), `5.751` (Sgr A\* Keck).
+- Checks: `gg4_within_m87_1sigma = True`, `gg4_within_sgra_1sigma = True`, `gg5_all_spins_within_eht_1sigma = True`, `newtonian_null_rejected_by_eht = True`.
+
+### Block 2 — circularity / asymmetry: PASS (3/3 checks)
+
+| Inclination | `a_*` | Axis ratio | Axial ratio | 1 − axis ratio | D-shape asymmetry |
+|---|---|---|---|---|---|
+| 17° | 0.00 | 1.000000 | 1.000000 | 0.000000 | 0.000000 |
+| 17° | 0.30 | 0.997328 | 1.002679 | 0.002672 | 0.035081 |
+| 17° | 0.60 | 0.995138 | 1.004886 | 0.004862 | 0.071960 |
+| 17° | 0.90 | 0.991265 | 1.008812 | 0.008735 | 0.122503 |
+| 17° | 0.95 | 0.987329 | 1.012834 | 0.012671 | 0.134558 |
+| 90° | 0.00 | 1.000000 | 1.000000 | 0.000000 | 0.000000 |
+| 90° | 0.30 | 0.994405 | 1.005626 | 0.005595 | 0.117371 |
+| 90° | 0.60 | 0.976074 | 1.024512 | 0.023926 | 0.243951 |
+| 90° | 0.90 | 0.931145 | 1.073947 | 0.068855 | 0.412112 |
+| 90° | 0.95 | 0.913234 | 1.095010 | 0.086766 | 0.455838 |
+
+- The GG4 circularity `1.0` and all GG5 axis ratios (`≥ 0.913`) satisfy the EHT bound axis ratio `> 0.75` (axial ratio `< 4:3`).
+- At the M87\*-like inclination `i = 17°`, `1 − axis ratio ≤ 0.012671`, well below the `≲ 10%` circularity bound, while the edge-on `1 − axis ratio` reaches `0.086766`.
+- Max D-shape asymmetry: `0.134558` (`i = 17°`) vs `0.455838` (`i = 90°`), ratio `3.3877`. The D-shape asymmetry at `i = 17°`, `a_* ≥ 0.9` (`0.122503`, `0.134558`) exceeds `0.10`; it is a different measure (centroid shift relative to the half-width) from the EHT rms circularity deviation, see the caveat in Section 4.
+- Checks: `gg4_circularity_passes_eht = True`, `gg5_m87_inclination_asymmetry_suppressed = True`, `gg5_edge_on_stronger_than_m87_inclination = True`.
+
+### Block 3 — polarization mode β_2: PARTIAL (angle checks pass, bare magnitude gap)
+
+| EHT band | `∠β_2` range | Static GG4 (`0°`) inside | Distance of `0°` to band | Implied `γ_hel = ∠β_2 / 2` |
+|---|---|---|---|---|
+| M87\* | −163° … −127° | no | 127.0° | −81.5° … −63.5° |
+| Sgr A\* (as observed) | 125° … 159° | no | 125.0° | 62.5° … 79.5° |
+| Sgr A\* (RM-derotated) | −168° … −85° | no | 85.0° | −84.0° … −42.5° |
+
+- Static GG4 radial pattern (`∠β_2 = 0°`) is outside every EHT angle band.
+- Helical GG5 sweep `∠β_2 = 2 γ_hel`, `γ_hel ∈ [−90°, +90°]`, covers `[−180°, +180°]` and thus all three bands.
+- Bare magnitude gap: GG5 `\|β_2\| = 1.0000000` vs M87\* `0.04 – 0.07` (ratio bare / max `14.29`) and Sgr A\* `0.14 – 0.24` (ratio `4.17`). Expected, since the vacuum texture lacks plasma Faraday scrambling and VLBI beam dilution; not tuned.
+- Checks: `static_gg4_radial_ruled_out_by_eht_angle = True`, `gg5_helical_covers_m87_and_sgra_angle = True`, `bare_beta2_magnitude_gap_identified = True`. Verdict: `PARTIAL (bare \|β_2\| gap expected: vacuum texture lacks Faraday scrambling and beam dilution)`.
+
+### Figures
+
+- [bridge_gg6_eht.png](./bridge_gg6_eht.png): all 4 panels rendered with data; no blank panels, no clipping at the figure border. Legends in panels 1 and 3 sit over empty plot background without hiding data.
+- [bridge_gg6_rainbow.png](./bridge_gg6_rainbow.png): all 4 panels rendered with data; no blank panels, no border clipping. In panel 3 the legend overlaps the upper-left part of the `∠β_2 = 2 γ_hel` line. Panel 1 shows no EHT 1σ contour lines although its title mentions them: the whole grid (`d / r_g ≈ 9.77 – 10.39`) lies inside all three EHT 1σ intervals, so the contour levels fall outside the data range.
+
+### Interpretation
+
+The GG4 / GG5 shadow size (`δ ∈ [−0.060, 0]`) and the near-circular shape at `i = 17°` are consistent with the published EHT constraints for M87\* and Sgr A\*, and the Newtonian baseline is rejected at `> 3σ`. The EHT `β_2` angles exclude the purely radial static GG4 pattern and are reachable by the helical GG5 texture, but the bare `\|β_2\| = 1` overpredicts the observed amplitude by factors of about 4–14. As stated in Section 4, consistency does not imply uniqueness: GG4 / GG5 share the Schwarzschild / Kerr null-geodesic sector.
