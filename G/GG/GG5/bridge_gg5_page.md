@@ -1,6 +1,6 @@
 # [044] Bridge GG5: Topological Defect as a Rotating Kerr Black Hole
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
@@ -73,10 +73,110 @@ Block verdict: `PASS` if all checks of the block pass, `FAIL` if none passes, ot
 ## 4. Outputs (written on `--run`)
 
 - [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
-- `bridge_gg5_run.txt` — full run log (created on `--run`).
-- `bridge_gg5_kerr.png` — 4 panels: (1) `r_±(a_*)`, `r_erg(π/2)`, `r_ph^±(a_*)`; (2) `κ(a_*)` and `T_H(a_*)`; (3) Bardeen shadow contours at `i = 90°` for all spins vs the GG4 circle; (4) `S_ent(R)` for Kerr, static GG4 and uniform, with an inset of `J_φ`.
-- `bridge_gg5_rainbow.png` — 4 panels: (1) helical Bloch-point field and frame-dragging arrows on the nearest positive equatorial slice `z = z_eq` (dynamically chosen, `+0.5`); (2) simulated Kerr shadow with Doppler-beamed ring at `a_* = 0.9`, `i = 90°`, with spiral polarization ticks; (3) asymmetry and `d / r_g` vs `a_*` at `i = 90°` and `17°`; (4) `\|β_2\|` and `arg β_2` vs `γ_hel`.
+- [bridge_gg5_run.txt](./bridge_gg5_run.txt) — full run log (created on `--run`).
+- [bridge_gg5_kerr.png](./bridge_gg5_kerr.png) — 4 panels: (1) `r_±(a_*)`, `r_erg(π/2)`, `r_ph^±(a_*)`; (2) `κ(a_*)` and `T_H(a_*)`; (3) Bardeen shadow contours at `i = 90°` for all spins vs the GG4 circle; (4) `S_ent(R)` for Kerr, static GG4 and uniform, with an inset of `J_φ`.
+- [bridge_gg5_rainbow.png](./bridge_gg5_rainbow.png) — 4 panels: (1) helical Bloch-point field and frame-dragging arrows on the nearest positive equatorial slice `z = z_eq` (dynamically chosen, `+0.5`); (2) simulated Kerr shadow with Doppler-beamed ring at `a_* = 0.9`, `i = 90°`, with spiral polarization ticks; (3) asymmetry and `d / r_g` vs `a_*` at `i = 90°` and `17°`; (4) `\|β_2\|` and `arg β_2` vs `γ_hel`.
 
 ## 5. Status
 
-Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light). Only `py_compile` and a dry import were performed. GG1–GG4 and GG6–GG8 were not modified.
+Run completed after the user's explicit green light (exit code 0, single run, script unchanged, stderr empty). Overall verdict: **PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS). GG1–GG4 and GG6–GG8 were not modified.
+
+---
+
+## 6. Results
+
+**Run:** `python3 G/GG/GG5/k3_bridge_gg5_kerr.py --run`, executed once after the user's explicit green light, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
+
+**Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); all 13 pre-registered checks are `True`.
+
+**Artifacts:** [bridge_gg5_run.txt](./bridge_gg5_run.txt) (full log) · [bridge_gg5_kerr.png](./bridge_gg5_kerr.png) · [bridge_gg5_rainbow.png](./bridge_gg5_rainbow.png) · [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py)
+
+### 6.1 Block 1 — helical 3D Bloch point and Kerr geometry: PASS
+
+- `Q_BP` for `γ_hel / π = 0, 1/6, 1/3, 1/2`: `+1.0000000` on all five shells (`r = 1 … 5`). `max ‖|Q_BP| − 1| = 1.04·10⁻¹⁴`, `max |Q(γ) − Q(0)| = 9.99·10⁻¹⁶`; diagnostic `max ‖|B| r² − 1| = 1.00·10⁻⁸` (helical).
+- Uniform null control: `Q = 0` and `max|B| = 0` on all five shells.
+
+| a_* | r_+ | r_− | r_erg(π/2) | r_erg(0) | erg gap | Ω_H | ω_eq(r_+) | κ | T_H |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.00 | 2.0000000 | 0.0000000 | 2.0000000 | 2.0000000 | 0.0000000 | 0.0000000 | 0.0000000 | 0.2500000 | 0.0397887 |
+| 0.30 | 1.9539392 | 0.0460608 | 2.0000000 | 1.9539392 | 0.0460608 | 0.0767680 | 0.0767680 | 0.2441067 | 0.0388508 |
+| 0.60 | 1.8000000 | 0.2000000 | 2.0000000 | 1.8000000 | 0.2000000 | 0.1666667 | 0.1666667 | 0.2222222 | 0.0353678 |
+| 0.90 | 1.4358899 | 0.5641101 | 2.0000000 | 1.4358899 | 0.5641101 | 0.3133945 | 0.3133945 | 0.1517839 | 0.0241572 |
+| 0.95 | 1.3122499 | 0.6877501 | 2.0000000 | 1.3122499 | 0.6877501 | 0.3619737 | 0.3619737 | 0.1189750 | 0.0189355 |
+
+- Checks: `Q_BP_invariant_under_helicity = True`, `schwarzschild_limit_exact = True`, `ergosphere_and_dragging_positive = True`, `T_H_monotone_to_extremal = True`, `uniform_null_control_zero = True`.
+- Interpretation: the helical twist leaves the quantized charge exactly `+1`. At `a_* = 0` the Kerr quantities reproduce the Schwarzschild limit exactly (`r_+ = 2M`, `κ = 0.25`, `T_H = 1 / (8π) ≈ 0.0397887`, the GG4 value in GG5 units). With spin the ergosphere opens (`r_erg(π/2) = 2M > r_+`), frame dragging appears (`Ω_H` grows to `0.3619737` at `a_* = 0.95`), and `κ`, `T_H` fall monotonically toward the extremal limit.
+
+### 6.2 Block 2 — photon orbits, Bardeen shadow and spiral `β_2` (EHT pre-check for GG8): PASS
+
+| a_* | r_ph^− | r_ph^+ |
+|---|---|---|
+| 0.00 | 3.0000000 | 3.0000000 |
+| 0.30 | 2.6300260 | 3.3288545 |
+| 0.60 | 2.1889140 | 3.6298497 |
+| 0.90 | 1.5578546 | 3.9102679 |
+| 0.95 | 1.3862805 | 3.9553473 |
+
+| i | a_* | shift | width | height | asymmetry | axis ratio | d / r_g (area) | width / r_g |
+|---|---|---|---|---|---|---|---|---|
+| 90° | 0.00 | +0.000000 | 10.392305 | 10.392302 | 0.000000 | 1.000000 | 10.39230 | 10.39230 |
+| 90° | 0.30 | −0.606467 | 10.334156 | 10.392305 | 0.117371 | 0.994405 | 10.36556 | 10.33416 |
+| 90° | 0.60 | −1.237281 | 10.143663 | 10.392305 | 0.243951 | 0.976074 | 10.27612 | 10.14366 |
+| 90° | 0.90 | −1.993949 | 9.676741 | 10.392305 | 0.412112 | 0.931145 | 10.06638 | 9.67674 |
+| 90° | 0.95 | −2.163092 | 9.490608 | 10.392304 | 0.455838 | 0.913234 | 9.99784 | 9.49061 |
+| 17° | 0.00 | +0.000000 | 10.392305 | 10.392302 | 0.000000 | 1.000000 | 10.39230 | 10.39230 |
+| 17° | 0.30 | −0.180954 | 10.316423 | 10.344064 | 0.035081 | 0.997328 | 10.34096 | 10.31642 |
+| 17° | 0.60 | −0.364850 | 10.140343 | 10.189886 | 0.071960 | 0.995138 | 10.17756 | 10.14034 |
+| 17° | 0.90 | −0.600487 | 9.803615 | 9.890001 | 0.122503 | 0.991265 | 9.84880 | 9.80362 |
+| 17° | 0.95 | −0.652234 | 9.694488 | 9.818908 | 0.134558 | 0.987329 | 9.76589 | 9.69449 |
+
+GG4 reference: `d / r_g = 6√3 = 10.39230`, recovered exactly at `a_* = 0`.
+
+| γ_hel / π | β_2 | \|β_2\| | arg β_2 | 2 γ_hel |
+|---|---|---|---|---|
+| 0.0000 | +1.0000000 + 0.0000000 i | 1.0000000 | +0.0000000 | +0.0000000 |
+| 0.1667 | +0.5000000 + 0.8660254 i | 1.0000000 | +1.0471976 | +1.0471976 |
+| 0.3333 | −0.5000000 + 0.8660254 i | 1.0000000 | +2.0943951 | +2.0943951 |
+| 0.5000 | −1.0000000 + 0.0000000 i | 1.0000000 | +3.1415927 | +3.1415927 |
+
+- Checks: `photon_orbit_splitting = True`, `shadow_gg4_limit_and_eht_window = True`, `shadow_asymmetry_grows_with_spin = True`, `beta2_spiral_chirality_and_null = True`.
+
+**Dimensionless Kerr baseline handed to GG8:** photon-orbit splitting `r_ph^− < 3M < r_ph^+` (e.g. `1.5578546` / `3.9102679` at `a_* = 0.9`); at `i = 90°` the D-shape asymmetry grows `0 → 0.117371 → 0.243951 → 0.412112 → 0.455838` and `d / r_g` falls `10.39230 → 9.99784` over `a_* = 0 … 0.95`; at `i = 17°` (M87*-like) the asymmetry is much smaller, `0 → 0.134558`, and `d / r_g` falls to `9.76589`. All values lie inside `9.5 ≤ d / r_g ≤ 10.5`. The spiral mode has `|β_2| = 1` with `arg β_2 = 2 γ_hel` exactly.
+
+### 6.3 Block 3 — 3D `8³` tight-binding rotating defect: PASS
+
+Lattice: min site r = 0.86603, nearest positive site plane `z_eq = +0.500`, 224 band bonds at `|z_mid| = 0.500`.
+
+| phase | N_occ | gap | J_φ | max bond \|J\| | S_ent(R_ref) | β_eff | residual |
+|---|---|---|---|---|---|---|---|
+| Kerr | 512 | 0.01644 | +3.501194·10⁻³ | 1.385·10⁻² | 18.85242 | 2.020646 | 4.37·10⁻¹⁰ |
+| static GG4 | 512 | 0.10639 | −1.160562·10⁻¹⁷ | 5.274·10⁻¹⁶ | 18.82800 | 2.023314 | 2.13·10⁻¹⁰ |
+| uniform | 512 | 0.12836 | +0.000000·10⁰ | 0.000·10⁰ | 18.25014 | 2.105276 | 9.82·10⁻¹¹ |
+
+| R | sites | S_Kerr | S_static | S_uniform | ΔS_Kerr |
+|---|---|---|---|---|---|
+| 1.0 | 8 | 5.50492 | 5.46946 | 5.50979 | +0.03546 |
+| 1.5 | 8 | 5.50492 | 5.46946 | 5.50979 | +0.03546 |
+| 2.0 | 32 | 18.85242 | 18.82800 | 18.25014 | +0.02441 |
+| 2.5 | 56 | 28.39121 | 28.41425 | 27.87515 | −0.02303 |
+| 3.0 | 136 | 56.05937 | 55.51102 | 54.40778 | +0.54835 |
+| 3.5 | 160 | 61.01466 | 60.39102 | 60.11452 | +0.62363 |
+
+- Fits: Kerr area `R² = 0.95472`, volume `R² = 0.93140`; static area `R² = 0.95525`, volume `R² = 0.93092`; uniform area `R² = 0.95869`, volume `R² = 0.93734`.
+- Checks: `half_filling_all_three = True`, `frame_dragging_current_nonzero_and_null_zero = True`, `area_law_3d_kerr_preferred = True`, `beta_eff_kerr_unique = True`.
+- Interpretation and caveats:
+  - The rotating defect carries a non-zero azimuthal current `J_φ = +3.501194·10⁻³`. The pre-run caveat resolved favourably: the static GG4 Bloch point has `J_φ = −1.16·10⁻¹⁷`, below the `10⁻¹⁰` threshold, so its T-breaking spin texture does not produce a net azimuthal charge current; the uniform control is exactly zero.
+  - The Kerr gap `0.01644` is much smaller than the static (`0.10639`) and uniform (`0.12836`) gaps.
+  - The area law fits better than the volume law (`0.95472` vs `0.93140`), but the preference is modest and is also present in the static and uniform controls, so it is not specific to the rotating defect.
+  - `ΔS_Kerr(R)` is small and non-monotonic: `+0.03546`, `+0.03546`, `+0.02441`, `−0.02303`, `+0.54835`, `+0.62363`. `R = 1.0` and `R = 1.5` contain the same 8 sites, as anticipated.
+  - The Kerr shell `β_eff = 2.020646` is close to the static GG4 value `2.023314`; as in GG4, the corresponding KMS temperature is in lattice energy units and is not directly comparable with the geometric `T_H`.
+
+### 6.4 Figures
+
+![Bridge GG5: Kerr horizons, ergosphere, photon orbits, surface gravity, Bardeen shadows, 3D ball entanglement and azimuthal current](./bridge_gg5_kerr.png)
+
+![Bridge GG5: helical Bloch point slice, Kerr shadow with Doppler ring, shadow asymmetry and d / r_g vs spin, beta_2 vs helicity](./bridge_gg5_rainbow.png)
+
+- `bridge_gg5_kerr.png`: all four panels rendered cleanly, with readable titles, labels and legends and no clipping or overlap.
+- `bridge_gg5_rainbow.png`: all four panels contain data (no blank panels), and panels (3) and (4) are clean. Two panel titles are clipped at the figure edge: panel (1) loses the leading "Block" (it reads "3: helical Bloch point (gamma = pi/3), slice z = +0.50; …"), and panel (2) is cut off on the right after "spiral ticks (G". This is a plotting-only cosmetic issue; the slice itself is correctly `z = +0.50`, and no numbers are affected. The script was left unchanged.
+

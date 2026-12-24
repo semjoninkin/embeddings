@@ -1,0 +1,52 @@
+Bridge GG5 run (topological defect as a rotating Kerr black hole)
+Block 1 Q_BP by helicity (rows gamma_hel/pi, columns shells):
+  gamma/pi = 0.0000: +1.0000000, +1.0000000, +1.0000000, +1.0000000, +1.0000000
+  gamma/pi = 0.1667: +1.0000000, +1.0000000, +1.0000000, +1.0000000, +1.0000000
+  gamma/pi = 0.3333: +1.0000000, +1.0000000, +1.0000000, +1.0000000, +1.0000000
+  gamma/pi = 0.5000: +1.0000000, +1.0000000, +1.0000000, +1.0000000, +1.0000000
+Block 1 max ||Q_BP| - 1| = 1.04e-14, max |Q(gamma) - Q(0)| = 9.99e-16, max ||B|r^2 - 1| (helical, diagnostic) = 1.00e-08
+Block 1 uniform null control: Q = +0.0e+00, +0.0e+00, +0.0e+00, +0.0e+00, +0.0e+00; max|B| = 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00
+Block 1 Kerr table: a_*, r_+, r_-, r_erg(pi/2), r_erg(0), erg gap, Omega_H, omega(r_+), kappa, T_H
+  a_* = 0.00: r_+ = 2.0000000, r_- = 0.0000000, r_erg(pi/2) = 2.0000000, r_erg(0) = 2.0000000, gap = 0.0000000, Omega_H = 0.0000000, omega_eq(r_+) = 0.0000000, kappa = 0.2500000, T_H = 0.0397887
+  a_* = 0.30: r_+ = 1.9539392, r_- = 0.0460608, r_erg(pi/2) = 2.0000000, r_erg(0) = 1.9539392, gap = 0.0460608, Omega_H = 0.0767680, omega_eq(r_+) = 0.0767680, kappa = 0.2441067, T_H = 0.0388508
+  a_* = 0.60: r_+ = 1.8000000, r_- = 0.2000000, r_erg(pi/2) = 2.0000000, r_erg(0) = 1.8000000, gap = 0.2000000, Omega_H = 0.1666667, omega_eq(r_+) = 0.1666667, kappa = 0.2222222, T_H = 0.0353678
+  a_* = 0.90: r_+ = 1.4358899, r_- = 0.5641101, r_erg(pi/2) = 2.0000000, r_erg(0) = 1.4358899, gap = 0.5641101, Omega_H = 0.3133945, omega_eq(r_+) = 0.3133945, kappa = 0.1517839, T_H = 0.0241572
+  a_* = 0.95: r_+ = 1.3122499, r_- = 0.6877501, r_erg(pi/2) = 2.0000000, r_erg(0) = 1.3122499, gap = 0.6877501, Omega_H = 0.3619737, omega_eq(r_+) = 0.3619737, kappa = 0.1189750, T_H = 0.0189355
+Block 1 checks: Q_BP_invariant_under_helicity = True, schwarzschild_limit_exact = True, ergosphere_and_dragging_positive = True, T_H_monotone_to_extremal = True, uniform_null_control_zero = True
+Block 1 verdict: PASS
+Block 2 photon orbits: a_* = 0.00: r_ph^- = 3.0000000, r_ph^+ = 3.0000000; a_* = 0.30: r_ph^- = 2.6300260, r_ph^+ = 3.3288545; a_* = 0.60: r_ph^- = 2.1889140, r_ph^+ = 3.6298497; a_* = 0.90: r_ph^- = 1.5578546, r_ph^+ = 3.9102679; a_* = 0.95: r_ph^- = 1.3862805, r_ph^+ = 3.9553473
+Block 2 shadow i = 90 deg, a_* = 0.00: shift = +0.000000, width = 10.392305, height = 10.392302, asymmetry = 0.000000, axis ratio = 1.000000, d / r_g (area) = 10.39230, width / r_g = 10.39230
+Block 2 shadow i = 90 deg, a_* = 0.30: shift = -0.606467, width = 10.334156, height = 10.392305, asymmetry = 0.117371, axis ratio = 0.994405, d / r_g (area) = 10.36556, width / r_g = 10.33416
+Block 2 shadow i = 90 deg, a_* = 0.60: shift = -1.237281, width = 10.143663, height = 10.392305, asymmetry = 0.243951, axis ratio = 0.976074, d / r_g (area) = 10.27612, width / r_g = 10.14366
+Block 2 shadow i = 90 deg, a_* = 0.90: shift = -1.993949, width = 9.676741, height = 10.392305, asymmetry = 0.412112, axis ratio = 0.931145, d / r_g (area) = 10.06638, width / r_g = 9.67674
+Block 2 shadow i = 90 deg, a_* = 0.95: shift = -2.163092, width = 9.490608, height = 10.392304, asymmetry = 0.455838, axis ratio = 0.913234, d / r_g (area) = 9.99784, width / r_g = 9.49061
+Block 2 shadow i = 17 deg, a_* = 0.00: shift = +0.000000, width = 10.392305, height = 10.392302, asymmetry = 0.000000, axis ratio = 1.000000, d / r_g (area) = 10.39230, width / r_g = 10.39230
+Block 2 shadow i = 17 deg, a_* = 0.30: shift = -0.180954, width = 10.316423, height = 10.344064, asymmetry = 0.035081, axis ratio = 0.997328, d / r_g (area) = 10.34096, width / r_g = 10.31642
+Block 2 shadow i = 17 deg, a_* = 0.60: shift = -0.364850, width = 10.140343, height = 10.189886, asymmetry = 0.071960, axis ratio = 0.995138, d / r_g (area) = 10.17756, width / r_g = 10.14034
+Block 2 shadow i = 17 deg, a_* = 0.90: shift = -0.600487, width = 9.803615, height = 9.890001, asymmetry = 0.122503, axis ratio = 0.991265, d / r_g (area) = 9.84880, width / r_g = 9.80362
+Block 2 shadow i = 17 deg, a_* = 0.95: shift = -0.652234, width = 9.694488, height = 9.818908, asymmetry = 0.134558, axis ratio = 0.987329, d / r_g (area) = 9.76589, width / r_g = 9.69449
+Block 2 GG4 reference d / r_g = 6 sqrt3 = 10.39230
+Block 2 beta_2: gamma/pi = 0.0000: beta_2 = +1.0000000 +0.0000000 i, |beta_2| = 1.0000000, arg = +0.0000000 (2 gamma = +0.0000000)
+Block 2 beta_2: gamma/pi = 0.1667: beta_2 = +0.5000000 +0.8660254 i, |beta_2| = 1.0000000, arg = +1.0471976 (2 gamma = +1.0471976)
+Block 2 beta_2: gamma/pi = 0.3333: beta_2 = -0.5000000 +0.8660254 i, |beta_2| = 1.0000000, arg = +2.0943951 (2 gamma = +2.0943951)
+Block 2 beta_2: gamma/pi = 0.5000: beta_2 = -1.0000000 +0.0000000 i, |beta_2| = 1.0000000, arg = +3.1415927 (2 gamma = +3.1415927)
+Block 2 checks: photon_orbit_splitting = True, shadow_gg4_limit_and_eht_window = True, shadow_asymmetry_grows_with_spin = True, beta2_spiral_chirality_and_null = True
+Block 2 verdict: PASS
+Block 3 lattice: min site r = 0.86603, nearest positive site plane z_eq = +0.500
+Block 3 Kerr: N_occ = 512, gap = 0.01644, J_phi = +3.501194e-03 (band bonds = 224, |z_mid| = 0.500, max bond |J| = 1.385e-02), S_ent(R_ref) = 18.85242, beta_eff = 2.020646, residual = 4.37e-10
+Block 3 static: N_occ = 512, gap = 0.10639, J_phi = -1.160562e-17 (band bonds = 224, |z_mid| = 0.500, max bond |J| = 5.274e-16), S_ent(R_ref) = 18.82800, beta_eff = 2.023314, residual = 2.13e-10
+Block 3 uniform: N_occ = 512, gap = 0.12836, J_phi = +0.000000e+00 (band bonds = 224, |z_mid| = 0.500, max bond |J| = 0.000e+00), S_ent(R_ref) = 18.25014, beta_eff = 2.105276, residual = 9.82e-11
+Block 3 table: R, sites, S_Kerr, S_static, S_uniform, Delta S_Kerr
+  R = 1.0: sites = 8, S_Kerr = 5.50492, S_static = 5.46946, S_uniform = 5.50979, Delta S_Kerr = +0.03546
+  R = 1.5: sites = 8, S_Kerr = 5.50492, S_static = 5.46946, S_uniform = 5.50979, Delta S_Kerr = +0.03546
+  R = 2.0: sites = 32, S_Kerr = 18.85242, S_static = 18.82800, S_uniform = 18.25014, Delta S_Kerr = +0.02441
+  R = 2.5: sites = 56, S_Kerr = 28.39121, S_static = 28.41425, S_uniform = 27.87515, Delta S_Kerr = -0.02303
+  R = 3.0: sites = 136, S_Kerr = 56.05937, S_static = 55.51102, S_uniform = 54.40778, Delta S_Kerr = +0.54835
+  R = 3.5: sites = 160, S_Kerr = 61.01466, S_static = 60.39102, S_uniform = 60.11452, Delta S_Kerr = +0.62363
+Block 3 Kerr fits: area R^2 = 0.95472, volume R^2 = 0.93140
+Block 3 static fits: area R^2 = 0.95525, volume R^2 = 0.93092
+Block 3 uniform fits: area R^2 = 0.95869, volume R^2 = 0.93734
+Block 3 checks: half_filling_all_three = True, frame_dragging_current_nonzero_and_null_zero = True, area_law_3d_kerr_preferred = True, beta_eff_kerr_unique = True
+Block 3 verdict: PASS
+Overall verdict: PASS (Block 1 PASS, Block 2 PASS, Block 3 PASS)
+Figures: bridge_gg5_kerr.png, bridge_gg5_rainbow.png
