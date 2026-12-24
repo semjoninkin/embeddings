@@ -1,0 +1,50 @@
+================================================================================
+EXPERIMENT 14 (BRIDGE D2): EDGE VON NEUMANN ENTROPY vs. U(1)_1 & U(1)_4 KMS
+Honest Kitaev-Preskill TEE Test: gamma_free = 0 vs. gamma_{U(1)_4} = ln(2)
+================================================================================
+
+--- PART 1: Peschel von Neumann Entanglement Entropy S(L_y) = alpha*L_y - gamma ---
+
+  Phi = 1/4 (E_F = -1.85, L_x = 40):
+    L_y =  8 | S_vN(L_y) =   1.848912 | S_vN / L_y = 0.231114
+    L_y = 12 | S_vN(L_y) =   2.750992 | S_vN / L_y = 0.229249
+    L_y = 16 | S_vN(L_y) =   3.670227 | S_vN / L_y = 0.229389
+    L_y = 20 | S_vN(L_y) =   4.587563 | S_vN / L_y = 0.229378
+    L_y = 24 | S_vN(L_y) =   5.505097 | S_vN / L_y = 0.229379
+    L_y = 32 | S_vN(L_y) =   7.340127 | S_vN / L_y = 0.229379
+    L_y = 40 | S_vN(L_y) =   9.175159 | S_vN / L_y = 0.229379
+  => Linear area-law fit (L_y >= 16): alpha = 0.229375, gamma_free = -1.429844e-04
+     Target for free C=1 Chern insulator (U(1)_1): gamma = 0.000000
+     Target for fractional U(1)_4 (|A_M|=4)      : gamma = ln(2) = 0.693147
+
+  Phi = 1/8 (E_F = -2.65, L_x = 40):
+    L_y =  8 | S_vN(L_y) =   1.349646 | S_vN / L_y = 0.168706
+    L_y = 12 | S_vN(L_y) =   2.029062 | S_vN / L_y = 0.169089
+    L_y = 16 | S_vN(L_y) =   2.705424 | S_vN / L_y = 0.169089
+    L_y = 20 | S_vN(L_y) =   3.381770 | S_vN / L_y = 0.169089
+    L_y = 24 | S_vN(L_y) =   4.058124 | S_vN / L_y = 0.169089
+    L_y = 32 | S_vN(L_y) =   5.410832 | S_vN / L_y = 0.169089
+    L_y = 40 | S_vN(L_y) =   6.763540 | S_vN / L_y = 0.169089
+  => Linear area-law fit (L_y >= 16): alpha = 0.169088, gamma_free = -7.232123e-06
+     Target for free C=1 Chern insulator (U(1)_1): gamma = 0.000000
+     Target for fractional U(1)_4 (|A_M|=4)      : gamma = ln(2) = 0.693147
+
+--- PART 2: Lattice Chiral Edge Thermal Entropy vs. U(1)_1 & U(1)_4 KMS ---
+
+  Phi = 1/4 (|v_F| = 1.313374, L_y = 120):
+  beta_phys | beta_eff | S_edge^lat | Cardy pi^2/3be | S_KMS U(1)_1 | S_KMS U(1)_4 | Cardy-S_U14
+       2.00 |   0.1375 |   22.04261 |       23.92002 |     23.92002 |     23.22687 |    0.693147
+       3.00 |   0.2063 |   18.28656 |       15.94668 |     15.94668 |     15.25353 |    0.693147
+       4.00 |   0.2751 |   14.77170 |       11.96001 |     11.96001 |     11.26686 |    0.693148
+       6.00 |   0.4126 |    9.67825 |        7.97334 |      7.97334 |      7.28005 |    0.693287
+       8.00 |   0.5501 |    6.79675 |        5.98000 |      5.98000 |      5.28483 |    0.695174
+      12.00 |   0.8252 |    4.17872 |        3.98667 |      3.98667 |      3.26847 |    0.718195
+      16.00 |   1.1003 |    3.05249 |        2.99000 |      2.99000 |      2.22023 |    0.769767
+      24.00 |   1.6504 |    2.00780 |        1.99333 |      1.99319 |      1.12266 |    0.870677
+      32.00 |   2.2006 |    1.50081 |        1.49500 |      1.49297 |      0.60001 |    0.894988
+
+  Direct Cardy TEE extraction at beta_eff = 0.35:
+    U(1)_1 (free chiral fermion, D = 1): Cardy - S = -0.000000 (exact ln 1 = 0.000000)
+    U(1)_4 (FQH nu=1/4, |A_M| = 4, D=2): Cardy - S = +0.693167 (exact ln 2 = 0.693147, err = 1.97e-05)
+
+Saved Bridge D2 comparison plot to /workspace/galois_k3/bridge_d2_edge_entropy_kms.png

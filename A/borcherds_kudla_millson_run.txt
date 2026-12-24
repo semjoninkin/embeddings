@@ -1,0 +1,55 @@
+==============================================================================
+EXPERIMENT 7: BORCHERDS PRODUCTS, KUDLA-MILLSON THETA & WEIL REP ON K3
+==============================================================================
+
+--- PART 1: Exact Discriminant Group A_M = M^v/M and Nikulin Glueing ---
+Gram matrix G_M = [[0, 1, 1], [1, -2, 0], [1, 0, -2]]
+det(G_M) = 4, signature = (1, 2)
+Exact Fraction check G_M * G_M^{-1} == I_3: True
+v = P - S - 2F, v^2 = -4, generator of A_M = v/4 (order 4)
+Finite quadratic forms (mod 1):
+  a in Z/4Z | q_M(a) [M = <F,S,P>] | q_{T_M}(a) = -q_M(a) [T_M = M^perp in K3]
+      0     |              0       |                         0
+      1     |            7/8       |                       1/8
+      2     |            1/2       |                       1/2
+      3     |            7/8       |                       1/8
+
+--- PART 2: Exact Weil Representation rho_{T_M} vs U(1)_4 (Exp 6B) ---
+Signature of T_M = (2, 17), b+ - b- = -15 (=== 1 mod 8)
+||rho_S^dagger rho_S - I|| = 3.489e-16
+||rho_T^dagger rho_T - I|| = 0.000e+00
+||rho_S^2 - (-i * C)||     = 8.753e-16   [exact Mp(2, Z) center Z]
+||(rho_S rho_T)^3 - rho_S^2|| = 2.961e-15   [exact Mp(2, Z) relation]
+Exact match rho_T == T_bare^{U(1)_4}:               error = 1.570e-16
+Exact match rho_S == e^(-i*pi/4) * S^{U(1)_4}:      error = 0.000e+00
+
+--- PART 3: Exact Borcherds Lift & Kudla-Millson Modularity on Sh(SO(2,18)) ---
+Exact modular building blocks:
+  E_4(q)  = 1 + 240 q + 2160 q^2 + 6720 q^3 + ...
+  E_6(q)  = 1 + -504 q + -16632 q^2 + -122976 q^3 + ...
+  E_10(q) = 1 + -264 q + -135432 q^2 + -5196576 q^3 + -69341448 q^4 + ...
+  j(q)    = q^-1 + 744 + 196884 q + 21493760 q^2 + ...
+
+Weight -8 weakly holomorphic Borcherds inputs on L_{2,18} (dim S_10 = 0 => zero obstruction):
+  f_{Z(1)}(q) = E_4 / Delta = q^-1 + 264 + 8244 q + 139520 q^2 + ...
+  j * (E_4/Delta) has q^-1 coeff = 1008 (744 + 264 = 1008)
+  f_{Z(2)}(q) = (j - 1008) * E_4 / Delta
+              = 1 q^-2 + 0 q^-1 + 135432 + 71434240 q + 8126603316 q^2 + ...
+  f_{Z(3)}(q) = q^-3 + 0 q^-2 + 0 q^-1 + 5196576 + 32915684070 q + ...
+
+--- EXACT SERRE DUALITY / BORCHERDS WEIGHT vs KUDLA-MILLSON E_10(q) ---
+  d = 1 (Z(1)  [v^2 = -2]):
+    Borcherds input const term c_1(0) = +264
+    Kudla-Millson E_10 coeff a_1      = -264
+    Exact residue c_1(0) + a_1      = 0   (EXACT ZERO: True)
+    Borcherds product weight k = c_1(0)/2 = 132,  deg(Z(1))/deg(Z(1)) = 1
+  d = 2 (Z(2)  [v^2 = -4, OUR K3 SECTION P(t) = (0, t^6)!]):
+    Borcherds input const term c_2(0) = +135432
+    Kudla-Millson E_10 coeff a_2      = -135432
+    Exact residue c_2(0) + a_2      = 0   (EXACT ZERO: True)
+    Borcherds product weight k = c_2(0)/2 = 67716,  deg(Z(2))/deg(Z(1)) = 513
+  d = 3 (Z(3)  [v^2 = -6]):
+    Borcherds input const term c_3(0) = +5196576
+    Kudla-Millson E_10 coeff a_3      = -5196576
+    Exact residue c_3(0) + a_3      = 0   (EXACT ZERO: True)
+    Borcherds product weight k = c_3(0)/2 = 2598288,  deg(Z(3))/deg(Z(1)) = 19684

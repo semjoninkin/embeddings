@@ -1,0 +1,49 @@
+============================================================================================
+BRIDGE I1: 2D MULTI-DEFECT CONFIGURATION — NON-ABELIAN BERRY BRAIDING & LEVEL-4 KMS TEST
+Zero free parameters (baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, Ny = 24)
+============================================================================================
+
+[0] Reused Bridge G3 Baseline (Single Layer, Rank-1 Abelian Control):
+    E_0(K) = 6.052e-13, Delta_remote = 0.788087, AB winding(psi_2) = +1.000000000000
+    N_y = 24 cylinder in-gap modes: 2 (1 per edge -> U(1)_1, Abelian rank-1)
+
+[1] Block 1: 2D Multi-Defect Configuration (N = 4 Unit +1 Vortices in Plane):
+    Defect #1 at (-2.4, 0.0): direct phase winding = +1.000000000000
+    Defect #2 at (-0.8, 0.0): direct phase winding = +1.000000000000
+    Defect #3 at (0.8, 0.0): direct phase winding = +1.000000000000
+    Defect #4 at (2.4, 0.0): direct phase winding = +1.000000000000
+    Even-parity degenerate ground subspace rank (4 paired unit vortices): d = 2 (> 1)
+
+[2] Block 2: Adiabatic 2D Defect Exchange — Non-Abelian Wilczek-Zee Berry Matrices:
+    Constant adiabatic gap along loops: min(Delta_1) = 2.000000, min(Delta_2) = 2.000000
+    U(sigma_1) = [[+0.707107-0.707107j, +0.000000+0.000000j], [-0.000000+0.000000j, +0.707107+0.707107j]]
+    U(sigma_2) = [[+0.707107+0.000000j, +0.000000-0.707107j], [-0.000000-0.707107j, +0.707107-0.000000j]]
+    Unitarity error max||U^dag U - I_2||_F:                        1.224e-14
+    Non-Abelian commutator ||U(s1)U(s2) - U(s2)U(s1)||_F:          1.414214 (NON-ZERO!)
+    Artin braid relation ||U(s1)U(s2)U(s1) - U(s2)U(s1)U(s2)||_F:  1.066e-14 (EXACT!)
+
+[3] Block 3: Interacting C = +1 Flat-Band Torus at nu = 1/4 (N_b = 2, N_phi = 8, dim = 36):
+    Ground-state degeneracy d_gs (E - E_0 < 1e-6):                4 (EXACT LEVEL-4 U(1)_4!)
+    Many-body topological gap Delta_mb:                           0.047285
+    4x4 Wilson-loop commutator ||W1 W2 - W2 W1||_F:               2.828427 (NON-COMMUTING!)
+    Level-4 algebra ||W1 W2 W1^-1 W2^-1 - (-i)*I_4||_F:         6.460e-16 (EXACT!)
+    Measured torus braiding phase / 2pi:                          -0.250000 (|phase/2pi| = 1/4)
+    Direct KMS State Z_conf(beta) = Tr exp(-beta (H_conf - E_0)) (NO theta series inserted):
+      tau = 0.3i         (beta =  1.8850): Z_conf(beta) = 31.556329, S_KMS(beta) = 3.581894 (ln 4 = 1.386294)
+      tau = 0.5i         (beta =  3.1416): Z_conf(beta) = 28.956004, S_KMS(beta) = 3.578867 (ln 4 = 1.386294)
+      tau = 1.0i         (beta =  6.2832): Z_conf(beta) = 23.516261, S_KMS(beta) = 3.563498 (ln 4 = 1.386294)
+      tau = 2.0i         (beta = 12.5664): Z_conf(beta) = 16.034577, S_KMS(beta) = 3.492175 (ln 4 = 1.386294)
+      tau = 0.25+0.3i    (beta =  1.8850): Z_conf(beta) = 31.556329, S_KMS(beta) = 3.581894 (ln 4 = 1.386294)
+      tau = exp(2pi*i/3) (beta =  5.4414): Z_conf(beta) = 24.839654, S_KMS(beta) = 3.568789 (ln 4 = 1.386294)
+      tau = low-T (20/Gap) (beta = 422.9703): Z_conf(beta) =  4.000000, S_KMS(beta) = 1.386294 (ln 4 = 1.386294)
+
+[4] Honest Verdict (Bridge I1):
+    CONFIRMED: (a) 4 unit (+1) defects in 2D paired chiral C = +1 band generate exact rank-2
+               non-Abelian Wilczek-Zee Berry matrices (||[U1, U2]||_F = 1.414214,
+               Artin braid err = 1.066e-14).
+               (b) Interacting C = +1 flat-band torus at nu = 1/4 directly generates exact
+               4-fold U(1)_4 degeneracy (d_gs = 4), non-commuting 4x4 Wilson algebra
+               W1 W2 = (-i) W2 W1 (err = 6.460e-16), and low-T KMS
+               limit Z_conf(beta) -> 4, S_KMS -> ln(4) without inserting any theta series.
+    CAVEAT:    Non-Abelian braiding (d = 2) and level-4 U(1)_4 (d = 4) arise ONLY from
+               defect coupling / interactions — confirming Bridge I vs single-layer Bridge G3.

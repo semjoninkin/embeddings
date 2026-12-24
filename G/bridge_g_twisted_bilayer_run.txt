@@ -1,0 +1,34 @@
+================================================================================
+BRIDGE G: TWISTED BILAYER HEXAGONAL LATTICE & KMS THETA STRUCTURE (CLEAN TEST)
+Zero free parameters (standard graphene constants; twist angle theta external)
+================================================================================
+Reciprocal moire shell cutoff R = 4 -> 61 moire G-vectors (dim D = 122, dim H = 244)
+
+[1] Magic-Angle Flat Band Extraction (Zero Free Parameters):
+  First magic coupling alpha_1 = 0.58566356
+  Corresponding twist angle theta_1 = 1.06326 deg (standard graphene w1=110 meV)
+  Max flat-band energy across 12x12 moire BZ: max E_0(k) = 2.968e-08 (exact flat band!)
+  Minimum gap to first remote band: Delta_remote = 0.547143 (in units of hbar v_F k_theta)
+  Flatness ratio Delta_remote / max(E_0) = 1.843e+07
+
+[2] Magic-Angle Flat-Band Wavefunction vs Jacobi theta_1(z | exp(2*pi*i/3)):
+  Null-vector residual ||D(K1) v0|| = 6.051e-13
+  Simultaneous spinor zero at AB stacking (1/3, 2/3): |psi_1| = 1.690e-08, |psi_2| = 2.452e-08
+  Minimum spinor norm ratio min|psi|/max|psi| = 1.837e-08 at (0.3333, 0.6667)
+  Topological phase winding of psi_2(r) around AB zero (1/3, 2/3) = +1.000000000000 (exact +1, matches theta_1!)
+
+[3] Honest KMS State Comparison on Magic-Angle Spectrum vs Bridge F1 Theta_{<v>}:
+  beta | Z_flat/cell | S_flat/cell | Z_6band/cell | BridgeF1 Theta_<v>(i*b/2pi) | ratio Z_flat / (2*Theta_<v>)
+------------------------------------------------------------------------------------------------------------
+  0.50 |    2.000000 |    0.693147 |      13.6993 |                1.7726372048 |                   0.56413123
+  1.00 |    2.000000 |    0.693147 |      19.5935 |                1.2713415222 |                   0.78657071
+  2.00 |    2.000000 |    0.693147 |      58.8494 |                1.0366315028 |                   0.96466295
+  4.00 |    2.000000 |    0.693147 |     915.4057 |                1.0006709253 |                   0.99932952
+  6.00 |    2.000000 |    0.693147 |   17897.9875 |                1.0000122884 |                   0.99998771
+ 10.00 |    2.000000 |    0.693147 | 8449432.4086 |                1.0000000041 |                   1.00000000
+  Exact ln(2) = 0.693147 -> flat-band KMS entropy S_flat = ln(2) to 10^-15 for all beta!
+  Honest boundary: 2D bulk Z_TBG(beta) is an entire cosh-sum (like Bridge C Hofstadter bulk),
+  NOT a theta_3 modular form by itself. Jacobi theta_1 lives in the C = +-1 flat-band Bloch
+  wavefunction on tau = exp(2*pi*i/3), while theta_3 = (theta_3+theta_4)/2 lives on the 1D chiral edge.
+
+Saved figure: /workspace/galois_k3/bridge_g_twisted_bilayer.png

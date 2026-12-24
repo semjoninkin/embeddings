@@ -1,0 +1,64 @@
+====================================================================================
+EXPERIMENT 16 (BRIDGE E1): CLASS D PARTICLE-HOLE SYMMETRY ON HOFSTADTER CYLINDER
+Majorana Zero Mode Search, Spectral Z2 Pfaffian, Finite-Size & KMS Thermal Tests
+Zero Free Parameters: t_x = t_y = 1, canonical p-wave Delta = 1 (control Delta = 0)
+====================================================================================
+
+--- Control (Delta=0, Phi=1/4, mu=-1.85) ---
+  [a] Exact PHS error ||Xi H(ky) Xi^-1 + H(-ky)|| = 0.00e+00
+  [c] Spectral 1D Z2 Pfaffian: nu_1D(0) = +1 [TRIVIAL], nu_1D(pi) = +1 [TRIVIAL]
+  [1] k_y =  0 (L_x=80): E0 = 8.822e-01, E_next = 0.8834, W_L = 0.003132, W_R = 0.192842, |<psi_L|Xi|psi_L>| = 0.000000, |<psi_R|Xi|psi_R>| = 0.000000
+  [1] k_y = pi (L_x=80): E0 = 5.995e-01, E_next = 0.8827, W_L = 0.999896, W_R = 0.000000, |<psi_L|Xi|psi_L>| = 0.000000, |<psi_R|Xi|psi_R>| = 0.000000
+  [b] Finite-size scaling at k_y = pi across L_x = 20, 40, 60, 80, 120:
+      L_x =  20: E0 = 5.995e-01, E_next = 0.8924, W_L = 0.999896, W_R = 0.000001
+      L_x =  40: E0 = 5.995e-01, E_next = 0.8847, W_L = 0.999896, W_R = 0.000000
+      L_x =  60: E0 = 5.995e-01, E_next = 0.8832, W_L = 0.999896, W_R = 0.000000
+      L_x =  80: E0 = 5.995e-01, E_next = 0.8827, W_L = 0.999896, W_R = 0.000000
+      L_x = 120: E0 = 5.995e-01, E_next = 0.8823, W_L = 0.999896, W_R = 0.000000
+  [d] KMS Thermal Robustness at k_y = pi (E0 = 5.995e-01, E_next = 0.8827, beta_c = 2.0):
+      beta =  0.5: f_FD(E0) = 0.425620, f_FD(E_next) = 0.391419, ratio = 0.9196, S0 = 0.682041 (ln2=0.693147)
+      beta =  1.0: f_FD(E0) = 0.354460, f_FD(E_next) = 0.292617, ratio = 0.8255, S0 = 0.650164 (ln2=0.693147)
+      beta =  2.0: f_FD(E0) = 0.231657, f_FD(E_next) = 0.146114, ratio = 0.6307, S0 = 0.541271 (ln2=0.693147) <-- beta_c
+      beta =  4.0: f_FD(E0) = 0.083328, f_FD(E_next) = 0.028448, ratio = 0.3414, S0 = 0.286824 (ln2=0.693147)
+      beta =  8.0: f_FD(E0) = 0.008196, f_FD(E_next) = 0.000857, ratio = 0.1045, S0 = 0.047535 (ln2=0.693147)
+      beta = 16.0: f_FD(E0) = 0.000068, f_FD(E_next) = 0.000001, ratio = 0.0108, S0 = 0.000723 (ln2=0.693147)
+
+--- Class D (Delta=1, Phi=1/4, mu=-1.85) ---
+  [a] Exact PHS error ||Xi H(ky) Xi^-1 + H(-ky)|| = 0.00e+00
+  [c] Spectral 1D Z2 Pfaffian: nu_1D(0) = -1 [TOPOLOGICAL], nu_1D(pi) = -1 [TOPOLOGICAL]
+  [1] k_y =  0 (L_x=80): E0 = 1.022e-15, E_next = 0.4200, W_L = 0.999767, W_R = 0.999767, |<psi_L|Xi|psi_L>| = 1.000000, |<psi_R|Xi|psi_R>| = 1.000000
+  [1] k_y = pi (L_x=80): E0 = 1.300e-15, E_next = 0.4200, W_L = 0.999767, W_R = 0.999767, |<psi_L|Xi|psi_L>| = 1.000000, |<psi_R|Xi|psi_R>| = 1.000000
+  [b] Finite-size scaling at k_y = 0 across L_x = 20, 40, 60, 80, 120:
+      L_x =  20: E0 = 1.477e-05, E_next = 0.4335, W_L = 0.999767, W_R = 0.999767
+      L_x =  40: E0 = 4.248e-10, E_next = 0.4227, W_L = 0.999767, W_R = 0.999767
+      L_x =  60: E0 = 1.180e-14, E_next = 0.4207, W_L = 0.999767, W_R = 0.999767
+      L_x =  80: E0 = 1.022e-15, E_next = 0.4200, W_L = 0.999767, W_R = 0.999767
+      L_x = 120: E0 = 1.978e-15, E_next = 0.4195, W_L = 0.999767, W_R = 0.999767
+  [d] KMS Thermal Robustness at k_y = 0 (E0 = 1.022e-15, E_next = 0.4200, beta_c = 2.0):
+      beta =  0.5: f_FD(E0) = 0.500000, f_FD(E_next) = 0.447690, ratio = 0.8954, S0 = 0.693147 (ln2=0.693147)
+      beta =  1.0: f_FD(E0) = 0.500000, f_FD(E_next) = 0.396512, ratio = 0.7930, S0 = 0.693147 (ln2=0.693147)
+      beta =  2.0: f_FD(E0) = 0.500000, f_FD(E_next) = 0.301527, ratio = 0.6031, S0 = 0.693147 (ln2=0.693147) <-- beta_c
+      beta =  4.0: f_FD(E0) = 0.500000, f_FD(E_next) = 0.157085, ratio = 0.3142, S0 = 0.693147 (ln2=0.693147)
+      beta =  8.0: f_FD(E0) = 0.500000, f_FD(E_next) = 0.033564, ratio = 0.0671, S0 = 0.693147 (ln2=0.693147)
+      beta = 16.0: f_FD(E0) = 0.500000, f_FD(E_next) = 0.001205, ratio = 0.0024, S0 = 0.693147 (ln2=0.693147)
+
+--- Class D (Delta=1, Phi=1/8, mu=-2.65) ---
+  [a] Exact PHS error ||Xi H(ky) Xi^-1 + H(-ky)|| = 0.00e+00
+  [c] Spectral 1D Z2 Pfaffian: nu_1D(0) = +1 [TRIVIAL], nu_1D(pi) = +1 [TRIVIAL]
+  [1] k_y =  0 (L_x=80): E0 = 6.350e-02, E_next = 0.0733, W_L = 0.119317, W_R = 0.118391, |<psi_L|Xi|psi_L>| = 1.000000, |<psi_R|Xi|psi_R>| = 1.000000
+  [1] k_y = pi (L_x=80): E0 = 6.406e-02, E_next = 0.0753, W_L = 0.138505, W_R = 0.144859, |<psi_L|Xi|psi_L>| = 1.000000, |<psi_R|Xi|psi_R>| = 1.000000
+  [b] Finite-size scaling at k_y = 0 across L_x = 20, 40, 60, 80, 120:
+      L_x =  20: E0 = 9.075e-02, E_next = 0.1465, W_L = 0.999952, W_R = 0.995024
+      L_x =  40: E0 = 7.030e-02, E_next = 0.0955, W_L = 0.450580, W_R = 0.447161
+      L_x =  60: E0 = 6.619e-02, E_next = 0.0825, W_L = 0.248494, W_R = 0.248113
+      L_x =  80: E0 = 6.350e-02, E_next = 0.0733, W_L = 0.119317, W_R = 0.118391
+      L_x = 120: E0 = 6.170e-02, E_next = 0.0668, W_L = 0.045406, W_R = 0.045057
+  [d] KMS Thermal Robustness at k_y = 0 (E0 = 6.350e-02, E_next = 0.0733, beta_c = 2.0):
+      beta =  0.5: f_FD(E0) = 0.492063, f_FD(E_next) = 0.490839, ratio = 0.9975, S0 = 0.693021 (ln2=0.693147)
+      beta =  1.0: f_FD(E0) = 0.484131, f_FD(E_next) = 0.481685, ratio = 0.9949, S0 = 0.692643 (ln2=0.693147)
+      beta =  2.0: f_FD(E0) = 0.468293, f_FD(E_next) = 0.463418, ratio = 0.9896, S0 = 0.691135 (ln2=0.693147) <-- beta_c
+      beta =  4.0: f_FD(E0) = 0.436840, f_FD(E_next) = 0.427226, ratio = 0.9780, S0 = 0.685147 (ln2=0.693147)
+      beta =  8.0: f_FD(E0) = 0.375664, f_FD(E_next) = 0.357472, ratio = 0.9516, S0 = 0.661902 (ln2=0.693147)
+      beta = 16.0: f_FD(E0) = 0.265810, f_FD(E_next) = 0.236365, ratio = 0.8892, S0 = 0.579047 (ln2=0.693147)
+
+Saved Bridge E1 plot to /workspace/galois_k3/bridge_e1_phs_majorana.png

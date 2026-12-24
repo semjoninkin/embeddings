@@ -19,3 +19,11 @@
 ```bash
 python3 JXY/k3_bridge_jxy1_topological_insulator.py
 ```
+
+## Дополнение: страницы Notion ветки JXY
+
+- [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](https://app.notion.com/p/43f90e851bce81e99443c6a085d67ae2) — тезисная страница гипотезы: `bridge_jxy_page.md`
+- [\[044\] Bridge JXY1: \[Pre-Zeta\] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](https://app.notion.com/p/43f90e851bce814dbb57f289b30b1c8d) — страница эксперимента (её полный текст не включён: экспорт и коннектор Notion обрезают её примерно на 20 КБ).
+- [\[044\] Bridge JXY2: \[Pre-Zeta\] Spin–Valley Polarization and Net Observable QAHE — Stub](https://app.notion.com/p/43f90e851bce8178acf0f33a39c8f532) — заглушка, не запущено, скриптов нет: `bridge_jxy2_page.md`
+
+Ранее проверенные файлы этой папки не изменялись; добавлены только тексты страниц. Устаревшие упоминания прежнего имени этой ветки (на «X» вместо «Y») в скопированных текстах заменены на JXY.

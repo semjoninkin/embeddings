@@ -1,0 +1,70 @@
+====================================================================================
+Bridge I4 (Zero Free Parameters, B_ext = 0): Landau Levels from Vacuum Symmetry Breaking
+Reused chiral TBG baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg
+====================================================================================
+
+[Block 1] scan_spectrum_for_flat_bands (B_ext = 0, zero free parameters)
+  Chiral TBG (alpha_1 = 0.58566356):
+    DOS peak energy = -0.0125, peak DOS = 2.5000 (vs alpha=0 DOS(0) = 0.0174)
+  Periodic 2D 4x4 defect lattice (16 unit +1 vortices, pi-flux Majorana):
+    max winding err = 2.220e-16, Dirac nodes = 4, half-bandwidth = 2.828427
+    DOS(0) = 0.0069 (gapless Dirac), van Hove peak at E = -1.9875 (DOS = 0.8417) -> NO flat Landau bands
+  Open cylinder N_y = 24 (C = +1 chiral insulator):
+    edge modes at k_u = 0: E = [-1.247e-18, +0.000e+00]
+    bulk gap at k_u = 0: 2.000000, total bandwidth = 5.989191 -> dispersive bulk + chiral edge
+
+[Block 2] test_vacuum_symmetry_breaking (B_ext = 0)
+  Exact chiral anticommutator ||{H_TBG(k), sigma_z}||_F = 0.000e+00
+  Sublattice polarization <sigma_z>:
+    n = 0 chiral sector A: <sigma_z> = +1.000000000000, ||H|psi_A>|| = 3.984e-10
+    n = 0 chiral sector B: <sigma_z> = -1.000000000000
+    remote band n = 1:     <sigma_z> = -1.475e-16 (unpolarized)
+  Quantized emergent Berry flux (Fukui-Hatsugai-Suzuki, 24x24 moire BZ, B_ext = 0):
+    Chern(sector A) = +0.9999999951, Chern(sector B) = -0.9999999951
+    Canonical C = +1 sector: A (sigma_z = +1), BZ area = 2.598076
+    Berry curvature Omega(k): mean = 2.418399, std = 0.904601, min = 1.506484, max = 5.150380
+    Uniformity ratio std(Omega)/|mean(Omega)| = 0.374049 (ideal constant-B LLL = 0.000000)
+    Sign-constancy (Omega(k) > 0): 100.00% of moire BZ
+  Interacting nu = 1/4 U(1)_4 KMS sector in polarized C = +1 flat band (B_ext = 0):
+    d_gs = 4, gap_mb = 0.047285, Z_lowT = 4.000000, S_lowT = 1.386294 (ln 4 = 1.386294), W1W2 alg err = 6.460e-16
+
+[Block 3] measure_landau_level_spacing (chiral TBG, alpha_1 = 0.58566356, B_ext = 0)
+  n = 0 bandwidth collapse vs alpha = 0:
+    W_0(alpha = 0)        = 1.000000
+    W_0(alpha = alpha_1)  = 5.776839e-08
+    Flattening factor     = 1.731e+07x
+
+  Band table (n = 0..5, positive energy branch; symmetric -E_n by chiral symmetry):
+    n |    E_min   |    E_max   |   E_mean   |     W_n     |  gap_above  |   W_n/gap   | dE_center
+    0 |   0.000000 |   0.000000 |   0.000000 |  5.7768e-08 |   +0.547143 |  1.0558e-07 |  0.680639
+    1 |   0.547143 |   0.788087 |   0.680639 |  2.4094e-01 |   -0.240944 |     overlap |  0.067746
+    2 |   0.547143 |   0.902910 |   0.748385 |  3.5577e-01 |   -0.001780 |     overlap |  0.346221
+    3 |   0.901130 |   1.484256 |   1.094606 |  5.8313e-01 |   -0.287902 |     overlap |  0.243894
+    4 |   1.196354 |   1.550537 |   1.338501 |  3.5418e-01 |   +0.000000 |  2.7523e+07 |  0.240607
+    5 |   1.550537 |   1.601755 |   1.579108 |  5.1217e-02 |   -0.025716 |     overlap |  0.047035
+
+  Scaling test vs Landau ladders (zero fitting, E_n / E_1):
+    n |  E_n/E_1 (meas) |  n (linear) | rel_err_lin | sqrt(n) (Dirac) | rel_err_Dirac
+    1 |        1.000000 |    1.000000 |       0.00% |        1.000000 |         0.00%
+    2 |        1.099533 |    2.000000 |      45.02% |        1.414214 |        22.25%
+    3 |        1.608204 |    3.000000 |      46.39% |        1.732051 |         7.15%
+    4 |        1.966536 |    4.000000 |      50.84% |        2.000000 |         1.67%
+    5 |        2.320038 |    5.000000 |      53.60% |        2.236068 |         3.76%
+  Mean relative deviation (n = 2..5): vs linear n = 48.96%, vs Dirac sqrt(n) = 8.71%
+
+[Honest Verdict — Bridge I4]
+  1. YES for n = 0 (Zeroth Landau-Level Analog at B_ext = 0):
+     Chiral TBG at alpha_1 = 0.58566356 collapses the n = 0 Dirac band by 1.73e+07x
+     to W_0 = 5.777e-08 with gap Delta_0 = 0.547143 (W_0/Delta_0 = 1.056e-07).
+     Spontaneous chiral/sublattice symmetry breaking (<sigma_z> = +/-1) yields a strictly positive Berry
+     curvature Omega(k) > 0 across 100.0% of the BZ with quantized Chern flux C = +1.000000,
+     supporting the interacting nu = 1/4 U(1)_4 Laughlin-like KMS state (d_gs = 4) at B_ext = 0.
+     However, unlike an ideal constant-B LLL (std/mean = 0), Omega(k) is spatially modulated (std/mean = 0.3740).
+  2. NO for a full uniform Landau-level ladder (n >= 1) and NO for the 4x4 vortex lattice / cylinder:
+     - Remote TBG bands n = 1..5 are dispersive (W_n = 0.051..0.583) and overlap/touch in energy (gap_above <= 0 for n >= 1),
+       with center-energy ratios deviating by 8.7% from Dirac sqrt(n) and 49.0% from linear n.
+     - The 2D 4x4 pi-flux vortex lattice is gapless Dirac (W = 2*sqrt(2), vHs at E = +/-2), with zero flat bands.
+     - The N_y = 24 cylinder has dispersive bulk bands plus chiral edge modes, with zero bulk Landau ladder.
+
+[Block 4] plot_bridge_i4_diagnostics -> /workspace/galois_k3/bridge_i4_landau_levels.png
+  Saved 4-panel diagnostic PNG successfully.

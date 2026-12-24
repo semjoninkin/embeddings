@@ -1,0 +1,64 @@
+Bridge JXZ1: Realistic Magic-Angle TBG (Bridge JX1) x Riemann Zeta & Connes-Marcolli KMS
+Constants (ZERO FITTING): a_0=2.46 A, hbar*v_F=5.944 eV*A, w_1=110.0 meV, kappa=0.75, theta_1=1.07647 deg, B_ext=0.0
+Lattice caches ready: N_shell=4 -> N=61 (dim=244), N_shell=5 -> N=91 (dim=364), N_shell=6 -> N=127 (dim=508)
+====================================================================================
+[BLOCK 1] TBG SPECTRAL ZETA FUNCTION zeta_BM(s, theta) — ZERO FREE PARAMETERS
+====================================================================================
+Benchmark (N_shell=5, 20x20 BZ = 400 k-pts, kappa=0.75, B_ext=0.0):
+  Min flat-band |E|/w1 at theta_1=1.07647 deg: 4.909986e-07  (median: 1.124107e-03)
+  Min flat-band |E|/w1 at theta=1.30 deg:          6.372988e-03  (median: 8.057833e-02)
+  s=2.0: zeta_BM(theta_1)=6757215.8746 (flat=6757200.5206, rem= 15.3540) | zeta_BM(1.30)= 802.2861 | enhancement= 8422.45x (flat= 8509.31x)
+  s=2.5: zeta_BM(theta_1)=444128537.4266 (flat=444128523.5123, rem= 13.9142) | zeta_BM(1.30)=5759.2553 | enhancement=77115.62x (flat=77188.48x)
+  s=3.0: zeta_BM(theta_1)=32662193695.3850 (flat=32662193679.5217, rem= 15.8633) | zeta_BM(1.30)=50913.6302 | enhancement=641521.60x (flat=641577.40x)
+  IR cutoff stability at theta_1 (s=2.0):
+    eps_min=1e-05: zeta_BM=52669709.5626 (flat=52669694.2086, rem=15.3540)
+    eps_min=1e-04: zeta_BM=6757215.8746 (flat=6757200.5206, rem=15.3540)
+    eps_min=1e-03: zeta_BM=453300.1017 (flat=453284.7477, rem=15.3540)
+    eps_min=5e-03: zeta_BM=15.3540 (flat=0.0000, rem=15.3540)
+  Shell convergence at theta_1 (14x14 BZ, s=2.0):
+    N_shell=5: total=7028919.7128 (flat=7028904.3588, rem=15.3541)
+    N_shell=6: total=7028920.4022 (flat=7028904.4793, rem=15.9229)
+    |flat(6)-flat(5)|/flat(6) = 1.715e-08,  |tot(6)-tot(5)|/tot(6) = 9.808e-08
+  Scan peak at s=2.0: theta_peak = 1.06667 deg (in JH 1.05-1.16? True), zeta_BM_peak = 15252466.6982
+  Scan peak at s=2.5: theta_peak = 1.06667 deg (in JH 1.05-1.16? True), zeta_BM_peak = 1159104987.3380
+  Scan peak at s=3.0: theta_peak = 1.06667 deg (in JH 1.05-1.16? True), zeta_BM_peak = 92402992704.0190
+[BLOCK 1 done in 43.78s]
+
+====================================================================================
+[BLOCK 2] CONNES-MARCOLLI KMS COUPLING Z_total = Z_BM(theta, beta) * Z_CM(beta)
+====================================================================================
+  beta=2.05: Z_CM= 32.9381 | F_tot(theta_1)=-2.2314 | p_flat(theta_1)=0.6776 (peak at 1.3500 deg) | R_KMS peak at 1.0667 deg (ratio vs 1.30: 12922.4x)
+  beta=2.21: Z_CM=  8.0174 | F_tot(theta_1)=-1.4114 | p_flat(theta_1)=0.7086 (peak at 1.3500 deg) | R_KMS peak at 1.0667 deg (ratio vs 1.30: 27511.9x)
+  beta=2.52: Z_CM=  3.3589 | F_tot(theta_1)=-0.8614 | p_flat(theta_1)=0.7612 (peak at 1.3500 deg) | R_KMS peak at 1.0667 deg (ratio vs 1.30: 123194.7x)
+  beta=3.00: Z_CM=  1.9793 | F_tot(theta_1)=-0.5232 | p_flat(theta_1)=0.8215 (peak at 1.3500 deg) | R_KMS peak at 1.0667 deg (ratio vs 1.30: 1140268.8x)
+  beta=4.00: Z_CM=  1.3010 | F_tot(theta_1)=-0.2639 | p_flat(theta_1)=0.9009 (peak at 1.3500 deg) | R_KMS peak at 1.0667 deg (ratio vs 1.30: 118884042.2x)
+  Topological invariance under KMS-coupled measure (B_ext=0, kappa=0.75, theta_1=1.07647 deg):
+    FHS Chern number (16x16 BZ): C_+ = +1.000000, W_0 = 0.5718 meV, Delta_0 = 33.5702 meV
+    Sublattice polarization <|sigma_z|> = 0.3900, Berry uniformity = 2.118, pos_frac = 0.8828
+    Real-space AB vortex monodromy (N_shell=6): winding = +1.0000, ||psi_B|| = 0.8210
+[BLOCK 2 done in 9.66s]
+
+====================================================================================
+[BLOCK 3] RIEMANN-ZERO & GUE STATISTICS — HONEST ZERO-FITTING TESTS
+====================================================================================
+  Test 3A — Level-spacing ratio <r> (100 generic BZ k-points, N_shell=5):
+    Benchmarks: Poisson = 0.3863 | GOE = 0.5307 | GUE (Riemann) = 0.5996
+    Control (first 100 exact Riemann zeros gamma_n): <r> = 0.6098 +/- 0.0193  -> GUE
+    Bridge JX1 H_BM(k), Delta_hBN = 0 meV  (n=13200): <r> = 0.4148 +/- 0.0024  -> Poisson
+    Bridge JX1 H_BM(k), Delta_hBN = 15 meV (n=13200): <r> = 0.4149 +/- 0.0024  -> Poisson
+    HONEST VERDICT 3A (Matches GUE/Riemann 0.5996?): Delta_hBN=0 -> NO; Delta_hBN=15 meV -> NO
+
+  Test 3B — Critical-line s = 1/2 + i*t comparison (t in [10, 60], 13 Riemann zeros):
+    First 5 Riemann zeros: [14.1347, 21.022, 25.0109, 30.4249, 32.9351]
+    Pearson corr(|D_BM_all(t)|, |zeta(1/2+it)|)  = -0.1239
+    Pearson corr(|D_BM_flat(t)|, |zeta(1/2+it)|) = -0.1902
+    Mean |D_BM_all| at 13 Riemann zeros gamma_n  = 0.00773 vs uniform t = 0.00820 +/- 0.00402 (z = -0.42)
+    Mean |D_BM_flat| at 13 Riemann zeros gamma_n = 1.45992 vs uniform t = 1.39079
+    HONEST VERDICT 3B (Does D_BM(t) track Riemann zeros gamma_n?): NO
+[BLOCK 3 done in 9.82s]
+Saved main 4-panel figure: /workspace/galois_k3/bridge_jxz1_zeta_graphene.png
+Saved 2D Rainbow 4-panel figure: /workspace/galois_k3/bridge_jxz1_rainbow.png  (plotting took 3.31s)
+
+====================================================================================
+BRIDGE JXZ1 COMPLETE in 66.58s
+====================================================================================

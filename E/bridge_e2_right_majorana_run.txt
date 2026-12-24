@@ -1,0 +1,29 @@
+====================================================================================
+EXPERIMENT 17 (BRIDGE E2): INDEPENDENT RIGHT-EDGE MAJORANA ZERO MODE (gamma_R = gamma_R^+)
+Phi = 1/4, mu = -1.85, t_x = t_y = Delta = 1 (Zero Free Parameters)
+Isolated strictly on Right edge — NO Left+Right Dirac combination formed.
+====================================================================================
+
+--- Particle-Hole Invariant Momentum k_y = 0 ---
+  L_x =  40 | ||Xi psi_R - psi_R|| = 3.70e-15 | ||u_R - v_R*|| = 2.61e-15 | {g_R,g_R+} = 2.000000
+           | E_R = -1.01e-17 | ||H psi_R|| = 4.25e-10 | W_R(8) = 0.999767 | W_L_leak = 8.27e-10 | xi_R = 0.8997
+           | ||Im(r_R)|| = 1.86e-15 | ||A r_R|| = 4.25e-10 | sigma_min(A_R) = 1.48e-05 | sigma_gap(A_R) = 0.4335
+  L_x =  80 | ||Xi psi_R - psi_R|| = 3.42e-15 | ||u_R - v_R*|| = 2.42e-15 | {g_R,g_R+} = 2.000000
+           | E_R = +1.57e-17 | ||H psi_R|| = 3.30e-15 | W_R(8) = 0.999767 | W_L_leak = 6.85e-19 | xi_R = 0.8997
+           | ||Im(r_R)|| = 1.71e-15 | ||A r_R|| = 2.35e-15 | sigma_min(A_R) = 4.25e-10 | sigma_gap(A_R) = 0.4227
+  L_x = 120 | ||Xi psi_R - psi_R|| = 4.74e-15 | ||u_R - v_R*|| = 3.35e-15 | {g_R,g_R+} = 2.000000
+           | E_R = +2.08e-17 | ||H psi_R|| = 4.14e-15 | W_R(8) = 0.999767 | W_L_leak = 5.37e-28 | xi_R = 0.8997
+           | ||Im(r_R)|| = 2.37e-15 | ||A r_R|| = 3.17e-15 | sigma_min(A_R) = 1.21e-14 | sigma_gap(A_R) = 0.4207
+
+--- Particle-Hole Invariant Momentum k_y = pi ---
+  L_x =  40 | ||Xi psi_R - psi_R|| = 5.10e-15 | ||u_R - v_R*|| = 3.61e-15 | {g_R,g_R+} = 2.000000
+           | E_R = +3.59e-15 | ||H psi_R|| = 5.78e-10 | W_R(8) = 0.999767 | W_L_leak = 8.27e-10 | xi_R = 1.0430
+           | ||Im(r_R)|| = 2.56e-15 | ||A r_R|| = 5.78e-10 | sigma_min(A_R) = 2.01e-05 | sigma_gap(A_R) = 0.4342
+  L_x =  80 | ||Xi psi_R - psi_R|| = 5.36e-15 | ||u_R - v_R*|| = 3.79e-15 | {g_R,g_R+} = 2.000000
+           | E_R = +1.86e-15 | ||H psi_R|| = 4.01e-15 | W_R(8) = 0.999767 | W_L_leak = 6.85e-19 | xi_R = 1.0430
+           | ||Im(r_R)|| = 2.68e-15 | ||A r_R|| = 2.32e-15 | sigma_min(A_R) = 5.78e-10 | sigma_gap(A_R) = 0.4228
+  L_x = 120 | ||Xi psi_R - psi_R|| = 2.13e-14 | ||u_R - v_R*|| = 1.50e-14 | {g_R,g_R+} = 2.000000
+           | E_R = -6.06e-15 | ||H psi_R|| = 8.32e-15 | W_R(8) = 0.999767 | W_L_leak = 7.06e-28 | xi_R = 1.0430
+           | ||Im(r_R)|| = 1.06e-14 | ||A r_R|| = 3.31e-15 | sigma_min(A_R) = 1.65e-14 | sigma_gap(A_R) = 0.4207
+
+Saved Bridge E2 plot to /workspace/galois_k3/bridge_e2_right_majorana.png

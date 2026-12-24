@@ -1,0 +1,40 @@
+================================================================================
+EXPERIMENT 13 (BRIDGE D — TEST 1): OPEN-BOUNDARY HOFSTADTER CYLINDER
+Chiral Edge Modes, Bulk-Edge Counting, and IR SL(2, Z) KMS Duality
+================================================================================
+
+--- Flux Phi = 1/4 (L_x = 80, open x, periodic y, E_F = -1.85) ---
+  States inside first Chern gap [-2.55, -1.15]:
+    Left-edge localized (W_L > 0.90) : 76
+    Right-edge localized (W_R > 0.90): 76
+    Bulk states in gap               : 0
+  Fermi-level crossings at E_F = -1.85:
+    LEFT  edge: k_F = 3.86285 rad, v_F = +1.313374, boundary weight W_L = 0.999884
+    RIGHT edge: k_F = 3.99114 rad, v_F = -1.313374, boundary weight W_R = 0.999884
+  Net chirality: Left = +1, Right = -1 (|chirality| = 1 == |C_0| EXACT BULK-EDGE MATCH)
+  IR chiral edge SL(2, Z) KMS S-duality check using measured |v_F| = 1.313374 (L_y = 2*pi):
+    beta_phys =  0.5 -> beta_eff =  0.6567 | chi_0 = 6.12783e+00 | SL(2, Z) S-duality err = 5.57e-16
+    beta_phys =  1.0 -> beta_eff =  1.3134 | chi_0 = 1.83114e+00 | SL(2, Z) S-duality err = 2.20e-16
+    beta_phys =  2.0 -> beta_eff =  2.6267 | chi_0 = 1.22209e+00 | SL(2, Z) S-duality err = 2.12e-16
+    beta_phys =  5.0 -> beta_eff =  6.5669 | chi_0 = 1.31657e+00 | SL(2, Z) S-duality err = 2.04e-16
+  => Max IR chiral edge SL(2, Z) S-duality error (Phi = 1/4): 5.57e-16
+  Honest UV lattice cutoff scale: Delta_gap ~ 1.400 -> lattice breaks SL(2, Z) duality for beta_phys <~ 0.71
+
+--- Flux Phi = 1/8 (L_x = 80, open x, periodic y, E_F = -2.65) ---
+  States inside first Chern gap [-3.25, -2.05]:
+    Left-edge localized (W_L > 0.90) : 64
+    Right-edge localized (W_R > 0.90): 64
+    Bulk states in gap               : 0
+  Fermi-level crossings at E_F = -2.65:
+    LEFT  edge: k_F = 3.43136 rad, v_F = +1.034464, boundary weight W_L = 1.000000
+    RIGHT edge: k_F = 3.63722 rad, v_F = -1.034464, boundary weight W_R = 1.000000
+  Net chirality: Left = +1, Right = -1 (|chirality| = 1 == |C_0| EXACT BULK-EDGE MATCH)
+  IR chiral edge SL(2, Z) KMS S-duality check using measured |v_F| = 1.034464 (L_y = 2*pi):
+    beta_phys =  0.5 -> beta_eff =  0.5172 | chi_0 = 1.20283e+01 | SL(2, Z) S-duality err = 1.59e-15
+    beta_phys =  1.0 -> beta_eff =  1.0345 | chi_0 = 2.49377e+00 | SL(2, Z) S-duality err = 3.84e-16
+    beta_phys =  2.0 -> beta_eff =  2.0689 | chi_0 = 1.31135e+00 | SL(2, Z) S-duality err = 2.23e-17
+    beta_phys =  5.0 -> beta_eff =  5.1723 | chi_0 = 1.24769e+00 | SL(2, Z) S-duality err = 1.06e-16
+  => Max IR chiral edge SL(2, Z) S-duality error (Phi = 1/8): 1.59e-15
+  Honest UV lattice cutoff scale: Delta_gap ~ 1.200 -> lattice breaks SL(2, Z) duality for beta_phys <~ 0.83
+
+Saved cylinder spectrum plot to /workspace/galois_k3/bridge_d_cylinder_edge.png

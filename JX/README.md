@@ -20,3 +20,10 @@ python3 JX/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
 Следующий этап: [`../JXY/`](../JXY/) (Bridge JXY1) импортирует этот модуль напрямую.
+
+## Дополнение: страницы Notion ветки JX
+
+- [\[044\] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](https://app.notion.com/p/43f90e851bce810ca3aaedfbb42b5de2) — тезисная страница гипотезы: `bridge_jx_page.md`
+- [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) — страница эксперимента: `bridge_jx1_page.md`
+
+Ранее проверенные файлы этой папки не изменялись; добавлены только эти два текста страниц.

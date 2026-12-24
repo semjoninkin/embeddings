@@ -1,0 +1,51 @@
+================================================================================================
+BRIDGE I3: 2D MULTI-DEFECT CONFIGURATION — REAL-TIME KMS DYNAMICS & LEVEL-4 PRESERVATION
+Zero free parameters (baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, Ny = 24)
+================================================================================================
+
+[0] Reused Baseline (Bridge G3 & Bridge I2):
+    Chiral TBG: E_0(K) = 3.720e-15, Delta_remote = 0.788087, AB winding = +1.000000000000, Ny=24 modes = 2
+    2D 4x4 Lattice (16 vortices): max winding err = 2.220e-16, 2D diffraction isotropy = 1.000000, peaks = 8
+
+[1] Block 1: Real-Time Evolution Under Cyclic 2D Lattice Drive (aspect: 1.00 -> 1.25 -> 1.00):
+    Instantaneous d_gs(t) across all 25 steps: min = 4, max = 4 (ALWAYS 4!)
+    Instantaneous gap Delta_mb(t): max = 0.047285 (square), min = 0.040062 (aspect 1.25)
+    Slow drive (T = 400.0): min F_4 = 0.999586, final F_4 = 0.999986, max |dE| = 4.709e-05
+    Fast quench (T = 20.0): min F_4 = 0.941309, final F_4 = 0.941309, max |dE| = 6.599e-03
+
+[2] Block 2: Direct KMS Response Z_conf(beta, t) & KMS Boundary Condition (No Theta Series):
+    tau=1.0i (b=2pi)   (beta=  6.283): Z_0 = 23.516261, Z_mid(1.25) = 23.644034, delta_Z = 0.127774, S_mid = 3.558558
+    tau=exp(2pi*i/3)   (beta=  5.441): Z_0 = 24.839654, Z_mid(1.25) = 24.941980, delta_Z = 0.102327, S_mid = 3.564975
+    tau=2.0i (b=4pi)   (beta= 12.566): Z_0 = 16.034577, Z_mid(1.25) = 16.349664, delta_Z = 0.315087, S_mid = 3.477710
+    low-T (20/Gap)     (beta=422.970): Z_0 =  4.000000, Z_mid(1.25) =  4.000000, delta_Z = 0.000000, S_mid = 1.386295
+    Direct KMS condition max|C_AB(t) - C_BA(t + i*beta)| at beta = 4*pi (tau = 2.0i):
+      Equilibrium KMS state rho_0:            3.576e-18 (EXACT KMS!)
+      Post-slow-drive state (T = 400):        1.715e-05 (near-KMS preserved)
+      Post-fast-quench state (T = 20):        1.091e-03 (dynamical KMS response)
+
+[3] Block 3: Preservation of U(1)_4 & Real-Time Schrodinger Non-Abelian Berry Braiding:
+    Transported 4x4 Wilson algebra max||W1 W2 W1^dag W2^dag - (-i)I_4||_F:
+      Slow drive (T = 400): 1.838e-13  (F_4 >= 0.999586)
+      Fast quench (T = 20): 1.790e-13  (F_4 >= 0.941309)
+    Real-time Schrodinger 2D plaquette braiding (NO SVD projection) vs total duration T:
+      T =    0.5 : ||[U_x, U_y]||_F = 0.004435 (target 1.414214), Artin err = 7.219e-02, leakage = 4.360e-02
+      T =    1.0 : ||[U_x, U_y]||_F = 0.064801 (target 1.414214), Artin err = 2.016e-01, leakage = 1.568e-01
+      T =    2.0 : ||[U_x, U_y]||_F = 0.716953 (target 1.414214), Artin err = 1.610e-01, leakage = 3.416e-01
+      T =    4.0 : ||[U_x, U_y]||_F = 2.405794 (target 1.414214), Artin err = 1.409e+00, leakage = 3.164e-02
+      T =    8.0 : ||[U_x, U_y]||_F = 1.334973 (target 1.414214), Artin err = 5.389e-02, leakage = 1.293e-02
+      T =   16.0 : ||[U_x, U_y]||_F = 1.343758 (target 1.414214), Artin err = 6.802e-02, leakage = 3.049e-02
+      T =   32.0 : ||[U_x, U_y]||_F = 1.421360 (target 1.414214), Artin err = 2.756e-02, leakage = 5.525e-03
+      T =   64.0 : ||[U_x, U_y]||_F = 1.410235 (target 1.414214), Artin err = 2.735e-03, leakage = 1.135e-03
+      T =  128.0 : ||[U_x, U_y]||_F = 1.414862 (target 1.414214), Artin err = 1.779e-03, leakage = 3.149e-04
+
+[4] Honest Verdict (Bridge I3):
+    CONFIRMED: (a) Direct KMS boundary condition |C_AB(t) - C_BA(t+i*beta)| holds to 3.576e-18
+               in equilibrium, remains tightly preserved after slow drive (1.715e-05),
+               and shows clean dynamical deviation (1.091e-03) under fast quench.
+               (b) Low-T KMS state stays locked at Z_conf = 4.000000, S = ln(4) throughout the 2D lattice drive,
+               while finite-beta Z_conf(beta, t) responds reversibly to the 2D shear.
+               (c) Level-4 U(1)_4 (d_gs = 4, F_4 >= 0.999586, Wilson err <= 1.838e-13)
+               and real-time Schrodinger non-Abelian Berry braiding (at T = 128: ||[U_x, U_y]||_F = 1.414862,
+               Artin err = 1.779e-03, leakage = 3.149e-04) survive real-time dynamics cleanly.
+
+[5] 2D Rainbow Diagnostic Verification: peak shear (L_x/L_y = 1.25) 16/16 vortices winding = +1, max err = 2.220e-16

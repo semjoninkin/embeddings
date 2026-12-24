@@ -1,0 +1,57 @@
+==============================================================================
+PART 1: CONNES-MARCOLLI GL_2 (SL(2, Z)) KMS vs. K3 ZETA / PICARD POLES
+==============================================================================
+  beta = 3.00 | zeta(beta) =   1.2021 | zeta(beta-1) =    1.6445 | Z_CM(beta) =     1.9768
+  beta = 2.50 | zeta(beta) =   1.3415 | zeta(beta-1) =    2.5834 | Z_CM(beta) =     3.4656
+  beta = 2.20 | zeta(beta) =   1.4904 | zeta(beta-1) =    4.8314 | Z_CM(beta) =     7.2009
+  beta = 2.05 | zeta(beta) =   1.6001 | zeta(beta-1) =    8.5869 | Z_CM(beta) =    13.7400
+
+  Dirichlet sum (N=2000) vs Euler product at beta=3.5: rel_err = 7.90e-06
+  Critical KMS threshold of Connes-Marcolli GL_2 (SL(2, Z)) system : beta_c = 2.0
+  Critical KMS threshold of K3 NS(K3) algebraic cycles (F, S, v)   : beta_c = 2.0 (EXACT MATCH)
+  K3 H^4 surface pole (zeta(beta - 2))                             : beta   = 3.0
+  K3 transcendental U(3) block V_odd at beta = 2.0                 : HOLOMORPHIC (no pole)
+
+==============================================================================
+PART 2: EXACT SL(2, Z) KMS MODULAR S-DUALITY & TOPOLOGICAL ENTANGLEMENT ENTROPY
+==============================================================================
+  Testing exact KMS high-T / low-T duality: chi_a(i*beta/2pi) == sum_b S_{ab} chi_b(i*2pi/beta)
+    beta =  0.400 (beta_dual = 98.696) | chi_0 = 3.054487e+01 | rel S-duality err = 1.02e-15
+    beta =  0.800 (beta_dual = 49.348) | chi_0 = 3.924349e+00 | rel S-duality err = 1.02e-15
+    beta =  1.500 (beta_dual = 26.319) | chi_0 = 1.608578e+00 | rel S-duality err = 3.14e-16
+    beta =  2.000 (beta_dual = 19.739) | chi_0 = 1.331197e+00 | rel S-duality err = 9.90e-17
+    beta =  6.283 (beta_dual =  6.283) | chi_0 = 1.301710e+00 | rel S-duality err = 1.13e-16
+    beta =  5.000 (beta_dual =  7.896) | chi_0 = 1.240148e+00 | rel S-duality err = 1.17e-16
+    beta =  8.000 (beta_dual =  4.935) | chi_0 = 1.396081e+00 | rel S-duality err = 1.84e-16
+  => Max SL(2, Z) KMS S-duality relative error: 1.02e-15
+
+  Cardy high-T KMS entropy S_a(beta) and Kitaev-Preskill TEE gamma = ln(sqrt(|A_M|)) = ln(2):
+    beta = 1.50 | S_0(beta) =  1.343776 | Cardy - S_0 = 0.8494698 | |err from ln(2)| = 1.56e-01
+    beta = 1.00 | S_0(beta) =  2.541028 | Cardy - S_0 = 0.7488405 | |err from ln(2)| = 5.57e-02
+    beta = 0.70 | S_0(beta) =  3.996186 | Cardy - S_0 = 0.7036256 | |err from ln(2)| = 1.05e-02
+    beta = 0.50 | S_0(beta) =  5.885672 | Cardy - S_0 = 0.6940646 | |err from ln(2)| = 9.17e-04
+    beta = 0.35 | S_0(beta) =  8.706456 | Cardy - S_0 = 0.6931669 | |err from ln(2)| = 1.97e-05
+    Exact target: gamma = (1/2) ln(|A_M|) = ln(2) = 0.6931471806
+
+==============================================================================
+PART 3: HONEST SPECTRAL BOUNDARY — BULK HOFSTADTER (Phi = 1/4) vs. SL(2, Z) KMS
+==============================================================================
+  Hofstadter Phi = 1/4 bulk spectrum bounds: [-2.828427, 2.828427] (exact: [-2*sqrt(2), +2*sqrt(2)] = [-2.828427, 2.828427])
+    Band 1: [-2.828427, -2.614602] (width = 0.213825)
+    Band 2: [-1.078822, -0.000000] (width = 1.078822)
+    Band 3: [ 0.000000,  1.078822] (width = 1.078822)
+    Band 4: [ 2.614602,  2.828427] (width = 0.213825)
+
+  Comparing bulk Z_Hof(beta) (entire, bounded) vs. chiral U(1)_4 SL(2, Z) KMS chi_0(i*beta/2pi):
+    beta =  0.4 | Z_Hof(beta) =   5.4043e+00 | Z_Hof(4pi^2/beta) =  6.5651e+119 | chi_0(KMS) =   3.0545e+01
+    beta =  1.0 | Z_Hof(beta) =   1.7990e+01 | Z_Hof(4pi^2/beta) =   3.2932e+47 | chi_0(KMS) =   2.6276e+00
+    beta =  2.0 | Z_Hof(beta) =   2.4086e+02 | Z_Hof(4pi^2/beta) =   4.0872e+23 | chi_0(KMS) =   1.3312e+00
+    beta =  4.0 | Z_Hof(beta) =   5.6389e+04 | Z_Hof(4pi^2/beta) =   5.7030e+11 | chi_0(KMS) =   1.2046e+00
+
+  HONEST BOUNDARY CONCLUSION:
+    - Bulk Z_Hof(beta) is ENTIRE in beta (no poles at beta=2, no Cardy 1/beta divergence,
+      no SL(2, Z) S-duality beta <-> 4*pi^2/beta).
+    - SL(2, Z) KMS duality lives on the GAPLESS 1D CHIRAL EDGE (U(1)_4 CFT characters chi_a),
+      and the Connes-Marcolli GL_2 KMS pole at beta_c = 2 lives in the ARITHMETIC HECKE /
+      K3 Picard spectrum. Bulk and boundary meet ONLY via bulk-boundary topological order
+      (bulk nu = 1/4 FQH / Chern band -> chiral edge U(1)_4 with gamma = ln(2) = ln(sqrt(|A_M|))).

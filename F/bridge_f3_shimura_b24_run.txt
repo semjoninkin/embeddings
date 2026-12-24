@@ -1,0 +1,37 @@
+========================================================================================
+BRIDGE F3: KMS MODULAR LIFT ON SHIMURA VARIETIES & K3 -> 24 PARABOLIC MATRICES & B_24
+Clean Algebraic Test — Zero Free Parameters (6 Bridge F1/F2 moduli)
+========================================================================================
+
+[1] Odd-Sector Defect Chain (d_z v1 -> eta^3 -> Delta = eta^24) & Live KMS Modularity:
+  tau            | err(dv1=2pi*eta^3) | err(Delta=eta^24) | err(T on chi) | err(S on chi)
+  0.3i           |          6.368e-16 |         7.328e-15 |     3.604e-16 |     2.933e-16
+  0.5i           |          1.443e-15 |         1.117e-14 |     3.513e-16 |     4.826e-16
+  1.0i           |          3.118e-16 |         2.551e-15 |     3.201e-16 |     1.132e-16
+  2.0i           |          5.100e-16 |         3.279e-15 |     1.951e-16 |     4.488e-16
+  0.25+0.3i      |          4.852e-16 |         3.044e-15 |     5.130e-16 |     1.765e-16
+  exp(2pi*i/3)   |          8.712e-16 |         7.234e-15 |     3.096e-16 |     2.310e-16
+  MAX ERRORS -> dv1=2pi*eta^3: 1.443e-15, Delta=eta^24: 1.117e-14, T_framed: 5.130e-16, S: 4.826e-16
+
+[2] Parabolic Monodromy & Framing Anomaly (6, 12, and 24 Fibers):
+  Bare U(1)_4 (theta_a only, before eta^{-1} framing):
+    6 fibers  ||(U T^-1)^3 - (-i C)||_F = 1.175e-15  (C = S^2)
+    12 fibers ||(U T^-1)^6 - (-I_4)||_F = 2.610e-15  [dP_9 half-K3: framing anomaly = -1]
+    24 fibers ||(U T^-1)^12 - (+I_4)||_F = 5.219e-15  [full K3: anomaly cancelled -> +1]
+  Framed U(1)_4 (full KMS character chi_a = theta_a / eta, with c = 1 factor exp(-2*pi*i/24) in T):
+    Scalar framing phase per pair (U T^-1): exp(+2*pi*i * 2/24) = exp(+i*pi/6)
+    At 12 fibers (k=6):  framing phase = exp(+i*pi) = -1 -> cancels -I_4 to +I_4: ||P12_fr - I_4|| = 6.169e-15
+    At 24 fibers (k=12): framing phase = exp(+2*pi*i) = +1 -> preserves +I_4:     ||P24_fr - I_4|| = 1.232e-14
+  Action on live KMS vector chi(tau) across all 6 moduli:
+    max ||P12_bare chi - (-chi)|| / ||chi|| = 1.224e-15
+    max ||P24_bare chi - (+chi)|| / ||chi|| = 2.336e-15
+    max ||G_braided_bare chi - (+chi)|| / ||chi|| = 4.625e-15
+
+[3] B_24 Hurwitz Braid Group Action & Artin Relations on 24 Parabolic Matrices:
+  Global product invariance across all 23 generators sigma_1..sigma_23 (bare):   5.864e-15
+  Global product invariance across all 23 generators sigma_1..sigma_23 (framed): 1.243e-14
+  Global product after 200-step B_24 Hurwitz word (bare):                        1.003e-14
+  Global product after 200-step B_24 Hurwitz word (framed):                      1.465e-14
+  Artin braid relation sigma_i sigma_{i+1} sigma_i = sigma_{i+1} sigma_i sigma_{i+1}:
+    max error over all 22 adjacent pairs (bare / framed): 8.629e-16 / 8.328e-16
+  Far commutativity sigma_i sigma_j = sigma_j sigma_i (|i-j|>=2, 231 pairs):     0.000e+00

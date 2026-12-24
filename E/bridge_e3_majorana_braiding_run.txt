@@ -1,0 +1,44 @@
+========================================================================================
+EXPERIMENT 18 (BRIDGE E3 = E1 + E2): ADIABATIC MAJORANA BRAIDING (NON-ABELIAN SIGN)
+Class D Harper-Hofstadter T-Junction: Phi = 1/4, mu = -1.85, t_x = t_y = Delta = 1
+Zero Free Parameters. Site-by-site domain-wall exchange & Wilczek-Zee holonomy U_braid.
+========================================================================================
+
+--- Single Exchange (L_arm = 16, N = 49 sites, 360 adiabatic steps) ---
+  Loop closure ||H(3) - H(0)|| = 0.00e+00
+  max |E_0(s)| along path      = 1.109e-04
+  min bulk gap E_next(s)       = 0.3297  (strictly open!)
+  max self-adjointness error   = 2.474e-14
+  ||Im(U_braid)||              = 1.376e-14
+  U_braid (single exchange)    = [[+0.000135, +1.000000], [-1.000000, +0.000135]]
+  det(U_braid) = +1.000000,  Tr(U_braid) = +0.000271
+  U_braid^2 (double exchange)  = [[-1.000000, +0.000271], [-0.000271, -1.000000]]
+  ||U_braid^2 - (-I)||         = 3.828e-04
+
+--- Single Exchange (L_arm = 24, N = 73 sites, 360 adiabatic steps) ---
+  Loop closure ||H(3) - H(0)|| = 0.00e+00
+  max |E_0(s)| along path      = 1.692e-06
+  min bulk gap E_next(s)       = 0.3297  (strictly open!)
+  max self-adjointness error   = 8.856e-14
+  ||Im(U_braid)||              = 4.413e-14
+  U_braid (single exchange)    = [[+0.000002, -1.000000], [+1.000000, +0.000002]]
+  det(U_braid) = +1.000000,  Tr(U_braid) = +0.000004
+  U_braid^2 (double exchange)  = [[-1.000000, -0.000004], [+0.000004, -1.000000]]
+  ||U_braid^2 - (-I)||         = 5.842e-06
+
+--- Single Exchange (L_arm = 36, N = 109 sites, 360 adiabatic steps) ---
+  Loop closure ||H(3) - H(0)|| = 0.00e+00
+  max |E_0(s)| along path      = 3.189e-09
+  min bulk gap E_next(s)       = 0.3297  (strictly open!)
+  max self-adjointness error   = 1.205e-13
+  ||Im(U_braid)||              = 6.042e-14
+  U_braid (single exchange)    = [[-0.000000, -1.000000], [+1.000000, -0.000000]]
+  det(U_braid) = +1.000000,  Tr(U_braid) = -0.000000
+  U_braid^2 (double exchange)  = [[-1.000000, +0.000000], [-0.000000, -1.000000]]
+  ||U_braid^2 - (-I)||         = 1.101e-08
+
+--- Negative Control: Forward + Reverse Unbraid B * B^-1 (L_arm = 20) ---
+  U_ctrl = [[+1.000000, +0.000000], [-0.000000, +1.000000]]
+  ||U_ctrl - (+I)||            = 3.307e-14
+
+Saved Bridge E3 plot to /workspace/galois_k3/bridge_e3_majorana_braiding.png

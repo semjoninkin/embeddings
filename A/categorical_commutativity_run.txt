@@ -1,0 +1,20 @@
+================================================================================
+EXPERIMENT 9: CATEGORICAL COMMUTATIVITY & WEYL U(2) HAAR VERIFICATION
+================================================================================
+
+--- SQUARE 1: B_24 --(Hurwitz)--> SL(2,Z)^24 --> U(1)_4  <==>  Weil rho_{T_M} ---
+  Exact intertwining U_weil == U_u14:          2.816e-16
+  Exact intertwining Tinv_weil == Tinv_u14:    0.000e+00
+  Hurwitz pair invariance (U(1)_4 / Weil):     5.812e-16 / 5.816e-16
+  24-fiber global product == +I_4 (both reps): 5.912e-15 / 5.466e-15
+
+--- SQUARE 2: Picard Vector v (v^2=-4) --> Theta_{<v>}(q) == theta_0^{U(1)_4}(q) ---
+  Exact term-for-term match up to q^50: True
+  Nonzero exponents <= 50: [0, 2, 8, 18, 32, 50]
+
+--- SQUARE 3: Weyl Integration Formula for U(2) Haar Measure vs V_1/p (45 primes) ---
+  Exact U(2) Haar: E[(Re Tr)^2] = 0.500000, E[(Im Tr)^2] = 0.500000
+  Exact U(2) Haar: E[|Tr|^2]    = 1.000000 (empirical V_1/p: 1.0171)
+  Exact U(2) Haar: E[|Tr|^4]    = 2.000000 (empirical V_1/p: 2.0305)
+
+Saved honest categorical diagram PNG to: /workspace/galois_k3/k3_categorical_diagram.png

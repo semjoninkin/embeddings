@@ -1,0 +1,39 @@
+==================================================================================
+EXPERIMENT 15 (BRIDGE D3): LI-HALDANE ENTANGLEMENT SPECTRUM vs. U(1)_4 KMS COUNTING
+Zero Free Parameters: t_x = t_y = 1, L_x = 40 Half-Cylinder Cut
+==================================================================================
+
+--- Single-Particle Peschel Entanglement Spectrum: Phi = 1/4 (E_F = -1.85) ---
+  Chiral crossing at xi = 0 (lambda = 1/2): k_y = 3.92699 rad, d(xi)/dk_y = -3.11791
+  => Net entanglement chirality = -1 (|chirality| = 1 == |C_0| EXACT LI-HALDANE MATCH)
+
+--- Single-Particle Peschel Entanglement Spectrum: Phi = 1/8 (E_F = -2.65) ---
+  Chiral crossing at xi = 0 (lambda = 1/2): k_y = 0.39270 rad, d(xi)/dk_y = -2.92544
+  => Net entanglement chirality = -1 (|chirality| = 1 == |C_0| EXACT LI-HALDANE MATCH)
+
+--- Many-Body Entanglement Level Counting (Delta_K = 0..6) vs. U(1)_4 KMS ---
+  Delta_K | Hof Phi=1/4 | Hof Phi=1/8 | U(1) bosonic p(dK) | U(1)_4 a=0 (h=0) | a=1,3 (h=1/8) | a=2 (h=1/2)
+        0 |           1 |           1 |                  1 |                1 |             1 |           2
+        1 |           1 |           1 |                  1 |                1 |             2 |           2
+        2 |           2 |           2 |                  2 |                4 |             3 |           4
+        3 |           3 |           3 |                  3 |                5 |             6 |           6
+        4 |           5 |           5 |                  5 |                9 |             9 |          12
+        5 |           7 |           7 |                  7 |               13 |            14 |          16
+        6 |          11 |          11 |                 11 |               21 |            22 |          26
+
+  Exact 4-sector ground-state conformal weights h_a = a^2 / 8 of U(1)_4 KMS:
+    Sector a = 0: h_0 = 0.000 | chi_0(q) low-level counting = [1, 1, 4, 5, 9, 13, 21]
+    Sector a = 1: h_1 = 0.125 | chi_1(q) low-level counting = [1, 2, 3, 6, 9, 14, 22]
+    Sector a = 2: h_2 = 0.500 | chi_2(q) low-level counting = [2, 2, 4, 6, 12, 16, 26]
+    Sector a = 3: h_3 = 0.125 | chi_3(q) low-level counting = [1, 2, 3, 6, 9, 14, 22]
+
+  HONEST PHYSICAL CONCLUSION (BRIDGE D3):
+    1. Chiral Li-Haldane Counting MATCHES 100%: Both Phi = 1/4 and Phi = 1/8 Hofstadter
+       cylinders reproduce the EXACT c = 1 chiral oscillator counting 1, 1, 2, 3, 5, 7, 11
+       across Delta_K = 0..6 (matching p(Delta_K) and U(1)_4 sector a = 0 for Delta_K = 0,1).
+    2. Topological Sector Multiplicity HONESTLY DIFFERS: The free Hofstadter cylinder has
+       1 topological sector (U(1)_1, D = 1), whereas U(1)_4 (|A_M| = 4) has 4 distinct
+       topological ground-state sectors a in Z/4Z (h_a = 0, 1/8, 1/2, 1/8; plus primary
+       charge-shift states entering chi_0 at Delta_K = 2, giving 4 vs. 2 in sector a = 0).
+
+Saved Bridge D3 Li-Haldane entanglement spectrum plot to /workspace/galois_k3/bridge_d3_li_haldane_es.png

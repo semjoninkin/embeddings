@@ -18,3 +18,10 @@ python3 J/k3_bridge_j_magic_angle.py --rainbow-only
 ```
 
 Следующий этап: [`../JX/`](../JX/) (Bridge JX1) использует α₁ этого этапа как эталон кирального предела.
+
+## Дополнение: страницы Notion ветки J
+
+- [\[044\] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](https://app.notion.com/p/43f90e851bce819984dbf8a9a07c9277) — тезисная страница гипотезы: `bridge_j_page.md`
+- [\[044\] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) — страница эксперимента: `bridge_j1_page.md`
+
+Ранее проверенные файлы этой папки не изменялись; добавлены только эти два текста страниц.

@@ -1,0 +1,52 @@
+==============================================================================================
+BRIDGE I2: 2D LATTICE OF UNIT (+1) DEFECTS — FULL-PLANE DIFFRACTION, BRAIDING & LEVEL-4 U(1)_4
+Zero free parameters (baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, Ny = 24)
+==============================================================================================
+
+[0] Reused Bridge G3 Baseline (Single Layer, Rank-1 Abelian Control):
+    E_0(K) = 3.720e-15, Delta_remote = 0.788087, AB winding(psi_2) = +1.000000000000
+    N_y = 24 cylinder in-gap modes: 2 (U(1)_1, Abelian rank-1)
+
+[1] Block 1: Periodic 2D 4x4 Lattice of Unit (+1) Defects (16 Vortices):
+    Direct phase winding across all 16 cores: min = +1.000000000000, max = +1.000000000000
+    Max deviation from +1 across all 16 cores: 2.220e-16
+    2D pi-flux coupled vortex-lattice Majorana Bloch bandwidth: 2.828427 (Dirac nodes = 4)
+    Elementary 2x2 plaquette even-parity degenerate subspace rank: d = 2 (> 1)
+
+[2] Block 2: Full 2D Plane Diffraction Pattern I(k_x, k_y) (NOT a 1D Slit Slice):
+    Distinct 2D reciprocal-lattice Bragg peaks (I > 1% max):    8
+    Off-axis 2D diffraction weight (k_x != 0 and k_y != 0):     0.041427
+    2D diffraction isotropy min(<k_x^2>,<k_y^2>)/max:           1.000000 (1.000 = full 2D symmetry)
+    1D chain control (Bridge I1 geometry) isotropy:             0.674751
+    Top 2D Bragg peaks (k_x/(2pi/a), k_y/(2pi/a), normalized intensity):
+      G = (+0.00, +1.00) * (2pi/a) :  I_norm = 1.000000
+      G = (+1.00, +0.00) * (2pi/a) :  I_norm = 1.000000
+      G = (+0.00, -1.00) * (2pi/a) :  I_norm = 1.000000
+      G = (-1.00, +0.00) * (2pi/a) :  I_norm = 1.000000
+      G = (+1.00, +1.00) * (2pi/a) :  I_norm = 0.043214
+      G = (-1.00, +1.00) * (2pi/a) :  I_norm = 0.043214
+      G = (+1.00, -1.00) * (2pi/a) :  I_norm = 0.043214
+      G = (-1.00, -1.00) * (2pi/a) :  I_norm = 0.043214
+
+[3] Block 3: Survival of Non-Abelian Berry Braiding & Level-4 U(1)_4 on 2D Lattice:
+    (a) 2D Plaquette Berry Braiding (horizontal sigma_x, vertical sigma_y, opposite sigma_x'):
+        Constant adiabatic gaps: min(Delta_x)=2.0000, min(Delta_y)=2.0000, min(Delta_x')=2.0000
+        Unitarity error max||U^dag U - I_2||_F:                      1.167e-14
+        2D Non-Abelian commutator ||U(s_x)U(s_y) - U(s_y)U(s_x)||_F: 1.414214 (= sqrt(2), SURVIVES!)
+        2D Artin braid error ||U_x U_y U_x - U_y U_x U_y||_F:        6.974e-15 (EXACT!)
+        Opposite-edge locality ||[U(s_x), U(s_x')]||_F:              3.355e-15 (EXACT!)
+    (b) Level-4 U(1)_4 Robustness on 2D Interacting C = +1 Torus (nu = 1/4, N_b = 2, N_phi = 8):
+        2D Square (Lx/Ly = 1.00): d_gs = 4, Delta_mb = 0.047285, ||[W1, W2]||_F = 2.828427, level-4 err = 6.460e-16, phase/2pi = -0.250000
+        Deformed  (Lx/Ly = 1.25): d_gs = 4, Delta_mb = 0.040062, ||[W1, W2]||_F = 2.828427, level-4 err = 2.408e-15, phase/2pi = -0.250000
+        Direct KMS low-T limit (no theta series inserted):
+          Square (1.00)    at low-T (20/Gap) (beta =  422.970): Z_conf = 4.000000, S_KMS = 1.386294 (ln 4 = 1.386294)
+          Deformed (1.25)  at low-T (20/Gap) (beta =  499.227): Z_conf = 4.000000, S_KMS = 1.386294 (ln 4 = 1.386294)
+
+[4] Honest Verdict (Bridge I2):
+    CONFIRMED: (a) Periodic 2D 4x4 Abrikosov/theta_1 vortex lattice carries exact +1.000000000000
+               winding on all 16 cores and generates a full 2D reciprocal-lattice diffraction
+               pattern (8 Bragg peaks >1%, isotropy = 1.000000 vs 1D control 0.674751).
+               (b) Non-Abelian 2D plaquette Berry braiding survives identically (||[U_x, U_y]||_F = 1.414214,
+               Artin err = 6.974e-15, opposite-edge locality = 3.355e-15).
+               (c) Exact 4-fold U(1)_4 level-4 degeneracy (d_gs = 4) and W1 W2 = (-i) W2 W1
+               (err <= 2.408e-15) survive robustly on both square and deformed 2D lattices.
