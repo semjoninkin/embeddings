@@ -1,6 +1,6 @@
 # [044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State
 
-**Status:** Reserved, not run yet (autonomous skeleton script with fixed Lorentzian `O(3, 1)` `{7, 3, 3}` generator prepared in GitHub; no calculations have been executed).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)<br>**Empirical input:** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../GG6/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
+**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`, `bfs_vs_dist_edge_mismatch = 6`; the other three Block 1 gates pass). Block 2 PASS; Blocks 3–4 show numerical signals but are not accepted as evidence because the geometry gate failed; Block 4b DIAGNOSTIC (4 of 24 lattice rows inside an EHT `|β_2|` band). See Section 6.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)<br>**Empirical input:** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../GG6/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
@@ -99,7 +99,7 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 - Rainbow 4-panel diagnostic figure: `bridge_gg7_rainbow.png` (2D Rainbow slice of the bobber lattice at the fixed plane `z = −0.05`, below the central Bloch point; 1-defect `Q_sk(z)` and `Q_BP` control; eigenvalue spectra comparison; Rainbow heatmap of `‖C_ij(β = 1)‖_F`).
 - EHT 4-panel diagnostic figure: `bridge_gg7_eht_beta2.png` (Block 4b: coherent `|β_2|_lattice` vs defect count with the EHT amplitude bands; `∠β_2_lattice` vs the EHT angle bands; depth dependence at `γ_EHT`; coherent vs incoherent averages).
 - Plot hygiene: all figures are saved with a tight bounding box, and the crowded KMS legend of the main figure is placed outside the axes, to avoid the clipped titles and overlapping legends seen earlier in the chain.
-- After the run, the figures will be embedded on this page with `![alt](./file.png)`.
+- After the run, the figures are embedded on this page with `![alt](./file.png)` (Section 6).
 
 ---
 
@@ -118,8 +118,118 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 
 - Autonomous skeleton script: [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py)
 - Folder overview: [README.md](./README.md)
-- Planned outputs after the run: [bridge_gg7_run.txt](./bridge_gg7_run.txt), [bridge_gg7_bobber_lattice_3d.png](./bridge_gg7_bobber_lattice_3d.png), [bridge_gg7_rainbow.png](./bridge_gg7_rainbow.png), [bridge_gg7_eht_beta2.png](./bridge_gg7_eht_beta2.png).
-- Verified only by `py_compile`, `--help`, `--dry-check` and dry import (`IMPORT OK`); the read-only parse of the `GG6` log was checked (`0` mismatches, `γ_EHT = −72.5°`). No calculations have been executed; `--run` awaits explicit user approval.
+- Outputs of the run: [bridge_gg7_run.txt](./bridge_gg7_run.txt), [bridge_gg7_bobber_lattice_3d.png](./bridge_gg7_bobber_lattice_3d.png), [bridge_gg7_rainbow.png](./bridge_gg7_rainbow.png), [bridge_gg7_eht_beta2.png](./bridge_gg7_eht_beta2.png).
+- Verified only by `py_compile`, `--help`, `--dry-check` and dry import (`IMPORT OK`); the read-only parse of the `GG6` log was checked (`0` mismatches, `γ_EHT = −72.5°`). After the user's green light, `--run` was executed once, unedited (exit code 0, empty stderr); results in Section 6.
+
+---
+
+## 6. Results (single unedited run after the user's green light)
+
+**Run:** `python3 G/GG/GG7/k3_bridge_gg7_bobber_lattice_3d.py --run`, executed once without edits; exit code `0`, empty stderr; script SHA-256 unchanged (`38690a8b…caf5e6c1`); [bridge_gg7_run.txt](./bridge_gg7_run.txt) identical to stdout. Full numbers: [bridge_gg7_run.txt](./bridge_gg7_run.txt).
+
+**Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`). The lattice itself is now built correctly in size and local structure (`53` vertices, `17` interior, `58` edges, `6` faces, `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e-14`), but `bfs_vs_dist_edge_mismatch = 6 ≠ 0`, so one of the four mandatory gates fails. By the Section 3 criterion, Blocks 3–4 are therefore **not accepted as evidence**, although their numerical signals are reported below. Block 2 passes. Block 4b is diagnostic.
+
+### Block 1 — exact `{7, 3, 3}` lattice: FAIL (3 of 4 gates pass)
+
+| Quantity | Value | Gate | Result |
+|---|---|---|---|
+| `n_vertices` / `n_interior` / `n_edges` / `n_faces` | 53 / 17 / 58 / 6 | — | — |
+| `interior_degree4_fraction` | 1 | `= 1.0` | pass |
+| `edge_length_spread` | 1.298960939e-14 | `< 10⁻¹⁰` | pass |
+| `face7_fraction` | 1 | `= 1.0` | pass |
+| `bfs_vs_dist_edge_mismatch` | 6 | `= 0` | **fail** |
+| `geometry_pass` | 0 | — | **FAIL** |
+
+- `exact_d_edge = 0.9020897726`, `edge_length_mean = 0.9020897726`, `poincare_edge_spread = 1.387778781e-14`.
+- `gram_factor_err = 1.110223025e-15`, `max_isometry_err = 3.330669074e-16`, `v0_orth_err = 2.498001805e-16`, `stabilizer_order = 24`, `max_poincare_radius = 0.8517213593`.
+- Log warning: `WARNING: Block 1 geometry gate failed; interpret Blocks 3-4 with caution.` The log does not say which 6 edges cause the mismatch.
+
+### Block 2 — 1-defect control: PASS
+
+- `Q_BP = 1.000000` (`|Q_BP| ≈ 1`, within `±0.05`).
+- `Q_sk(z) = −1.000` for `z = −0.300 … −0.075`, and `0.000` for `z = 0.000 … 0.300` (sharp step across the Bloch point).
+- 2D projection: `winding_W = 1`, `u1_holonomy_phase_over_pi = 1`, `holonomy_rank = 1`, `abelian_commutator_norm = 0` (Abelian limit).
+- `Face loops sharing v_0: 6`.
+
+### Block 3 — non-Abelian `SU(2)` monodromy: numerical signals present, NOT ACCEPTED (Block 1 gate failed)
+
+| Config | occ. face comm `F` (SU(2)) | param-loop comm `F` (SU(2)) | occ. face comm `F` (flat `I_2`) | param-loop comm `F` (flat `I_2`) |
+|---|---|---|---|---|
+| `uniform_0`, M=0 | 2.15709 | 0 | 0 | 0 |
+| `single_1`, M=1 | 1.56733 | 0.190072 | 0.0337588 | 9.69858e-16 |
+| `pair_2`, M=2 | 2.51666 | 0.224982 | 0.147246 | 1.69603 |
+| `triple_3`, M=3 | 2.31004 | 0.0511213 | 0.115847 | 0.599397 |
+| `quad_4`, M=4 | 2.10249 | 0.108738 | 0.0380572 | 0.0109553 |
+| `lattice_star_5`, M=5 | 2.04194 | 0.00248213 | 0.0626989 | 0.0188477 |
+| `lattice_interior_17`, M=17 | 1.99861 | 5.17318e-05 | 0.0266272 | 2.05316e-05 |
+
+- `bare_su2_face_comm_F = 2.07092` in every `SU(2)` configuration and `0` in every flat `I_2` configuration; `non_abelian_flag = 1` everywhere except flat `uniform_0` (`0`).
+- For `M ≥ 2` the `SU(2)` param-loop commutator is above `10⁻⁶` in all five configurations (`5.17318e-05` … `0.224982`), and so is the flat-`I_2` param-loop commutator (`2.05316e-05` … `1.69603`). The flat control is therefore **not** at machine zero for `M ≥ 2`, so the multi-defect non-Abelianness is not produced by the hyperbolic spin connection alone; it is also present with a flat connection (texture-driven). It decreases with defect count and reaches `~10⁻⁵` for the full interior lattice.
+- Because `geometry_pass = 0`, these values are reported but not accepted as evidence.
+
+### Block 4 — emergent KMS diagnostics: numerical signals present, NOT ACCEPTED (Block 1 gate failed)
+
+`SU(2)` spin connection:
+
+| Config | `ΔS_KMS` β=0.25 | β=0.5 | β=1 | β=2 | β=4 | `I_F` β=1 | `I_F` β=4 | `ρ` comm β=1 | mod comm β=1 |
+|---|---|---|---|---|---|---|---|---|---|
+| `uniform_0` | 0 | 0 | 0 | 0 | 0 | 2.33361 | 7.11251 | 0 | 0.446189 |
+| `single_1` | 0 | 0 | 0 | 0 | 0 | 2.33872 | 7.1209 | 0.00250445 | 0.230119 |
+| `pair_2` | −0.000150776 | −0.00189411 | −0.0134122 | −0.028709 | −0.0266063 | 1.82338 | 5.89619 | 0.00465063 | 0.448164 |
+| `triple_3` | −0.000705838 | −0.00925812 | −0.0776941 | −0.298599 | −0.687966 | 1.82093 | 5.92964 | 0.00420596 | 0.488412 |
+| `quad_4` | −0.00108115 | −0.0142667 | −0.122291 | −0.496413 | −1.20261 | 1.81171 | 5.90211 | 0.00316095 | 0.478417 |
+| `lattice_star_5` | −0.00138399 | −0.0182908 | −0.157686 | −0.650755 | −1.60959 | 1.81297 | 5.91485 | 0.00342069 | 0.452572 |
+| `lattice_interior_17` | −0.00631889 | −0.0837618 | −0.727666 | −2.99114 | −6.99815 | 1.81418 | 5.92629 | 0.00233276 | 0.446483 |
+
+Flat `I_2` ablation, `ΔS_KMS` (β = 0.25 … 4): `pair_2` −0.000153727, −0.00195585, −0.0143891, −0.0336214, −0.0275069; `triple_3` −0.00071532, −0.00941838, −0.0794769, −0.303507, −0.676383; `quad_4` −0.00113533, −0.0149906, −0.127835, −0.504641, −1.17325; `lattice_star_5` −0.00144804, −0.0191454, −0.164121, −0.659014, −1.5717; `lattice_interior_17` −0.00659929, −0.0875175, −0.75616, −3.02851, −6.87986.
+
+- `ΔS_KMS = 0` for `M = 0` and `M = 1` as designed. For every `M ≥ 2`, `|ΔS_KMS(β)| > 10⁻⁴` at all five β, and `ΔS_KMS` is negative and grows in magnitude with defect count (down to `−6.99815` at β = 4 for `lattice_interior_17`).
+- `I_F(A : B; β) > 0` in every configuration. `rho_comm` is nonzero for `M ≥ 1`; `mod_comm` is nonzero in all configurations, including `M = 0`.
+- The flat ablation gives nearly the same `ΔS_KMS`, so the excess-entropy signal is not specific to the hyperbolic spin connection.
+- Because `geometry_pass = 0`, these values are reported but not accepted as evidence.
+
+### Block 4b — EHT-linked collective `β_2` diagnostic: DIAGNOSTIC
+
+- GG6 log parsed read-only (`../GG6/bridge_gg6_run.txt`); parsed-vs-fallback mismatches (`> 5e-06`): `0`. Bare isolated `|β_2| = 1.0000000`; EHT `|β_2|`: M87\* `(0.04, 0.07)`, Sgr A\* `(0.14, 0.24)`; `γ_EHT = −72.50°`; control `γ = 0°`.
+- Isolated reference (`single_1`, `γ_EHT`): `|β_2| = 1.00000` and `∠β_2 = −145.00°` at all three depths.
+
+Coherent lattice average at depth `0.50`:
+
+| Config | uniform, γ = 0°: `|β_2|` / `∠β_2` | uniform, γ_EHT: `|β_2|` / `∠β_2` | alt. index, γ_EHT: `|β_2|` / `∠β_2` | alt. shell, γ_EHT: `|β_2|` / `∠β_2` |
+|---|---|---|---|---|
+| `single_1` | 1.00000 / +0.00° | 1.00000 / −145.00° | — | — |
+| `pair_2` | 0.76279 / −13.33° | 0.38077 / −109.23° | 0.45461 / −178.38° | 0.45461 / −178.38° |
+| `triple_3` | 0.72009 / −4.29° | 0.33711 / −99.24° | 0.39849 / −150.53° | 0.09352 / +156.92° |
+| `quad_4` | 0.56435 / −1.48° | 0.12501 / −122.09° | 0.14914 / −146.97° | 0.11853 / −74.22° |
+| `lattice_star_5` | 0.49472 / −3.96° | 0.07022 / −114.49° | 0.10268 / −154.84° | 0.03317 / −98.99° |
+| `lattice_interior_17` | 0.10286 / −2.70° | 0.00960 / −119.58° | 0.01973 / −88.66° | 0.02579 / −72.01° |
+
+All depths, `γ_EHT`, coherent `|β_2|` (d = 0.25 / 0.50 / 0.75):
+
+- uniform: `pair_2` 0.12493 / 0.38077 / 0.57853; `triple_3` 0.25223 / 0.33711 / 0.25765; `quad_4` 0.24647 / 0.12501 / 0.05557; `lattice_star_5` 0.15208 / 0.07022 / 0.02383; `lattice_interior_17` 0.02207 / 0.00960 / 0.00926.
+- alternating index: `pair_2` 0.44278 / 0.45461 / 0.58248; `triple_3` 0.12151 / 0.39849 / 0.52705; `quad_4` 0.01930 / 0.14914 / 0.37292; `lattice_star_5` 0.03955 / 0.10268 / 0.17412; `lattice_interior_17` 0.00586 / 0.01973 / 0.03939.
+- alternating shell: `pair_2` 0.44278 / 0.45461 / 0.58248 (identical to alternating index for M = 2); `triple_3` 0.17168 / 0.09352 / 0.11194; `quad_4` 0.15837 / 0.11853 / 0.22424; `lattice_star_5` 0.14625 / 0.03317 / 0.05304; `lattice_interior_17` 0.03228 / 0.02579 / 0.01418.
+
+- Log summary: `lattice rows inside an EHT |beta_2| band: 4 of 24 defined` (lattice rows = `lattice_star_5` and `lattice_interior_17`). Those 4 are all `lattice_star_5`: uniform d = 0.25 (`0.15208`, −153.64°, in Sgr A\* band, angle in both bands); alternating index d = 0.75 (`0.17412`, −152.95°, in Sgr A\* band, angle in both bands); alternating shell d = 0.25 (`0.14625`, −111.16°, in Sgr A\* band, angle in Sgr A\* derotated band); alternating shell d = 0.75 (`0.05304`, +4.96°, in M87\* band, angle in neither band). `lattice_interior_17` has `0` rows in any EHT amplitude band: its `γ_EHT` coherent values (`0.00586` … `0.03939`) lie below the M87\* band.
+- Across all non-isolated rows, `9` of `60` fall in an EHT `|β_2|` band, and `6` of those also have the angle in the corresponding band.
+- Reading: lattice interference does reduce the bare `|β_2| = 1`, strongly for `γ_EHT` and only partly for the static control `γ = 0°` (e.g. `lattice_interior_17`, depth 0.50: `0.10286`). The reduction grows with M; the full interior lattice overshoots and falls below the EHT bands. The incoherent `⟨|β_2,m|⟩` stays larger than the coherent average (e.g. `lattice_interior_17`, uniform `γ_EHT`, d = 0.50: `0.05438` vs `0.00960`), so phase cancellation between bobbers contributes to the drop.
+- Verdict as printed: `DIAGNOSTIC (external benchmark; reported honestly, does not alter the Block 1-4 criteria)`. The same Block 1 geometry caveat applies.
+
+### Figures
+
+![Bridge GG7: {7,3,3} lattice in the Poincaré ball, degree check, non-Abelian holonomy commutators, and KMS excess entropy with mutual information](./bridge_gg7_bobber_lattice_3d.png)
+
+![Bridge GG7 rainbow: 2D slice at z = -0.05 of lattice_interior_17, 1-defect Q_sk(z) control, SU(2) energy spectra, and thermal correlation rainbow](./bridge_gg7_rainbow.png)
+
+![Bridge GG7 Block 4b: collective beta_2 amplitude and angle vs bobber count, depth dependence, and coherent vs incoherent averages against EHT bands](./bridge_gg7_eht_beta2.png)
+
+- [bridge_gg7_bobber_lattice_3d.png](./bridge_gg7_bobber_lattice_3d.png): all 4 panels have data; no blank panels and no clipping at the figure border. Top right: interior vertices (17) sit at degree 4, boundary vertices at degrees 1–2. Bottom left: the x labels are rotated but readable; the legend sits in an empty lower-right area. Bottom right: the KMS legend is placed outside the axes and is fully visible, with no overlap. Only one rising dashed `I_F` curve is clearly visible (the `lattice_interior_17` one); the other `I_F` curves overlap near the ΔS curves around 1.8–7.
+- [bridge_gg7_rainbow.png](./bridge_gg7_rainbow.png): all 4 panels have data; no clipping or overlapping legends. The slice is at the fixed plane `z = −0.05`. The `Q_sk(z)` step from −1 to 0 is clear. In the spectra panel the seven curves nearly coincide.
+- [bridge_gg7_eht_beta2.png](./bridge_gg7_eht_beta2.png): all 4 panels have data; no border clipping. Top left: the legend overlaps the descending lines between M = 1 and M = 3. Top right: the legend overlaps the lower part of the shaded angle bands and the lines near the bottom. Bottom left: the legend covers a few markers near M = 4. Bottom right: the rotated x labels are small but readable.
+
+### Interpretation
+
+The `{7, 3, 3}` builder now produces a 53-vertex lattice with uniform edges, degree-4 interior vertices and heptagonal faces, a large improvement over the 5-vertex `GG1` lattice. However, the BFS-vs-distance edge cross-check fails (`6` mismatches), so the Block 1 gate fails and the Block 3–4 results cannot be accepted as evidence yet. Numerically, the multi-bobber configurations show non-Abelian commutators above `10⁻⁶` and a negative `ΔS_KMS` that grows with defect count, but the flat `I_2` control shows nearly the same behaviour. The diagnostic Block 4b shows that lattice interference lowers the collective `|β_2|` well below the bare `1`, into the EHT amplitude range for some `lattice_star_5` rows (`4 of 24` lattice rows), while the full interior lattice falls below both EHT bands.
 
 ---
 
