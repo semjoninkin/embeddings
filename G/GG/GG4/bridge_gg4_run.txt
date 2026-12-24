@@ -1,0 +1,35 @@
+Bridge GG4 run (topological defect as a microscopic static Schwarzschild black hole)
+Block 1 table: r, Q_BP, Phi_B/4pi, <|B|r^2>, max||B|r^2 - 1|, anisotropy, psi*r
+  r = 1.00: Q_BP = +1.0000000, Phi/4pi = 1.0000000, <|B|r^2> = 1.0000000, maxdev = 9.96e-09, aniso = 2.62e-09, psi*r = 1.0000026
+  r = 2.00: Q_BP = +1.0000000, Phi/4pi = 1.0000000, <|B|r^2> = 1.0000000, maxdev = 2.49e-09, aniso = 6.55e-10, psi*r = 1.0000023
+  r = 3.00: Q_BP = +1.0000000, Phi/4pi = 1.0000000, <|B|r^2> = 1.0000000, maxdev = 1.11e-09, aniso = 2.91e-10, psi*r = 1.0000021
+  r = 4.00: Q_BP = +1.0000000, Phi/4pi = 1.0000000, <|B|r^2> = 1.0000000, maxdev = 6.23e-10, aniso = 1.65e-10, psi*r = 1.0000019
+  r = 5.00: Q_BP = +1.0000000, Phi/4pi = 1.0000000, <|B|r^2> = 1.0000000, maxdev = 3.99e-10, aniso = 1.06e-10, psi*r = 1.0000018
+Block 1 null control (uniform n = +z): r = 1.0: Q = +0.00e+00, max|B| = 0.00e+00, Phi = +0.00e+00; r = 2.0: Q = +0.00e+00, max|B| = 0.00e+00, Phi = +0.00e+00; r = 3.0: Q = +0.00e+00, max|B| = 0.00e+00, Phi = +0.00e+00; r = 4.0: Q = +0.00e+00, max|B| = 0.00e+00, Phi = +0.00e+00; r = 5.0: Q = +0.00e+00, max|B| = 0.00e+00, Phi = +0.00e+00
+Block 1 cubic lattice: min r = 1.0825, max ||B|r^2 - 1| = 1.23e-09
+Block 1 metric: psi(r_H) = 1.000002647, f(r_H) = -2.647e-06, f'(r_H) numeric = 1.0000032, kappa = 0.5000016 (exact 0.5000000), T_H = 0.0795777 (exact 0.0795775)
+Block 1 checks: Q_BP_quantized = True, monopole_flux_4pi = True, inv_r2_scaling = True, horizon_and_kappa_exact = False, null_control_flat = True
+Block 1 verdict: PARTIAL
+Block 2 photon sphere: r_ph / r_H = 1.5000000 (target 1.5), V_max = 0.1481481
+Block 2 shadow: b_crit / r_H = 2.5980762 (target 3 sqrt3 / 2 = 2.5980762), bisection iterations = 44, d / r_g = 10.39230 (for GG8)
+Block 2 circularity = 1.00000000, asymmetry = 0.00e+00
+Block 2 deflection: (b/b_crit=1.0005, dphi=7.20233), (b/b_crit=1.0010, dphi=6.51065), (b/b_crit=1.0020, dphi=5.82023), (b/b_crit=1.0050, dphi=4.91143), (b/b_crit=1.0100, dphi=4.22966), (b/b_crit=1.0200, dphi=3.55724), (b/b_crit=1.0500, dphi=2.69547), (b/b_crit=1.1000, dphi=2.08053), (b/b_crit=1.2000, dphi=1.51919), (b/b_crit=1.5000, dphi=0.90213), (b/b_crit=2.0000, dphi=0.55692), (b/b_crit=3.0000, dphi=0.32033), (b/b_crit=5.0000, dphi=0.17439)
+Block 2 deflection decreasing with b: True (diagnostic)
+Block 2 flat control: (b=0.500, captured=False, dphi=-3.37e-09), (b=1.000, captured=False, dphi=-6.65e-09), (b=2.000, captured=False, dphi=-1.36e-08), (b=2.598, captured=False, dphi=-1.60e-08), (b=4.000, captured=False, dphi=-3.31e-08), (b=6.000, captured=False, dphi=-6.04e-08), (b=10.000, captured=False, dphi=-1.00e-07)
+Block 2 checks: photon_sphere_1p5 = True, shadow_radius_3sqrt3_over_2 = True, shadow_circularity_unity = True, flat_control_zero_deflection = True
+Block 2 verdict: PASS
+Block 3 lattice: min site r = 0.86603; N_occ BP = 512, uniform = 512; gap BP = 0.10639, uniform = 0.12836
+Block 3 table: R, sites in ball, S_BP, S_uniform, Delta S_3D
+  R = 1.0: sites = 8, S_BP = 5.46946, S_uniform = 5.50979, Delta S = -0.04033
+  R = 1.5: sites = 8, S_BP = 5.46946, S_uniform = 5.50979, Delta S = -0.04033
+  R = 2.0: sites = 32, S_BP = 18.82800, S_uniform = 18.25014, Delta S = +0.57786
+  R = 2.5: sites = 56, S_BP = 28.41425, S_uniform = 27.87515, Delta S = +0.53910
+  R = 3.0: sites = 136, S_BP = 55.51102, S_uniform = 54.40778, Delta S = +1.10323
+  R = 3.5: sites = 160, S_BP = 60.39102, S_uniform = 60.11452, Delta S = +0.27650
+Block 3 BP fits: area R^2 = 0.95525 (rms 4.65029, slope 0.439195); volume R^2 = 0.93092 (rms 5.77756, slope 0.345164)
+Block 3 uniform fits (diagnostic): area R^2 = 0.95869, volume R^2 = 0.93734
+Block 3 shell KMS: shell sites = 48, S_ent(R_ref) = 18.82800, beta_eff = 2.023314, residual = 2.13e-10, bracketed = True, monotone = True, T_KMS = 0.494239, T_H = 0.079578
+Block 3 checks: half_filling_both = True, area_law_3d_preferred = True, defect_excess_nonzero = True, beta_eff_3d_unique = True
+Block 3 verdict: PASS
+Overall verdict: PARTIAL (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS)
+Figures: bridge_gg4_schwarzschild.png, bridge_gg4_rainbow.png

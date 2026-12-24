@@ -1,6 +1,6 @@
 # [044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg4_schwarzschild.py](./k3_bridge_gg4_schwarzschild.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (effective metric, surface gravity, Hawking / KMS temperature):** [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md)<br>**Rotating extension:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG8: Comparison with Published EHT Observations (M87* and Sgr A*) — Photon Ring, Shadow, and Polarization — Stub](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG4](https://app.notion.com/p/44090e851bce81588fc8dd974f5da42b)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg4_schwarzschild.py](./k3_bridge_gg4_schwarzschild.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (effective metric, surface gravity, Hawking / KMS temperature):** [[044] Bridge GG3](../GG3/bridge_gg3_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2/bridge_gg2_page.md)<br>**Rotating extension:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7](../GG7/bridge_gg7_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG8: Comparison with Published EHT Observations (M87* and Sgr A*) — Photon Ring, Shadow, and Polarization — Stub](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG4](https://app.notion.com/p/44090e851bce81588fc8dd974f5da42b)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
@@ -70,13 +70,86 @@ Fixed parameters: `r_H = 1.0`, `c_eff = 1.0` (Blocks 1–2); `L_3d = 8`, `t = 1.
 
 Block verdict: `PASS` if all checks of the block pass, `FAIL` if none passes, otherwise `PARTIAL`. Overall verdict: `PASS` if all three blocks pass, `FAIL` if all three fail, otherwise `PARTIAL`.
 
-## 4. Outputs (written only on `--run`)
+## 4. Outputs (written on `--run`)
 
 - [k3_bridge_gg4_schwarzschild.py](./k3_bridge_gg4_schwarzschild.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
-- `bridge_gg4_run.txt` — run log (created only on `--run`).
-- `bridge_gg4_schwarzschild.png` — 4 panels: (1) `f(r)` and `V_eff(r)` with `r_H` and `r_ph`; (2) RK4 null rays (captured, photon ring, lensed); (3) `S_ent(R)` vs area and volume laws; (4) `ΔS_3D(R)` and shell `β_eff`.
-- `bridge_gg4_rainbow.png` — 4 panels: (1) equatorial `|B_em(x, y, 0)|`; (2) simulated static shadow and photon-ring map; (3) `Δφ(b)` near `b_crit`; (4) shell `S_KMS(β)` vs `S_ent(R_ref)`.
+- [bridge_gg4_run.txt](./bridge_gg4_run.txt) — full run log.
+- [bridge_gg4_schwarzschild.png](./bridge_gg4_schwarzschild.png) — 4 panels: (1) `f(r)` and `V_eff(r)` with `r_H` and `r_ph`; (2) RK4 null rays (captured, photon ring, lensed); (3) `S_ent(R)` vs area and volume laws; (4) `ΔS_3D(R)` and shell `β_eff`.
+- [bridge_gg4_rainbow.png](./bridge_gg4_rainbow.png) — 4 panels: (1) equatorial `|B_em(x, y, 0)|`; (2) simulated static shadow and photon-ring map; (3) `Δφ(b)` near `b_crit`; (4) shell `S_KMS(β)` vs `S_ent(R_ref)`.
 
 ## 5. Status
 
-Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light). Only `py_compile` and a dry import were performed; `--run` was not executed.
+Run completed after the user's explicit green light (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS). GG1–GG3 and GG5–GG8 were not modified.
+
+
+---
+
+## 6. Results
+
+**Run:** `python3 G/GG/GG4/k3_bridge_gg4_schwarzschild.py --run`, executed once after the user's explicit green light, exit code 0, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`r_H = 1.0`, `c_eff = 1.0`, `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`). The script writes the log itself.
+
+**Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS).
+
+**Artifacts:** [bridge_gg4_run.txt](./bridge_gg4_run.txt) (full log) · [bridge_gg4_schwarzschild.png](./bridge_gg4_schwarzschild.png) · [bridge_gg4_rainbow.png](./bridge_gg4_rainbow.png) · [k3_bridge_gg4_schwarzschild.py](./k3_bridge_gg4_schwarzschild.py)
+
+### 6.1 Block 1 — 3D Bloch point, emergent monopole and effective Schwarzschild metric: PARTIAL
+
+| r | Q_BP | Φ_B / 4π | ⟨\|B_em\| r²⟩ | max ‖\|B_em\| r² − 1\| | anisotropy | ψ(r) · r |
+|---|---|---|---|---|---|---|
+| 1.00 | +1.0000000 | 1.0000000 | 1.0000000 | 9.96·10⁻⁹ | 2.62·10⁻⁹ | 1.0000026 |
+| 2.00 | +1.0000000 | 1.0000000 | 1.0000000 | 2.49·10⁻⁹ | 6.55·10⁻¹⁰ | 1.0000023 |
+| 3.00 | +1.0000000 | 1.0000000 | 1.0000000 | 1.11·10⁻⁹ | 2.91·10⁻¹⁰ | 1.0000021 |
+| 4.00 | +1.0000000 | 1.0000000 | 1.0000000 | 6.23·10⁻¹⁰ | 1.65·10⁻¹⁰ | 1.0000019 |
+| 5.00 | +1.0000000 | 1.0000000 | 1.0000000 | 3.99·10⁻¹⁰ | 1.06·10⁻¹⁰ | 1.0000018 |
+
+- Null control (uniform `n = +ẑ`): `Q_BP = 0`, `max \|B_em\| = 0`, `Φ_B = 0` on all five shells.
+- Cubic diagnostic lattice: min r = 1.0825, `max ‖\|B_em\| r² − 1\| = 1.23·10⁻⁹`.
+- Metric: `ψ(r_H) = 1.000002647`, `f(r_H) = −2.647·10⁻⁶`, numeric `f′(r_H) = 1.0000032`, `κ = 0.5000016` (exact 0.5000000), `T_H = 0.0795777` (exact 0.0795775).
+- Checks: `Q_BP_quantized = True`, `monopole_flux_4pi = True`, `inv_r2_scaling = True`, `horizon_and_kappa_exact = False`, `null_control_flat = True`.
+- Interpretation: the hedgehog carries the quantized Berg–Lüscher charge `Q_BP = +1`, the emergent flux is `4π`, and `\|B_em\| ∝ 1 / r²` holds to about `10⁻⁸` or better, isotropically; the uniform control is flat. The integrated potential gives `ψ(r) · r ≈ 1.000002`, so the effective metric is Schwarzschild in shape. The check `horizon_and_kappa_exact` is **False** only against the strict pre-registered tolerances: `\|f(r_H)\| = 2.647·10⁻⁶` exceeds the threshold `10⁻⁹`, and `\|κ − 0.5\| = 1.6·10⁻⁶` exceeds the threshold `10⁻⁶` (by about 1.6 times). `T_H` agrees within `2·10⁻⁷`. This is a `10⁻⁶`-level numerical residual of the potential integration and the finite-difference derivative, not a qualitative deviation; the tolerance was not relaxed after the run.
+
+### 6.2 Block 2 — RK4 null geodesics, photon sphere and shadow: PASS
+
+- Photon sphere: `r_ph / r_H = 1.5000000` (target 1.5), `V_max = 0.1481481`.
+- Shadow: `b_crit / r_H = 2.5980762` (target 3√3 / 2 = 2.5980762), 44 bisection iterations, `d / r_g = 10.39230`.
+- Circularity = 1.00000000, asymmetry = 0.00·10⁰ (24 azimuthal planes).
+- Deflection `Δφ` (b / b_crit → Δφ): 1.0005 → 7.20233, 1.0010 → 6.51065, 1.0020 → 5.82023, 1.0050 → 4.91143, 1.0100 → 4.22966, 1.0200 → 3.55724, 1.0500 → 2.69547, 1.1000 → 2.08053, 1.2000 → 1.51919, 1.5000 → 0.90213, 2.0000 → 0.55692, 3.0000 → 0.32033, 5.0000 → 0.17439; decreasing with b: True (diagnostic).
+- Flat control `r_H = 0`: no captured ray; `Δφ` = −3.37·10⁻⁹ (b = 0.5), −6.65·10⁻⁹ (b = 1), −1.36·10⁻⁸ (b = 2), −1.60·10⁻⁸ (b = 2.598), −3.31·10⁻⁸ (b = 4), −6.04·10⁻⁸ (b = 6), −1.00·10⁻⁷ (b = 10).
+- Checks: `photon_sphere_1p5 = True`, `shadow_radius_3sqrt3_over_2 = True`, `shadow_circularity_unity = True`, `flat_control_zero_deflection = True`.
+
+**Dimensionless baseline handed to GG8 (and GG5):** `r_ph / r_H = 1.5000000`, `r_sh / r_H = 2.5980762`, `d / r_g = 10.39230`, circularity = 1.00000000. These are the static Schwarzschild reference values; GG8 compares them with published EHT shadow diameters, and GG5 tests whether rotation (Kerr) breaks the circularity.
+
+- Interpretation: all four checks pass to the printed precision. The deflection angle grows as b approaches `b_crit` from above (from 0.17439 at b / b_crit = 5 to 7.20233 at 1.0005), consistent with the logarithmic divergence near the photon sphere.
+
+### 6.3 Block 3 — 3D 8³ tight-binding defect and area vs volume law: PASS
+
+Lattice: min site r = 0.86603; `N_occ` BP = 512, uniform = 512; gap BP = 0.10639, uniform = 0.12836.
+
+| R | sites in ball | S_BP | S_uniform | ΔS_3D |
+|---|---|---|---|---|
+| 1.0 | 8 | 5.46946 | 5.50979 | −0.04033 |
+| 1.5 | 8 | 5.46946 | 5.50979 | −0.04033 |
+| 2.0 | 32 | 18.82800 | 18.25014 | +0.57786 |
+| 2.5 | 56 | 28.41425 | 27.87515 | +0.53910 |
+| 3.0 | 136 | 55.51102 | 54.40778 | +1.10323 |
+| 3.5 | 160 | 60.39102 | 60.11452 | +0.27650 |
+
+- BP fits: area `R² = 0.95525` (rms 4.65029, slope 0.439195); volume `R² = 0.93092` (rms 5.77756, slope 0.345164).
+- Uniform fits (diagnostic): area `R² = 0.95869`, volume `R² = 0.93734`.
+- Shell KMS: 48 shell sites, `S_ent(R_ref) = 18.82800`, `β_eff = 2.023314` (residual 2.13·10⁻¹⁰, bracketed = True, monotone = True), `T_KMS = 0.494239`, `T_H = 0.079578`.
+- Checks: `half_filling_both = True`, `area_law_3d_preferred = True`, `defect_excess_nonzero = True`, `beta_eff_3d_unique = True`.
+- Interpretation and caveats:
+  - Both systems are exactly half filled (`N_occ = 512`).
+  - The area law fits the Bloch-point entropy better than the volume law (`R²` 0.95525 vs 0.93092), but the preference is modest, the rms residuals are large (4.65 and 5.78 on entropies up to about 60), and the uniform control shows the same preference (0.95869 vs 0.93734). The area-law preference is therefore not specific to the defect.
+  - `ΔS_3D` is non-zero (`max \|ΔS_3D\| = 1.10323`) but not a uniform excess: it is negative at `R = 1.0` and `1.5` (−0.04033) and non-monotonic afterwards (+0.57786, +0.53910, +1.10323, +0.27650).
+  - `R = 1.0` and `R = 1.5` contain the same 8 sites, as anticipated before the run.
+  - A unique `β_eff = 2.023314` exists, but the corresponding `T_KMS = 0.494239` is about 6.2 times the geometric `T_H = 0.079578`; the check only required uniqueness, not agreement with `T_H`.
+
+### 6.4 Figures
+
+![Bridge GG4: effective Schwarzschild metric, RK4 null rays, 3D ball entanglement entropy, defect excess entropy](./bridge_gg4_schwarzschild.png)
+
+![Bridge GG4: emergent monopole equatorial slice, static shadow, deflection angle, shell KMS entropy](./bridge_gg4_rainbow.png)
+
+- `bridge_gg4_schwarzschild.png`: all four panels rendered cleanly with readable labels and no clipping. Panel (1) shows `f(r)` crossing zero at `r_H` and the `V_eff` maximum at `r_ph = 1.5`; panel (2) shows captured (red), near-critical and lensed (blue) rays around the horizon disk with the photon-sphere and shadow circles; panel (3) shows `S_ent(R)` with the area and volume fits; panel (4) shows `ΔS_3D(R)` negative at `R ≤ 1.5` and peaking at `R = 3.0`.
+- `bridge_gg4_rainbow.png`: **panel (1), "Block 1: emergent monopole field, equatorial slice", is blank** — only the axes (range about ±0.05) and the colour bar are drawn, with no scatter points and no quiver arrows. The reason is visible in the plotting code: the panel selects lattice points with `\|z\| < 10⁻⁹`, but the centred `8³` diagnostic lattice has coordinates ±0.5, ±1.5, ±2.5, ±3.5 on each axis, so no site lies on `z = 0` and the selection is empty. During figure generation matplotlib and numpy emitted `RuntimeWarning: Mean of empty slice` and `RuntimeWarning: invalid value encountered in scalar divide`, consistent with this empty selection. This is a plotting-only defect: the numeric cubic-lattice check (`max ‖\|B_em\| r² − 1\| = 1.23·10⁻⁹`) is unaffected. The script was not modified and the run was not repeated. Panels (2)–(4) are clean: the simulated circular shadow with photon-ring glow (`r_sh = 2.59808 r_H`, circularity 1.000000), `Δφ(b)` diverging toward `b_crit` with the flat control at zero, and the shell `S_KMS(β)` curve crossing `S_ent(R_ref)` at `β_eff = 2.02331`.
