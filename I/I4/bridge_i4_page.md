@@ -70,4 +70,4 @@ Mean relative deviation for `n = 2..5`: against the linear ladder `n` — **`48.
 
 ## 4. Full source code (`/workspace/k3_bridge_i4_landau_levels.py`, verbatim)
 
-Full source code: [`k3_bridge_i4_landau_levels.py`](./k3_bridge_i4_landau_levels.py)
+Full source code: [`k3_bridge_i4_landau_levels.py`](./k3_bridge_i4_landau_levels.py) · Run log: [`bridge_i4_landau_levels_run.txt`](./bridge_i4_landau_levels_run.txt)

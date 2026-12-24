@@ -55,7 +55,7 @@ In `Bridge F2`, with not a single free parameter, the following were checked:
 
 ## 3. Full Source Code (`k3_bridge_f2_odd_sector.py`, exact executed code)
 
-Full source code: [`k3_bridge_f2_odd_sector.py`](./k3_bridge_f2_odd_sector.py)
+Full source code: [`k3_bridge_f2_odd_sector.py`](./k3_bridge_f2_odd_sector.py) · Run log: [`bridge_f2_odd_sector_run.txt`](./bridge_f2_odd_sector_run.txt)
 
 ---
 

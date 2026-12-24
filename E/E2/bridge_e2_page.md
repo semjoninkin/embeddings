@@ -37,7 +37,7 @@ The Right-edge zero mode <code>γ_R</code> stands on its own as an independent s
 
 ## 4. Script Source Code (<code>k3_bridge_e2_right_majorana.py</code> — Complete Verbatim Source)
 
-Full source code: [`k3_bridge_e2_right_majorana.py`](./k3_bridge_e2_right_majorana.py)
+Full source code: [`k3_bridge_e2_right_majorana.py`](./k3_bridge_e2_right_majorana.py) · Run log: [`bridge_e2_right_majorana_run.txt`](./bridge_e2_right_majorana_run.txt)
 
 ---
 

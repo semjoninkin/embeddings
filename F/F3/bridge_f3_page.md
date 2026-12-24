@@ -60,7 +60,7 @@ The “Shamuro / Shamura varieties” mentioned in conversation are **Shimura va
 
 ## 4. Full Source Code (`k3_bridge_f3_shimura_b24.py`, exact executed code)
 
-Full source code: [`k3_bridge_f3_shimura_b24.py`](./k3_bridge_f3_shimura_b24.py)
+Full source code: [`k3_bridge_f3_shimura_b24.py`](./k3_bridge_f3_shimura_b24.py) · Run log: [`bridge_f3_shimura_b24_run.txt`](./bridge_f3_shimura_b24_run.txt)
 
 ---
 

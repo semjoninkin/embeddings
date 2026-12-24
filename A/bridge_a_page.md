@@ -43,7 +43,7 @@
 
 ### Script Source Code (<code>k3_borcherds_kudla_millson.py</code>)
 
-Full source code: [`k3_borcherds_kudla_millson.py`](./k3_borcherds_kudla_millson.py)
+Full source code: [`k3_borcherds_kudla_millson.py`](./k3_borcherds_kudla_millson.py) · Run log: [`borcherds_kudla_millson_run.txt`](./borcherds_kudla_millson_run.txt)
 
 ---
 
@@ -81,7 +81,7 @@ Full source code: [`k3_borcherds_kudla_millson.py`](./k3_borcherds_kudla_millson
 
 ### Script Source Code (<code>k3_frobenius_vodd_high.py</code>)
 
-Full source code: [`k3_frobenius_vodd_high.py`](./k3_frobenius_vodd_high.py)
+Full source code: [`k3_frobenius_vodd_high.py`](./k3_frobenius_vodd_high.py) · Run log: [`frobenius_vodd_high_run.txt`](./frobenius_vodd_high_run.txt)
 
 ---
 
@@ -119,7 +119,7 @@ Full source code: [`k3_frobenius_vodd_high.py`](./k3_frobenius_vodd_high.py)
 
 ### Script Source Code (<code>k3_categorical_commutativity.py</code>)
 
-Full source code: [`k3_categorical_commutativity.py`](./k3_categorical_commutativity.py)
+Full source code: [`k3_categorical_commutativity.py`](./k3_categorical_commutativity.py) · Run log: [`categorical_commutativity_run.txt`](./categorical_commutativity_run.txt)
 
 ---
 

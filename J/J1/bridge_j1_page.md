@@ -63,4 +63,4 @@ We extract the discrete sequence of magic angles `α₁, α₂, α₃` directly 
 
 ## 4. Full source code (`/workspace/k3_bridge_j_magic_angle.py`)
 
-Full source code: [`k3_bridge_j_magic_angle.py`](./k3_bridge_j_magic_angle.py)
+Full source code: [`k3_bridge_j_magic_angle.py`](./k3_bridge_j_magic_angle.py) · Run log: [`bridge_j_magic_angle_run.txt`](./bridge_j_magic_angle_run.txt)

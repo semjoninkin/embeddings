@@ -74,4 +74,4 @@ The `Bridge JXZ1` experiment directly, and with not a single fitting parameter, 
 
 ## 4. Full source code `/workspace/k3_bridge_jxz1_zeta_graphene.py`
 
-Full source code: [`k3_bridge_jxz1_zeta_graphene.py`](./k3_bridge_jxz1_zeta_graphene.py)
+Full source code: [`k3_bridge_jxz1_zeta_graphene.py`](./k3_bridge_jxz1_zeta_graphene.py) · Run log: [`bridge_jxz1_run.txt`](./bridge_jxz1_run.txt)

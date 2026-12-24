@@ -70,4 +70,4 @@ Checking the interaction of the 2D defect configuration (`16` unit vortices `+1`
 
 ## 3. Full Executed Source Code (`/workspace/k3_bridge_i3_kms_dynamics.py`, verbatim)
 
-Full source code: [`k3_bridge_i3_kms_dynamics.py`](./k3_bridge_i3_kms_dynamics.py)
+Full source code: [`k3_bridge_i3_kms_dynamics.py`](./k3_bridge_i3_kms_dynamics.py) · Run log: [`bridge_i3_kms_dynamics_run.txt`](./bridge_i3_kms_dynamics_run.txt)

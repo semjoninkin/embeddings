@@ -52,7 +52,7 @@ Left: Open-boundary Class D Hofstadter–BdG cylinder dispersion at <code>Φ = 1
 
 ## 4. Script Source Code (<code>k3_bridge_e1_phs_majorana.py</code> — Complete Verbatim Source)
 
-Full source code: [`k3_bridge_e1_phs_majorana.py`](./k3_bridge_e1_phs_majorana.py)
+Full source code: [`k3_bridge_e1_phs_majorana.py`](./k3_bridge_e1_phs_majorana.py) · Run log: [`bridge_e1_phs_majorana_run.txt`](./bridge_e1_phs_majorana_run.txt)
 
 ---
 

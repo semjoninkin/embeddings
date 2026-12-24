@@ -46,7 +46,7 @@ Direct Cardy intercept at <code>β_eff = 0.35</code>: <code>U(1)₁</code> gives
 
 ## 4. Script Source Code (<code>k3_bridge_d2_edge_entropy_kms.py</code> — Complete Verbatim Source)
 
-Full source code: [`k3_bridge_d2_edge_entropy_kms.py`](./k3_bridge_d2_edge_entropy_kms.py)
+Full source code: [`k3_bridge_d2_edge_entropy_kms.py`](./k3_bridge_d2_edge_entropy_kms.py) · Run log: [`bridge_d2_edge_entropy_kms_run.txt`](./bridge_d2_edge_entropy_kms_run.txt)
 
 ---
 

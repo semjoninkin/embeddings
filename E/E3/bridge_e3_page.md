@@ -33,7 +33,7 @@
 
 ## 4. Script Source Code (<code>k3_bridge_e3_majorana_braiding.py</code> — Complete Verbatim Source)
 
-Full source code: [`k3_bridge_e3_majorana_braiding.py`](./k3_bridge_e3_majorana_braiding.py)
+Full source code: [`k3_bridge_e3_majorana_braiding.py`](./k3_bridge_e3_majorana_braiding.py) · Run log: [`bridge_e3_majorana_braiding_run.txt`](./bridge_e3_majorana_braiding_run.txt)
 
 ---
 

@@ -56,4 +56,4 @@ From our verified, parameter-free calculations across the bridge spine:
 
 ### Script Source Code (<code>k3_bridge_d_cylinder_edge.py</code> — Complete Verbatim Source)
 
-Full source code: [`k3_bridge_d_cylinder_edge.py`](./k3_bridge_d_cylinder_edge.py)
+Full source code: [`k3_bridge_d_cylinder_edge.py`](./k3_bridge_d_cylinder_edge.py) · Run log: [`bridge_d_cylinder_edge_run.txt`](./bridge_d_cylinder_edge_run.txt)

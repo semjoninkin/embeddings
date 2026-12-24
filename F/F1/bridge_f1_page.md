@@ -68,4 +68,4 @@ Maximum relative error over all moduli and all four <code>U(1)₄</code> sectors
 
 ## 4. Full Source Code (<code>k3_bridge_f1_jacobi_theta.py</code>)
 
-Full source code: [`k3_bridge_f1_jacobi_theta.py`](./k3_bridge_f1_jacobi_theta.py)
+Full source code: [`k3_bridge_f1_jacobi_theta.py`](./k3_bridge_f1_jacobi_theta.py) · Run log: [`bridge_f1_jacobi_theta_run.txt`](./bridge_f1_jacobi_theta_run.txt)

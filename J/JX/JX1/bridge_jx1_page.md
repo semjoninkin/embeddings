@@ -79,4 +79,4 @@ The **`Bridge JX1`** experiment tests the **`Bridge JX`** hypothesis by passing 
 
 ## 4. Full source code (`/workspace/k3_bridge_jx1_real_graphene.py`)
 
-Full source code: [`k3_bridge_jx1_real_graphene.py`](./k3_bridge_jx1_real_graphene.py)
+Full source code: [`k3_bridge_jx1_real_graphene.py`](./k3_bridge_jx1_real_graphene.py) · Run log: [`bridge_jx1_real_graphene_run.txt`](./bridge_jx1_real_graphene_run.txt)

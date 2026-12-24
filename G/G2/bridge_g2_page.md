@@ -61,7 +61,7 @@ In `Bridge G2`, without free parameters, the following were checked:
 
 ## 3. Full Source Code (`k3_bridge_g2_edge_theta3.py`, exact executed code)
 
-Full source code: [`k3_bridge_g2_edge_theta3.py`](./k3_bridge_g2_edge_theta3.py)
+Full source code: [`k3_bridge_g2_edge_theta3.py`](./k3_bridge_g2_edge_theta3.py) · Run log: [`bridge_g2_edge_theta3_run.txt`](./bridge_g2_edge_theta3_run.txt)
 
 ---
 

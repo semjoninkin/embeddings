@@ -60,7 +60,7 @@ Consequence for Bridge B: Because <code>dim(V₁) = 3</code>, <code>V₁</code> 
 
 ### Script Source Code (<code>k3_bridge_b_vodd_euler.py</code>)
 
-Full source code: [`k3_bridge_b_vodd_euler.py`](./k3_bridge_b_vodd_euler.py)
+Full source code: [`k3_bridge_b_vodd_euler.py`](./k3_bridge_b_vodd_euler.py) · Run log: [`bridge_b_vodd_euler_run.txt`](./bridge_b_vodd_euler_run.txt)
 
 ---
 
@@ -86,7 +86,7 @@ Status: Verified (<code>p = 17</code> and <code>p = 73</code> over <code>𝔽_{p
 
 ### Script Source Code (<code>k3_bridge_b_kuga_satake_check.py</code>)
 
-Full source code: [`k3_bridge_b_kuga_satake_check.py`](./k3_bridge_b_kuga_satake_check.py)
+Full source code: [`k3_bridge_b_kuga_satake_check.py`](./k3_bridge_b_kuga_satake_check.py) · Run log: [`bridge_b_kuga_satake_check_run.txt`](./bridge_b_kuga_satake_check_run.txt)
 
 ---
 

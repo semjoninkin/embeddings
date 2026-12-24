@@ -72,7 +72,7 @@ The direct partition function `Z_H(β)` depends only on `Im(τ)` (the points `0.
 
 ## 3. Full Source Code (`k3_bridge_g3_monodromy_hamiltonian.py`, exact executed code)
 
-Full source code: [`k3_bridge_g3_monodromy_hamiltonian.py`](./k3_bridge_g3_monodromy_hamiltonian.py)
+Full source code: [`k3_bridge_g3_monodromy_hamiltonian.py`](./k3_bridge_g3_monodromy_hamiltonian.py) · Run log: [`bridge_g3_monodromy_run.txt`](./bridge_g3_monodromy_run.txt)
 
 ---
 

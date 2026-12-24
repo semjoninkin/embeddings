@@ -63,7 +63,7 @@ A minimal chiral Hamiltonian of two twisted layers of a hexagonal lattice was co
 
 ## 4. Full Source Code (`k3_bridge_g_twisted_bilayer.py`)
 
-Full source code: [`k3_bridge_g_twisted_bilayer.py`](./k3_bridge_g_twisted_bilayer.py)
+Full source code: [`k3_bridge_g_twisted_bilayer.py`](./k3_bridge_g_twisted_bilayer.py) · Run log: [`bridge_g_twisted_bilayer_run.txt`](./bridge_g_twisted_bilayer_run.txt)
 
 ---
 

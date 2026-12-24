@@ -60,7 +60,7 @@ Transition from a one-dimensional chain of defects in the plane (`Bridge I1`) to
 
 ## 3. Full Executed Source Code (`/workspace/k3_bridge_i2_defect_lattice.py`, verbatim)
 
-Full source code: [`k3_bridge_i2_defect_lattice.py`](./k3_bridge_i2_defect_lattice.py)
+Full source code: [`k3_bridge_i2_defect_lattice.py`](./k3_bridge_i2_defect_lattice.py) · Run log: [`bridge_i2_defect_lattice_run.txt`](./bridge_i2_defect_lattice_run.txt)
 
 ---
 

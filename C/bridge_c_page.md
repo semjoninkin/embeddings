@@ -56,7 +56,7 @@ Status: Verified (zero free parameters; exit code 0).
 
 ### Script Source Code (<code>k3_bridge_c_sl2z_kms.py</code>)
 
-Full source code: [`k3_bridge_c_sl2z_kms.py`](./k3_bridge_c_sl2z_kms.py)
+Full source code: [`k3_bridge_c_sl2z_kms.py`](./k3_bridge_c_sl2z_kms.py) · Run log: [`bridge_c_sl2z_kms_run.txt`](./bridge_c_sl2z_kms_run.txt)
 
 ---
 
