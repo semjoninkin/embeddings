@@ -1,6 +1,6 @@
 # [044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H)
 
-**Status:** Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (2D horizon and holographic entropy, run `f9d42f2`):** [[044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy](../GG2/bridge_gg2_page.md)<br>**Earlier experiment:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Next step (static Schwarzschild analogue):** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4/bridge_gg4_page.md)<br>**Rotating extension:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 — Stub](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG3](https://app.notion.com/p/44090e851bce81bab5f0f4ca79c03b74)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (2D horizon and holographic entropy, run `f9d42f2`):** [[044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy](../GG2/bridge_gg2_page.md)<br>**Earlier experiment:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1/bridge_gg1_page.md)<br>**Next step (static Schwarzschild analogue):** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4/bridge_gg4_page.md)<br>**Rotating extension:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG6: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG6/bridge_gg6_page.md)<br>**Synthesis:** [[044] Bridge GG7: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG6 — Stub](../GG7/bridge_gg7_page.md)<br>**Russian Notion page:** [[044] Bridge GG3](https://app.notion.com/p/44090e851bce81bab5f0f4ca79c03b74)<br>**Root:** [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
 
 ---
 
@@ -85,15 +85,77 @@ Block verdict: PASS if all checks of the block hold, FAIL if none holds, otherwi
 
 ---
 
-## 4. Outputs (written only on `--run`)
+## 4. Outputs (written on `--run`)
 
 - [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan and fixed parameters.
-- `bridge_gg3_run.txt` — run log (created only on `--run`).
-- `bridge_gg3_hawking_metric.png` — (1) redshift `f(r; z)` for several slices with `f(R_H) = 0` marked, (2) `κ(z)` vs `1 / R_H(z)`, (3) `T_KMS(z)` vs `T_H^(geom)(z)`, (4) ring occupations `n_k` vs `E_k` with FD/KMS curves.
-- `bridge_gg3_rainbow.png` — (1) 2D redshift map `f(x, y)` on `z = −6.0` with the `f = 0` ring, (2) gradient energy density `½ |∇n|²`, (3) `S_KMS(β; z)` curves intersecting `S_ent(R_H(z))`, (4) first-law plot `ΔE(z)` vs `S_ent(R_H(z))`.
+- [bridge_gg3_run.txt](./bridge_gg3_run.txt) — full run log.
+- [bridge_gg3_hawking_metric.png](./bridge_gg3_hawking_metric.png) — (1) redshift `f(r; z)` for several slices with `f(R_H) = 0` marked, (2) `κ(z)` vs `1 / R_H(z)`, (3) `T_KMS(z)` vs `T_H^(geom)(z)`, (4) ring occupations `n_k` vs `E_k` with FD/KMS curves.
+- [bridge_gg3_rainbow.png](./bridge_gg3_rainbow.png) — (1) 2D redshift map `f(x, y)` on `z = −6.0` with the `f = 0` ring, (2) gradient energy density `½ |∇n|²`, (3) `S_KMS(β; z)` curves intersecting `S_ent(R_H(z))`, (4) first-law plot `ΔE(z)` vs `S_ent(R_H(z))`.
 
 ---
 
 ## 5. Status
 
-Hypothesis and autonomous skeleton script ready; calculation NOT run yet (awaiting explicit user green light). Only `py_compile` and a dry import were performed. GG1, GG2 and GG4–GG7 were not modified.
+Run completed after the user's explicit green light (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS). GG1, GG2 and GG4–GG7 were not modified.
+
+---
+
+## 6. Results
+
+**Run:** `python3 G/GG/GG3/k3_bridge_gg3_hawking_metric.py --run`, executed once after the user's explicit green light, exit code 0, about 5 s, script not modified. Fixed parameters as in section 3 (`L = 20`, `t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `c_eff = 2.0`).
+
+**Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS).
+
+**Artifacts:** [bridge_gg3_run.txt](./bridge_gg3_run.txt) (full log) · [bridge_gg3_hawking_metric.png](./bridge_gg3_hawking_metric.png) · [bridge_gg3_rainbow.png](./bridge_gg3_rainbow.png) · [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py)
+
+### 6.1 Block 1 — effective metric and surface gravity κ(z): PASS
+
+| z | R_H | f(R_H) | κ (analytic) | κ (numeric) | T_H^(geom) | β_H^(geom) |
+|---|---|---|---|---|---|---|
+| −7.0 | 4.9953 | −4.441e−16 | 0.555036 | 0.555036 | 0.088337 | 11.3203 |
+| −6.0 | 4.9953 | −4.441e−16 | 0.555036 | 0.555036 | 0.088337 | 11.3203 |
+| −5.0 | 4.1628 | −4.441e−16 | 0.666044 | 0.666044 | 0.106004 | 9.4336 |
+| −4.0 | 3.3302 | −4.441e−16 | 0.832555 | 0.832555 | 0.132505 | 7.5469 |
+| −3.0 | 2.4977 | −4.441e−16 | 1.110073 | 1.110073 | 0.176674 | 5.6602 |
+| −2.0 | 1.6651 | −4.441e−16 | 1.665109 | 1.665109 | 0.265010 | 3.7734 |
+| −1.0 | 0.8326 | −4.441e−16 | 3.330218 | 3.330218 | 0.530021 | 1.8867 |
+| +0.0 (null) | 0.0000 | nan | 0.000000 | 0.000000 | 0.000000 | inf |
+| +6.0 (null) | 0.0000 | nan | 0.000000 | 0.000000 | 0.000000 | inf |
+
+- `corr(κ, 1 / R_H) = 1.0000`.
+- Checks: `horizon_matches_nz0 = True`, `null_control_zero_kappa = True`, `kappa_increases_as_RH_shrinks = True`, `kappa_scales_with_inv_RH = True`, `analytic_numeric_kappa_agree = True`.
+- Interpretation: the effective-metric horizon lies on the GG2 ring `n_z = 0` to machine precision (`f(R_H) ≈ −4·10⁻¹⁶`), the analytic and finite-difference surface gravities agree on every slice, and `κ` grows exactly as `1 / R_H` as the horizon shrinks toward the Bloch point — a Schwarzschild-like surface-gravity law. The null controls at and above `z_BP` give `κ = 0` as predicted. `z = −7.0` and `z = −6.0` coincide because of the profile clipping noted in the caveat.
+
+### 6.2 Block 2 — exact KMS temperature T_KMS(z) vs geometric T_H^(geom)(z): PARTIAL
+
+Uniform control: `E_0 = −995.782691`, `N_occ = 400`.
+
+| z | R_H | κ | T_H^(geom) | S_ent(R_H) | β_eff (residual) | T_KMS | T_KMS / T_H^(geom) | β_H^(geom) | ring sites |
+|---|---|---|---|---|---|---|---|---|---|
+| −7.0 | 4.9953 | 0.555036 | 0.088337 | 19.819296 | 3.421040 (1.78e−10) | 0.292309 | 3.3090 | 11.3203 | 92 |
+| −6.0 | 4.9953 | 0.555036 | 0.088337 | 19.819296 | 3.421040 (1.78e−10) | 0.292309 | 3.3090 | 11.3203 | 92 |
+| −5.0 | 4.1628 | 0.666044 | 0.106004 | 15.013147 | 3.247374 (1.39e−10) | 0.307941 | 2.9050 | 9.4336 | 72 |
+| −4.0 | 3.3302 | 0.832555 | 0.132505 | 10.982663 | 4.105079 (8.84e−11) | 0.243601 | 1.8384 | 7.5469 | 64 |
+| −3.0 | 2.4977 | 1.110073 | 0.176674 | 6.928826 | 4.943601 (1.13e−11) | 0.202282 | 1.1449 | 5.6602 | 48 |
+| −2.0 | 1.6651 | 1.665109 | 0.265010 | 5.954202 | 3.858554 (7.84e−11) | 0.259164 | 0.9779 | 3.7734 | 32 |
+| +6.0 (null) | 0.0000 | 0.000000 | 0.000000 | nan | nan | nan | nan | inf | 0 |
+
+- `corr(T_KMS, T_H^(geom)) = −0.5317`, median ratio `T_KMS / T_H^(geom) = 2.3717`.
+- Checks: `beta_eff_unique_positive = True`, `T_KMS_tracks_T_H = False`, `ratio_order_unity = True`, `null_control_no_horizon = True`.
+- Interpretation: the bisection finds a unique positive `β_eff(z)` on every skyrmion slice (residuals ≤ 1.8·10⁻¹⁰), and the KMS and geometric temperatures are of the same order of magnitude (median ratio 2.3717; the ratio falls from 3.3090 at large `R_H` to 0.9779 at `z = −2.0`). But the tracking test fails: `T_H^(geom)` rises monotonically from 0.088337 to 0.265010 as `R_H` shrinks, whereas `T_KMS` is non-monotonic (0.292309 → 0.307941 → 0.243601 → 0.202282 → 0.259164) and is overall anti-correlated with it (correlation −0.5317 < 0.70). With the fixed ansatz `v_r ∝ θ`, the entanglement-derived KMS temperature therefore does not follow the surface-gravity Hawking temperature across the slices.
+
+### 6.3 Block 3 — first law and ring occupation spectrum: PASS
+
+- First law data: (`z = −7`, `S = 19.81930`, `ΔE = +2.28263`), (`z = −6`, `S = 19.81930`, `ΔE = +2.28263`), (`z = −5`, `S = 15.01315`, `ΔE = +1.40223`), (`z = −4`, `S = 10.98266`, `ΔE = +0.69653`), (`z = −3`, `S = 6.92883`, `ΔE = +0.15691`), (`z = −2`, `S = 5.95420`, `ΔE = −0.21318`).
+- `T_1st = d(ΔE) / dS_ent = 0.173410`, `R² = 0.99570`; median `T_KMS = 0.275737`, median `T_H^(geom) = 0.119255`.
+- Ring occupation (`z = −6.0`): diagnostic FD fit `β_FD = 2.055582`, rms `0.02220`; `β_eff = 3.421040`; `β_H^(geom) = 11.320312`.
+- Checks: `first_law_linear = True`, `first_law_slope_positive = True`, `ring_occupation_thermal_like = True`.
+- Interpretation: `ΔE` grows linearly with the horizon entanglement entropy (`R² = 0.99570`) with a positive slope `T_1st = 0.173410`, which lies between the median geometric Hawking temperature (0.119255) and the median KMS temperature (0.275737). The ring occupations are well described by a Fermi–Dirac curve (rms 0.02220). The diagnostic `β_FD = 2.055582` is of the same order as `β_eff = 3.421040`, while the geometric `β_H^(geom) = 11.320312` gives a visibly sharper step than the data.
+
+### 6.4 Figures
+
+![Bridge GG3: redshift f(r; z), surface gravity vs 1/R_H, T_KMS vs T_H_geom, horizon-ring occupation](./bridge_gg3_hawking_metric.png)
+
+![Bridge GG3: redshift map, gradient energy density, ring KMS entropy vs S_ent(R_H), first law](./bridge_gg3_rainbow.png)
+
+Both figures are clean and readable and agree with the log. In panel (1) of the first figure the `z = −7` and `z = −6` curves overlap (same profile), and the zero crossings move inward as `z` approaches `z_BP`; panel (2) is a straight line through the origin; panel (3) shows no positive trend of `T_KMS` against `T_H^(geom)`; panel (4) shows the ring occupations following the `β_FD = 2.056` curve, with the `β_H = 11.320` curve much steeper. In the rainbow figure the redshift map shows the `f = 0` ring at `R_H ≈ 5`, and the gradient energy density peaks on an annulus around the same ring; the first-law panel is linear.

@@ -1,0 +1,33 @@
+Bridge GG3 run (effective metric, surface gravity, Hawking / KMS temperature)
+Block 1 table: z, R_H, f(R_H), kappa_analytic, kappa_numeric, T_H_geom, beta_H_geom
+  z = -7.00: R_H = 4.9953, f(R_H) = -4.441e-16, kappa_an = 0.555036, kappa_num = 0.555036, T_H_geom = 0.088337, beta_H_geom = 11.3203
+  z = -6.00: R_H = 4.9953, f(R_H) = -4.441e-16, kappa_an = 0.555036, kappa_num = 0.555036, T_H_geom = 0.088337, beta_H_geom = 11.3203
+  z = -5.00: R_H = 4.1628, f(R_H) = -4.441e-16, kappa_an = 0.666044, kappa_num = 0.666044, T_H_geom = 0.106004, beta_H_geom = 9.4336
+  z = -4.00: R_H = 3.3302, f(R_H) = -4.441e-16, kappa_an = 0.832555, kappa_num = 0.832555, T_H_geom = 0.132505, beta_H_geom = 7.5469
+  z = -3.00: R_H = 2.4977, f(R_H) = -4.441e-16, kappa_an = 1.110073, kappa_num = 1.110073, T_H_geom = 0.176674, beta_H_geom = 5.6602
+  z = -2.00: R_H = 1.6651, f(R_H) = -4.441e-16, kappa_an = 1.665109, kappa_num = 1.665109, T_H_geom = 0.265010, beta_H_geom = 3.7734
+  z = -1.00: R_H = 0.8326, f(R_H) = -4.441e-16, kappa_an = 3.330218, kappa_num = 3.330218, T_H_geom = 0.530021, beta_H_geom = 1.8867
+  z = +0.00: R_H = 0.0000, f(R_H) = nan, kappa_an = 0.000000, kappa_num = 0.000000, T_H_geom = 0.000000, beta_H_geom = inf
+  z = +6.00: R_H = 0.0000, f(R_H) = nan, kappa_an = 0.000000, kappa_num = 0.000000, T_H_geom = 0.000000, beta_H_geom = inf
+Block 1 corr(kappa, 1/R_H) = 1.0000
+Block 1 checks: horizon_matches_nz0 = True, null_control_zero_kappa = True, kappa_increases_as_RH_shrinks = True, kappa_scales_with_inv_RH = True, analytic_numeric_kappa_agree = True
+Block 1 verdict: PASS
+Uniform control: E0 = -995.782691, N_occ = 400
+Block 2 table: z, R_H, kappa, T_H_geom, S_ent(R_H), beta_eff, T_KMS, T_KMS/T_H_geom, beta_H_geom
+  z = -7.00: R_H = 4.9953, kappa = 0.555036, T_H_geom = 0.088337, S_ent(R_H) = 19.819296, beta_eff = 3.421040 (resid 1.78e-10), T_KMS = 0.292309, ratio = 3.3090, beta_H_geom = 11.3203, ring sites = 92
+  z = -6.00: R_H = 4.9953, kappa = 0.555036, T_H_geom = 0.088337, S_ent(R_H) = 19.819296, beta_eff = 3.421040 (resid 1.78e-10), T_KMS = 0.292309, ratio = 3.3090, beta_H_geom = 11.3203, ring sites = 92
+  z = -5.00: R_H = 4.1628, kappa = 0.666044, T_H_geom = 0.106004, S_ent(R_H) = 15.013147, beta_eff = 3.247374 (resid 1.39e-10), T_KMS = 0.307941, ratio = 2.9050, beta_H_geom = 9.4336, ring sites = 72
+  z = -4.00: R_H = 3.3302, kappa = 0.832555, T_H_geom = 0.132505, S_ent(R_H) = 10.982663, beta_eff = 4.105079 (resid 8.84e-11), T_KMS = 0.243601, ratio = 1.8384, beta_H_geom = 7.5469, ring sites = 64
+  z = -3.00: R_H = 2.4977, kappa = 1.110073, T_H_geom = 0.176674, S_ent(R_H) = 6.928826, beta_eff = 4.943601 (resid 1.13e-11), T_KMS = 0.202282, ratio = 1.1449, beta_H_geom = 5.6602, ring sites = 48
+  z = -2.00: R_H = 1.6651, kappa = 1.665109, T_H_geom = 0.265010, S_ent(R_H) = 5.954202, beta_eff = 3.858554 (resid 7.84e-11), T_KMS = 0.259164, ratio = 0.9779, beta_H_geom = 3.7734, ring sites = 32
+  z = +6.00: R_H = 0.0000, kappa = 0.000000, T_H_geom = 0.000000, S_ent(R_H) = nan, beta_eff = nan (resid nan), T_KMS = nan, ratio = nan, beta_H_geom = inf, ring sites = 0
+Block 2 corr(T_KMS, T_H_geom) = -0.5317, median ratio = 2.3717
+Block 2 checks: beta_eff_unique_positive = True, T_KMS_tracks_T_H = False, ratio_order_unity = True, null_control_no_horizon = True
+Block 2 verdict: PARTIAL
+Block 3 first law: (z=-7, S=19.81930, dE=+2.28263), (z=-6, S=19.81930, dE=+2.28263), (z=-5, S=15.01315, dE=+1.40223), (z=-4, S=10.98266, dE=+0.69653), (z=-3, S=6.92883, dE=+0.15691), (z=-2, S=5.95420, dE=-0.21318)
+Block 3 T_1st = 0.173410, R2 = 0.99570; median T_KMS = 0.275737, median T_H_geom = 0.119255
+Block 3 ring occupation (z = -6.0): beta_FD (diagnostic fit) = 2.055582, rms = 0.02220, beta_eff = 3.421040, beta_H_geom = 11.320312
+Block 3 checks: first_law_linear = True, first_law_slope_positive = True, ring_occupation_thermal_like = True
+Block 3 verdict: PASS
+Overall verdict: PARTIAL (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS)
+Figures: bridge_gg3_hawking_metric.png, bridge_gg3_rainbow.png
