@@ -105,7 +105,7 @@ Full source code: [`k3_frobenius_vodd_high.py`](./k3_frobenius_vodd_high.py)
 
 <b>Status: Verified (zero free parameters, </b><b><code>10⁻¹⁶</code></b><b> intertwining precision + exact Weyl integration check + embedded diagram).</b>
 
-<image source="../files/f5bb6b1b/k3_categorical_diagram.png" />
+![](./k3_categorical_diagram.png)
 
 <b>Machine-Verified Squares:</b>
 

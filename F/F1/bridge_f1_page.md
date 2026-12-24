@@ -26,7 +26,7 @@ The script <code>k3_bridge_f1_jacobi_theta.py</code>, with not a single fitting 
 
 ## 2. Verified Numerical Results (<code>10⁻¹⁶</code>–<code>10⁻¹⁵</code>)
 
-<image source="../../files/2cd6dc60/bridge_f1_jacobi_theta.png" />
+![](./bridge_f1_jacobi_theta.png)
 
 ### Table 1 — Decomposition of <code>Θ_{⟨v⟩}(τ)</code> and of all four <code>U(1)₄</code> numerators in terms of <code>ϑ₂, ϑ₃, ϑ₄</code>
 

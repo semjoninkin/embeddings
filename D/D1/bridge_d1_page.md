@@ -40,7 +40,7 @@ From our verified, parameter-free calculations across the bridge spine:
 
 ### Cylinder Spectrum Diagram (Left & Right Chiral Edge Modes)
 
-<image source="../../files/a7686d8f/bridge_d_cylinder_edge.png" />
+![](./bridge_d_cylinder_edge.png)
 
 <i>Open-boundary Harper–Hofstadter cylinder (</i><i><code>L_x = 80</code></i><i>, </i><i><code>t_x = t_y = 1</code></i><i>, zero free parameters) at </i><i><code>Φ = 1/4</code></i><i> (left) and </i><i><code>Φ = 1/8</code></i><i> (right). Bulk bands appear in slate grey; localized Left (</i><i><code>W_L > 0.80</code></i><i>, red) and Right (</i><i><code>W_R > 0.80</code></i><i>, blue) chiral edge branches traverse the first Chern gap (</i><i><code>E_F</code></i><i>, green dashed line) with zero bulk states inside the gap.</i>
 

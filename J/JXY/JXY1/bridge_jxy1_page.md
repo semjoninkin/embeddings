@@ -73,7 +73,7 @@ The `Bridge JXY` hypothesis is **numerically confirmed** on our full realistic m
 
 ### Figure 1: 4-panel diagnostics of the topological insulator and QAHE
 
-<image source="file-upload://43f90e85-1bce-8183-afbf-00b2e7a9fe7e" />
+![](./bridge_jxy1_topological_insulator.png)
 
 *Caption to Figure 1 (`bridge_jxy1_topological_insulator.png`):*
 1. **Panel 1:** band structure `E(k)` along `Γ_m → K_m → M_m → Γ_m` at `κ = 0.75, θ₁ = 1.076°`: dashed line — `Δ_hBN = 0` (Dirac touching), solid lines — `Δ_hBN = 15 meV` (opened topological gap `E_gap = 4.30 meV`, `C_− = −1`, `C_+ = +1`).
@@ -83,7 +83,7 @@ The `Bridge JXY` hypothesis is **numerically confirmed** on our full realistic m
 
 ### Figure 2: 4-panel 2D rainbow diagnostics (vortex, Berry curvature, phase map, QAHE fan)
 
-<image source="file-upload://43f90e85-1bce-819f-87fb-00b2f0b1d96d" />
+![](./bridge_jxy1_rainbow.png)
 
 *Caption to Figure 2 (`bridge_jxy1_rainbow.png`):*
 1. **Panel 1:** 2D HSV rainbow of the phase `arg(ψ_B(r))` in real moiré space (`2 × 2` cells) for the isolated Chern band `C_− = −1` at `κ = 0.75, Δ_hBN = 15 meV` — clear AB vortices with winding `w_AB = +1.00`.

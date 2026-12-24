@@ -6,7 +6,7 @@
 
 ## 1. Adiabatic Gap, Zero-Mode Self-Adjointness & Braiding Trajectories
 
-<image source="../../files/19e20c17/bridge_e3_majorana_braiding.png" />
+![](./bridge_e3_majorana_braiding.png)
 
 <i>Left (</i><i><code>L_arm = 36, N = 109</code></i><i> sites): Bulk gap </i><i><code>E_next(s)</code></i><i> remains strictly open (</i><i><code>min E_next = 0.3297</code></i><i>, blue) across the entire 3-step exchange </i><i><code>s ∈ [0, 3]</code></i><i>, while Majorana zero energy </i><i><code>|E_0(s)|</code></i><i> stays at </i><i><code>10⁻¹⁵</code></i><i> at the endpoints and below </i><i><code>3.19 × 10⁻⁹</code></i><i> at junction crossings (</i><i><code>s = 0.5, 1.5, 2.5</code></i><i>, red), and self-adjointness </i><i><code>‖Ξ ψ(s) − ψ(s)‖ ≤ 1.21 × 10⁻¹³</code></i><i> (green). Middle: Transported </i><i><code>γ_L(s)</code></i><i> moves </i><i><code>Left arm L → Vertical arm V → Right arm R</code></i><i>. Right: Transported </i><i><code>γ_R(s)</code></i><i> moves </i><i><code>Right arm R → Left arm L</code></i><i>.</i>
 
