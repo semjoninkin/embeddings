@@ -2,8 +2,8 @@
 
 Третий этап цепочки **J/ → JX/ → JXY/**. B_ext = 0, без подгонки.
 
-Файлы:
-- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель из `../JX/k3_bridge_jx1_real_graphene.py` и помощник из локальной папке через repo-relative `sys.path`. Отличия от исходника: только `sys.path` и вывод в эту папку.
+Файлы этапа JXY1 (теперь в подпапке `JXY1/`):
+- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель JX1 и помощник I1 из локальных копий в `JXY1/` (папка автономна). Отличия от исходника: только `sys.path` и вывод в эту папку.
 - `bridge_jxy1_run.txt` — лог прогона (повторный прогон 2026-12-24).
 - `bridge_jxy1_topological_insulator.png` — Фигура 1, основная 4-панельная диагностика.
 - `bridge_jxy1_rainbow.png` — Фигура 2, 4-панельная 2D-радужная диагностика.
@@ -17,7 +17,7 @@
 Запуск из корня репозитория:
 
 ```bash
-python3 JXY/k3_bridge_jxy1_topological_insulator.py
+python3 J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py
 ```
 
 ## Дополнение: страницы Notion ветки JXY
@@ -27,6 +27,9 @@ python3 JXY/k3_bridge_jxy1_topological_insulator.py
 Ранее проверенные файлы этой папки не изменялись; добавлены только тексты страниц. Устаревшие упоминания прежнего имени этой ветки (на «X» вместо «Y») в скопированных текстах заменены на JXY.
 - `bridge_jxy1_page.md` — exported Notion page text (hypothesis and results).
 
-## Subfolders
+## Подпапки
 
+- [`JXY1/`](JXY1/) — Bridge JXY1: Topological Chern Insulator & Integer QAHE.
 - [`JXY2/`](JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE (experimental hypothesis / stub).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

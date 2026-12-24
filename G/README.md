@@ -14,22 +14,14 @@ Notion:
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_g1_analysis_page.md` — текст страницы Notion
-- `bridge_g1_page.md` — текст страницы Notion
-- `bridge_g2_edge_theta3.png` — диаграмма
-- `bridge_g2_edge_theta3_run.txt` — лог прогона
-- `bridge_g2_page.md` — текст страницы Notion
-- `bridge_g3_monodromy_hamiltonian.png` — диаграмма
-- `bridge_g3_monodromy_run.txt` — лог прогона
-- `bridge_g3_page.md` — текст страницы Notion
+## Файлы (в этой папке)
 - `bridge_g_page.md` — текст страницы Notion
-- `bridge_g_twisted_bilayer.png` — диаграмма
-- `bridge_g_twisted_bilayer_run.txt` — лог прогона
-- `k3_bridge_g2_edge_theta3.py` — скрипт
-- `k3_bridge_g3_monodromy_hamiltonian.py` — скрипт
-- `k3_bridge_g_twisted_bilayer.py` — скрипт
 
-## Subfolders
+## Подпапки
 
+- [`G1/`](G1/) — Bridge G1: Twisted Bilayer Hexagonal Lattice (+G1 Analysis).
+- [`G2/`](G2/) — Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer.
+- [`G3/`](G3/) — Bridge G3: Direct Hamiltonian Monodromy.
 - [`GG/`](GG/) — Bridge GG: 3D Bulk Defect Geometry (hypothesis page).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

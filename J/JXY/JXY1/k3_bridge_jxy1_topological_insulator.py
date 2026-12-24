@@ -42,9 +42,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-_REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
-sys.path.insert(0, os.path.join(_REPO_DIR, "."))  # lattice / vortex-monodromy helper
-sys.path.insert(0, os.path.join(_REPO_DIR, "JX"))  # previous stage: Bridge JX1
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # local helper modules in this folder
 
 from k3_bridge_i1_defect_configuration import (
     A1,

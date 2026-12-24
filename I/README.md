@@ -18,27 +18,15 @@ Notion:
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_i1_defect_configuration.png` — диаграмма
-- `bridge_i1_defect_configuration_run.txt` — лог прогона
-- `bridge_i1_page.md` — текст страницы Notion
-- `bridge_i2_defect_lattice.png` — диаграмма
-- `bridge_i2_defect_lattice_run.txt` — лог прогона
-- `bridge_i2_page.md` — текст страницы Notion
-- `bridge_i3_kms_dynamics.png` — диаграмма
-- `bridge_i3_kms_dynamics_run.txt` — лог прогона
-- `bridge_i3_page.md` — текст страницы Notion
-- `bridge_i3_rainbow_dynamics.png` — диаграмма
-- `bridge_i4_analysis_page.md` — текст страницы Notion
-- `bridge_i4_landau_levels.png` — диаграмма
-- `bridge_i4_landau_levels_run.txt` — лог прогона
-- `bridge_i4_page.md` — текст страницы Notion
+## Файлы (в этой папке)
 - `bridge_i_page.md` — текст страницы Notion
-- `k3_bridge_i1_defect_configuration.py` — скрипт
-- `k3_bridge_i2_defect_lattice.py` — скрипт
-- `k3_bridge_i3_kms_dynamics.py` — скрипт
-- `k3_bridge_i4_landau_levels.py` — скрипт
 
-## Subfolders
+## Подпапки
 
+- [`I1/`](I1/) — Bridge I1: Berry Braiding and Direct Level-4 KMS Test.
+- [`I2/`](I2/) — Bridge I2: 2D Lattice of Defects.
+- [`I3/`](I3/) — Bridge I3: KMS Dynamics.
+- [`I4/`](I4/) — Bridge I4: Landau Levels from Vacuum Symmetry Breaking (+I4 Analysis).
 - [`II/`](II/) — Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking (hypothesis page).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

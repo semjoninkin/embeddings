@@ -14,20 +14,13 @@ Notion:
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_e1_analysis_page.md` — текст страницы Notion
-- `bridge_e1_page.md` — текст страницы Notion
-- `bridge_e1_phs_majorana.png` — диаграмма
-- `bridge_e1_phs_majorana_run.txt` — лог прогона
-- `bridge_e2_analysis_page.md` — текст страницы Notion
-- `bridge_e2_page.md` — текст страницы Notion
-- `bridge_e2_right_majorana.png` — диаграмма
-- `bridge_e2_right_majorana_run.txt` — лог прогона
-- `bridge_e3_analysis_page.md` — текст страницы Notion
-- `bridge_e3_majorana_braiding.png` — диаграмма
-- `bridge_e3_majorana_braiding_run.txt` — лог прогона
+## Файлы (в этой папке)
 - `bridge_e_page.md` — текст страницы Notion
-- `k3_bridge_e1_phs_majorana.py` — скрипт
-- `k3_bridge_e2_right_majorana.py` — скрипт
-- `k3_bridge_e3_majorana_braiding.py` — скрипт
-- `bridge_e3_page.md` — exported Notion page text (hypothesis and results).
+
+## Подпапки
+
+- [`E1/`](E1/) — Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder (+E1 Analysis).
+- [`E2/`](E2/) — Bridge E2: Right-Edge Majorana Mode (+E2 Analysis).
+- [`E3/`](E3/) — Bridge E3: Majorana Braiding (+E3 Analysis).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

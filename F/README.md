@@ -14,17 +14,13 @@ Notion:
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_f1_jacobi_theta.png` — диаграмма
-- `bridge_f1_jacobi_theta_run.txt` — лог прогона
-- `bridge_f2_odd_sector.png` — диаграмма
-- `bridge_f2_odd_sector_run.txt` — лог прогона
-- `bridge_f2_page.md` — текст страницы Notion
-- `bridge_f3_page.md` — текст страницы Notion
-- `bridge_f3_shimura_b24.png` — диаграмма
-- `bridge_f3_shimura_b24_run.txt` — лог прогона
-- `k3_bridge_f1_jacobi_theta.py` — скрипт
-- `k3_bridge_f2_odd_sector.py` — скрипт
-- `k3_bridge_f3_shimura_b24.py` — скрипт
-- `bridge_f_page.md` — exported Notion page text (hypothesis and results).
-- `bridge_f1_page.md` — exported Notion page text (hypothesis and results).
+## Файлы (в этой папке)
+- `bridge_f_page.md` — текст страницы Notion
+
+## Подпапки
+
+- [`F1/`](F1/) — Bridge F1: Theta Series from Jacobi Identities.
+- [`F2/`](F2/) — Bridge F2: Odd Sector Theta 2 and Theta 1.
+- [`F3/`](F3/) — Bridge F3: KMS Lift on Shimura Varieties and K3.
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

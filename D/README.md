@@ -14,19 +14,13 @@ Notion:
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_d1_analysis_page.md` — текст страницы Notion
-- `bridge_d2_edge_entropy_kms.png` — диаграмма
-- `bridge_d2_edge_entropy_kms_run.txt` — лог прогона
-- `bridge_d2_page.md` — текст страницы Notion
-- `bridge_d3_analysis_page.md` — текст страницы Notion
-- `bridge_d3_li_haldane_es.png` — диаграмма
-- `bridge_d3_li_haldane_es_run.txt` — лог прогона
-- `bridge_d3_page.md` — текст страницы Notion
-- `bridge_d_cylinder_edge.png` — диаграмма
-- `bridge_d_cylinder_edge_run.txt` — лог прогона
+## Файлы (в этой папке)
 - `bridge_d_page.md` — текст страницы Notion
-- `k3_bridge_d2_edge_entropy_kms.py` — скрипт
-- `k3_bridge_d3_li_haldane_es.py` — скрипт
-- `k3_bridge_d_cylinder_edge.py` — скрипт
-- `bridge_d1_page.md` — exported Notion page text (hypothesis and results).
+
+## Подпапки
+
+- [`D1/`](D1/) — Bridge D1: Cylinder Edge Test (+D1 Analysis).
+- [`D2/`](D2/) — Bridge D2: Edge Entropy vs SL(2, Z) KMS.
+- [`D3/`](D3/) — Bridge D3: Lee-Haldane Entanglement Spectrum (+D3 Analysis).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

@@ -2,7 +2,7 @@
 
 Второй этап цепочки **J/ → JX/ → JXY/**. Полная модель Бистрицера–Макдональда, B_ext = 0, без подгонки.
 
-Файлы:
+Файлы этапа JX1 (теперь в подпапке `JX1/`):
 - `k3_bridge_jx1_real_graphene.py` — скрипт этапа JX1. Импортирует локальной папке. Отличия от исходника: только repo-relative `sys.path` и вывод в эту папку.
 - `bridge_jx1_real_graphene_run.txt` — лог прогона (повторный прогон 2026-12-24).
 - `bridge_jx1_real_graphene.png` — основная 4-панельная диагностика.
@@ -15,11 +15,11 @@
 Запуск из корня репозитория:
 
 ```bash
-python3 JX/k3_bridge_jx1_real_graphene.py
-python3 JX/k3_bridge_jx1_real_graphene.py --rainbow-only
+python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py
+python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
-Следующий этап: [`../JXY/`](../JXY/) (Bridge JXY1) импортирует этот модуль напрямую.
+Следующий этап: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) использует локальную копию этого модуля.
 
 ## Дополнение: страницы Notion ветки JX
 
@@ -27,3 +27,9 @@ python3 JX/k3_bridge_jx1_real_graphene.py --rainbow-only
 - [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) — страница эксперимента: `bridge_jx1_page.md`
 
 Ранее проверенные файлы этой папки не изменялись; добавлены только эти два текста страниц.
+
+## Подпапки
+
+- [`JX1/`](JX1/) — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018).
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

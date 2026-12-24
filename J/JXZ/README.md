@@ -12,17 +12,15 @@ Notion:
 - статистика интервалов уровней ⟨r⟩ против GUE/Римана 0.5996 — НЕТ (честный нулевой результат);
 - критическая прямая s = 1/2 + i·t: корреляция D_BM с |ζ| = −0.1239 (все зоны) и −0.1902 (плоские зоны) — НЕТ (честный нулевой результат).
 
-Зависимости: JXZ1 импортирует `k3_bridge_i1_defect_configuration` и `k3_bridge_jx1_real_graphene`; обе лежат локально в этой папке (копия JX1 — та же проверенная версия, что в `../JX/`). Изменена только строка `sys.path` в скрипте JXZ1.
+Зависимости: JXZ1 импортирует `k3_bridge_i1_defect_configuration` и `k3_bridge_jx1_real_graphene`; обе лежат локально в `JXZ1/` (копия JX1 — та же проверенная версия, что в `../JX/JX1/`). Изменена только строка `sys.path` в скрипте JXZ1.
 
 Скрипты скопированы без изменений из исходных файлов на диске (это те же скрипты, что приведены на страницах Notion). Пути вывода внутри скриптов по-прежнему указывают на `/workspace/galois_k3`; лежащие здесь логи и PNG — результаты уже выполненных прогонов. Никакие расчёты при переносе не перезапускались.
 
-## Файлы
-- `bridge_jxz1_analysis_page.md` — текст страницы Notion
-- `bridge_jxz1_page.md` — текст страницы Notion
-- `bridge_jxz1_rainbow.png` — диаграмма
-- `bridge_jxz1_run.txt` — лог прогона
-- `bridge_jxz1_zeta_graphene.png` — диаграмма
+## Файлы (в этой папке)
 - `bridge_jxz_page.md` — текст страницы Notion
-- `k3_bridge_i1_defect_configuration.py` — скрипт
-- `k3_bridge_jx1_real_graphene.py` — скрипт
-- `k3_bridge_jxz1_zeta_graphene.py` — скрипт
+
+## Подпапки
+
+- [`JXZ1/`](JXZ1/) — Bridge JXZ1 [Failed] (+JXZ1 Analysis): Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests.
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).

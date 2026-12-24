@@ -2,7 +2,7 @@
 
 Первый этап цепочки **J/ → JX/ → JXY/**. Ноль подгоночных параметров, B_ext = 0.
 
-Файлы:
+Файлы этапа J1 (теперь в подпапке `J1/`):
 - `k3_bridge_j_magic_angle.py` — скрипт этапа J1. Импортирует помощник решётки/монодромии из локальной папке. Отличия от исходника: только repo-relative `sys.path` и вывод в эту папку.
 - `bridge_j_magic_angle_run.txt` — лог прогона.
 - `bridge_j_magic_angle.png` — основная 4-панельная диагностика.
@@ -13,11 +13,11 @@
 Запуск из корня репозитория:
 
 ```bash
-python3 J/k3_bridge_j_magic_angle.py
-python3 J/k3_bridge_j_magic_angle.py --rainbow-only
+python3 J/J1/k3_bridge_j_magic_angle.py
+python3 J/J1/k3_bridge_j_magic_angle.py --rainbow-only
 ```
 
-Следующий этап: [`../JX/`](../JX/) (Bridge JX1) использует α₁ этого этапа как эталон кирального предела.
+Следующий этап: [`JX/JX1/`](JX/JX1/) (Bridge JX1) использует α₁ этого этапа как эталон кирального предела.
 
 ## Дополнение: страницы Notion ветки J
 
@@ -26,8 +26,11 @@ python3 J/k3_bridge_j_magic_angle.py --rainbow-only
 
 Ранее проверенные файлы этой папки не изменялись; добавлены только эти два текста страниц.
 
-## Subfolders
+## Подпапки
 
-- [`JX/`](JX/) — Bridge JX & JX1: Realistic Twisted Bilayer Graphene (comparison with Jarillo-Herrero 2018).
-- [`JXY/`](JXY/) — Bridge JXY & JXY1: Topological Chern Insulator & Integer QAHE (`B_ext = 0`), with nested [`JXY2/`](JXY/JXY2/).
-- [`JXZ/`](JXZ/) — Bridge JXZ & JXZ1 `[Failed]`: Spectral Zeta Function & Riemann-Zero Tests on Realistic TBG.
+- [`J1/`](J1/) — Bridge J1: Magic Angle — Emergent α_n Sequence.
+- [`JX/`](JX/) — Bridge JX (с подпапкой [`JX1/`](JX/JX1/)): Realistic Twisted Bilayer Graphene (Jarillo-Herrero 2018).
+- [`JXY/`](JXY/) — Bridge JXY (с подпапками [`JXY1/`](JXY/JXY1/) и [`JXY2/`](JXY/JXY2/)): Topological Chern Insulator & Integer QAHE.
+- [`JXZ/`](JXZ/) — Bridge JXZ [Failed] (с подпапкой [`JXZ1/`](JXZ/JXZ1/)): Spectral Zeta & Riemann-Zero Tests.
+
+Структура: каждый нумерованный подмост лежит в собственной подпапке; каждая подпапка автономна (нужные вспомогательные модули скопированы локально).
