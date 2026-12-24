@@ -13,7 +13,8 @@
 
 - Parent: [Bridge GG](../bridge_gg_page.md)
 - Predecessor: [Bridge GG1](../GG1/bridge_gg1_page.md)
-- Static Schwarzschild analogue: [Bridge GG3](../GG3/bridge_gg3_page.md)
-- Rotating Kerr analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
-- 3D defect lattice: [Bridge GG5](../GG5/bridge_gg5_page.md)
+- Effective metric / Hawking bridge: [Bridge GG3](../GG3/bridge_gg3_page.md)
+- Static Schwarzschild analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
+- Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
+- 3D defect lattice: [Bridge GG6](../GG6/bridge_gg6_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
