@@ -1,0 +1,56 @@
+==============================================================================================
+BRIDGE JX1: REALISTIC TWISTED BILAYER GRAPHENE (FULL BISTRITZER-MACDONALD, B_ext = 0)
+DIRECT PARAMETER-FREE COMPARISON WITH PABLO JARILLO-HERRERO (CAO ET AL., NATURE 2018)
+==============================================================================================
+Standard literature graphene constants (ZERO FITTING; identical to Bridge G1 / J1):
+  a_0       = 2.4600 A  (k_D = 4*pi/(3*a_0) = 1.7027602 A^-1)
+  hbar*v_F  = 5.9440 eV*A
+  w_1       = 110.00 meV
+  B_ext     = 0.0 (zero external magnetic field)
+
+[BLOCK 1] Verification of Full BM Hamiltonian H_BM(k) at kappa = w_0 / w_1 = 0.00 (N_shell = 6):
+  Bridge J1 baseline alpha_1 = 0.5856635584  ->  theta_1 = 1.063264 deg
+  max |E_BM(kappa=0) - E_chiral(Bridge J1)| = 1.023e-11 meV  (rel err = 4.594e-15)
+  PASS: Exact machine-precision reproduction of Bridge J1 (< 1e-13).
+
+[BLOCK 2] Magic-Angle & Gap Scan vs Corrugation kappa = w_0 / w_1 (N_shell = 6, 12x12 BZ):
+ kappa |    th_v* |  th_minW |   W0(meV) |   D0(meV) | L_m(nm) | n_s(1e12) |  <|sz|> | min|sz| |    C(A) | std/|m|
+------------------------------------------------------------------------------------------------------------------
+  0.00 |  1.06326 |  1.06328 |    0.0053 |  102.7654 |  13.256 |    2.6284 |  1.0000 |  1.0000 | +1.0000 |  0.3740
+  0.50 |  1.06750 |  1.06905 |    0.1934 |   65.5347 |  13.185 |    2.6570 |  0.7015 |  0.6495 | +1.0000 |  0.8786
+  0.70 |  1.06880 |  1.07475 |    0.4769 |   40.9443 |  13.115 |    2.6854 |  0.4556 |  0.4009 | +1.0000 |  1.7055
+  0.75 |  1.06808 |  1.07647 |    0.5856 |   34.9179 |  13.094 |    2.6940 |  0.3900 |  0.3400 | +1.0000 |  2.0996
+  0.80 |  1.06637 |  1.07836 |    0.7126 |   28.4711 |  13.071 |    2.7035 |  0.3249 |  0.2824 | +1.0000 |  2.6654
+  1.00 |  1.02911 |  1.07833 |    1.0908 |   -0.0035 |  13.071 |    2.7034 |  0.1050 |  0.0917 | +0.0000 |     nan
+
+Note on theta_v* vs theta_minW (at kappa > 0, exact zero-velocity angle and minimum-bandwidth angle split):
+  kappa=0.00: at theta_v*=1.06326 deg -> v*/vF=8.60e-08, W0=0.000 meV, Delta0=102.765 meV
+  kappa=0.50: at theta_v*=1.06750 deg -> v*/vF=7.79e-08, W0=0.590 meV, Delta0=68.130 meV
+  kappa=0.70: at theta_v*=1.06880 deg -> v*/vF=6.55e-08, W0=1.948 meV, Delta0=40.907 meV
+  kappa=0.75: at theta_v*=1.06808 deg -> v*/vF=2.88e-07, W0=2.634 meV, Delta0=33.287 meV
+  kappa=0.80: at theta_v*=1.06637 deg -> v*/vF=4.86e-07, W0=3.584 meV, Delta0=25.291 meV
+  kappa=1.00: at theta_v*=1.02911 deg -> v*/vF=1.35e-07, W0=13.229 meV, Delta0=0.000 meV
+
+[BLOCK 3] Direct Zero-Fitting Comparison with Pablo Jarillo-Herrero (Nature 556, 43 & 80, 2018):
+  Observable                  | Chiral (k=0) | Relaxed (k=0.75) | Relaxed (k=0.80) | Unrelaxed (k=1.0) | Jarillo-Herrero 2018
+  ----------------------------+--------------+------------------+------------------+-------------------+---------------------
+  Magic angle theta_1 [deg]   |       1.0633 |           1.0765 |           1.0784 |            1.0783 | 1.05 - 1.16 (D1:1.08)
+  Zero-v* angle theta_v* [deg]|       1.0633 |           1.0681 |           1.0664 |            1.0291 | 1.05 - 1.16
+  Flat-band width W_0 [meV]   |     0.005261 |            0.586 |            0.713 |             1.091 | ~ 5 - 15
+  Remote gap Delta_0 [meV]    |      102.765 |           34.918 |           28.471 |            -0.003 | ~ 30 - 40
+  Moire wavelength L_m [nm]   |       13.256 |           13.094 |           13.071 |            13.071 | ~ 12.2 - 13.4
+  Full density n_s [1e12/cm2] |        2.628 |            2.694 |            2.704 |             2.703 | 2.56 - 3.13 (D1:2.70)
+  Sublattice pol. <|sigma_z|> |       1.0000 |           0.3900 |           0.3249 |            0.1050 | broken (w_0 > 0)
+  Chern C (sublattice basis)  |      +1.0000 |          +1.0000 |          +1.0000 |           +0.0000 | +/-1 (valley-pol.)
+
+  Device-by-device superlattice density check n_s = 4 / A_m (zero fitting):
+    M2 (SC)  (theta=1.05 deg): L_m = 13.42 nm, n_s(model) = 2.563 vs n_s(exp) = 2.56 x 10^12 cm^-2 (diff = +0.12%)
+    D1 (CI)  (theta=1.08 deg): L_m = 13.05 nm, n_s(model) = 2.712 vs n_s(exp) = 2.70 x 10^12 cm^-2 (diff = +0.43%)
+    M1 (SC)  (theta=1.16 deg): L_m = 12.15 nm, n_s(model) = 3.128 vs n_s(exp) = 3.13 x 10^12 cm^-2 (diff = -0.05%)
+
+  Fate of second magic angle theta_2 (N_shell = 7):
+    kappa=0.00: theta_2(v*=0) = 0.28036 deg, v*/vF = 4.727e-05, W_0 = 0.0032 meV, Delta_0 = 12.0459 meV
+    kappa=0.75: theta_2(v*=0) = 0.44026 deg, v*/vF = 2.350e-05, W_0 = 13.7592 meV, Delta_0 = -2.9667 meV
+
+[BLOCK 4] Saved 4-panel diagnostic PNG to: /workspace/galois_k3/bridge_jx1_real_graphene.png
+Total runtime: 544.69 s

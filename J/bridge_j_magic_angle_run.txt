@@ -1,0 +1,79 @@
+==============================================================================================
+BRIDGE J (ZERO FREE PARAMETERS, B_ext = 0):
+Magic Angle — Emergent alpha_n Sequence from Zero-Band Collapse in Chiral TBG
+==============================================================================================
+Baseline from Bridge G3 / I1-I4: alpha_1_baseline = 0.58566356 (theta_1 = 1.06326 deg)
+Zero free fitting parameters. Pure Hamiltonian roots alpha_n; theta_n uses Bridge G1 graphene constants.
+
+[1] scan_alpha_for_magic_angles (alpha in [0.0, 4.2], 85 points, N_shell = 8, dim D = 434):
+    Max |Im(v*(alpha))| across scan   = 1.509e-13 (v* is real to machine precision)
+    Sign-change brackets detected     = 3: [0.55, 0.60], [2.20, 2.25], [3.75, 3.80]
+    v*(0.00) = +1.00000000, W_0(0.00) = 1.000000
+    Zoom [0.54, 0.63] min W_0         = 1.565e-11 at alpha = 0.5856635584
+
+[2] refine_magic_angle_roots (Brent's method, tol = 1e-11, N_shell = 6 vs 8 vs 9):
+    N_shell = 6 (dim D = 254): alpha_1 = 0.5856635584, alpha_2 = 2.2211818494, alpha_3 = 3.7507751608
+    N_shell = 8 (dim D = 434): alpha_1 = 0.5856635584, alpha_2 = 2.2211821738, alpha_3 = 3.7514079725
+    N_shell = 9 (dim D = 542): alpha_1 = 0.5856635584, alpha_2 = 2.2211821738, alpha_3 = 3.7514055591
+
+    Shell-cutoff convergence & physical conversion:
+      n = 1: alpha_1(R=9) = 0.5856635584 | |R9 - R6| = 8.882e-16 | |R9 - R8| = 1.443e-15 | theta_1 = 1.06326 deg
+      n = 2: alpha_2(R=9) = 2.2211821738 | |R9 - R6| = 3.244e-07 | |R9 - R8| = 3.196e-12 | theta_2 = 0.28035 deg
+      n = 3: alpha_3(R=9) = 3.7514055591 | |R9 - R6| = 6.304e-04 | |R9 - R8| = 2.413e-06 | theta_3 = 0.16599 deg
+
+    Direct comparison to Bridge G3 / I1-I4 baseline (0.58566356):
+      |alpha_1_extracted - 0.58566356| = 1.610e-09 (EXACT match to 8+ digits)
+    Magic-angle spacings (asymptotic chiral TBG periodicity ~ 1.5):
+      Delta_alpha_12 = alpha_2 - alpha_1 = 1.6355186154
+      Delta_alpha_23 = alpha_3 - alpha_2 = 1.5302233852
+
+[3] test_vortex_and_berry_at_magic_angles (N_shell = 8, dim D = 434, 18x18 2D moire BZ):
+
+    --- Magic angle n = 1: alpha_1 = 0.5856635584 (theta_1 = 1.06326 deg) ---
+      W_0(alpha_1)              = 1.1716e-13
+      Delta_0(alpha_1)          = 0.547143
+      W_0 / Delta_0             = 2.1412e-13
+      Remote band W_1(alpha_1)  = 0.240944  (E_1 in [0.547143, 0.788087])
+      AB vortex winding(psi_1)  = -0.0000000000
+      AB vortex winding(psi_2)  = +1.0000000000  (min|psi_2| on r=0.05 loop = 7.537e-02)
+      FHS Chern number C(A)     = +1.0000000000
+      Berry uniformity std/|m|  = 0.374048  (ideal LLL = 0.000000)
+      Berry Omega [min, max]    = [+1.509550, +5.130273]  (sign constancy = 100.00%)
+
+    --- Magic angle n = 2: alpha_2 = 2.2211821738 (theta_2 = 0.28035 deg) ---
+      W_0(alpha_2)              = 1.3252e-09
+      Delta_0(alpha_2)          = 0.243217
+      W_0 / Delta_0             = 5.4485e-09
+      Remote band W_1(alpha_2)  = 0.027227  (E_1 in [0.243217, 0.270444])
+      AB vortex winding(psi_1)  = +0.0000000000
+      AB vortex winding(psi_2)  = +1.0000000000  (min|psi_2| on r=0.05 loop = 3.581e-02)
+      FHS Chern number C(A)     = +1.0000000000
+      Berry uniformity std/|m|  = 0.197587  (ideal LLL = 0.000000)
+      Berry Omega [min, max]    = [+1.756212, +3.588687]  (sign constancy = 100.00%)
+
+    --- Magic angle n = 3: alpha_3 = 3.7514079725 (theta_3 = 0.16599 deg) ---
+      W_0(alpha_3)              = 1.1222e-05
+      Delta_0(alpha_3)          = 0.052435
+      W_0 / Delta_0             = 2.1401e-04
+      Remote band W_1(alpha_3)  = 0.003178  (E_1 in [0.052441, 0.055619])
+      AB vortex winding(psi_1)  = -0.0000000000
+      AB vortex winding(psi_2)  = +1.0000000000  (min|psi_2| on r=0.05 loop = 1.974e-02)
+      FHS Chern number C(A)     = +0.9999986122
+      Berry uniformity std/|m|  = 0.173839  (ideal LLL = 0.000000)
+      Berry Omega [min, max]    = [+1.778954, +3.382983]  (sign constancy = 100.00%)
+
+[4] plot_bridge_j_diagnostics saved to: /workspace/galois_k3/bridge_j_magic_angle.png
+
+==============================================================================================
+HONEST VERDICT (BRIDGE J, ZERO FREE PARAMETERS, B_ext = 0):
+  1. YES — the chiral TBG Hamiltonian spontaneously generates the discrete magic-angle
+     sequence alpha_1 = 0.5856635584, alpha_2 = 2.2211821738, alpha_3 = 3.7514055591
+     directly from v*(alpha) = 0 / W_0(alpha) -> 0 with ZERO fitting.
+  2. Extracted alpha_1 reproduces the Bridge G3/I1-I4 baseline 0.58566356 to |diff| = 1.610e-09.
+  3. Spacings Delta_alpha_12 = 1.635519 and Delta_alpha_23 = 1.530223
+     converge rapidly toward the asymptotic chiral-TBG periodicity ~ 1.5.
+  4. At ALL THREE magic angles, the n = 0 flat band carries exact Chern C(A) = +1,
+     AB-point unit vortex winding(psi_2) = +1, and strictly positive Berry curvature,
+     while Berry curvature becomes MORE uniform (std/|mean|: 0.374 -> 0.198 -> 0.174, closer to ideal LLL),
+     the remote gap Delta_0 shrinks (0.547 -> 0.243 -> 0.052), and remote band n = 1 stays dispersive (W_1 > 0).
+==============================================================================================

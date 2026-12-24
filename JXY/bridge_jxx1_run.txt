@@ -1,0 +1,59 @@
+========================================================================================
+BRIDGE JXX1: TOPOLOGICAL / CHERN INSULATOR & INTEGER QAHE IN REALISTIC TBG (B_ext = 0)
+========================================================================================
+Fixed parameters (Bridge JX1, zero fitting): a_0 = 2.46 A, hbar*v_F = 5.944 eV*A, w_1 = 110.0 meV, kappa = 0.75, theta_1 = 1.07647 deg, B_ext = 0.0 T
+
+[BLOCK 1] hBN Sublattice Mass Scan (Delta_hBN in [0, 30] meV, N_shell = 5, 18x18 BZ)
+  -- Single-sided top-layer hBN (Delta_hBN * sigma_z tensor P_top) --
+  Delta_hBN | E_gap_dir | E_gap_glob |  Delta_0 |     W_- |     W_+ |      C_- |      C_+
+        0.0 |     0.000 |      0.000 |   33.538 |   0.293 |   0.293 |  -3.0000 |  +3.0000
+        2.0 |     0.574 |      0.574 |   33.018 |   0.535 |   0.535 |  -1.0000 |  +1.0000
+        5.0 |     1.435 |      1.435 |   31.949 |   1.224 |   1.224 |  -1.0000 |  +1.0000
+       10.0 |     2.868 |      2.868 |   30.223 |   2.416 |   2.416 |  -1.0000 |  +1.0000
+       15.0 |     4.298 |      4.298 |   28.608 |   3.615 |   3.615 |  -1.0000 |  +1.0000
+       20.0 |     5.722 |      5.722 |   27.107 |   4.818 |   4.818 |  -1.0000 |  +1.0000
+       25.0 |     7.140 |      7.140 |   25.714 |   6.022 |   6.022 |  -1.0000 |  +1.0000
+       30.0 |     8.549 |      8.549 |   24.194 |   7.228 |   7.228 |  -1.0000 |  +1.0000
+  -- Symmetric hBN (Delta_hBN * sigma_z tensor I_layer) --
+  Delta_hBN | E_gap_dir | E_gap_glob |  Delta_0 |     W_- |     W_+ |      C_- |      C_+
+        0.0 |     0.000 |      0.000 |   33.538 |   0.293 |   0.293 |      n/a |      n/a
+        2.0 |     1.392 |      1.392 |   32.281 |   0.869 |   0.869 |      n/a |      n/a
+        5.0 |     3.451 |      3.451 |   30.075 |   2.128 |   2.128 |  -1.0000 |  +1.0000
+       10.0 |     6.841 |      6.841 |   26.534 |   4.270 |   4.270 |  -1.0000 |  +1.0000
+       15.0 |    10.277 |     10.277 |   22.962 |   6.394 |   6.394 |  -1.0000 |  +1.0000
+       20.0 |    13.759 |     13.759 |   19.211 |   8.497 |   8.497 |  -1.0000 |  +1.0000
+       25.0 |    17.298 |     17.298 |   15.704 |  10.573 |  10.573 |      n/a |      n/a
+       30.0 |    20.904 |     20.904 |   12.422 |  12.618 |  12.618 |  -1.0000 |  +1.0000
+  [Block 1 elapsed: 175.6 s]
+
+[BLOCK 2] High-Precision Chern Numbers, N_shell=5 vs 6 Convergence & Kubo sigma_xy(E_F) (24x24 BZ)
+  Top-layer hBN (Delta_hBN = 15.0 meV, N_shell = 5, 24x24 BZ):
+    E_gap_direct = 4.2976 meV, E_gap_global = 4.2976 meV, Delta_0 = 28.4416 meV
+    W_- = 3.6152 meV, W_+ = 3.6152 meV, C_- = -1.000000, C_+ = +1.000000, C_-+C_+ = +2.22e-16
+  Top-layer hBN (Delta_hBN = 15.0 meV, N_shell = 6, 24x24 BZ):
+    E_gap_direct = 4.2976 meV, E_gap_global = 4.2976 meV, Delta_0 = 28.4416 meV
+    W_- = 3.6152 meV, W_+ = 3.6152 meV, C_- = -1.000000, C_+ = +1.000000, C_-+C_+ = -2.22e-16
+    <sigma_z>_- = -0.3905, <sigma_z>_+ = +0.3905
+    Convergence |E_gap(N6) - E_gap(N5)| = 0.00000 meV
+    Kubo QAHE plateau inside gap [-2.149, 2.149] meV:
+      sigma_xy = -1.000000 * (e^2/h)   (max dev from integer = 1.83e-13)
+  Symmetric hBN (Delta_hBN = 15.0 meV, N_shell = 6, 24x24 BZ):
+    E_gap_direct = 10.2771 meV, E_gap_global = 10.2771 meV, Delta_0 = 22.8407 meV
+    C_- = -1.000000, C_+ = +1.000000, sigma_xy plateau = -1.000000 * (e^2/h) (err = 1.81e-13)
+  [Block 2 elapsed: 164.3 s]
+
+[BLOCK 3] Bulk-Boundary Correspondence: Wilson Loop / Wannier Charge Center Flow (36x36 grid, N_shell = 5)
+  Lower flat band E_- WCC winding W_WCC(E_-) = +1.000000  (matches C_- = -1.0000)
+  Upper flat band E_+ WCC winding W_WCC(E_+) = -1.000000  (matches C_+ = +1.0000)
+  Combined 2-band (E_- + E_+) WCC winding    = +0.000000  (trivial sum = 0)
+  => Guarantees exactly |C| = 1 chiral edge mode crossing the topological gap at B_ext = 0.
+  [Block 3 elapsed: 50.6 s]
+
+[BLOCK 4] 2D Topological Phase Diagram (kappa in [0, 1], Delta_hBN in [0, 30] meV, N_shell = 4, 12x12 BZ)
+  Topological Chern-insulator cells (E_gap_global > 0 & |C| = 1): 120 / 132 (for Delta_hBN > 0)
+  Max global topological gap on (kappa, Delta_hBN) grid: 27.719 meV
+  Saved Figure 1: /workspace/galois_k3/bridge_jxx1_topological_insulator.png
+  Saved Figure 2: /workspace/galois_k3/bridge_jxx1_rainbow.png
+  [Block 4 elapsed: 255.0 s]
+
+TOTAL RUNTIME: 645.5 s
