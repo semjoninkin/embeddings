@@ -2,13 +2,11 @@
 
 Третий этап цепочки **J/ → JX/ → JXY/**. B_ext = 0, без подгонки.
 
-Имена файлов этого этапа исторически используют написание `jxx1` (это тот же этап JXY1).
-
 Файлы:
-- `k3_bridge_jxx1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель из `../JX/k3_bridge_jx1_real_graphene.py` и помощник из `../shared/` через repo-relative `sys.path`. Отличия от исходника: только `sys.path` и вывод в эту папку.
-- `bridge_jxx1_run.txt` — лог прогона (повторный прогон 2026-12-24).
-- `bridge_jxx1_topological_insulator.png` — Фигура 1, основная 4-панельная диагностика.
-- `bridge_jxx1_rainbow.png` — Фигура 2, 4-панельная 2D-радужная диагностика.
+- `k3_bridge_jxy1_topological_insulator.py` — скрипт этапа JXY1. Импортирует реалистичную модель из `../JX/k3_bridge_jx1_real_graphene.py` и помощник из `../shared/` через repo-relative `sys.path`. Отличия от исходника: только `sys.path` и вывод в эту папку.
+- `bridge_jxy1_run.txt` — лог прогона (повторный прогон 2026-12-24).
+- `bridge_jxy1_topological_insulator.png` — Фигура 1, основная 4-панельная диагностика.
+- `bridge_jxy1_rainbow.png` — Фигура 2, 4-панельная 2D-радужная диагностика.
 
 Зависимость от JX1: фиксированные κ = 0.75, θ₁ = 1.07647°.
 
@@ -19,5 +17,5 @@
 Запуск из корня репозитория:
 
 ```bash
-python3 JXY/k3_bridge_jxx1_topological_insulator.py
+python3 JXY/k3_bridge_jxy1_topological_insulator.py
 ```

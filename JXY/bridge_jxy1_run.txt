@@ -1,5 +1,5 @@
 ========================================================================================
-BRIDGE JXX1: TOPOLOGICAL / CHERN INSULATOR & INTEGER QAHE IN REALISTIC TBG (B_ext = 0)
+BRIDGE JXY1: TOPOLOGICAL / CHERN INSULATOR & INTEGER QAHE IN REALISTIC TBG (B_ext = 0)
 ========================================================================================
 Fixed parameters (Bridge JX1, zero fitting): a_0 = 2.46 A, hbar*v_F = 5.944 eV*A, w_1 = 110.0 meV, kappa = 0.75, theta_1 = 1.07647 deg, B_ext = 0.0 T
 
@@ -52,8 +52,8 @@ Fixed parameters (Bridge JX1, zero fitting): a_0 = 2.46 A, hbar*v_F = 5.944 eV*A
 [BLOCK 4] 2D Topological Phase Diagram (kappa in [0, 1], Delta_hBN in [0, 30] meV, N_shell = 4, 12x12 BZ)
   Topological Chern-insulator cells (E_gap_global > 0 & |C| = 1): 120 / 132 (for Delta_hBN > 0)
   Max global topological gap on (kappa, Delta_hBN) grid: 27.719 meV
-  Saved Figure 1: /workspace/galois_k3/bridge_jxx1_topological_insulator.png
-  Saved Figure 2: /workspace/galois_k3/bridge_jxx1_rainbow.png
+  Saved Figure 1: /workspace/galois_k3/bridge_jxy1_topological_insulator.png
+  Saved Figure 2: /workspace/galois_k3/bridge_jxy1_rainbow.png
   [Block 4 elapsed: 255.0 s]
 
 TOTAL RUNTIME: 645.5 s

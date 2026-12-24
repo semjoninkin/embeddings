@@ -6,7 +6,7 @@ MassGap — цепочка зависимых этапов расчёта маг
 
 **J/ (Bridge J1) → JX/ (Bridge JX1) → JXY/ (Bridge JXY1)**
 
-Папки названы только буквенными индексами (`J`, `JX`, `JXY`); файлы внутри сохраняют полные индексы этапов (`J1`, `JX1`, `JXY1`; в именах файлов этапа JXY1 исторически используется написание `jxx1`).
+Папки названы только буквенными индексами (`J`, `JX`, `JXY`); файлы внутри сохраняют полные индексы этапов (`J1`, `JX1`, `JXY1`).
 
 ## Структура
 
@@ -30,10 +30,10 @@ massgap/
 │   ├── bridge_jx1_rainbow.png
 │   └── README.md
 └── JXY/                                        # Bridge JXY1
-    ├── k3_bridge_jxx1_topological_insulator.py
-    ├── bridge_jxx1_run.txt
-    ├── bridge_jxx1_topological_insulator.png
-    ├── bridge_jxx1_rainbow.png
+    ├── k3_bridge_jxy1_topological_insulator.py
+    ├── bridge_jxy1_run.txt
+    ├── bridge_jxy1_topological_insulator.png
+    ├── bridge_jxy1_rainbow.png
     └── README.md
 ```
 
@@ -78,7 +78,7 @@ python3 J/k3_bridge_j_magic_angle.py          # Bridge J1 (полный прог
 python3 J/k3_bridge_j_magic_angle.py --rainbow-only   # только 2D-радуга J1
 python3 JX/k3_bridge_jx1_real_graphene.py     # Bridge JX1 (полный прогон, ~9 мин)
 python3 JX/k3_bridge_jx1_real_graphene.py --rainbow-only  # только 2D-радуга JX1
-python3 JXY/k3_bridge_jxx1_topological_insulator.py   # Bridge JXY1 (полный прогон, ~11 мин)
+python3 JXY/k3_bridge_jxy1_topological_insulator.py   # Bridge JXY1 (полный прогон, ~11 мин)
 ```
 
 Повторный запуск перезаписывает лог и PNG в папке соответствующего этапа.

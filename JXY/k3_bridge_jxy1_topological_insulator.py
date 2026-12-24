@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bridge JXX1 (Zero Free Parameters, B_ext = 0):
+Bridge JXY1 (Zero Free Parameters, B_ext = 0):
 Topological / Chern Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG
 
 Reused realistic twisted bilayer graphene model from Bridge JX1 (zero parameter fitting):
@@ -22,8 +22,8 @@ Implemented verification blocks:
   [3] test_chiral_edge_modes_on_ribbon              — bulk-boundary correspondence via Wilson loop / Wannier charge
                                                       center (WCC) spectral flow x_bar(k_y) across k_y in [0, 2*pi).
   [4] scan_phase_diagram_and_plot_diagnostics       — 2D topological phase diagram (kappa, Delta_hBN) and two 4-panel
-                                                      figures: bridge_jxx1_topological_insulator.png and
-                                                      bridge_jxx1_rainbow.png.
+                                                      figures: bridge_jxy1_topological_insulator.png and
+                                                      bridge_jxy1_rainbow.png.
 """
 
 import io
@@ -75,9 +75,9 @@ KAPPA_BENCH = 0.75
 DELTA_BENCH_MEV = 15.0
 
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))  # outputs go next to this script
-LOG_PATH = os.path.join(OUT_DIR, "bridge_jxx1_run.txt")
-PNG_MAIN_PATH = os.path.join(OUT_DIR, "bridge_jxx1_topological_insulator.png")
-PNG_RAINBOW_PATH = os.path.join(OUT_DIR, "bridge_jxx1_rainbow.png")
+LOG_PATH = os.path.join(OUT_DIR, "bridge_jxy1_run.txt")
+PNG_MAIN_PATH = os.path.join(OUT_DIR, "bridge_jxy1_topological_insulator.png")
+PNG_RAINBOW_PATH = os.path.join(OUT_DIR, "bridge_jxy1_rainbow.png")
 
 
 def build_sites_cache(N_shell):
@@ -578,7 +578,7 @@ def plot_main_figure(scan_res, bench_res, wcc_res, band_zero, band_gapped, save_
     """
     fig, axes = plt.subplots(2, 2, figsize=(14.2, 10.4), dpi=180)
     fig.suptitle(
-        "Bridge JXX1 — Topological Chern Insulator & Integer QAHE in Realistic TBG (kappa = 0.75, theta_1 = 1.076 deg, B_ext = 0)",
+        "Bridge JXY1 — Topological Chern Insulator & Integer QAHE in Realistic TBG (kappa = 0.75, theta_1 = 1.076 deg, B_ext = 0)",
         fontsize=12.5,
         fontweight="bold",
         y=0.985,
@@ -712,7 +712,7 @@ def plot_rainbow_figure(scan_res, bench_res, phase_res, save_path=PNG_RAINBOW_PA
 
     fig, axes = plt.subplots(2, 2, figsize=(14.4, 10.8), dpi=180)
     fig.suptitle(
-        "Bridge JXX1 — 2D Rainbow Diagnostics: Gapped Chern Band Vortex, Berry Curvature, (kappa, Delta_hBN) Phase Map & QAHE Fan (B_ext = 0)",
+        "Bridge JXY1 — 2D Rainbow Diagnostics: Gapped Chern Band Vortex, Berry Curvature, (kappa, Delta_hBN) Phase Map & QAHE Fan (B_ext = 0)",
         fontsize=11.8,
         fontweight="bold",
         y=0.985,
@@ -834,7 +834,7 @@ def main():
 
     t0 = time.time()
     log("=" * 88)
-    log("BRIDGE JXX1: TOPOLOGICAL / CHERN INSULATOR & INTEGER QAHE IN REALISTIC TBG (B_ext = 0)")
+    log("BRIDGE JXY1: TOPOLOGICAL / CHERN INSULATOR & INTEGER QAHE IN REALISTIC TBG (B_ext = 0)")
     log("=" * 88)
     log(
         f"Fixed parameters (Bridge JX1, zero fitting): a_0 = {A_GRAPHENE_ANG:.2f} A, "
