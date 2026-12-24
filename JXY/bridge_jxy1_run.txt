@@ -24,7 +24,7 @@ Fixed parameters (Bridge JX1, zero fitting): a_0 = 2.46 A, hbar*v_F = 5.944 eV*A
        20.0 |    13.759 |     13.759 |   19.211 |   8.497 |   8.497 |  -1.0000 |  +1.0000
        25.0 |    17.298 |     17.298 |   15.704 |  10.573 |  10.573 |      n/a |      n/a
        30.0 |    20.904 |     20.904 |   12.422 |  12.618 |  12.618 |  -1.0000 |  +1.0000
-  [Block 1 elapsed: 175.6 s]
+  [Block 1 elapsed: 177.4 s]
 
 [BLOCK 2] High-Precision Chern Numbers, N_shell=5 vs 6 Convergence & Kubo sigma_xy(E_F) (24x24 BZ)
   Top-layer hBN (Delta_hBN = 15.0 meV, N_shell = 5, 24x24 BZ):
@@ -40,20 +40,20 @@ Fixed parameters (Bridge JX1, zero fitting): a_0 = 2.46 A, hbar*v_F = 5.944 eV*A
   Symmetric hBN (Delta_hBN = 15.0 meV, N_shell = 6, 24x24 BZ):
     E_gap_direct = 10.2771 meV, E_gap_global = 10.2771 meV, Delta_0 = 22.8407 meV
     C_- = -1.000000, C_+ = +1.000000, sigma_xy plateau = -1.000000 * (e^2/h) (err = 1.81e-13)
-  [Block 2 elapsed: 164.3 s]
+  [Block 2 elapsed: 164.4 s]
 
 [BLOCK 3] Bulk-Boundary Correspondence: Wilson Loop / Wannier Charge Center Flow (36x36 grid, N_shell = 5)
   Lower flat band E_- WCC winding W_WCC(E_-) = +1.000000  (matches C_- = -1.0000)
   Upper flat band E_+ WCC winding W_WCC(E_+) = -1.000000  (matches C_+ = +1.0000)
   Combined 2-band (E_- + E_+) WCC winding    = +0.000000  (trivial sum = 0)
   => Guarantees exactly |C| = 1 chiral edge mode crossing the topological gap at B_ext = 0.
-  [Block 3 elapsed: 50.6 s]
+  [Block 3 elapsed: 48.0 s]
 
 [BLOCK 4] 2D Topological Phase Diagram (kappa in [0, 1], Delta_hBN in [0, 30] meV, N_shell = 4, 12x12 BZ)
   Topological Chern-insulator cells (E_gap_global > 0 & |C| = 1): 120 / 132 (for Delta_hBN > 0)
   Max global topological gap on (kappa, Delta_hBN) grid: 27.719 meV
-  Saved Figure 1: /workspace/galois_k3/bridge_jxy1_topological_insulator.png
-  Saved Figure 2: /workspace/galois_k3/bridge_jxy1_rainbow.png
-  [Block 4 elapsed: 255.0 s]
+  Saved Figure 1: /workspace/MassGap/JXY/bridge_jxy1_topological_insulator.png
+  Saved Figure 2: /workspace/MassGap/JXY/bridge_jxy1_rainbow.png
+  [Block 4 elapsed: 254.1 s]
 
-TOTAL RUNTIME: 645.5 s
+TOTAL RUNTIME: 643.9 s
