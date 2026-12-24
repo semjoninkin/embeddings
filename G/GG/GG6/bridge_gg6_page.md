@@ -156,6 +156,10 @@ EHT convention (M87* Paper VIII): `∠β_2 = 0°` is a radial EVPA pattern, `∠
 
 ### Figures
 
+![Bridge GG6: EHT shadow deviation delta, z-scores, circularity vs spin, and polarization angle beta_2](./bridge_gg6_eht.png)
+
+![Bridge GG6: d/r_g heatmap vs EHT 1-sigma, sky-plane shadow comparison, implied helicity gamma_hel, and bare vs observed |beta_2|](./bridge_gg6_rainbow.png)
+
 - [bridge_gg6_eht.png](./bridge_gg6_eht.png): all 4 panels rendered with data; no blank panels, no clipping at the figure border. Legends in panels 1 and 3 sit over empty plot background without hiding data.
 - [bridge_gg6_rainbow.png](./bridge_gg6_rainbow.png): all 4 panels rendered with data; no blank panels, no border clipping. In panel 3 the legend overlaps the upper-left part of the `∠β_2 = 2 γ_hel` line. Panel 1 shows no EHT 1σ contour lines although its title mentions them: the whole grid (`d / r_g ≈ 9.77 – 10.39`) lies inside all three EHT 1σ intervals, so the contour levels fall outside the data range.
 
