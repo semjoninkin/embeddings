@@ -1,0 +1,5197 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40a90e85-1bce-8121-906c-fe064eb9c3ed",
+  "created_time": "2026-10-31T04:12:00.000Z",
+  "last_edited_time": "2026-10-31T06:58:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Монодромия ручек Кассона и Галуа-репрезентации",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Монодромия ручек Кассона и Галуа-репрезентации",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/40a90e851bce8121906cfe064eb9c3ed",
+  "public_url": null,
+  "archived": false,
+  "request_id": "76b0fe99-9e8c-45ae-bb6a-05c2ca487908"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "b220f2e1-a274-4fe6-a1ba-278e77a96b2b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пометки: ✅ установлено; ❌ не найдено. 31.10.2026.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пометки: ✅ установлено; ❌ не найдено. 31.10.2026.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8957a1e7-0e7e-4273-9f79-a845576ca6d3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Уточнения по E₇½ и тэта-переписке",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Уточнения по E₇½ и тэта-переписке",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cd040ca5-6dab-49b0-b7ca-f5d30218bb27",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Формула Делиня при h∨ = 24 (λ = −1/4) даёт 2·25·114/30 = 190 — это E₇½ Ландсберга–Манивеля, промежуточная между E₇ и E₈, не простая алгебра Ли. Вариант формулы с λ(λ+1) в знаменателе даёт не 190.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Формула Делиня при h∨ = 24 (λ = −1/4) даёт 2·25·114/30 = 190 — это E₇½ Ландсберга–Манивеля, промежуточная между E₇ и E₈, не простая алгебра Ли. Вариант формулы с λ(λ+1) в знаменателе даёт не 190.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "427a6744-b1f6-43c3-8513-1ca823125134",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Исключительная тэта-переписка: Гросс–Савин (1998) — дуальная пара G₂ × PGSp₆ внутри E₇, не E₈.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Исключительная тэта-переписка: Гросс–Савин (1998) — дуальная пара G₂ × PGSp₆ внутри E₇, не E₈.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8345a52c-6e37-4302-b0f6-d7f7fb0c832e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Решётка E₈ (форма пересечений, теорема Дональдсона) — это не алгебра Ли E₈, смешивать нельзя.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Решётка E₈ (форма пересечений, теорема Дональдсона) — это не алгебра Ли E₈, смешивать нельзя.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b6766745-c2f4-49a3-a1c7-e8e71b01c828",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ E₇½ или тэта-переписка ↔ топология 4-многообразий: связи не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ E₇½ или тэта-переписка ↔ топология 4-многообразий: связи не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b3132de7-17f4-466e-b85f-c4ec6b76c623",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:12:00.000Z",
+   "last_edited_time": "2026-10-31T04:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Китаев и группа кос",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Китаев и группа кос",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6bf1545a-a872-4cef-a028-85cc9313df5b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Мировые линии энионов на плоскости образуют косу; статистика — представление группы кос (одномерное — абелевы, многомерное — неабелевы). Кубит хранится в пространстве слияния, сплетение = унитарный вентиль, зависит только от топологии (Kitaev 2006).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Мировые линии энионов на плоскости образуют косу; статистика — представление группы кос (одномерное — абелевы, многомерное — неабелевы). Кубит хранится в пространстве слияния, сплетение = унитарный вентиль, зависит только от топологии (Kitaev 2006).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5d287aac-eb02-40aa-b96e-249aaf2b315e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Торический код абелев; в той же статье 1997 г. — неабелев квантовый дубль D(G); для S₅ заявлена универсальность (с измерениями), важна неразрешимость группы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Торический код абелев; в той же статье 1997 г. — неабелев квантовый дубль D(G); для S₅ заявлена универсальность (с измерениями), важна неразрешимость группы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cb44e40e-79cd-4b60-a58f-ff81cdc7a339",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Модулярная тензорная категория — «алгебраическое ядро TQFT» (Kitaev 2006, прил. E).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Модулярная тензорная категория — «алгебраическое ядро TQFT» (Kitaev 2006, прил. E).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6a754e7f-c05f-441c-bf4d-8b8d67fa85d4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Универсальность фибоначчиевых энионов — Freedman–Larsen–Wang, не Kitaev. Топологические квантовые вычисления = BQP, т.е. вычислимы (FKW, FKLW).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Универсальность фибоначчиевых энионов — Freedman–Larsen–Wang, не Kitaev. Топологические квантовые вычисления = BQP, т.е. вычислимы (FKW, FKLW).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "874660ee-ef6d-478a-9f45-9e7c655d1ad2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Монодромия у Kitaev — только на краю: монодромия краевых корреляторов совпадает со сплетением энионов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Монодромия у Kitaev — только на краю: монодромия краевых корреляторов совпадает со сплетением энионов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "17b8b350-4592-425d-8211-f3962ccc99a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ 4-многообразия: Freedman–Kitaev–Nayak–Slingerland–Walker–Wang (2005) — унитарные TQFT не различают гладко s-кобордантные 4-многообразия; техника Кассона там только в доказательстве. TQFT «слепы» к экзотике.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ 4-многообразия: Freedman–Kitaev–Nayak–Slingerland–Walker–Wang (2005) — унитарные TQFT не различают гладко s-кобордантные 4-многообразия; техника Кассона там только в доказательстве. TQFT «слепы» к экзотике.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "58538462-cd6d-4147-8cba-c1302342cdc5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ближе всего к GL(2) над конечными полями — не Kitaev, а Ng–Schauenburg и Dong–Lin–Ng: представление SL(2,ℤ) модулярной категории пропускается через SL(2,ℤ/Nℤ) и имеет Галуа-симметрию.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ближе всего к GL(2) над конечными полями — не Kitaev, а Ng–Schauenburg и Dong–Lin–Ng: представление SL(2,ℤ) модулярной категории пропускается через SL(2,ℤ/Nℤ) и имеет Галуа-симметрию.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "df1dc8a0-9db0-442b-b7ff-e3998e329ede",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Сравнение с моей цепочкой",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Сравнение с моей цепочкой",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "821dd145-7f07-4aeb-bf0e-7eb65994bf58",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Общее: представления групп кос и классов отображений, монодромия, конечные группы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Общее: представления групп кос и классов отображений, монодромия, конечные группы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6586463c-06ee-425a-a04e-b7add32fe5c5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Отличия: у Kitaev нет арифметики (слова «Galois» в статье 2006 г. нет), нет ручек Кассона как объекта, нет калибровочных теорий Дональдсона/Зайберга–Виттена. Цель у Kitaev — вычисления в BQP; у меня — невычислимая область. FKW даже намеренно исключают TQFT с невычислимыми числами.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Отличия: у Kitaev нет арифметики (слова «Galois» в статье 2006 г. нет), нет ручек Кассона как объекта, нет калибровочных теорий Дональдсона/Зайберга–Виттена. Цель у Kitaev — вычисления в BQP; у меня — невычислимая область. FKW даже намеренно исключают TQFT с невычислимыми числами.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6ec1162a-3f2b-49ee-ba3e-30ee5dcd0b60",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Термин «topological post-computation» в математике не найден; работ Kitaev/Freedman о гиперкомпьютинге на TQFT не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Термин «topological post-computation» в математике не найден; работ Kitaev/Freedman о гиперкомпьютинге на TQFT не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e84ee68f-7451-49ea-8fab-3d3aa7dc3194",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:13:00.000Z",
+   "last_edited_time": "2026-10-31T04:13:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Возможный мост к литературе: конечные образы представлений SL(2,ℤ) и групп кос + Галуа-действие на модулярных данных (не Kitaev).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Возможный мост к литературе: конечные образы представлений SL(2,ℤ) и групп кос + Галуа-действие на модулярных данных (не Kitaev).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "257d12b2-86fe-4dd8-a174-92222a5a34ae",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:15:00.000Z",
+   "last_edited_time": "2026-10-31T04:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2,ℤ), surgery и конечные поля",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "SL(2,ℤ), surgery и конечные поля",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dbe12baf-f9ac-49e9-9f3e-2293213e9ef2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:15:00.000Z",
+   "last_edited_time": "2026-10-31T04:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Цель цепочки — попасть в SL(2,ℤ); для этого нужна surgery.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Цель цепочки — попасть в SL(2,ℤ); для этого нужна surgery.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c65b7067-cb7f-47a0-8f4f-cd5300c0aa13",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:15:00.000Z",
+   "last_edited_time": "2026-10-31T04:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ближе всего к GL(2) над конечными полями — не Китаев, а Ng–Schauenburg (arXiv:0806.2493) и Dong–Lin–Ng (arXiv:1201.6644): представление SL(2,ℤ) модулярной категории пропускается через SL(2,ℤ/Nℤ) и имеет Галуа-симметрию.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ближе всего к GL(2) над конечными полями — не Китаев, а Ng–Schauenburg (arXiv:0806.2493) и Dong–Lin–Ng (arXiv:1201.6644): представление SL(2,ℤ) модулярной категории пропускается через SL(2,ℤ/Nℤ) и имеет Галуа-симметрию.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "30545028-9228-480c-8b0f-9eb696f0ae85",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:15:00.000Z",
+   "last_edited_time": "2026-10-31T04:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Это, возможно, мост между группой кос/монодромией и арифметикой.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Это, возможно, мост между группой кос/монодромией и арифметикой.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0e75c6dd-8114-497a-a396-ec44d6d46875",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Симплектическая группа PGSp₆",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Симплектическая группа PGSp₆",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "98b24769-7d2b-4f4f-aca0-2aa7c5e1349d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Симплектическая форма — неметрическая (кососимметричная) структура: она задаёт, какие пары направлений косо-ортогональны, и сохраняет «площадь» (объём) в фазовом пространстве.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Симплектическая форма — неметрическая (кососимметричная) структура: она задаёт, какие пары направлений косо-ортогональны, и сохраняет «площадь» (объём) в фазовом пространстве.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d154f240-1b5c-43b8-a34f-67939a7eddba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Sp₆ — группа всех линейных автоморфизмов, сохраняющих симплектическую форму на шестимерном пространстве; PGSp₆ — проективная версия (фактор GSp₆ по центру).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Sp₆ — группа всех линейных автоморфизмов, сохраняющих симплектическую форму на шестимерном пространстве; PGSp₆ — проективная версия (фактор GSp₆ по центру).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "02ca72d7-e810-44af-b7d0-81575e705649",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Размерность PGSp₆ = 21 (как у Sp₆: n(2n+1) при n = 3).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Размерность PGSp₆ = 21 (как у Sp₆: n(2n+1) при n = 3).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2d795355-e32e-4f38-afce-4c0e063b28e8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В физике симплектическая структура — это фазовое пространство (координаты и импульсы); симплектическая группа сохраняет форму уравнений Гамильтона (канонические преобразования).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В физике симплектическая структура — это фазовое пространство (координаты и импульсы); симплектическая группа сохраняет форму уравнений Гамильтона (канонические преобразования).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6e5bbb8f-779e-413f-a77c-bc03eb38809a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:23:00.000Z",
+   "last_edited_time": "2026-10-31T04:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В E₇ PGSp₆ сидит как подгруппа и дуальна G₂ (дуальная пара G₂ × PGSp₆, Гросс–Савин, 1998) — это мост исключительной тэта-переписки.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В E₇ PGSp₆ сидит как подгруппа и дуальна G₂ (дуальная пара G₂ × PGSp₆, Гросс–Савин, 1998) — это мост исключительной тэта-переписки.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "af7e0f05-a54f-472a-acb5-c69e4c5a274e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Эскин–Окуньков, оригами и кривые Тейхмюллера",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Эскин–Окуньков, оригами и кривые Тейхмюллера",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3017030f-e739-4c13-889c-737324b53cbb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Эскин–Окуньков",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Эскин–Окуньков",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f49fc78c-067e-40ec-bc6c-b6387173b06d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Статьи о динамике SL(2,ℤ) на схемах Гильберта нет (arXiv:math/0312002 — численная механика).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Статьи о динамике SL(2,ℤ) на схемах Гильберта нет (arXiv:math/0312002 — численная механика).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8280900e-1005-4138-a918-61c9eff5574f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Асимптотика разветвлённых накрытий тора; производящие функции — квазимодулярные формы для SL(2,ℤ) (2001, arXiv:math/0006171).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Асимптотика разветвлённых накрытий тора; производящие функции — квазимодулярные формы для SL(2,ℤ) (2001, arXiv:math/0006171).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2ac22b49-0444-40af-a7f2-9c430c71cf1b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Для подушки T²/± — квазимодулярные формы для Γ₀(2) (2006, arXiv:math/0505545).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Для подушки T²/± — квазимодулярные формы для Γ₀(2) (2006, arXiv:math/0505545).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0965e39d-25c2-44c0-8dd4-7d261138586f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Чётность накрытия через группу Сергеева (arXiv:math/0312186).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Чётность накрытия через группу Сергеева (arXiv:math/0312186).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "75b447e9-c7c8-4f4d-b9da-9cf9a6c2ac7b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ «Орбиты» у них — орбиты π₁ на листах накрытия, не орбиты SL(2,ℤ).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ «Орбиты» у них — орбиты π₁ на листах накрытия, не орбиты SL(2,ℤ).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c09a505c-54b0-4872-815a-64229a49f782",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Орбиты SL(2,ℤ) у других авторов",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Орбиты SL(2,ℤ) у других авторов",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "75c32fec-3e8a-464f-bef7-7f3ddba6e753",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ SL(2,ℤ) действует на оригами (квадратно-плиточные поверхности); орбиты — арифметические кривые Тейхмюллера (Hubert–Lelièvre, arXiv:math/0401056: в H(2) две орбиты, эллиптические точки только у одной).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ SL(2,ℤ) действует на оригами (квадратно-плиточные поверхности); орбиты — арифметические кривые Тейхмюллера (Hubert–Lelièvre, arXiv:math/0401056: в H(2) две орбиты, эллиптические точки только у одной).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cfda810d-0e5f-490d-8e9b-a8c59caec4f2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Термина «минимальная орбита» не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Термина «минимальная орбита» не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8bd619c5-3e92-46e5-87b5-147e0661a1e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Накрытия тора — накрытия эллиптической кривой; подушка — фактор по эллиптической инволюции.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Накрытия тора — накрытия эллиптической кривой; подушка — фактор по эллиптической инволюции.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4728ad03-1a41-438f-bc9d-b55eaf7bc29e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Möller (arXiv:math/0311308): G_ℚ действует точно на кривых Тейхмюллера.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Möller (arXiv:math/0311308): G_ℚ действует точно на кривых Тейхмюллера.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4e6dcb22-e80b-418a-b32d-380ce990d9a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ellenberg–McReynolds (arXiv:0909.1851): любая кривая над ℚ̄ является кривой Тейхмюллера.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ellenberg–McReynolds (arXiv:0909.1851): любая кривая над ℚ̄ является кривой Тейхмюллера.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0dcbc771-d3d2-4971-bd61-cc1cb144b281",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Контраст",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Контраст",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c0113e41-3768-4520-9702-28d7586dc4bc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ У модулярных категорий ядро — конгруэнц-подгруппа; у групп Вича оригами почти всегда неконгруэнц (Schlage-Puchta–Weitze-Schmithüsen, arXiv:1802.05024).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ У модулярных категорий ядро — конгруэнц-подгруппа; у групп Вича оригами почти всегда неконгруэнц (Schlage-Puchta–Weitze-Schmithüsen, arXiv:1802.05024).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1379ad9f-b2d4-4cd8-a385-b9d9ea1ca6d7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Работ, связывающих модулярные категории с группами Вича, не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Работ, связывающих модулярные категории с группами Вича, не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dd211a79-f22d-4098-842c-11081fa8d105",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:53:00.000Z",
+   "last_edited_time": "2026-10-31T04:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Ручек Кассона нет ни в одной из этих работ: SL(2,ℤ) там — группа классов отображений тора, не из 4-мерной хирургии.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Ручек Кассона нет ни в одной из этих работ: SL(2,ℤ) там — группа классов отображений тора, не из 4-мерной хирургии.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c654fdc0-238b-4e5a-990b-4f28745a570e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Непроверенная гипотеза: минимальная орбита → уровни Ландау",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непроверенная гипотеза: минимальная орбита → уровни Ландау",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7c9abaa3-3f9c-4f0c-865b-a87282dc1687",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Гипотеза (не проверена, публикаций нет):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Гипотеза (не проверена, публикаций нет):",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "5d6682c2-4472-4612-b647-05d03b987664",
+     "parent": {
+      "type": "block_id",
+      "block_id": "7c9abaa3-3f9c-4f0c-865b-a87282dc1687"
+     },
+     "created_time": "2026-10-31T04:58:00.000Z",
+     "last_edited_time": "2026-10-31T04:58:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Минимальная орбита SL(2,ℤ) даёт уровни Ландау (квантование на эллиптической орбите).",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Минимальная орбита SL(2,ℤ) даёт уровни Ландау (квантование на эллиптической орбите).",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "08301e71-1aa4-4fc3-b181-bd2c1c2691f5",
+     "parent": {
+      "type": "block_id",
+      "block_id": "7c9abaa3-3f9c-4f0c-865b-a87282dc1687"
+     },
+     "created_time": "2026-10-31T04:58:00.000Z",
+     "last_edited_time": "2026-10-31T04:58:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Точка Дирака в этом контексте — это Блоховская точка.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Точка Дирака в этом контексте — это Блоховская точка.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "8ad66e7e-cded-4dd1-a61a-2f1e52fd7fc8",
+     "parent": {
+      "type": "block_id",
+      "block_id": "7c9abaa3-3f9c-4f0c-865b-a87282dc1687"
+     },
+     "created_time": "2026-10-31T04:58:00.000Z",
+     "last_edited_time": "2026-10-31T04:58:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "В этот момент вылезает braid group (монодромия), дальше F4 и quasi-slice.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "В этот момент вылезает braid group (монодромия), дальше F4 и quasi-slice.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "fbed40f6-0d80-47fc-bd46-241f398b477f",
+     "parent": {
+      "type": "block_id",
+      "block_id": "7c9abaa3-3f9c-4f0c-865b-a87282dc1687"
+     },
+     "created_time": "2026-10-31T04:58:00.000Z",
+     "last_edited_time": "2026-10-31T04:58:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Это четвёртая аксиома цепочки; пятая аксиома (токенизация, spin foam → token foam) пока не обсуждается.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Это четвёртая аксиома цепочки; пятая аксиома (токенизация, spin foam → token foam) пока не обсуждается.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "78b6bea4-60f6-4e9d-892f-4378e4ef8aa5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что из этого установлено",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что из этого установлено",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e96cedb2-900c-4a67-98a5-05a0ac298701",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Уровни Ландау и точки Дирака в блоховской зонной структуре — стандартная физика.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Уровни Ландау и точки Дирака в блоховской зонной структуре — стандартная физика.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1d1358af-12c9-4edd-b065-df592ac9462a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Braid group как монодромия — установлено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Braid group как монодромия — установлено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2668ecb9-039c-483b-a319-fa80a7096682",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ «Уровни Ландау на эллиптических орбитах» и «точка Дирака = блоховская точка» как точные формулировки по литературе не проверялись.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ «Уровни Ландау на эллиптических орбитах» и «точка Дирака = блоховская точка» как точные формулировки по литературе не проверялись.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e8c6f4ce-77e4-4973-a7f0-b0211cb6fed6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T04:58:00.000Z",
+   "last_edited_time": "2026-10-31T04:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Связь минимальной орбиты SL(2,ℤ) с уровнями Ландау и quasi-slice — гипотеза, проверить.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Связь минимальной орбиты SL(2,ℤ) с уровнями Ландау и quasi-slice — гипотеза, проверить.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "59baaba6-d5df-4d65-b959-01c8b2bd84e7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Разложение 190: E7 + 56 + 1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Разложение 190: E7 + 56 + 1",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Разложение 190 (не сверено с литературой):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Разложение 190 (не сверено с литературой):",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "898c37f7-46c3-43b4-931b-a9423f60a348",
+     "parent": {
+      "type": "block_id",
+      "block_id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6"
+     },
+     "created_time": "2026-10-31T05:05:00.000Z",
+     "last_edited_time": "2026-10-31T05:05:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "133 = E7 (алгебра Ли), получается из формулы Делиня при λ = −1/3.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "133 = E7 (алгебра Ли), получается из формулы Делиня при λ = −1/3.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "a18a3526-e2f6-4a38-ba8b-de8f80a53458",
+     "parent": {
+      "type": "block_id",
+      "block_id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6"
+     },
+     "created_time": "2026-10-31T05:05:00.000Z",
+     "last_edited_time": "2026-10-31T05:05:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "56 = фундаментальное представление E7.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "56 = фундаментальное представление E7.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "b23c4772-376d-42c1-b32e-a71fa55d59b4",
+     "parent": {
+      "type": "block_id",
+      "block_id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6"
+     },
+     "created_time": "2026-10-31T05:05:00.000Z",
+     "last_edited_time": "2026-10-31T05:05:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "1 = тривиальное (скалярное) представление.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "1 = тривиальное (скалярное) представление.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "32e444a6-8f13-45f3-93ad-b3be698df72d",
+     "parent": {
+      "type": "block_id",
+      "block_id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6"
+     },
+     "created_time": "2026-10-31T05:05:00.000Z",
+     "last_edited_time": "2026-10-31T05:05:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "133 + 56 + 1 = 190 = E7.5 (промежуточная структура Ландсберга–Манивеля, не простая алгебра Ли).",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "133 + 56 + 1 = 190 = E7.5 (промежуточная структура Ландсберга–Манивеля, не простая алгебра Ли).",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "d9def935-1bfa-4ec0-b67e-aca4eda8ee5a",
+     "parent": {
+      "type": "block_id",
+      "block_id": "1dec396a-d5a5-4cc7-9911-78bd330a18c6"
+     },
+     "created_time": "2026-10-31T05:05:00.000Z",
+     "last_edited_time": "2026-10-31T05:05:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "paragraph",
+     "paragraph": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Откуда 56 (непроверено):",
+         "link": null
+        },
+        "annotations": {
+         "bold": true,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Откуда 56 (непроверено):",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " у E7 126 корней, делятся на две половины по 63; веса фундаментального представления — эти 63 плюс нулевой вес = 64. 56 = 64 − 8, где 8 — размерность подгруппы D7, вычитаемой как «лишние» направления.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " у E7 126 корней, делятся на две половины по 63; веса фундаментального представления — эти 63 плюс нулевой вес = 64. 56 = 64 − 8, где 8 — размерность подгруппы D7, вычитаемой как «лишние» направления.",
+        "href": null
+       }
+      ],
+      "icon": null,
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "671ea66f-919c-49b8-872e-3fc9fc2b3a7e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Установлено",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Установлено",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4fb10e46-bda9-4f02-9d50-cc0fd5e9474b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ 133 = dim E7; при λ = −1/3 (h∨ = 18) формула Делиня даёт 133.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ 133 = dim E7; при λ = −1/3 (h∨ = 18) формула Делиня даёт 133.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6799c9af-da23-4b1d-a3c1-61e187e248ea",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ 190 = dim E7.5 из формулы Делиня при λ = −1/4; у Ландсберга–Манивеля как E7-модуль E7.5 = 133 + 56 + 1 (со стандартными фактами согласуется).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ 190 = dim E7.5 из формулы Делиня при λ = −1/4; у Ландсберга–Манивеля как E7-модуль E7.5 = 133 + 56 + 1 (со стандартными фактами согласуется).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5ea45c49-e071-4f45-9aa5-9c86d6c8e4f0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Гросс–Савин: тэта-переписка внутри E7 как дуальная пара G₂ × PGSp₆ (dim PGSp₆ = 21).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Гросс–Савин: тэта-переписка внутри E7 как дуальная пара G₂ × PGSp₆ (dim PGSp₆ = 21).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fe528da0-a026-463d-8e0a-b95704dd65b8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Расходится со стандартными фактами (проверить)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Расходится со стандартными фактами (проверить)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a0778c7b-2766-4561-9f4d-d062dddcd693",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "У представления 56 нет нулевого веса: все 56 весов минускульные и корнями не являются.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "У представления 56 нет нулевого веса: все 56 весов минускульные и корнями не являются.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2e58c729-44a4-48d1-8576-d211f84aab66",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "dim D7 = 91, а не 8; и D7 в E7 как подгруппа не сидит (самая большая из серии D в E7 — D6).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "dim D7 = 91, а не 8; и D7 в E7 как подгруппа не сидит (самая большая из серии D в E7 — D6).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "62a63257-9846-4341-afdf-f61b7385a729",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:05:00.000Z",
+   "last_edited_time": "2026-10-31T05:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Стандартно 56 получается иначе: E8 → E7 × SL₂, 248 = (133,1) + (1,3) + (56,2); или 56 = 1 + 27 + 27 + 1 над E6.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Стандартно 56 получается иначе: E8 → E7 × SL₂, 248 = (133,1) + (1,3) + (56,2); или 56 = 1 + 27 + 27 + 1 над E6.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dd7f607a-fc06-4a29-bf14-a5f8c06f45de",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Поиск: topological trapping, SL(2,ℤ)-хирургия и экзотические R⁴, FQHE (31.10.2026)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Поиск: topological trapping, SL(2,ℤ)-хирургия и экзотические R⁴, FQHE (31.10.2026)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8e565eb3-7f0b-42f8-93d8-b48b072b571d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. «Topological trapping»",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. «Topological trapping»",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "405a78c0-7b0c-40bc-b9ec-3ff433d1a953",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Термин встречается только в физике и прикладной математике (на arXiv около 17 совпадений): ловушки в динамике мнений на окружности (arXiv 2603.19774, 2603.21838), вихри в конденсате Бозе–Эйнштейна (0810.4403), «topological traps» в упорядочивающей динамике и эволюционных играх (0705.2560, 2601.17821). В zbMATH 2 записи, обе про динамику мнений.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Термин встречается только в физике и прикладной математике (на arXiv около 17 совпадений): ловушки в динамике мнений на окружности (arXiv 2603.19774, 2603.21838), вихри в конденсате Бозе–Эйнштейна (0810.4403), «topological traps» в упорядочивающей динамике и эволюционных играх (0705.2560, 2601.17821). В zbMATH 2 записи, обе про динамику мнений.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "10aab0ea-a5a2-426b-bae6-10cf888270e7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ В топологии 4-многообразий и калибровочной теории не найден; устоявшимся понятием не является. MathSciNet не проверен (нужна подписка).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ В топологии 4-многообразий и калибровочной теории не найден; устоявшимся понятием не является. MathSciNet не проверен (нужна подписка).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "069ebe7e-e13c-49c6-b1bd-9042b416c923",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. SL(2,ℤ), хирургия и экзотические R⁴",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. SL(2,ℤ), хирургия и экзотические R⁴",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c118ead8-4314-4571-ba59-17bc5f48f932",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Казсоновские ручки бывают экзотическими: Gompf 1984 (Zbl 0534.57007), Bižaca 1995 (Zbl 0845.57015).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Казсоновские ручки бывают экзотическими: Gompf 1984 (Zbl 0534.57007), Bižaca 1995 (Zbl 0845.57015).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "207a7e53-3a60-485d-ba47-3c2e58762a49",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Логарифмические преобразования на эллиптических поверхностях используют, чтобы строить экзотические R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, поверхность Долгачёва (arXiv 1205.0714).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Логарифмические преобразования на эллиптических поверхностях используют, чтобы строить экзотические R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, поверхность Долгачёва (arXiv 1205.0714).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eacc95f2-53ce-41e7-aaff-30f1ad835b7e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Knot surgery Финтушеля–Стерна (dg-ga/9612014) порождает экзотические гладкие структуры.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Knot surgery Финтушеля–Стерна (dg-ga/9612014) порождает экзотические гладкие структуры.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5665080c-be10-4425-bb0d-897c22173057",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Свежие примеры экзотических R⁴ из казсоновских ручек: arXiv 2607.07936, 2601.08767.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Свежие примеры экзотических R⁴ из казсоновских ручек: arXiv 2607.07936, 2601.08767.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c27d86fb-eda4-4944-96bd-5160e4bd65e7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Фраза «surgery on SL(2,ℤ)» нестандартна (0 совпадений на arXiv). Механизм, при котором такая хирургия обходит экзотику, не найден; известные конструкции её, наоборот, создают.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Фраза «surgery on SL(2,ℤ)» нестандартна (0 совпадений на arXiv). Механизм, при котором такая хирургия обходит экзотику, не найден; известные конструкции её, наоборот, создают.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "09281c8f-9c78-4183-96e6-ca938f959c05",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. FQHE, квазимодулярные формы, pillowcase и казсоновские ручки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. FQHE, квазимодулярные формы, pillowcase и казсоновские ручки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c1601710-4bdd-4e41-80fd-5a9dbb9ce45b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ FQHE и модулярная группа: Dolan (cond-mat/9805171, cond-mat/9809294), Georgelin–Wallet для Γ(2) (cond-mat/9605030), Burgess–Lütken (cond-mat/9611118, cond-mat/9812396), Lütken–Ross (1008.5128). Модулярные свойства волновых функций на торе: 1312.6038.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ FQHE и модулярная группа: Dolan (cond-mat/9805171, cond-mat/9809294), Georgelin–Wallet для Γ(2) (cond-mat/9605030), Burgess–Lütken (cond-mat/9611118, cond-mat/9812396), Lütken–Ross (1008.5128). Модулярные свойства волновых функций на торе: 1312.6038.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5a2e03a4-ce4b-4194-b513-dcdf8c4d2677",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Pillowcase и квазимодулярные формы уровня 2: Eskin–Okounkov (math/0505545).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Pillowcase и квазимодулярные формы уровня 2: Eskin–Okounkov (math/0505545).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "00ddeeb4-3d76-480a-9ef6-43f48bf65291",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 FQHE и квазимодулярные формы: прямой связи нет; ближе всего «quasi-holomorphic» у Burgess–Lütken.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 FQHE и квазимодулярные формы: прямой связи нет; ближе всего «quasi-holomorphic» у Burgess–Lütken.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "244f22d0-5d6c-49b1-9dfc-1edca76fdca8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ FQHE и pillowcase — не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ FQHE и pillowcase — не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bd1d9f1b-61a4-45b5-abcd-5083364696f4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Казсоновские ручки с FQHE, квазимодулярными формами или pillowcase — не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Казсоновские ручки с FQHE, квазимодулярными формами или pillowcase — не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8f101c94-7c9a-4181-a3f9-38791d382514",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T05:41:00.000Z",
+   "last_edited_time": "2026-10-31T05:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Не проверено: работы DeMichelis–Freedman и Taylor, Google Scholar.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Не проверено: работы DeMichelis–Freedman и Taylor, Google Scholar.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0295be52-192a-4a14-9bf1-4593395ef310",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Search: Whitney stratification, theta-series, Yang–Baxter equation (YBE), E7, Landau levels",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Search: Whitney stratification, theta-series, Yang–Baxter equation (YBE), E7, Landau levels",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ae4084cd-21e2-4357-b309-5cfb6ed94238",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Whitney stratification",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Whitney stratification",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9317895c-2a1c-4e5c-934d-c41b77a580d3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Whitney conditions (a), (b); Thom–Mather theory; stratified Morse theory; Goresky–MacPherson intersection homology.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Whitney conditions (a), (b); Thom–Mather theory; stratified Morse theory; Goresky–MacPherson intersection homology.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "33719fa3-6d3e-4faf-8bc2-130dd6b3e74b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ In gauge theory — the stratified Uhlenbeck compactification (Nakajima, arXiv:1604.06316). Leness (2008): part of the compactification for S⁴ is Whitney stratified (abstract only).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ In gauge theory — the stratified Uhlenbeck compactification (Nakajima, arXiv:1604.06316). Leness (2008): part of the compactification for S⁴ is Whitney stratified (abstract only).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "11ae971c-375e-4438-b08e-3d1e3e385780",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Near Casson handles — not found.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Near Casson handles — not found.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40a2c09b-d2f4-4335-a7e0-a2dc2024c8b9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Not to be confused with Whitney towers (Schneiderman, math/0310303) — they come from the Whitney trick, not from stratification.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Not to be confused with Whitney towers (Schneiderman, math/0310303) — they come from the Whitney trick, not from stratification.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "593d9511-8379-4b3d-881c-f274f3f7c799",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Theta functions and the Yang–Baxter equation",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Theta functions and the Yang–Baxter equation",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "64b44cf3-dea5-4185-9b1d-1373f58459c3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ The Belavin R-matrix is built from theta functions (math/0211106).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ The Belavin R-matrix is built from theta functions (math/0211106).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5f6debe0-f9b6-4cda-8391-15c12869be28",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Felder's elliptic quantum groups (hep-th/9412207); Sklyanin algebras, Baxter's model.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Felder's elliptic quantum groups (hep-th/9412207); Sklyanin algebras, Baxter's model.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "44bfd867-a6fc-41e0-aaf4-30718655812b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Goldschmidt–Jones metaplectic invariants (1989) — braid group representations via Gauss sums.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Goldschmidt–Jones metaplectic invariants (1989) — braid group representations via Gauss sums.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6c16086e-4a58-41dd-91a7-e5f82ac2782d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. E7",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. E7",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b6f8878d-8df3-458c-b0b6-58ea04c1f029",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Rational R-matrices for e7 — MacKay–Taylor (math/0608248).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Rational R-matrices for e7 — MacKay–Taylor (math/0608248).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f89d7e8a-49ad-4838-9f42-98cd98df9549",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Trigonometric R-matrix for the exceptional series, including E7 — Westbury–Zinn-Justin (2406.01348).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Trigonometric R-matrix for the exceptional series, including E7 — Westbury–Zinn-Justin (2406.01348).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8e5916c6-6e49-4996-ae8c-e4544d2a9e43",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 The theta-series of the E7 lattice is a modular form of weight 7/2 (search results only).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 The theta-series of the E7 lattice is a modular form of weight 7/2 (search results only).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eeaffc9f-abfd-4642-9600-bf25a5b5386d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ No elliptic R-matrix for E7 found; no link between E7 and \"topological trapping\".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ No elliptic R-matrix for E7 found; no link between E7 and \"topological trapping\".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "19e2797a-208e-4108-8dff-2869c083cf52",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Landau levels",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Landau levels",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b2a4cae9-7881-45e7-8bc9-ac38cf15f240",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ The lowest Landau level on the torus — holomorphic sections of a line bundle; basis — Jacobi theta functions; dimension via Riemann–Roch (quant-ph/0007055).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ The lowest Landau level on the torus — holomorphic sections of a line bundle; basis — Jacobi theta functions; dimension via Riemann–Roch (quant-ph/0007055).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ac4984df-d27c-4ed7-a691-3fb95123ae80",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word \"Whitney\" is not used there.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word \"Whitney\" is not used there.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0a993502-c3c3-4db3-8449-4b49147d284d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ No stratification selecting a particle's Landau level found.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ No stratification selecting a particle's Landau level found.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "64d275a0-205a-45a6-ade0-20b2af293ace",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Chain: support and gaps",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Chain: support and gaps",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ffb23650-120b-4f56-8cb1-0b36f9447ab7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Support: theta → YBE; theta → lowest Landau level; E7 → YBE (rational and trigonometric); degeneracy strata → Chern numbers.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Support: theta → YBE; theta → lowest Landau level; E7 → YBE (rational and trigonometric); degeneracy strata → Chern numbers.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8cbb2a68-b769-4105-bceb-ef71b8d75429",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Gaps: no elliptic R-matrix for E7; no theorem \"Whitney stratification selects the Landau level\"; no link to Casson handles.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Gaps: no elliptic R-matrix for E7; no theorem \"Whitney stratification selects the Landau level\"; no link to Casson handles.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8f6de1e5-4302-4e2a-b1e1-f7a8233e4529",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 The bridge theta ↔ SL(2,ℤ) ↔ Landau levels is an analogy.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 The bridge theta ↔ SL(2,ℤ) ↔ Landau levels is an analogy.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "aa74588a-546e-40b9-8649-8a261fe4bc2d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8121-906c-fe064eb9c3ed"
+   },
+   "created_time": "2026-10-31T06:56:00.000Z",
+   "last_edited_time": "2026-10-31T06:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Sources: web search and arXiv. MathSciNet, Google Scholar and zbMATH not checked.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Sources: web search and arXiv. MathSciNet, Google Scholar and zbMATH not checked.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 113
+}

@@ -1,0 +1,5332 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0",
+  "created_time": "2026-11-02T07:17:00.000Z",
+  "last_edited_time": "2026-12-24T07:32:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[012] negative energy",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[012] negative energy",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/012-negative-energy-40c90e851bce8064b3b5efb4bdde9fa0",
+  "public_url": null,
+  "archived": false,
+  "request_id": "6fc0859d-43b7-45cb-b10c-403e38132216"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8075-9e04-cdba1a135938",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Отрицательная температура получена экспериментально: Мюнхен, 2013 (Braun et al., Science 339, 52), атомы калия-39 в оптической решётке, старт от конденсата Бозе–Эйнштейна; инверсия заселённости уровней энергии.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Отрицательная температура получена экспериментально: Мюнхен, 2013 (Braun et al., Science 339, 52), атомы калия-39 в оптической решётке, старт от конденсата Бозе–Эйнштейна; инверсия заселённости уровней энергии.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80b1-b312-dbd77e5ac602",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ «Ниже абсолютного нуля» — формулировка прессы. Физически отрицательная температура «горячее» любой положительной: шкала идёт +0 → +∞ = −∞ → −0 (система проходит «через бесконечность», а не через ноль).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ «Ниже абсолютного нуля» — формулировка прессы. Физически отрицательная температура «горячее» любой положительной: шкала идёт +0 → +∞ = −∞ → −0 (система проходит «через бесконечность», а не через ноль).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8075-91b2-df460acab455",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В работе 2013 года вихрей нет. Устойчивые вихревые кластеры при отрицательной температуре (Onsager vortices) наблюдали позже в 2D-конденсатах: Gauthier et al. и Johnstone et al., Science 364 (2019), Австралия.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В работе 2013 года вихрей нет. Устойчивые вихревые кластеры при отрицательной температуре (Onsager vortices) наблюдали позже в 2D-конденсатах: Gauthier et al. и Johnstone et al., Science 364 (2019), Австралия.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8006-a634-da04ceec88ba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Связь Ким: отрицательная температура и вихри из одной лаборатории — это перекликается с потоком отрицательной энергии и эффектом Казимира. ⚠️ Отрицательная температура не означает отрицательную плотность энергии, как у Казимира.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Связь Ким: отрицательная температура и вихри из одной лаборатории — это перекликается с потоком отрицательной энергии и эффектом Казимира. ⚠️ Отрицательная температура не означает отрицательную плотность энергии, как у Казимира.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8047-a7cc-c38413687ba5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Эффект Казимира: пластины притягиваются, потому что между ними подавлены вакуумные флуктуации; плотность энергии отрицательна. Для параллельных пластин: F/A = −π²ħc/(240 d⁴), d — расстояние.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Эффект Казимира: пластины притягиваются, потому что между ними подавлены вакуумные флуктуации; плотность энергии отрицательна. Для параллельных пластин: F/A = −π²ħc/(240 d⁴), d — расстояние.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8001-b616-f456cb1e7fae",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Формула Ким для клина: F/L = −π²ħc/(240θ³), θ — угол раскрытия. ⚠️ В таком виде не найдена: стандартная формула с 240 — для параллельных пластин (d⁴); у клина энергия зависит от расстояния до ребра и другой функции угла (надо проверить).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Формула Ким для клина: F/L = −π²ħc/(240θ³), θ — угол раскрытия. ⚠️ В таком виде не найдена: стандартная формула с 240 — для параллельных пластин (d⁴); у клина энергия зависит от расстояния до ребра и другой функции угла (надо проверить).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-803c-b035-cb6639e96f9c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Дзета-регуляризация: 240 для пластин получается из ζ(−3) = 1/120. Значение ζ(−1) = −1/12 даёт одномерный случай (струна, −π/24).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Дзета-регуляризация: 240 для пластин получается из ζ(−3) = 1/120. Значение ζ(−1) = −1/12 даёт одномерный случай (струна, −π/24).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80b5-9ec0-dc86461118ae",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "self-organized criticality",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "self-organized criticality",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8038-a258-fc7487a86a5c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Гипотеза Ким (обсуждение 02.11.2026), не установленный результат.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Гипотеза Ким (обсуждение 02.11.2026), не установленный результат.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8005-9aaf-eb57e820b969",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 В Мюнхене решётку наклоняли и отпускали, система релаксировала. Идея: не давать релаксировать, а захватывать отрицательную энергию и возвращать её в систему — рекурсивная петля (loopback), самореферентная обратная связь.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 В Мюнхене решётку наклоняли и отпускали, система релаксировала. Идея: не давать релаксировать, а захватывать отрицательную энергию и возвращать её в систему — рекурсивная петля (loopback), самореферентная обратная связь.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80ee-9a02-e3646594e650",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Вихри тогда строятся не из внешнего хаоса, а из управляемого: настройка системы + рекурсивная обратная связь. Это отрицательная обратная связь с обращённым знаком.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Вихри тогда строятся не из внешнего хаоса, а из управляемого: настройка системы + рекурсивная обратная связь. Это отрицательная обратная связь с обращённым знаком.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80a7-bcfb-eff79b71e235",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 В языке динамических систем: рекурсивная обратная связь порождает аттракторы; аттрактор как точка ветвления, вокруг которой живёт монодромия (связь с helicity и разветвлёнными накрытиями выше).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 В языке динамических систем: рекурсивная обратная связь порождает аттракторы; аттрактор как точка ветвления, вокруг которой живёт монодромия (связь с helicity и разветвлёнными накрытиями выше).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80bb-aea5-f8a88b5f9879",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ближайшее установленное понятие — self-organized criticality (Bak, Tang, Wiesenfeld 1987): система сама подстраивается к критической точке. 🌀 Инверсия Ким: не подстройка к критической точке, а рекурсивный захват отрицательной энергии для построения структуры.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ближайшее установленное понятие — self-organized criticality (Bak, Tang, Wiesenfeld 1987): система сама подстраивается к критической точке. 🌀 Инверсия Ким: не подстройка к критической точке, а рекурсивный захват отрицательной энергии для построения структуры.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80c5-9c0b-c40250411e82",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Обратная связь в BEC изучена для охлаждения и стабилизации (Szigeti et al. 2009, 2010; Hush et al. 2013). ❌ Работ про обратную связь для создания вихрей или при отрицательной температуре не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Обратная связь в BEC изучена для охлаждения и стабилизации (Szigeti et al. 2009, 2010; Hush et al. 2013). ❌ Работ про обратную связь для создания вихрей или при отрицательной температуре не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80d7-baf2-f6d3b723a326",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ссылки (negative energy)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ссылки (negative energy)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80a9-8e4b-d2de4e899e49",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Braun et al., «Negative Absolute Temperature for Motional Degrees of Freedom», Science 339, 52 (2013), doi 10.1126/science.1227831",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Braun et al., «Negative Absolute Temperature for Motional Degrees of Freedom», Science 339, 52 (2013), doi 10.1126/science.1227831",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80ae-8934-e6b89a38f823",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Gauthier et al., «Giant vortex clusters in a two-dimensional quantum fluid», Science 364, 1264 (2019), doi 10.1126/science.aat5718",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Gauthier et al., «Giant vortex clusters in a two-dimensional quantum fluid», Science 364, 1264 (2019), doi 10.1126/science.aat5718",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80fc-ae56-cb6acad44f0a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Johnstone et al., «Evolution of large-scale flow from turbulence in a two-dimensional superfluid», Science 364, 1267 (2019), doi 10.1126/science.aat5793",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Johnstone et al., «Evolution of large-scale flow from turbulence in a two-dimensional superfluid», Science 364, 1267 (2019), doi 10.1126/science.aat5793",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80ec-8221-d6ea423a522d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Casimir, «On the attraction between two perfectly conducting plates», Proc. K. Ned. Akad. Wet. 51, 793 (1948)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Casimir, «On the attraction between two perfectly conducting plates», Proc. K. Ned. Akad. Wet. 51, 793 (1948)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-804e-8bd0-d8603c9a9438",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hawking, «Zeta function regularization of path integrals in curved spacetime», Commun. Math. Phys. 55, 133 (1977)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hawking, «Zeta function regularization of path integrals in curved spacetime», Commun. Math. Phys. 55, 133 (1977)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-802d-8a11-f677b3e90400",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bak, Tang, Wiesenfeld, «Self-organized criticality: An explanation of the 1/f noise», PRL 59, 381 (1987), doi 10.1103/PhysRevLett.59.381",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bak, Tang, Wiesenfeld, «Self-organized criticality: An explanation of the 1/f noise», PRL 59, 381 (1987), doi 10.1103/PhysRevLett.59.381",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-802b-a36b-f60d4dfb78eb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Szigeti et al., PRA 80, 013614 (2009), doi 10.1103/PhysRevA.80.013614; PRA 82, 043632 (2010), doi 10.1103/PhysRevA.82.043632",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Szigeti et al., PRA 80, 013614 (2009), doi 10.1103/PhysRevA.80.013614; PRA 82, 043632 (2010), doi 10.1103/PhysRevA.82.043632",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8069-9c7f-c1ae646703c1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T07:18:00.000Z",
+   "last_edited_time": "2026-11-02T07:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hush et al., NJP 15, 113060 (2013), doi 10.1088/1367-2630/15/11/113060",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hush et al., NJP 15, 113060 (2013), doi 10.1088/1367-2630/15/11/113060",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "12ad7d39-3f90-4fa7-b198-defe1d973e17",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Аномалия конформного следа",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Аномалия конформного следа",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e30c79aa-6414-4127-86bc-d8ed8d09eab5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что это",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что это",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4d16cd8d-78c8-4edd-b1b8-d6937c7696fc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В квантовой теории поля на искривлённом фоне след тензора энергии-импульса ⟨T^μ_μ⟩ не равен нулю даже для классически конформных теорий (trace anomaly).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В квантовой теории поля на искривлённом фоне след тензора энергии-импульса ⟨T^μ_μ⟩ не равен нулю даже для классически конформных теорий (trace anomaly).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "54700b32-a5c4-4761-89a9-cdf45e5943db",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В 4D он пропорционален инвариантам кривизны: плотности Эйлера E₄ и квадрату тензора Вейля W², с коэффициентами — центральными зарядами a и c. В 2D: ⟨T^μ_μ⟩ ∝ c·R.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В 4D он пропорционален инвариантам кривизны: плотности Эйлера E₄ и квадрату тензора Вейля W², с коэффициентами — центральными зарядами a и c. В 2D: ⟨T^μ_μ⟩ ∝ c·R.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "604498ad-89e0-45bf-992f-fcb27e55d89f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Сама аномалия — локальное выражение в кривизне; нелокально порождающее её эффективное действие (действие Полякова в 2D, Riegert в 4D).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Сама аномалия — локальное выражение в кривизне; нелокально порождающее её эффективное действие (действие Полякова в 2D, Riegert в 4D).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a2d68b3b-4984-4ce1-a8eb-289c36f1c7e1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Это глобальный, неимпульсный эффект: условие фона, а не возбуждение. Для описаний типа Янга–Миллса, видящих только локальные быстрые моды, он выглядит как равномерный шум.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Это глобальный, неимпульсный эффект: условие фона, а не возбуждение. Для описаний типа Янга–Миллса, видящих только локальные быстрые моды, он выглядит как равномерный шум.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8185e013-f5ad-4832-a1c2-f8272fd7bd74",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с рамкой Ким",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с рамкой Ким",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "62c838c9-e437-49f1-a422-28bde5728d76",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Кандидат на «медленный, равномерный, неимпульсный» фон, который стандартная калибровочная теория (Yang–Mills) не видит.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Кандидат на «медленный, равномерный, неимпульсный» фон, который стандартная калибровочная теория (Yang–Mills) не видит.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eb4e2da8-8fc3-4b9f-a47a-ca184ba2d014",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Возможная связь с разностью потенциалов, левыми/правыми модами (left/right movers) и расхождением геометрии и содержания. ✅ В 2D CFT аномалия действительно задаётся центральным зарядом, общим для левых и правых мод; разница c_L − c_R даёт гравитационную аномалию.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Возможная связь с разностью потенциалов, левыми/правыми модами (left/right movers) и расхождением геометрии и содержания. ✅ В 2D CFT аномалия действительно задаётся центральным зарядом, общим для левых и правых мод; разница c_L − c_R даёт гравитационную аномалию.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "54755100-361f-477f-827c-d44ce3bf23c1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Это не новая частица и не новая сила, а условие на геометрию.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Это не новая частица и не новая сила, а условие на геометрию.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "941f13fc-0709-46d3-b373-ca34138ac98c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ссылки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ссылки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "190f61ec-58ea-4535-9a2f-86eb1f0373e7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Polyakov, «Quantum geometry of bosonic strings», Phys. Lett. B 103, 207 (1981): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Polyakov, «Quantum geometry of bosonic strings», Phys. Lett. B 103, 207 (1981): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "doi.org/10.1016/0370-2693(81)90743-7",
+       "link": {
+        "url": "https://doi.org/10.1016/0370-2693(81)90743-7"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "doi.org/10.1016/0370-2693(81)90743-7",
+      "href": "https://doi.org/10.1016/0370-2693(81)90743-7"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9910784e-b54a-4336-8a97-9a85b5903f0e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Duff, «Observations on conformal anomalies», Nucl. Phys. B 125, 334 (1977): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Duff, «Observations on conformal anomalies», Nucl. Phys. B 125, 334 (1977): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "doi.org/10.1016/0550-3213(77)90410-2",
+       "link": {
+        "url": "https://doi.org/10.1016/0550-3213(77)90410-2"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "doi.org/10.1016/0550-3213(77)90410-2",
+      "href": "https://doi.org/10.1016/0550-3213(77)90410-2"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e618b195-b7a0-43da-b84b-bf525888707f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Deser, Duff, Isham, «Non-local conformal anomalies», Nucl. Phys. B 111, 45 (1976): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Deser, Duff, Isham, «Non-local conformal anomalies», Nucl. Phys. B 111, 45 (1976): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "doi.org/10.1016/0550-3213(76)90480-6",
+       "link": {
+        "url": "https://doi.org/10.1016/0550-3213(76)90480-6"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "doi.org/10.1016/0550-3213(76)90480-6",
+      "href": "https://doi.org/10.1016/0550-3213(76)90480-6"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "95347468-c455-4f5f-a238-6f489d3fe2a1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:01:00.000Z",
+   "last_edited_time": "2026-11-02T08:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Birrell, Davies, «Quantum Fields in Curved Space», Cambridge University Press (1982): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Birrell, Davies, «Quantum Fields in Curved Space», Cambridge University Press (1982): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "doi.org/10.1017/CBO9780511622632",
+       "link": {
+        "url": "https://doi.org/10.1017/CBO9780511622632"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "doi.org/10.1017/CBO9780511622632",
+      "href": "https://doi.org/10.1017/CBO9780511622632"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "35ea4fe5-c170-48d7-85cc-4d1a55cfb79c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Лемма Цорна",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Лемма Цорна",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6a16d515-db8e-4c40-a3ae-fb5db66ed66c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Формулировка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Формулировка",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3f99887c-e495-4b84-b3c6-645357e630f4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Если в частично упорядоченном множестве (poset) у каждой цепи (chain) есть верхняя граница (upper bound), то в нём существует максимальный элемент (maximal element).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Если в частично упорядоченном множестве (poset) у каждой цепи (chain) есть верхняя граница (upper bound), то в нём существует максимальный элемент (maximal element).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fdd0d8b8-17a0-4e1b-9746-30251539d157",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Лемма неконструктивна: она доказывает, что максимальный элемент существует, но не строит ни одного такого элемента.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Лемма неконструктивна: она доказывает, что максимальный элемент существует, но не строит ни одного такого элемента.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "db7c5337-e58b-4ec2-ad0a-1e6df050b6cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Доказательство идёт трансфинитной индукцией (transfinite induction) по ординалам: цепь наращивают шаг за шагом, и на каком-то шаге процесс обязан остановиться.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Доказательство идёт трансфинитной индукцией (transfinite induction) по ординалам: цепь наращивают шаг за шагом, и на каком-то шаге процесс обязан остановиться.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4659f7a3-e57f-4daf-9832-49596295dc32",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Границы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Границы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "298dc490-d0d6-413b-ad45-b6c1ce10f0c0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Лемме нужна аксиома выбора (axiom of choice); над ZF они эквивалентны.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Лемме нужна аксиома выбора (axiom of choice); над ZF они эквивалентны.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d403477c-1c3d-4aed-827e-388043d96ec4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Лемма ничего не говорит о том, где находится максимальный элемент и как его найти.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Лемма ничего не говорит о том, где находится максимальный элемент и как его найти.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "73e5bbad-b11d-4ef9-85c7-218a2f8b8442",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартный инструмент для доказательства существования максимальных идеалов, базисов векторных пространств и ультрафильтров.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартный инструмент для доказательства существования максимальных идеалов, базисов векторных пространств и ультрафильтров.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "34784b2f-b95c-4a70-8746-571554b34d45",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с рамкой страницы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с рамкой страницы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6479cb8a-d214-4602-ab58-2edb47c270f9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Квазисостояния как элементы «между леммами»: они не доказаны, но множество их не пусто.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Квазисостояния как элементы «между леммами»: они не доказаны, но множество их не пусто.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8d4d0d16-9507-43ae-94a3-e317d64b3408",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Если квазисостояния образуют цепи с верхними границами, то лемма Цорна гарантирует существование максимального квазисостояния, даже если его никто никогда не видел.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Если квазисостояния образуют цепи с верхними границами, то лемма Цорна гарантирует существование максимального квазисостояния, даже если его никто никогда не видел.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "400739fe-faff-4790-8fc3-2705f400aa10",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Связь с разностью потенциалов: верхнюю границу цепи можно понимать как разность потенциалов между текущим состоянием и максимальным элементом. Это градиент, вдоль которого движется система, так же как разность потенциалов гонит ток.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Связь с разностью потенциалов: верхнюю границу цепи можно понимать как разность потенциалов между текущим состоянием и максимальным элементом. Это градиент, вдоль которого движется система, так же как разность потенциалов гонит ток.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e66bbbfe-618b-4311-b495-1e0904003481",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В самой лемме нет ни метрики, ни градиента, ни динамики: это чисто порядковое утверждение о существовании. Интерпретация через «разность потенциалов» требует дополнительной структуры, которой лемма не даёт.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В самой лемме нет ни метрики, ни градиента, ни динамики: это чисто порядковое утверждение о существовании. Интерпретация через «разность потенциалов» требует дополнительной структуры, которой лемма не даёт.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "796fac66-82aa-4906-8bd4-861270254272",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ссылки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ссылки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7c3c7057-cf49-4f07-b3a4-9e5c357f3dcf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Zorn, M. (1935). A remark on method in transfinite algebra. Bull. Amer. Math. Soc. 41(10), 667–670",
+       "link": {
+        "url": "https://doi.org/10.1090/S0002-9904-1935-06166-X"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Zorn, M. (1935). A remark on method in transfinite algebra. Bull. Amer. Math. Soc. 41(10), 667–670",
+      "href": "https://doi.org/10.1090/S0002-9904-1935-06166-X"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dcb212f8-b82d-49de-a09e-8677a5fb7d35",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bourbaki, N. Theory of Sets (Springer, Elements of Mathematics)",
+       "link": {
+        "url": "https://doi.org/10.1007/978-3-642-59309-3"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bourbaki, N. Theory of Sets (Springer, Elements of Mathematics)",
+      "href": "https://doi.org/10.1007/978-3-642-59309-3"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b294efa4-5917-4abe-bd68-fdcc52d78887",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T08:59:00.000Z",
+   "last_edited_time": "2026-11-02T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Halmos, P. R. Naive Set Theory (Springer, Undergraduate Texts in Mathematics)",
+       "link": {
+        "url": "https://doi.org/10.1007/978-1-4757-1645-0"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Halmos, P. R. Naive Set Theory (Springer, Undergraduate Texts in Mathematics)",
+      "href": "https://doi.org/10.1007/978-1-4757-1645-0"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "de3e172c-22c4-4c6e-879b-bed2d2b1f7f0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Алефы (ℵ₀, ℵ₁, ℵ₂, …)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Алефы (ℵ₀, ℵ₁, ℵ₂, …)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "81a799ea-2dc4-4773-b057-0e6867a30343",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что это",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что это",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e3bf7abf-e14d-4430-8c01-ebe6b4f5df68",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Алефы — кардинальные числа (cardinal numbers) бесконечных вполне упорядоченных множеств (well-ordered sets).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Алефы — кардинальные числа (cardinal numbers) бесконечных вполне упорядоченных множеств (well-ordered sets).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f32051ad-b78a-4680-b239-e60d6f44e628",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ ℵ₀ — мощность натуральных чисел; ℵ₁ — мощность первого несчётного ординала ω₁; ℵ₂ — следующий кардинал, и так далее.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ ℵ₀ — мощность натуральных чисел; ℵ₁ — мощность первого несчётного ординала ω₁; ℵ₂ — следующий кардинал, и так далее.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "68461c45-077c-4910-8d18-6d1d46e29da2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Теорема Кантора: 2^ℵ₀ > ℵ₀, поэтому континуум не меньше ℵ₁ (сравнение с алефами опирается на аксиому выбора).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Теорема Кантора: 2^ℵ₀ > ℵ₀, поэтому континуум не меньше ℵ₁ (сравнение с алефами опирается на аксиому выбора).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "045ec58e-7e71-4256-8ea7-bf790a26b512",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Континуум-гипотеза (CH) спрашивает, верно ли 2^ℵ₀ = ℵ₁. Она независима от ZFC: Гёдель (1938) показал, что её нельзя опровергнуть, Коэн (1963) — что её нельзя доказать.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Континуум-гипотеза (CH) спрашивает, верно ли 2^ℵ₀ = ℵ₁. Она независима от ZFC: Гёдель (1938) показал, что её нельзя опровергнуть, Коэн (1963) — что её нельзя доказать.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "01991c1f-7749-4f84-8386-18b1eb936083",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с рамкой страницы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с рамкой страницы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e2ef8889-b445-4cf3-b35e-e533255f8bb9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Алефы как иерархия «размеров» бесконечности, которую нельзя построить поэлементно: существование неконструктивное, как у максимального элемента в лемме Цорна.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Алефы как иерархия «размеров» бесконечности, которую нельзя построить поэлементно: существование неконструктивное, как у максимального элемента в лемме Цорна.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5aa12f21-92db-4c12-bd9a-dbb1f569967f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Параллель с темой страницы: отрицательная энергия как баланс или остаток, а не вещество.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Параллель с темой страницы: отрицательная энергия как баланс или остаток, а не вещество.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7bda9cbb-3166-44bc-a41d-7a57ef9afd89",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Связь алефов с отрицательной энергией не установлена. Как они связаны, пока неизвестно; это открытый вопрос, а не утверждение.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Связь алефов с отрицательной энергией не установлена. Как они связаны, пока неизвестно; это открытый вопрос, а не утверждение.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "63d387b6-ece9-4ac8-811f-d9ac0ab1df8a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ссылки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ссылки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dd9cf754-cc95-499d-b89d-4ed808ee6d73",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Cantor, G. (1895). Beiträge zur Begründung der transfiniten Mengenlehre. Math. Annalen 46, 481–512",
+       "link": {
+        "url": "https://doi.org/10.1007/BF02124929"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Cantor, G. (1895). Beiträge zur Begründung der transfiniten Mengenlehre. Math. Annalen 46, 481–512",
+      "href": "https://doi.org/10.1007/BF02124929"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0fe19916-8bae-4cbd-b21a-a549888927cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Gödel, K. (1938). The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis. PNAS 24(12), 556–557",
+       "link": {
+        "url": "https://doi.org/10.1073/pnas.24.12.556"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Gödel, K. (1938). The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis. PNAS 24(12), 556–557",
+      "href": "https://doi.org/10.1073/pnas.24.12.556"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0810a920-32cf-4513-b17a-7611b9596684",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Gödel, K. (1940). The Consistency of the Continuum Hypothesis. Annals of Mathematics Studies 3, Princeton",
+       "link": {
+        "url": "https://doi.org/10.1515/9781400881635"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Gödel, K. (1940). The Consistency of the Continuum Hypothesis. Annals of Mathematics Studies 3, Princeton",
+      "href": "https://doi.org/10.1515/9781400881635"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8fe17793-d254-4374-bfa6-801597fd3c07",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Cohen, P. J. (1963). The Independence of the Continuum Hypothesis. PNAS 50(6), 1143–1148",
+       "link": {
+        "url": "https://doi.org/10.1073/pnas.50.6.1143"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Cohen, P. J. (1963). The Independence of the Continuum Hypothesis. PNAS 50(6), 1143–1148",
+      "href": "https://doi.org/10.1073/pnas.50.6.1143"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3ed4a33d-7db9-4070-ae02-f8a5c85af836",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:01:00.000Z",
+   "last_edited_time": "2026-11-02T09:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Jech, T. (2003). Set Theory. Springer Monographs in Mathematics",
+       "link": {
+        "url": "https://doi.org/10.1007/3-540-44761-X"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Jech, T. (2003). Set Theory. Springer Monographs in Mathematics",
+      "href": "https://doi.org/10.1007/3-540-44761-X"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "714dbd9e-f6ab-4882-8f7f-27040ee3e64e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "shape modality как кандидат на градиент",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "shape modality как кандидат на градиент",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3c378815-9c52-4212-85e7-01e90e77188a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что это",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что это",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "32c045af-07da-43a4-b7ce-5a10fde7bbb7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В когезивной гомотопической теории типов (cohesive HoTT) есть три модальности, составляющие сопряжённую тройку ʃ ⊣ ♭ ⊣ ♯: shape (форма), flat (дискретная часть) и sharp (кодискретная часть). Эту тему разрабатывает Urs Schreiber (NYU Abu Dhabi).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В когезивной гомотопической теории типов (cohesive HoTT) есть три модальности, составляющие сопряжённую тройку ʃ ⊣ ♭ ⊣ ♯: shape (форма), flat (дискретная часть) и sharp (кодискретная часть). Эту тему разрабатывает Urs Schreiber (NYU Abu Dhabi).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "76e9e971-2656-40e9-9008-4a5d0f8ca208",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Shape сопоставляет объекту его гомотопический тип: остаётся только то, насколько объект «закручен» топологически по сравнению с плоской/дискретной базой.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Shape сопоставляет объекту его гомотопический тип: остаётся только то, насколько объект «закручен» топологически по сравнению с плоской/дискретной базой.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cf865005-af73-4a29-b026-662c5ff17734",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 В рамке страницы: flat — текущее состояние, sharp — целевое состояние, shape — наблюдаемый разрыв между ними. Этот разрыв — кандидат на градиент отрицательной энергии.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 В рамке страницы: flat — текущее состояние, sharp — целевое состояние, shape — наблюдаемый разрыв между ними. Этот разрыв — кандидат на градиент отрицательной энергии.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "950bcf2d-5301-457a-8688-5814aa9278d2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В самой теории shape не определяется как разрыв между flat и sharp; чтение «flat = текущее, sharp = целевое» — интерпретация этой страницы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В самой теории shape не определяется как разрыв между flat и sharp; чтение «flat = текущее, sharp = целевое» — интерпретация этой страницы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9dd5cbfa-f3c7-4f4a-835f-829edbc1467c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Условие",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Условие",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "364b5167-09f4-43f8-9cf9-ca4251b80c01",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Градиент должен быть однородным по всей структуре.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Градиент должен быть однородным по всей структуре.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Только тогда кандидат работает. Если градиент неоднороден, это что-то другое, а не этот кандидат.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Только тогда кандидат работает. Если градиент неоднороден, это что-то другое, а не этот кандидат.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e19d9e58-5948-4fad-a0a3-1b2b61e6a975",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с виртуальными отражениями",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с виртуальными отражениями",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4796ea4e-421d-4bb0-90f4-361925793806",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Shape modality похожа на виртуальные отражения в рамке страницы: та же логика измерения разрыва между состоянием и его отражением.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Shape modality похожа на виртуальные отражения в рамке страницы: та же логика измерения разрыва между состоянием и его отражением.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8bb4fe68-bd32-4859-8be9-38d5c4c036d9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ссылки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ссылки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0ed0c301-7425-424b-875b-9e7d5dced4e6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Schreiber, U. Differential cohomology in a cohesive ∞-topos (arXiv:1310.7930)",
+       "link": {
+        "url": "https://arxiv.org/abs/1310.7930"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Schreiber, U. Differential cohomology in a cohesive ∞-topos (arXiv:1310.7930)",
+      "href": "https://arxiv.org/abs/1310.7930"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "abfcf92c-66ca-42e6-8e1c-63f7ac1d8ac6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab: cohesive homotopy type theory",
+       "link": {
+        "url": "https://ncatlab.org/nlab/show/cohesive+homotopy+type+theory"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab: cohesive homotopy type theory",
+      "href": "https://ncatlab.org/nlab/show/cohesive+homotopy+type+theory"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b2bbe06f-785d-48da-bb13-72f73892a42e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab: cohesive (∞,1)-topos",
+       "link": {
+        "url": "https://ncatlab.org/nlab/show/cohesive+%28infinity%2C1%29-topos"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab: cohesive (∞,1)-topos",
+      "href": "https://ncatlab.org/nlab/show/cohesive+%28infinity%2C1%29-topos"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c71b52a4-22e7-4308-90dc-2193cae12abb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab: shape modality",
+       "link": {
+        "url": "https://ncatlab.org/nlab/show/shape+modality"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab: shape modality",
+      "href": "https://ncatlab.org/nlab/show/shape+modality"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "695eff40-587f-40f6-b5c0-1abaf48c510e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab: flat modality",
+       "link": {
+        "url": "https://ncatlab.org/nlab/show/flat+modality"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab: flat modality",
+      "href": "https://ncatlab.org/nlab/show/flat+modality"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b4d663aa-5547-423b-96f3-c4bd2f1f2eed",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:04:00.000Z",
+   "last_edited_time": "2026-11-02T09:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab: sharp modality",
+       "link": {
+        "url": "https://ncatlab.org/nlab/show/sharp+modality"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab: sharp modality",
+      "href": "https://ncatlab.org/nlab/show/sharp+modality"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c8d0f99c-108f-4f17-bb03-390592f17db6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Квазисостояния как степени свободы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Квазисостояния как степени свободы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9f67a6e6-8eac-4086-b27e-b9fffc1882dc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Непроверенная гипотеза.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непроверенная гипотеза.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Весь раздел — кандидат, как и «shape modality как кандидат на градиент». См. также раздел «Лемма Цорна» выше на этой странице.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Весь раздел — кандидат, как и «shape modality как кандидат на градиент». См. также раздел «Лемма Цорна» выше на этой странице.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b7f06c7e-044a-433b-9f91-e05dbe29685d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Определение",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Определение",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0479dd34-d024-4137-822f-1a6e92a83408",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Квазисостояние — элемент цепи между леммами: не доказано, но не пусто.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Квазисостояние — элемент цепи между леммами: не доказано, но не пусто.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4a6face3-5a28-4c41-bf8a-442302167a5e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Число таких промежуточных элементов считается степенями свободы (degrees of freedom) системы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Число таких промежуточных элементов считается степенями свободы (degrees of freedom) системы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "db15ee6d-b092-45db-afb3-a3047b866bcd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Подсчёт",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Подсчёт",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2a1391a2-0597-4120-9a69-2b30565f7097",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартный подсчёт: степени свободы = размерность конфигурационного пространства минус симметрии (размерность фактора по свободному действию группы).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартный подсчёт: степени свободы = размерность конфигурационного пространства минус симметрии (размерность фактора по свободному действию группы).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bf3abc0f-7c13-4a13-b0d8-8d9ebf631d82",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Для E8: 248 − 248 = 0. Симметрия поглощает всё, и динамика живёт только в разнице между двумя копиями E8.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Для E8: 248 − 248 = 0. Симметрия поглощает всё, и динамика живёт только в разнице между двумя копиями E8.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f0bb5628-a8cf-4bd4-a935-26592eac5d7f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ 248 — это размерность E8 (✅). Но «248 − 248 = 0» верно только для действия E8 на самой себе (одна орбита); для другого конфигурационного пространства счёт другой.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ 248 — это размерность E8 (✅). Но «248 − 248 = 0» верно только для действия E8 на самой себе (одна орбита); для другого конфигурационного пространства счёт другой.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1a4d5c82-e469-4e07-b7c4-53285edc85bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Континуум-гипотеза независима от ZFC (✅), поэтому у континуума ровно одна степень свободы, которую аксиомы не фиксируют — его мощность 2^ℵ₀.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Континуум-гипотеза независима от ZFC (✅), поэтому у континуума ровно одна степень свободы, которую аксиомы не фиксируют — его мощность 2^ℵ₀.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b4cbcade-3431-4e3d-9b1a-45c59636b67e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Это один параметр, но у него много допустимых значений: 2^ℵ₀ может быть ℵ₁, ℵ₂ и т. д. (любой кардинал несчётной кофинальности), но не ℵ_ω (теорема Кёнига).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Это один параметр, но у него много допустимых значений: 2^ℵ₀ может быть ℵ₁, ℵ₂ и т. д. (любой кардинал несчётной кофинальности), но не ℵ_ω (теорема Кёнига).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fefc8f6d-40d0-4dec-a7fb-883cf37542be",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Мост к физике",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Мост к физике",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4979742d-26d5-44a6-aa6a-c68891914d0c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Отрицательная абсолютная температура — инверсия заселённостей уровней (population inversion): верхние уровни заселены сильнее нижних.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Отрицательная абсолютная температура — инверсия заселённостей уровней (population inversion): верхние уровни заселены сильнее нижних.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bb84abc9-fef1-4e50-9a16-a244f3f5eb6a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 «Свободные» состояния в этой рамке — именно эти перенаселённые верхние уровни.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 «Свободные» состояния в этой рамке — именно эти перенаселённые верхние уровни.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2aa223c7-1c08-4204-a683-9a956461407b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Оговорка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Оговорка",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f6986537-b356-40a9-8aad-3dec48b12249",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:15:00.000Z",
+   "last_edited_time": "2026-11-02T09:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Это интерпретационная рамка, а не теорема. Лемма Цорна ничего не говорит о степенях свободы: она только гарантирует существование максимального элемента.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Это интерпретационная рамка, а не теорема. Лемма Цорна ничего не говорит о степенях свободы: она только гарантирует существование максимального элемента.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "581182a6-4fe6-400e-9a8a-6f532bbff2ec",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T09:18:00.000Z",
+   "last_edited_time": "2026-11-02T09:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Кандидаты на роль «степеней свободы» системы — разные алефы (ℵ₁, ℵ₂ и т. д.), но ℵ_ω исключается теоремой Кёнига.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Кандидаты на роль «степеней свободы» системы — разные алефы (ℵ₁, ℵ₂ и т. д.), но ℵ_ω исключается теоремой Кёнига.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f7834248-b621-45b3-8229-cb55e0b89f69",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Казимир-сила как управление вихрями",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Казимир-сила как управление вихрями",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e38343f2-a0e4-4cb4-bbec-ac410b46565f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Рабочая гипотеза:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Рабочая гипотеза:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Казимир-сила может использоваться для управления вихрями.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Казимир-сила может использоваться для управления вихрями.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6618b944-fcc3-4c40-8536-164207d1890b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Эффект Казимира — измеримая сила между границами, а не гипотеза.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Эффект Казимира — измеримая сила между границами, а не гипотеза.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d9d84b59-1071-4654-9e31-63af6f75787c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вихри при этом живут в объёме.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вихри при этом живут в объёме.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f0dd215c-c1d8-4b25-a05b-072c9600b901",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Мост между ними — квазисостояния и монодромия: если вихрь — топологический объект, Казимир может двигать его не локально, а через геометрию накрытия.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Мост между ними — квазисостояния и монодромия: если вихрь — топологический объект, Казимир может двигать его не локально, а через геометрию накрытия.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "461e27cc-ca15-4618-add1-e006cce7990e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40c90e85-1bce-8064-b3b5-efb4bdde9fa0"
+   },
+   "created_time": "2026-11-02T10:41:00.000Z",
+   "last_edited_time": "2026-11-02T10:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Это связывает раздел «Квазисостояния как степени свободы» с отрицательной энергией Казимира.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Это связывает раздел «Квазисостояния как степени свободы» с отрицательной энергией Казимира.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 112
+}

@@ -1,0 +1,510 @@
+{
+ "page": {
+  "object": "page",
+  "id": "8a190e85-1bce-8303-9b26-0136aa8dee9b",
+  "created_time": "2026-12-23T17:53:00.000Z",
+  "last_edited_time": "2026-12-23T17:53:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+  },
+  "cover": null,
+  "icon": {
+   "type": "icon",
+   "icon": {
+    "name": "friends",
+    "color": "lightgray"
+   }
+  },
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1:1 notes",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1:1 notes",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/1-1-notes-8a190e851bce83039b260136aa8dee9b",
+  "public_url": null,
+  "archived": false,
+  "request_id": "192b3ce6-4efd-4442-8328-5f17e298c157"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "49490e85-1bce-823a-aa0b-811990410df9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "8a190e85-1bce-8303-9b26-0136aa8dee9b"
+   },
+   "created_time": "2026-12-23T17:53:00.000Z",
+   "last_edited_time": "2026-12-23T17:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Click the button to write new meeting notes. Edit the button to customize the agenda.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Click the button to write new meeting notes. Edit the button to customize the agenda.",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "📝"
+    },
+    "color": "blue_background"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "28f90e85-1bce-8273-9763-0143f25646a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "8a190e85-1bce-8303-9b26-0136aa8dee9b"
+   },
+   "created_time": "2026-12-23T17:53:00.000Z",
+   "last_edited_time": "2026-12-23T17:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "08590e85-1bce-8223-b700-81418b772286",
+   "parent": {
+    "type": "page_id",
+    "page_id": "8a190e85-1bce-8303-9b26-0136aa8dee9b"
+   },
+   "created_time": "2026-12-23T17:53:00.000Z",
+   "last_edited_time": "2026-12-23T17:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "unsupported",
+   "unsupported": {
+    "block_type": "button"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eb290e85-1bce-83a9-aaab-019fe6e593bc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "8a190e85-1bce-8303-9b26-0136aa8dee9b"
+   },
+   "created_time": "2026-12-23T17:53:00.000Z",
+   "last_edited_time": "2026-12-23T17:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "toggle",
+   "toggle": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "@Today",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "gray"
+      },
+      "plain_text": "@Today",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (click ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (click ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ">",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": ">",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " to expand)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " to expand)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "d6590e85-1bce-83b1-9775-010d6f9ddc06",
+     "parent": {
+      "type": "block_id",
+      "block_id": "eb290e85-1bce-83a9-aaab-019fe6e593bc"
+     },
+     "created_time": "2026-12-23T17:53:00.000Z",
+     "last_edited_time": "2026-12-23T17:53:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "has_children": true,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Talking Points",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Talking Points",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": [
+      {
+       "object": "block",
+       "id": "41990e85-1bce-83c5-bead-81057adac510",
+       "parent": {
+        "type": "block_id",
+        "block_id": "d6590e85-1bce-83b1-9775-010d6f9ddc06"
+       },
+       "created_time": "2026-12-23T17:53:00.000Z",
+       "last_edited_time": "2026-12-23T17:53:00.000Z",
+       "created_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "last_edited_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "has_children": false,
+       "in_trash": false,
+       "type": "bulleted_list_item",
+       "bulleted_list_item": {
+        "rich_text": [],
+        "color": "default"
+       },
+       "archived": false,
+       "_children": []
+      }
+     ]
+    },
+    {
+     "object": "block",
+     "id": "19990e85-1bce-8256-a22f-81081b986094",
+     "parent": {
+      "type": "block_id",
+      "block_id": "eb290e85-1bce-83a9-aaab-019fe6e593bc"
+     },
+     "created_time": "2026-12-23T17:53:00.000Z",
+     "last_edited_time": "2026-12-23T17:53:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "has_children": true,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Notes",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Notes",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": [
+      {
+       "object": "block",
+       "id": "4c290e85-1bce-8334-8655-81e6a99afb9a",
+       "parent": {
+        "type": "block_id",
+        "block_id": "19990e85-1bce-8256-a22f-81081b986094"
+       },
+       "created_time": "2026-12-23T17:53:00.000Z",
+       "last_edited_time": "2026-12-23T17:53:00.000Z",
+       "created_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "last_edited_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "has_children": false,
+       "in_trash": false,
+       "type": "bulleted_list_item",
+       "bulleted_list_item": {
+        "rich_text": [],
+        "color": "default"
+       },
+       "archived": false,
+       "_children": []
+      }
+     ]
+    },
+    {
+     "object": "block",
+     "id": "68390e85-1bce-822e-b3e6-011a7fb04314",
+     "parent": {
+      "type": "block_id",
+      "block_id": "eb290e85-1bce-83a9-aaab-019fe6e593bc"
+     },
+     "created_time": "2026-12-23T17:53:00.000Z",
+     "last_edited_time": "2026-12-23T17:53:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+     },
+     "has_children": true,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Action Items",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Action Items",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": [
+      {
+       "object": "block",
+       "id": "af890e85-1bce-827b-a6f5-813cf0522292",
+       "parent": {
+        "type": "block_id",
+        "block_id": "68390e85-1bce-822e-b3e6-011a7fb04314"
+       },
+       "created_time": "2026-12-23T17:53:00.000Z",
+       "last_edited_time": "2026-12-23T17:53:00.000Z",
+       "created_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "last_edited_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "has_children": false,
+       "in_trash": false,
+       "type": "bulleted_list_item",
+       "bulleted_list_item": {
+        "rich_text": [],
+        "color": "default"
+       },
+       "archived": false,
+       "_children": []
+      },
+      {
+       "object": "block",
+       "id": "ea090e85-1bce-8384-97d8-81e4bd68f77c",
+       "parent": {
+        "type": "block_id",
+        "block_id": "68390e85-1bce-822e-b3e6-011a7fb04314"
+       },
+       "created_time": "2026-12-23T17:53:00.000Z",
+       "last_edited_time": "2026-12-23T17:53:00.000Z",
+       "created_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "last_edited_by": {
+        "object": "user",
+        "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+       },
+       "has_children": false,
+       "in_trash": false,
+       "type": "paragraph",
+       "paragraph": {
+        "rich_text": [],
+        "icon": null,
+        "color": "default"
+       },
+       "archived": false,
+       "_children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "block_count": 11
+}

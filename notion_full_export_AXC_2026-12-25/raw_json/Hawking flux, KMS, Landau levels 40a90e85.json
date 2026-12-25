@@ -1,0 +1,1829 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe",
+  "created_time": "2026-10-31T07:30:00.000Z",
+  "last_edited_time": "2026-10-31T07:30:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": {
+   "type": "emoji",
+   "emoji": "🕳️"
+  },
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hawking flux, KMS, Landau levels",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hawking flux, KMS, Landau levels",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/Hawking-flux-KMS-Landau-levels-40a90e851bce8191a8f1cb8e96ef65fe",
+  "public_url": null,
+  "archived": false,
+  "request_id": "9edce5b7-be07-4c00-9253-094f21a2dc04"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "74ade6a1-cb51-42fc-9180-1b4b409d146f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверка литературы, 31.10.2026. Легенда: ✅ установлено · 🔶 опубликованная аналогия · 🌀 интерпретация Kim · ❌ не найдено · ⚠️ конфликт со стандартными фактами. Классику, которой нет на arXiv, я сам не открывал, где это так, указано отдельно.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверка литературы, 31.10.2026. Легенда: ✅ установлено · 🔶 опубликованная аналогия · 🌀 интерпретация Kim · ❌ не найдено · ⚠️ конфликт со стандартными фактами. Классику, которой нет на arXiv, я сам не открывал, где это так, указано отдельно.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e5a966d6-b0af-4bb0-b711-ff3a86aa3f9c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Итог",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Итог",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "df755994-5551-4c2e-bafd-90b4a27e691a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Попарные связи (1)–(2) и (2)–(3) хорошо подтверждены.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Попарные связи (1)–(2) и (2)–(3) хорошо подтверждены.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5b6831d5-3632-4ae1-bb00-0c9753a61758",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Связь уровней Ландау (LLL) с тепловым излучением Хокинга/Унру опубликована, но только как аналоговая модель (quantum Hall).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Связь уровней Ландау (LLL) с тепловым излучением Хокинга/Унру опубликована, но только как аналоговая модель (quantum Hall).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c3f7fceb-0143-43f4-b2af-3a300c688798",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Работы, связывающей все три темы (negative-energy flux + KMS на горизонте + Landau levels), не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Работы, связывающей все три темы (negative-energy flux + KMS на горизонте + Landau levels), не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dca163e8-ee60-43d3-81a7-28afbf0f7e71",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Hawking flux как поток отрицательной энергии",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Hawking flux как поток отрицательной энергии",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f776c457-1b6c-49d3-86be-a55f20c1eef8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В Unruh state вблизи горизонта есть входящий поток отрицательной энергии, а на бесконечности уходящий положительный: Israel, arXiv:1504.02419 (прямо в аннотации; рассматривается также альтернативный сценарий «accreting Boulware»).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В Unruh state вблизи горизонта есть входящий поток отрицательной энергии, а на бесконечности уходящий положительный: Israel, arXiv:1504.02419 (прямо в аннотации; рассматривается также альтернативный сценарий «accreting Boulware»).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4b7c6fed-c85a-4515-b7ff-a32c3184837c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Christensen–Fulling 1977 (PRD 15, 2088, не arXiv): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Christensen–Fulling 1977 (PRD 15, 2088, не arXiv): ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\langle T_{\\mu\\nu}\\rangle"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\langle T_{\\mu\\nu}\\rangle",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " определяется законом сохранения, trace anomaly и регулярностью на будущем горизонте. В аннотации отрицательный поток явно не назван. Davies–Fulling–Unruh 1976 я не открывал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " определяется законом сохранения, trace anomaly и регулярностью на будущем горизонте. В аннотации отрицательный поток явно не назван. Davies–Fulling–Unruh 1976 я не открывал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b8c388b1-cd5c-478f-88b1-95398ecba672",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ford–Roman, quantum inequalities: arXiv:gr-qc/9410043 ограничивают величину и длительность отрицательной энергии. Применения именно к горизонту я не нашёл.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ford–Roman, quantum inequalities: arXiv:gr-qc/9410043 ограничивают величину и длительность отрицательной энергии. Применения именно к горизонту я не нашёл.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eed0ef78-ffe2-4449-b8cf-74d409e5900f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. KMS-состояния на горизонте",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. KMS-состояния на горизонте",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d13f9f00-4cd3-49ce-84da-90472440781f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Hartle–Hawking–Israel state: Sanders, arXiv:1310.5537. Доказано существование Hadamard-состояния, инвариантного относительно Killing flow, которое является double KMS при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Hartle–Hawking–Israel state: Sanders, arXiv:1310.5537. Доказано существование Hadamard-состояния, инвариантного относительно Killing flow, которое является double KMS при ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\beta = 2\\pi/\\kappa"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\beta = 2\\pi/\\kappa",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Там же упоминается единственность по Kay–Wald 1991 и метод Sewell 1982 (сами статьи 1991 и 1982 не на arXiv, я их не открывал).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Там же упоминается единственность по Kay–Wald 1991 и метод Sewell 1982 (сами статьи 1991 и 1982 не на arXiv, я их не открывал).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2c167973-5b2e-46b6-894d-1f922f4643ba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Unruh state строго построен и является Hadamard: Dappiaggi–Moretti–Pinamonti, arXiv:0907.1034.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Unruh state строго построен и является Hadamard: Dappiaggi–Moretti–Pinamonti, arXiv:0907.1034.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "90274398-1aea-4229-af3c-a700e8a95a4b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ KMS относительно Killing time на горизонте: Moretti–Pinamonti, arXiv:gr-qc/0507050 и arXiv:hep-th/0407256. Scaling limits KMS на Rindler horizon: Damek, arXiv:math-ph/0201065.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ KMS относительно Killing time на горизонте: Moretti–Pinamonti, arXiv:gr-qc/0507050 и arXiv:hep-th/0407256. Scaling limits KMS на Rindler horizon: Damek, arXiv:math-ph/0201065.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e0aa92a7-cb4c-4da0-a943-425a05912cd7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Обзор эффекта Унру: Crispino–Higuchi–Matsas, arXiv:0710.5373. Bisognano–Wichmann и Fredenhagen–Haag 1990 стандартны, но не на arXiv, я их не открывал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Обзор эффекта Унру: Crispino–Higuchi–Matsas, arXiv:0710.5373. Bisognano–Wichmann и Fredenhagen–Haag 1990 стандартны, но не на arXiv, я их не открывал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a1c87105-1f93-4895-aba3-ff19925ff7c3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Формализация потока: модулярная/KMS-динамика vs «parallel transport»",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Формализация потока: модулярная/KMS-динамика vs «parallel transport»",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fb14baf9-cff6-442b-a275-1c0d86d42cae",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартная картина: для вакуума на Rindler wedge модулярная группа Tomita–Takesaki совпадает с boost (Bisognano–Wichmann), отсюда KMS с ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартная картина: для вакуума на Rindler wedge модулярная группа Tomita–Takesaki совпадает с boost (Bisognano–Wichmann), отсюда KMS с ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "T = \\kappa/2\\pi"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "T = \\kappa/2\\pi",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (surface gravity). Это стандарт AQFT, первичный текст я не открывал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (surface gravity). Это стандарт AQFT, первичный текст я не открывал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cbab7724-9385-49a0-a356-34c849e21d48",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Другие строгие и полустрогие выводы: gravitational anomaly (Robinson–Wilczek, arXiv:gr-qc/0502074; Iso–Umetsu–Wilczek, arXiv:hep-th/0602146 и arXiv:hep-th/0606018), tunneling (Parikh–Wilczek, arXiv:hep-th/9907001), локальная тепловость корреляторов на Killing horizon (Moretti–Pinamonti, arXiv:1011.2994).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Другие строгие и полустрогие выводы: gravitational anomaly (Robinson–Wilczek, arXiv:gr-qc/0502074; Iso–Umetsu–Wilczek, arXiv:hep-th/0602146 и arXiv:hep-th/0606018), tunneling (Parikh–Wilczek, arXiv:hep-th/9907001), локальная тепловость корреляторов на Killing horizon (Moretti–Pinamonti, arXiv:1011.2994).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2819d0a8-a5f0-4207-936d-cd92a8988cf5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Geometric phase: геометрическая фаза детектора чувствует температуру Хокинга (Hu–Yu, arXiv:1209.2496; для Унру arXiv:1203.5869). Это наблюдаемая-зонд, а не вывод потока.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Geometric phase: геометрическая фаза детектора чувствует температуру Хокинга (Hu–Yu, arXiv:1209.2496; для Унру arXiv:1203.5869). Это наблюдаемая-зонд, а не вывод потока.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a2d94f02-6cda-4d6e-abd2-531d805fffc9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Стандартной формализации потока Хокинга через parallel transport или holonomy не найдено. 🌀 Это интерпретация Kim. Ближайший строгий аналог: модулярный поток как «перенос» вдоль Killing flow.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Стандартной формализации потока Хокинга через parallel transport или holonomy не найдено. 🌀 Это интерпретация Kim. Ближайший строгий аналог: модулярный поток как «перенос» вдоль Killing flow.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fc7d490d-370c-45d9-8d69-68df088792ca",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Уровни Ландау вблизи горизонта",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Уровни Ландау вблизи горизонта",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7964cb59-93af-4700-aeb8-4cec69c27c66",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Quantum Hall analogue: Stone, arXiv:1209.2317. Решение в LLL даёт тепловой спектр от аналогового горизонта на краю ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Quantum Hall analogue: Stone, arXiv:1209.2317. Решение в LLL даёт тепловой спектр от аналогового горизонта на краю ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\nu=1"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\nu=1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". ⚠️ Номер arXiv:1206.4893 из запроса относится к другой статье (о wavelets); правильный номер Stone: arXiv:1209.2317.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". ⚠️ Номер arXiv:1206.4893 из запроса относится к другой статье (о wavelets); правильный номер Stone: arXiv:1209.2317.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "476708ee-7936-410c-b480-6acab0c87c10",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Andrade e Silva–Jacobson, arXiv:2609.00158: guiding-center quantization, излучение тепловое относительно boost angle (по сути аналог Unruh).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Andrade e Silva–Jacobson, arXiv:2609.00158: guiding-center quantization, излучение тепловое относительно boost angle (по сути аналог Unruh).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e446d92c-8536-49b7-8164-e53b35d88c27",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Inverted harmonic oscillator в LLL точно соответствует Rindler Hamiltonian: Subramanyan–Hegde–Vishveshwara–Bradlyn, arXiv:2012.09875; Hegde et al., arXiv:1812.08803 (Hawking–Unruh и QNM в quantum Hall).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Inverted harmonic oscillator в LLL точно соответствует Rindler Hamiltonian: Subramanyan–Hegde–Vishveshwara–Bradlyn, arXiv:2012.09875; Hegde et al., arXiv:1812.08803 (Hawking–Unruh и QNM в quantum Hall).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8169b27a-67bb-473e-a67a-d45f8d9d8e45",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Anomaly method в quantum Hall с расширяющимся краем: Yoshimoto–Nambu, arXiv:2407.02796.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Anomaly method в quantum Hall с расширяющимся краем: Yoshimoto–Nambu, arXiv:2407.02796.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b77cc68d-95dc-4088-8036-c5c2084f41f7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Near-horizon ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Near-horizon ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "AdS_2\\times S^2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "AdS_2\\times S^2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": D0-брейны образуют lowest Landau levels, покрывающие горизонт (Gaiotto–Simons–Strominger–Yin, arXiv:hep-th/0412179). Связи с температурой нет, это экстремальный случай.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": D0-брейны образуют lowest Landau levels, покрывающие горизонт (Gaiotto–Simons–Strominger–Yin, arXiv:hep-th/0412179). Связи с температурой нет, это экстремальный случай.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a1a31d7a-6a0d-4016-bfde-6823831e8a5b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Landau problem на ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Landau problem на ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "AdS_2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "AdS_2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (noncommutative): Iengo–Ramachandran, arXiv:hep-th/0111200. Schwinger pair production в ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (noncommutative): Iengo–Ramachandran, arXiv:hep-th/0111200. Schwinger pair production в ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "AdS_2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "AdS_2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": Pioline–Troost, arXiv:hep-th/0501169. Comtet 1987 не на arXiv, я его не открывал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": Pioline–Troost, arXiv:hep-th/0501169. Comtet 1987 не на arXiv, я его не открывал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "374ef19d-3355-4f8e-b45a-d428c592c3af",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Электроны в магнитном поле (storage rings) и эффект Унру: Leinaas, arXiv:hep-th/9804179; Akhmedov–Singleton, arXiv:hep-ph/0610391 (Sokolov–Ternov как circular Unruh).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Электроны в магнитном поле (storage rings) и эффект Унру: Leinaas, arXiv:hep-th/9804179; Akhmedov–Singleton, arXiv:hep-ph/0610391 (Sokolov–Ternov как circular Unruh).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e9dda41b-97dd-4ccc-a296-60f9352f31ee",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Спекулятивно: LLL-партоны на «квантовом горизонте» (Chu, arXiv:2607.10561).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Спекулятивно: LLL-партоны на «квантовом горизонте» (Chu, arXiv:2607.10561).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6df960b5-c993-4f54-a55a-85a000954b61",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ «Эргодическая поверхность» скорее всего означает ergosurface или ergoregion (Kerr). Работ о Landau levels на ergosurface не найдено ❌.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ «Эргодическая поверхность» скорее всего означает ergosurface или ergoregion (Kerr). Работ о Landau levels на ergosurface не найдено ❌.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c7864a61-899a-414a-b341-6852284402be",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4'. Landau levels и KMS",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4'. Landau levels и KMS",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dea1e57f-9f6c-464c-a65c-28b785bd53a1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Модулярная структура Tomita–Takesaki и KMS для Landau levels (без горизонта): Ali–Bagarello–Honnouvo, arXiv:0906.3980.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Модулярная структура Tomita–Takesaki и KMS для Landau levels (без горизонта): Ali–Bagarello–Honnouvo, arXiv:0906.3980.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "69f1bb39-3bf6-42f8-8d2c-a028baadc370",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Работ, где Landau levels связаны именно с KMS-состоянием на горизонте, не найдено. 🔶 Ближайшее: тепловая матрица плотности в LLL-аналоге (arXiv:1209.2317, arXiv:2609.00158).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Работ, где Landau levels связаны именно с KMS-состоянием на горизонте, не найдено. 🔶 Ближайшее: тепловая матрица плотности в LLL-аналоге (arXiv:1209.2317, arXiv:2609.00158).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1a05329c-ea99-4bda-b4fd-a3b100d30598",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. Все три вместе",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. Все три вместе",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bfb82696-b14f-4db3-a722-d976bb97be81",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8191-a8f1-cb8e96ef65fe"
+   },
+   "created_time": "2026-10-31T07:30:00.000Z",
+   "last_edited_time": "2026-10-31T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Не найдено. 🌀 Возможная линия: boost/Rindler-генератор ≅ IHO в LLL (arXiv:2012.09875), плюс KMS для boost (Bisognano–Wichmann), плюс аномальный или отрицательный поток на краю (arXiv:2407.02796). Это гипотеза, в литературе я её не нашёл.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Не найдено. 🌀 Возможная линия: boost/Rindler-генератор ≅ IHO в LLL (arXiv:2012.09875), плюс KMS для boost (Bisognano–Wichmann), плюс аномальный или отрицательный поток на краю (arXiv:2407.02796). Это гипотеза, в литературе я её не нашёл.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 34
+}

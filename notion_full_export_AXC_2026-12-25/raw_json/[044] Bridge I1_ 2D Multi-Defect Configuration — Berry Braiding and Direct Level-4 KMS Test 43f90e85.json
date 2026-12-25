@@ -1,0 +1,6924 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa",
+  "created_time": "2026-12-23T08:53:00.000Z",
+  "last_edited_time": "2026-12-24T16:22:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "43f90e85-1bce-8144-9c13-c5d48a4bd419"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[044] Bridge I1: 2D Multi-Defect Configuration — Berry Braiding and Direct Level-4 KMS Test",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge I1: 2D Multi-Defect Configuration — Berry Braiding and Direct Level-4 KMS Test",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/044-Bridge-I1-2D-Multi-Defect-Configuration-Berry-Braiding-and-Direct-Level-4-KMS-Test-43f90e851bce81bbab21f3accbdfdefa",
+  "public_url": null,
+  "archived": false,
+  "request_id": "ae575e1a-f9bb-4dc0-b52d-0eee5c498be7"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81c4-b369-d3edcda914bf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Status:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Status:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Completed — Executed with Zero Free Parameters (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Completed — Executed with Zero Free Parameters (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "k3_bridge_i1_defect_configuration.py",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "k3_bridge_i1_defect_configuration.py",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Format:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Format:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Clean Unicode math, no LaTeX.\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Clean Unicode math, no LaTeX.\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Parent Thesis / Cross-References:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Parent Thesis / Cross-References:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-8144-9c13-c5d48a4bd419"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics",
+      "href": "https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-8189-a328-d806801abbad"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series",
+      "href": "https://app.notion.com/p/43f90e851bce8189a328d806801abbad"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-817f-96dd-e18cc968a69c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence",
+      "href": "https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-815a-bd8f-c84bfee50506"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)",
+      "href": "https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818d-a495-df8969cf815a"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24",
+      "href": "https://app.notion.com/p/43f90e851bce818da495df8969cf815a"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818b-9dbe-e6f1b7131dc5"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy",
+      "href": "https://app.notion.com/p/43f90e851bce818b9dbee6f1b7131dc5"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81ad-9473-f2e7ccaa5ae0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8180-80ed-c80a6a0e800a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Тезис эксперимента ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Тезис эксперимента ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge I1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge I1",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81d5-9708-d331d5d560fe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Первый вычислительный тест под тезисом ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Первый вычислительный тест под тезисом ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-8144-9c13-c5d48a4bd419"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics",
+      "href": "https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": проверить напрямую в 2D-плоскости без свободных подгоночных параметров, как переход от ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": проверить напрямую в 2D-плоскости без свободных подгоночных параметров, как переход от ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "одиночного невзаимодействующего бислоя",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "одиночного невзаимодействующего бислоя",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge G3",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge G3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", абелев ранг ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", абелев ранг ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") к ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") к ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "совместной 2D-конфигурации нескольких единичных дефектов ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "совместной 2D-конфигурации нескольких единичных дефектов ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "+1",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "+1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и взаимодействующей плоской зоне ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и взаимодействующей плоской зоне ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C = +1",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C = +1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " порождает:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " порождает:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81d0-a598-ef397bf8ca21",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "неабелевы унитарные матрицы Берри–Вильчека–Зи ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "неабелевы унитарные матрицы Берри–Вильчека–Зи ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(σ₁), U(σ₂) ∈ U(2)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(σ₁), U(σ₂) ∈ U(2)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " при адиабатическом обмене дефектов (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " при адиабатическом обмене дефектов (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[U(σ₁), U(σ₂)] ≠ 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "[U(σ₁), U(σ₂)] ≠ 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", соотношение Артина ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", соотношение Артина ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ");",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ");",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81eb-aee7-fe059364a98a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "точный 4-секторный уровень ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "точный 4-секторный уровень ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d_gs = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d_gs = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", некоммутирующая матричная алгебра петель Вильсона ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", некоммутирующая матричная алгебра петель Вильсона ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "W₁ W₂ = (−i) W₂ W₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "W₁ W₂ = (−i) W₂ W₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") и прямое KMS-состояние ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") и прямое KMS-состояние ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z_conf(β) → 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z_conf(β) → 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "S_KMS → ln(4)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "S_KMS → ln(4)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " без подстановки промежуточных тета-рядов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " без подстановки промежуточных тета-рядов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8116-bd68-f2f91b7f306e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-811d-b42c-f695f907867a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Verified Numerical Results (Zero Free Parameters)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Verified Numerical Results (Zero Free Parameters)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "44090e85-1bce-8162-9213-cde55665aacd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-24T16:22:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "image",
+   "image": {
+    "caption": [],
+    "type": "external",
+    "external": {
+     "url": "https://raw.githubusercontent.com/semjoninkin/embeddings/52ef8d786c3257753d3d1bf6e29a26819befa89f/I/I1/bridge_i1_defect_configuration.png"
+    }
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81b4-9f11-ec39f0880623",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "0) Контрольный базис из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "0) Контрольный базис из ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge G3",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge G3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (одиночный невзаимодействующий слой)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (одиночный невзаимодействующий слой)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8129-8af2-d7d6f11f92d7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Хиральный бислой при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Хиральный бислой при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "α₁ = 0.58566356",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "α₁ = 0.58566356",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "θ₁ = 1.06326°",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "θ₁ = 1.06326°",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E₀(K) = 6.052 × 10⁻¹³",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E₀(K) = 6.052 × 10⁻¹³",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Δ_remote = 0.788087",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Δ_remote = 0.788087",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "winding(ψ₂)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "winding(ψ₂)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " вокруг точки AB ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " вокруг точки AB ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "= +1.000000000000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "= +1.000000000000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8197-a039-fc113d2446a7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый цилиндр ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый цилиндр ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "N_y = 24",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "N_y = 24",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " нулевые моды в щели (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " нулевые моды в щели (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " киральная ветвь на край → ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " киральная ветвь на край → ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", абелева голономия ранга ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", абелева голономия ранга ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-818a-b6dd-d79338ec3912",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1) Блок 1: 2D-конфигурация ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1) Блок 1: 2D-конфигурация ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "N = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "N = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " единичных дефектов ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " единичных дефектов ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "+1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "+1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " в плоскости",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " в плоскости",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8111-a90d-c3329b562c8d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Положения четырёх вихрей в плоскости: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Положения четырёх вихрей в плоскости: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v₁ = (−2.4, 0)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v₁ = (−2.4, 0)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v₂ = (−0.8, 0)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v₂ = (−0.8, 0)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v₃ = (+0.8, 0)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v₃ = (+0.8, 0)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v₄ = (+2.4, 0)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v₄ = (+2.4, 0)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-817c-afca-ea17fd0c2262",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Прямой обход фазы вокруг каждого из 4 ядер: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Прямой обход фазы вокруг каждого из 4 ядер: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "+1.000000000000",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "+1.000000000000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " на всех четырёх дефектах.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " на всех четырёх дефектах.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81f0-9b5e-db3d0e2a2b1a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ранг вырожденного подпространства чётной чётности (4 спаренных вихря в хиральной ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ранг вырожденного подпространства чётной чётности (4 спаренных вихря в хиральной ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C = +1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C = +1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " зоне): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " зоне): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d = 2 (> 1)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d = 2 (> 1)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81a7-bf3e-c3efcab62c3f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2) Блок 2: Адиабатический обмен дефектов — неабелевы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2) Блок 2: Адиабатический обмен дефектов — неабелевы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "2 × 2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "2 × 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " матрицы Берри–Вильчека–Зи",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " матрицы Берри–Вильчека–Зи",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-817e-84bd-c1dca998c0fb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Постоянная адиабатическая щель вдоль обоих замкнутых Y-контуров обмена: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Постоянная адиабатическая щель вдоль обоих замкнутых Y-контуров обмена: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "min(Δ₁) = 2.000000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "min(Δ₁) = 2.000000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "min(Δ₂) = 2.000000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "min(Δ₂) = 2.000000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8156-b3cc-eac26490e79c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вычисленные прямым численным параллельным переносом (SVD-проекция собственных векторов ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вычисленные прямым численным параллельным переносом (SVD-проекция собственных векторов ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "H(t)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "H(t)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8167-b0a6-eaa4c979a954",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8156-b3cc-eac26490e79c"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "U(σ₁) = [[+0.707107 − 0.707107i, 0], [0, +0.707107 + 0.707107i]]",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(σ₁) = [[+0.707107 − 0.707107i, 0], [0, +0.707107 + 0.707107i]]",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "= diag(e^{−iπ/4}, e^{+iπ/4})",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "= diag(e^{−iπ/4}, e^{+iπ/4})",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "),",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "),",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-81b1-8fb5-c1189568d364",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8156-b3cc-eac26490e79c"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "U(σ₂) = [[+0.707107, −0.707107i], [−0.707107i, +0.707107]]",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(σ₂) = [[+0.707107, −0.707107i], [−0.707107i, +0.707107]]",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "= (1/√2) [[1, −i], [−i, 1]]",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "= (1/√2) [[1, −i], [−i, 1]]",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ").",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ").",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8161-90de-c6ece7954e67",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "table",
+   "table": {
+    "table_width": 3,
+    "has_column_header": true,
+    "has_row_header": false,
+    "merged_cells": []
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-81fd-8449-fb331a5f20cf",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8161-90de-c6ece7954e67"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Метрика плетения (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Метрика плетения (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "2 × 2",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "2 × 2",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " матрицы Берри)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " матрицы Берри)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Измеренное значение",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Измеренное значение",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Вывод",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Вывод",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-81ac-980f-ec6d02b45ae0",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8161-90de-c6ece7954e67"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Ошибка унитарности ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Ошибка унитарности ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "max ‖U† U − I₂‖_F",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "max ‖U† U − I₂‖_F",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.224 × 10⁻¹⁴",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.224 × 10⁻¹⁴",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Строго унитарно",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Строго унитарно",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-815f-ad11-c2ce6c90fc3e",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8161-90de-c6ece7954e67"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Коммутатор ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Коммутатор ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "‖U(σ₁) U(σ₂) − U(σ₂) U(σ₁)‖_F",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "‖U(σ₁) U(σ₂) − U(σ₂) U(σ₁)‖_F",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.414214",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.414214",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "= √2",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "= √2",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Строго неабелево",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Строго неабелево",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "≠ 0",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "≠ 0",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-819a-84e5-e3d3d41d4a28",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-8161-90de-c6ece7954e67"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Ошибка соотношения Артина ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Ошибка соотношения Артина ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "‖U₁ U₂ U₁ − U₂ U₁ U₂‖_F",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "‖U₁ U₂ U₁ − U₂ U₁ U₂‖_F",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.066 × 10⁻¹⁴",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.066 × 10⁻¹⁴",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Точное плетение",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Точное плетение",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "σ₁ σ₂ σ₁ = σ₂ σ₁ σ₂",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8140-9c5e-d9665185a82c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3) Блок 3: Взаимодействующая плоская зона ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3) Блок 3: Взаимодействующая плоская зона ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C = +1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C = +1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " на торе ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " на торе ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "T²",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "T²",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ν = 1/4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ν = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "N_b = 2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "N_b = 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "N_φ = 8",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "N_φ = 8",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "dim = 36",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "dim = 36",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", псевдопотенциал Халдейна ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", псевдопотенциал Халдейна ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "V₀ + V₂",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "V₀ + V₂",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-813b-8847-f1e73ca8e0a4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Точное вырождение основного состояния (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Точное вырождение основного состояния (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E − E₀ < 10⁻⁶",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E − E₀ < 10⁻⁶",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "): ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "): ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d_gs = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d_gs = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (точный уровень ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (точный уровень ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "!).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "!).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-815d-a8b5-f9fb2cd2700e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Многочастичная топологическая щель: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Многочастичная топологическая щель: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Δ_mb = 0.047285",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Δ_mb = 0.047285",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81e5-b1c7-f84bf31a1deb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Коммутатор ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Коммутатор ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "4 × 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "4 × 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " петель Вильсона / магнитных трансляций: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " петель Вильсона / магнитных трансляций: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "‖W₁ W₂ − W₂ W₁‖_F = 2.828427",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "‖W₁ W₂ − W₂ W₁‖_F = 2.828427",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "= 2√2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "= 2√2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", некоммутирующие!).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", некоммутирующие!).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81cb-a252-fb21159a96c7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Точная алгебра уровня 4: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Точная алгебра уровня 4: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "‖W₁ W₂ W₁⁻¹ W₂⁻¹ − (−i) I₄‖_F = 6.460 × 10⁻¹⁶",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "‖W₁ W₂ W₁⁻¹ W₂⁻¹ − (−i) I₄‖_F = 6.460 × 10⁻¹⁶",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (измеренная фаза плетения на торе ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (измеренная фаза плетения на торе ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "−0.250000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "−0.250000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "|phase / 2π| = 1/4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "|phase / 2π| = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "!).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "!).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81b4-8bdc-d17609373458",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "table",
+   "table": {
+    "table_width": 5,
+    "has_column_header": true,
+    "has_row_header": false,
+    "merged_cells": []
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8176-a237-dd1df64178b5",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Модуль ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Модуль ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "τ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "τ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " / режим",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " / режим",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "β",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "β",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Z_conf(β)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "Z_conf(β)",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (без тета-рядов)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (без тета-рядов)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "S_KMS(β)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "S_KMS(β)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Сравнение с ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Сравнение с ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "ln(4) = 1.386294",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "ln(4) = 1.386294",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8190-8ce0-c6560e5e59c6",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.3i",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.3i",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.8850",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.8850",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "31.556329",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "31.556329",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.581894",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.581894",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "возбуждённые состояния активны (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "возбуждённые состояния активны (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "β Δ_mb < 1",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "β Δ_mb < 1",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8106-ba6c-ff5e8529f7a6",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.5i",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.5i",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.1416",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.1416",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "28.956004",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "28.956004",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.578867",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.578867",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "возбуждённые состояния активны",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "возбуждённые состояния активны",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8195-95a2-c8af6e9ecabe",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.0i",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.0i",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "6.2832",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "6.2832",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "23.516261",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "23.516261",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.563498",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.563498",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "возбуждённые состояния активны",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "возбуждённые состояния активны",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-81ba-b158-d8dac5516629",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "2.0i",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "2.0i",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "12.5664",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "12.5664",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "16.034577",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "16.034577",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.492175",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.492175",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "убывание к основному мультиплету",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "убывание к основному мультиплету",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-810b-92a3-fa738cc563bf",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.25 + 0.3i",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.25 + 0.3i",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.8850",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.8850",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "31.556329",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "31.556329",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.581894",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.581894",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "зависит только от ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "зависит только от ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "Im(τ)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "Im(τ)",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-81bb-b6e2-d9b5bc216139",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "e^{2πi/3}",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "e^{2πi/3}",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "5.4414",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "5.4414",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "24.839654",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "24.839654",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "3.568789",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "3.568789",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "возбуждённые состояния активны",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "возбуждённые состояния активны",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43f90e85-1bce-8127-98e5-cc5ae6797fa7",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43f90e85-1bce-81b4-8bdc-d17609373458"
+     },
+     "created_time": "2026-12-23T08:59:00.000Z",
+     "last_edited_time": "2026-12-23T08:59:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "low-T (20 / Δ_mb)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "low-T (20 / Δ_mb)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "422.9703",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "422.9703",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "4.000000",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "4.000000",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.386294",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.386294",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Точное совпадение ",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Точное совпадение ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "Z → 4",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "Z → 4",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ", ",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ", ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "S → ln(4)",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "S → ln(4)",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-813e-a3e4-d66f48664d28",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4) Честный вердикт ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4) Честный вердикт ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge I1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge I1",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8123-bd08-cc3f713d8170",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Подтверждено напрямую:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Подтверждено напрямую:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (а) 2D-конфигурация из 4 спаренных единичных дефектов ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (а) 2D-конфигурация из 4 спаренных единичных дефектов ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "+1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "+1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " напрямую порождает точные неабелевы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " напрямую порождает точные неабелевы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "2 × 2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "2 × 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " матрицы Берри–Вильчека–Зи (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " матрицы Берри–Вильчека–Зи (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "‖[U₁, U₂]‖_F = 1.414214",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "‖[U₁, U₂]‖_F = 1.414214",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ошибка соотношения Артина ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ошибка соотношения Артина ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1.066 × 10⁻¹⁴",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1.066 × 10⁻¹⁴",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "); (б) взаимодействующая плоская зона ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "); (б) взаимодействующая плоская зона ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C = +1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C = +1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " на торе при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " на торе при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ν = 1/4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ν = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " напрямую даёт точное 4-кратное вырождение ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " напрямую даёт точное 4-кратное вырождение ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d_gs = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d_gs = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), некоммутирующую алгебру ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), некоммутирующую алгебру ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "W₁ W₂ = (−i) W₂ W₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "W₁ W₂ = (−i) W₂ W₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (ошибка ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (ошибка ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "6.460 × 10⁻¹⁶",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "6.460 × 10⁻¹⁶",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") и низкотемпературный предел прямого KMS-состояния ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") и низкотемпературный предел прямого KMS-состояния ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z_conf → 4.000000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z_conf → 4.000000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "S_KMS → ln(4) = 1.386294",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "S_KMS → ln(4) = 1.386294",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " без вставки тета-рядов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " без вставки тета-рядов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8157-94a7-e8546a4e65ea",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Важная оговорка (граница между ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Важная оговорка (граница между ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "G3",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "G3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "I1",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "I1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " неабелево плетение (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " неабелево плетение (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d = 2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d = 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") и уровень 4 (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") и уровень 4 (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "d = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "d = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") возникают ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") возникают ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "только",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "только",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " при включении спаривания / межчастичного взаимодействия в многодефектной системе (подтверждая тезис ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " при включении спаривания / межчастичного взаимодействия в многодефектной системе (подтверждая тезис ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge I",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge I",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и объясняя отрицательный результат для одиночного невзаимодействующего слоя в ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и объясняя отрицательный результат для одиночного невзаимодействующего слоя в ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge G3",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Bridge G3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "). Кроме того, при конечных ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "). Кроме того, при конечных ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β = 2π Im(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β = 2π Im(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " прямая статсумма ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " прямая статсумма ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z_conf(β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z_conf(β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " по-прежнему зависит только от ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " по-прежнему зависит только от ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Im(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Im(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и выходит на ровно 4 сектора при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и выходит на ровно 4 сектора при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β ≫ 1 / Δ_mb",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β ≫ 1 / Δ_mb",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81f0-9bc3-f638bf99e775",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8160-865e-df78a1e42bb7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Full Executed Source Code (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Full Executed Source Code (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "k3_bridge_i1_defect_configuration.py",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "k3_bridge_i1_defect_configuration.py",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", verbatim)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", verbatim)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "44090e85-1bce-8180-9a8f-db362e138d15",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-24T12:00:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Полный код скрипта вынесен в GitHub: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Полный код скрипта вынесен в GitHub: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "k3_bridge_i1_defect_configuration.py",
+       "link": {
+        "url": "https://github.com/semjoninkin/embeddings/blob/main/I/I1/k3_bridge_i1_defect_configuration.py"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "k3_bridge_i1_defect_configuration.py",
+      "href": "https://github.com/semjoninkin/embeddings/blob/main/I/I1/k3_bridge_i1_defect_configuration.py"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-817c-99cc-e25eecd1e197",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8196-ac29-e25f74357f8f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Related Pages (Cross-References)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Related Pages (Cross-References)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8121-9a02-e5979555c8f0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-8144-9c13-c5d48a4bd419"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics",
+      "href": "https://app.notion.com/p/43f90e851bce81449c13c5d48a4bd419"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-818e-a72d-fee90e64b7c9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-8189-a328-d806801abbad"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series",
+      "href": "https://app.notion.com/p/43f90e851bce8189a328d806801abbad"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81ab-afab-da13c28bf0ef",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-817f-96dd-e18cc968a69c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence",
+      "href": "https://app.notion.com/p/43f90e851bce817f96dde18cc968a69c"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81ee-899d-db9cbe181044",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-815a-bd8f-c84bfee50506"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)",
+      "href": "https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-817a-bb41-c0a9d17dd9de",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818d-a495-df8969cf815a"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24",
+      "href": "https://app.notion.com/p/43f90e851bce818da495df8969cf815a"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-812a-8bc7-c76ab4671604",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818b-9dbe-e6f1b7131dc5"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy",
+      "href": "https://app.notion.com/p/43f90e851bce818b9dbee6f1b7131dc5"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81d9-8cdc-ea26a954f47d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43f90e85-1bce-81bb-ab21-f3accbdfdefa"
+   },
+   "created_time": "2026-12-23T08:53:00.000Z",
+   "last_edited_time": "2026-12-23T08:53:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8196-8e14-f4faae634187"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS",
+      "href": "https://app.notion.com/p/43e90e851bce81968e14f4faae634187"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 55
+}

@@ -1,0 +1,5751 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43e90e85-1bce-818d-8e62-f5655c0d639f",
+  "created_time": "2026-12-22T14:09:00.000Z",
+  "last_edited_time": "2026-12-24T07:50:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[044] Bridge H: Jacobi Identities and Theta Functions",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge H: Jacobi Identities and Theta Functions",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/044-Bridge-H-Jacobi-Identities-and-Theta-Functions-43e90e851bce818d8e62f5655c0d639f",
+  "public_url": null,
+  "archived": false,
+  "request_id": "95850cc3-475b-4c8d-a7e3-e1f5b0a4a7ed"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81dc-9cd4-d42ba0435f5d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Status:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Status:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Reference page (Справочный раздел — не мост).\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Reference page (Справочный раздел — не мост).\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Format:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Format:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Clean Unicode math, no LaTeX.\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Clean Unicode math, no LaTeX.\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Related:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Related:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-814e-f88d8248021e"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series",
+      "href": "https://app.notion.com/p/43e90e851bce815f814ef88d8248021e"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-bc54-d77c13df4768"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy",
+      "href": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8173-84b5-dd93f5bb6b1b"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3",
+      "href": "https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones",
+      "href": "https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ca-982e-fdf823e41113",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81cc-a230-cad88b0fb661",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Четыре классические тета-функции Якоби (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Четыре классические тета-функции Якоби (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁, ϑ₂, ϑ₃, ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁, ϑ₂, ϑ₃, ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-812d-a16f-c259f7ffb397",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Обозначим ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Обозначим ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "q = e^{2πi τ}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "q = e^{2πi τ}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Im(τ) > 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Im(τ) > 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", так что ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", так что ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "q^{1/2} = e^{πi τ}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "q^{1/2} = e^{πi τ}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "). Четыре классические тета-функции Якоби — это ряды по одномерной решётке, отличающиеся сдвигом индекса (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "). Четыре классические тета-функции Якоби — это ряды по одномерной решётке, отличающиеся сдвигом индекса (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " vs ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " vs ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "n + 1/2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "n + 1/2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") и знаком ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") и знаком ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "(−1)^n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "(−1)^n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ":",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ":",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8157-bca4-eae67f1ace7a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁(z | τ) = −i ∑_{n ∈ ℤ} (−1)^n q^{(n + 1/2)² / 2} e^{(2n + 1) πi z} = 2 q^{1/8} sin(π z) ∏_{n ≥ 1} (1 − q^n)(1 − e^{2πi z} q^n)(1 − e^{−2πi z} q^n)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁(z | τ) = −i ∑_{n ∈ ℤ} (−1)^n q^{(n + 1/2)² / 2} e^{(2n + 1) πi z} = 2 q^{1/8} sin(π z) ∏_{n ≥ 1} (1 − q^n)(1 − e^{2πi z} q^n)(1 − e^{−2πi z} q^n)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8167-a6a5-e19edf90a853",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₂(z | τ) = ∑_{n ∈ ℤ} q^{(n + 1/2)² / 2} e^{(2n + 1) πi z}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₂(z | τ) = ∑_{n ∈ ℤ} q^{(n + 1/2)² / 2} e^{(2n + 1) πi z}",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e9-a23e-d3c2046c0035",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₃(z | τ) = ∑_{n ∈ ℤ} q^{n² / 2} e^{2n πi z}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₃(z | τ) = ∑_{n ∈ ℤ} q^{n² / 2} e^{2n πi z}",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8179-81d6-d4418ee0d1c4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₄(z | τ) = ∑_{n ∈ ℤ} (−1)^n q^{n² / 2} e^{2n πi z}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₄(z | τ) = ∑_{n ∈ ℤ} (−1)^n q^{n² / 2} e^{2n πi z}",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-812c-82e5-feffbd2c18a1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Главное структурное отличие:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Главное структурное отличие:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8150-b0e9-eb4f4e2c5dff",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₂, ϑ₃, ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₂, ϑ₃, ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — чётные по ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — чётные по ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ_j(−z | τ) = +ϑ_j(z | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ_j(−z | τ) = +ϑ_j(z | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " они ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " они ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "не зануляются",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "не зануляются",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (давая «тета-константы» ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (давая «тета-константы» ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ_j(0 | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ_j(0 | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), а под действием модулярной группы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), а под действием модулярной группы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " переставляются друг с другом (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " переставляются друг с другом (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "T: ϑ₃ ↔ ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "T: ϑ₃ ↔ ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "S: ϑ₂ ↔ ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "S: ϑ₂ ↔ ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), отвечая трём спин-структурам без нулевой моды (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), отвечая трём спин-структурам без нулевой моды (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "NS–NS",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "NS–NS",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "NS–R",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "NS–R",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "R–NS",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "R–NS",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8197-a189-d53f5397b586",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁(z | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁(z | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — единственная нечётная (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — единственная нечётная (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁(−z | τ) = −ϑ₁(z | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁(−z | τ) = −ϑ₁(z | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (и в каждом узле решётки ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (и в каждом узле решётки ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z ∈ ℤ + τ ℤ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z ∈ ℤ + τ ℤ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " на торе) она имеет ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " на торе) она имеет ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "простой нуль",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "простой нуль",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " с обходом фазы на ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " с обходом фазы на ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "2π",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "2π",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " вокруг нуля. Под действием ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " вокруг нуля. Под действием ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " она не переходит в ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " она не переходит в ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₂, ϑ₃, ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₂, ϑ₃, ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", а остаётся инвариантной с точностью до фазы и множителя.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", а остаётся инвариантной с точностью до фазы и множителя.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b1-b742-c08d9891b118",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815b-bada-e37a0acad01f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Наш вакуумный ряд из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Наш вакуумный ряд из ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Pre-Bridge 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Pre-Bridge 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — чётная ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — чётная ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₃",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₃",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81dc-9bda-e48e5dc1051b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "В ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "В ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-bc54-d77c13df4768"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy",
+      "href": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ортогональный вектор ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ортогональный вектор ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v = P − S − 2F",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v = P − S − 2F",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " в решётке Пикара нашей K3 имеет норму ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " в решётке Пикара нашей K3 имеет норму ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "|v²| = 4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "|v²| = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Тета-ряд его чётной подрешётки ранга 1 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Тета-ряд его чётной подрешётки ранга 1 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Λ = ⟨v⟩",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Λ = ⟨v⟩",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " равен:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " равен:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e7-90f9-ecb724c47635",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Θ_{⟨v⟩}(q) = ∑_{n ∈ ℤ} q^{2 n²} = 1 + 2 q² + 2 q⁸ + 2 q¹⁸ + … = ϑ₃(0 | 4τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Θ_{⟨v⟩}(q) = ∑_{n ∈ ℤ} q^{2 n²} = 1 + 2 q² + 2 q⁸ + 2 q¹⁸ + … = ϑ₃(0 | 4τ)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e6-8304-dd9a21844dea",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "То есть числитель вакуумного характера ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "То есть числитель вакуумного характера ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "χ₀(τ) = Θ_{⟨v⟩}(q) / η(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "χ₀(τ) = Θ_{⟨v⟩}(q) / η(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " топологического порядка ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " топологического порядка ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — это именно ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — это именно ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "чётная тета-функция Якоби ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "чётная тета-функция Якоби ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₃",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₃",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (вакуумный сектор без нулевой моды).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (вакуумный сектор без нулевой моды).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8163-ac68-f5cff73bb03f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ce-a0cb-dd0c3ba8c262",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Роль ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Роль ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": точечные топологические дефекты, майорановские квазичастицы и K3",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": точечные топологические дефекты, майорановские квазичастицы и K3",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8122-be11-e85e929b94b1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Точечные топологические дефекты на торе:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Точечные топологические дефекты на торе:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " любая квазипериодическая волновая функция на торе, которая обязана зануляться в точке дефекта ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " любая квазипериодическая волновая функция на торе, которая обязана зануляться в точке дефекта ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z = z₀",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z = z₀",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " с вихревым обходом фазы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " с вихревым обходом фазы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "2π",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "2π",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", строится из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", строится из ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁(z − z₀ | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁(z − z₀ | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". В дробном квантовом эффекте Холла на торе плоский фактор ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". В дробном квантовом эффекте Холла на торе плоский фактор ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "∏_{i < j} (z_i − z_j)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "∏_{i < j} (z_i − z_j)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " заменяется на ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " заменяется на ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "∏_{i < j} ϑ₁(z_i − z_j | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "∏_{i < j} ϑ₁(z_i − z_j | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — каждый нуль ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — каждый нуль ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " задаёт локализованный дефект / квазичастицу.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " задаёт локализованный дефект / квазичастицу.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8159-b316-eafdeda41381",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Майорановские нулевые моды в секторе Рамона–Рамона (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Майорановские нулевые моды в секторе Рамона–Рамона (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "R–R",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "R–R",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " для свободного фермиона с периодическими граничными условиями по обоим циклам тора ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " для свободного фермиона с периодическими граничными условиями по обоим циклам тора ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Tr_R((−1)^F q^{L₀ − c/24}) = ϑ₁(0 | τ) / η(τ) = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Tr_R((−1)^F q^{L₀ − c/24}) = ϑ₁(0 | τ) / η(τ) = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Зануление при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Зануление при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " вызвано именно нулевой модой Майораны (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " вызвано именно нулевой модой Майораны (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", как в ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", как в ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-b871-f4e119e20c17"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange",
+      "href": "https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "): парные состояния ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "): парные состояния ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "+1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "+1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "−1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "−1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " сокращаются, пока не добавлен дефект/твист ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " сокращаются, пока не добавлен дефект/твист ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z ≠ 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z ≠ 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " или производная по ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " или производная по ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81f8-8dd2-d979a50a760c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Поверхности K3 (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Поверхности K3 (",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8173-84b5-dd93f5bb6b1b"
+       }
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3",
+      "href": "https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " для K3 именно ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " для K3 именно ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁(z | τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁(z | τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " входит в базовую слабую форму Якоби ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " входит в базовую слабую форму Якоби ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϕ_{−2,1}(τ, z) = −ϑ₁(z | τ)² / η(τ)⁶",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϕ_{−2,1}(τ, z) = −ϑ₁(z | τ)² / η(τ)⁶",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (генератор эллиптического рода K3 и знаменателя Борчердса), где нули ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (генератор эллиптического рода K3 и знаменателя Борчердса), где нули ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " задают дивизоры особых циклов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " задают дивизоры особых циклов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81a1-b007-e0ca7b7769c3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8105-8a7b-eb13ace7d14f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Тождества Якоби и разложение тета-ряда от ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Тождества Якоби и разложение тета-ряда от ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81a7-b9f4-e5922c4c831e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Алгебраические связи между четырьмя функциями Якоби:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Алгебраические связи между четырьмя функциями Якоби:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815d-a41a-fc6d25a10206",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Знаменитое тождество Якоби (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Знаменитое тождество Якоби (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "aequatio identica satis abstrusa",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "aequatio identica satis abstrusa",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₃(0 | τ)⁴ = ϑ₂(0 | τ)⁴ + ϑ₄(0 | τ)⁴",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₃(0 | τ)⁴ = ϑ₂(0 | τ)⁴ + ϑ₄(0 | τ)⁴",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8104-8ab2-c61772cf0086",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Тождество для производной ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Тождество для производной ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " в нуле (связь с функцией Дедекинда ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " в нуле (связь с функцией Дедекинда ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "η(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "η(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "∂_z ϑ₁(0 | τ) = π ϑ₂(0 | τ) ϑ₃(0 | τ) ϑ₄(0 | τ) = 2π η(τ)³",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "∂_z ϑ₁(0 | τ) = π ϑ₂(0 | τ) ϑ₃(0 | τ) ϑ₄(0 | τ) = 2π η(τ)³",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8125-b557-c76d0bc3e09b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Тождества удвоения (разложение нашего тета-ряда ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Тождества удвоения (разложение нашего тета-ряда ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Θ_{⟨v⟩}(q)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Θ_{⟨v⟩}(q)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " из ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Pre-Bridge 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Pre-Bridge 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "):",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81aa-8da3-df6b600ecef4",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8125-b557-c76d0bc3e09b"
+     },
+     "created_time": "2026-12-22T14:09:00.000Z",
+     "last_edited_time": "2026-12-22T14:09:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Θ_{⟨v⟩}(q) = ϑ₃(0 | 4τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Θ_{⟨v⟩}(q) = ϑ₃(0 | 4τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "  ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "  ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(сумма по чётным ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "(сумма по чётным ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "n = 2m",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "n = 2m",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", дающая ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", дающая ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "q^{2 m²}",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "q^{2 m²}",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ")",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ")",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8185-be07-f6155d90511e",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8125-b557-c76d0bc3e09b"
+     },
+     "created_time": "2026-12-22T14:09:00.000Z",
+     "last_edited_time": "2026-12-22T14:09:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "ϑ₂(0 | 4τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ϑ₂(0 | 4τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "  ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "  ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(сумма по нечётным ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "(сумма по нечётным ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "n = 2m + 1",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "n = 2m + 1",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", отвечающая смежному классу решётки)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", отвечающая смежному классу решётки)",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81f9-baa1-fab5481392a9",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8125-b557-c76d0bc3e09b"
+     },
+     "created_time": "2026-12-22T14:09:00.000Z",
+     "last_edited_time": "2026-12-22T14:09:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "ϑ₃(0 | 2τ)² = (ϑ₃(0 | τ)² + ϑ₄(0 | τ)²) / 2",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ϑ₃(0 | 2τ)² = (ϑ₃(0 | τ)² + ϑ₄(0 | τ)²) / 2",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " и ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " и ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "ϑ₂(0 | 2τ)² = (ϑ₃(0 | τ)² − ϑ₄(0 | τ)²) / 2",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ϑ₂(0 | 2τ)² = (ϑ₃(0 | τ)² − ϑ₄(0 | τ)²) / 2",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81de-b3e6-d8377b29c362",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Эти тождества напрямую выражают разложение решёточного тета-ряда от ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Эти тождества напрямую выражают разложение решёточного тета-ряда от ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (и смежных классов дискриминантной группы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (и смежных классов дискриминантной группы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "A_M ≅ ℤ/4ℤ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "A_M ≅ ℤ/4ℤ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") через базовые тета-константы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") через базовые тета-константы ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₂, ϑ₃, ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₂, ϑ₃, ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", а производная ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", а производная ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "∂_z ϑ₁(0 | τ) = 2π η(τ)³",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "∂_z ϑ₁(0 | τ) = 2π η(τ)³",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " связывает их со знаменателем ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " связывает их со знаменателем ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "η(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "η(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " в характере ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " в характере ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "χ₀(τ) = Θ_{⟨v⟩}(q) / η(τ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "χ₀(τ) = Θ_{⟨v⟩}(q) / η(τ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-819d-b02c-cce79f9bddc7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8155-9c99-d47be9a901d7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. Проверенные обзорные источники",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. Проверенные обзорные источники",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81d9-8497-ec0226454de8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Don Zagier — 1-2-3 of Modular Forms (Utrecht Lectures, MPIM Bonn, PDF)",
+       "link": {
+        "url": "https://people.mpim-bonn.mpg.de/zagier/files/tex/UtrechtLectures/UtBook.pdf"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Don Zagier — 1-2-3 of Modular Forms (Utrecht Lectures, MPIM Bonn, PDF)",
+      "href": "https://people.mpim-bonn.mpg.de/zagier/files/tex/UtrechtLectures/UtBook.pdf"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — классический тета-ряд Якоби ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — классический тета-ряд Якоби ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "θ(τ) = ∑_{m ∈ ℤ} q^{m²}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "θ(τ) = ∑_{m ∈ ℤ} q^{m²}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", преобразования на уровне ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", преобразования на уровне ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Γ₀(4)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Γ₀(4)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", суммы квадратов и связь с модулярными формами.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", суммы квадратов и связь с модулярными формами.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8191-bfa7-c858124512f6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Noam Elkies — Lattices, Linear Codes, and Invariants (Harvard Math 272, PDF)",
+       "link": {
+        "url": "https://people.math.harvard.edu/~elkies/M272.19/sep04.pdf"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Noam Elkies — Lattices, Linear Codes, and Invariants (Harvard Math 272, PDF)",
+      "href": "https://people.math.harvard.edu/~elkies/M272.19/sep04.pdf"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — тета-ряды решёток ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — тета-ряды решёток ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Θ_L(q) = ∑_{x ∈ L} q^{Q(x)/2}",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Θ_L(q) = ∑_{x ∈ L} q^{Q(x)/2}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " от простейших чётных решёток до ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " от простейших чётных решёток до ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E₈",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E₈",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", вес ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", вес ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "rank(L) / 2",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "rank(L) / 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и уровень.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и уровень.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-812d-8467-e4620f7882b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Wolfram MathWorld — Jacobi Theta Functions",
+       "link": {
+        "url": "https://mathworld.wolfram.com/JacobiThetaFunctions.html"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Wolfram MathWorld — Jacobi Theta Functions",
+      "href": "https://mathworld.wolfram.com/JacobiThetaFunctions.html"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — справочник по всем четырём функциям ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — справочник по всем четырём функциям ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ϑ₁, ϑ₂, ϑ₃, ϑ₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ϑ₁, ϑ₂, ϑ₃, ϑ₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", тета-константам при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", тета-константам при ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "z = 0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "z = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", тождествам и различиям обозначений в учебниках.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", тождествам и различиям обозначений в учебниках.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815b-bc38-d92b7816c5cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Alexei N. Skorobogatov — Mainz Lectures on K3 Surfaces and the Kuga–Satake Variety (Imperial College, PDF)",
+       "link": {
+        "url": "https://www.ma.ic.ac.uk/~anskor/mainz1.pdf"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Alexei N. Skorobogatov — Mainz Lectures on K3 Surfaces and the Kuga–Satake Variety (Imperial College, PDF)",
+      "href": "https://www.ma.ic.ac.uk/~anskor/mainz1.pdf"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — связь решётки ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — связь решётки ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "H²(X, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "H²(X, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " поверхности K3, алгебры Клиффорда ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " поверхности K3, алгебры Клиффорда ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C⁺(P)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C⁺(P)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и абелева многообразия Куги–Сатаке ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и абелева многообразия Куги–Сатаке ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "KS_X",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "KS_X",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8173-9e77-fd8e64d603c9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-816b-b11d-d2871d12e27e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "6. Related Pages (Full Bridge Spine)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "6. Related Pages (Full Bridge Spine)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8167-8d7e-ddf6c31458bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-23T07:40:00.000Z",
+   "last_edited_time": "2026-12-23T07:40:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818d-a495-df8969cf815a"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24",
+      "href": "https://app.notion.com/p/43f90e851bce818da495df8969cf815a"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8170-828f-efd8e75fbc02",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-23T07:30:00.000Z",
+   "last_edited_time": "2026-12-23T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-815a-bd8f-c84bfee50506"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)",
+      "href": "https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81be-8e1e-f800cbf685b8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:28:00.000Z",
+   "last_edited_time": "2026-12-22T14:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-817a-8137-ce1bedfde2c4"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure",
+      "href": "https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8140-93bb-e0dd3bae88f5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:25:00.000Z",
+   "last_edited_time": "2026-12-22T14:25:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81c8-8c70-feb31daee014"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24",
+      "href": "https://app.notion.com/p/43e90e851bce81c88c70feb31daee014"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e2-ba46-fe96e5aab936",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:21:00.000Z",
+   "last_edited_time": "2026-12-22T14:21:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-814b-9770-cb48856aa7fa"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex",
+      "href": "https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81af-9a9c-e9155ed30114",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:14:00.000Z",
+   "last_edited_time": "2026-12-22T14:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81f6-86ea-d2232cd6dc60"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition",
+      "href": "https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81c6-be31-f224e7637c05",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-814e-f88d8248021e"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series",
+      "href": "https://app.notion.com/p/43e90e851bce815f814ef88d8248021e"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-818d-b9bc-c28e33a51fd9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-bc54-d77c13df4768"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy",
+      "href": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8102-8723-fa9d526e036d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8173-84b5-dd93f5bb6b1b"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3",
+      "href": "https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b5-8fb9-e19bd40c8b3b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-b421-d26722dd1cf2"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge B: V_odd Galois Motive and Automorphic Form",
+      "href": "https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8130-b1ea-cf38cd0f6f1b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8123-ab26-d9068d6771c7"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary",
+      "href": "https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8119-9214-cb885add27af",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones",
+      "href": "https://app.notion.com/p/43e90e851bce81b7b8d8f4eb5ad37d90"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8173-9f01-f81e35490c57",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8130-adbb-d6bb69a52568"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry",
+      "href": "https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b4-8e5a-de0f29423d69",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-b871-f4e119e20c17"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange",
+      "href": "https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8197-a0ff-e33b0863e678",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8149-b5e7-db11f4168396"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding",
+      "href": "https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8107-83ae-f93f799cfbef",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8196-8e14-f4faae634187"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS",
+      "href": "https://app.notion.com/p/43e90e851bce81968e14f4faae634187"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815a-82ce-ed39bd111ca1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-22T14:09:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81a2-8fc8-f0f0db1de201"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[042] Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison",
+      "href": "https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 56
+}

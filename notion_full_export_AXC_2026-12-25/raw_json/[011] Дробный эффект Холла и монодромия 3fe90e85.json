@@ -1,0 +1,1516 @@
+{
+ "page": {
+  "object": "page",
+  "id": "3fe90e85-1bce-811b-862c-d12ccbb13643",
+  "created_time": "2026-10-19T04:51:00.000Z",
+  "last_edited_time": "2026-12-24T07:32:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[011] Дробный эффект Холла и монодромия",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[011] Дробный эффект Холла и монодромия",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/011-3fe90e851bce811b862cd12ccbb13643",
+  "public_url": null,
+  "archived": false,
+  "request_id": "be90d0f9-59cd-4a9a-97be-e4c2f2ee5e8a"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "a534d336-1c03-4f22-9d9c-06b044d7a180",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Перенесено из раздела «Термин: «Коммутативное накрытие задаёт вектор отклонения эллиптических кривых»» страницы ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Перенесено из раздела «Термин: «Коммутативное накрытие задаёт вектор отклонения эллиптических кривых»» страницы ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[005] Eskin-Okunkov quasi-modular counts of flat surfaces",
+      "href": "https://app.notion.com/p/3fd90e851bce80309ae5eb2f05a27ca3"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "36e2f9fe-4e3e-4a56-99d2-5d48cda52a30",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c92297aa-68f9-4ba9-b5df-10ad2c1a5233",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что сошлось из литературы по дробному квантовому эффекту Холла",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что сошлось из литературы по дробному квантовому эффекту Холла",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c94a5d1e-2f12-49f0-a3e1-f45fd59930e1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "91c8c6f9-8201-4c0b-bc92-ef7bbd9da828",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Лафлин, абелев случай",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Лафлин, абелев случай",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Wen–Niu, PRB 41, 9377, 1990): фаза плетения θ = π·p̃/q̃, вырождение на торе q̃^g, монодромия абелева и конечного порядка.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Wen–Niu, PRB 41, 9377, 1990): фаза плетения θ = π·p̃/q̃, вырождение на торе q̃^g, монодромия абелева и конечного порядка.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5c7e295c-d5a9-4b6c-b862-79dbf1bf1690",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Мур–Рид",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Мур–Рид",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Nayak–Wilczek, cond-mat/9605145): ветвящийся разрез √(η₁−η₃) при обходе квазидырок — прямое появление разветвлённого накрытия, образ группы кос конечен.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Nayak–Wilczek, cond-mat/9605145): ветвящийся разрез √(η₁−η₃) при обходе квазидырок — прямое появление разветвлённого накрытия, образ группы кос конечен.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b0d110be-e2db-4ef1-bc9b-edac39ed8f53",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Иерархия Джейна",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Иерархия Джейна",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Georgelin–Wallet, cond-mat/9605030): ν⟺ν/(2ν+1) генерирует Γ₀(2) ⊂ SL(2,Z), орбиты связаны с последовательностями Фарея.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Georgelin–Wallet, cond-mat/9605030): ν⟺ν/(2ν+1) генерирует Γ₀(2) ⊂ SL(2,Z), орбиты связаны с последовательностями Фарея.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "88e31080-feb1-4aec-a847-a3b7c8a6b0ce",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Галуа",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Галуа",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Freedman и др., arXiv:1106.3267): теория Ли–Янга — «Galois conjugate to the Fibonacci CFT»; Gaffnian не может быть основным состоянием щелевого ДКЭХ. Dong–Lin–Ng (arXiv:1201.6644): G_σ = σ(s)s⁻¹ — знакоперестановка, группа Галуа конечна.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Freedman и др., arXiv:1106.3267): теория Ли–Янга — «Galois conjugate to the Fibonacci CFT»; Gaffnian не может быть основным состоянием щелевого ДКЭХ. Dong–Lin–Ng (arXiv:1201.6644): G_σ = σ(s)s⁻¹ — знакоперестановка, группа Галуа конечна.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dd190bba-5636-436c-9989-26f00f273bfb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Burgess–Dolan",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Burgess–Dolan",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (cond-mat/0701535): «approximate emergent discrete symmetry, Γ₀(2) ⊂ SL(2,Z)».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (cond-mat/0701535): «approximate emergent discrete symmetry, Γ₀(2) ⊂ SL(2,Z)».",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b33092eb-bdbd-49fd-bc6b-b5ebb3379a4b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Анионы Фибоначчи:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Анионы Фибоначчи:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " образ группы кос плотный (Kuperberg, arXiv:0909.1881), отдельная коса может иметь бесконечный порядок.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " образ группы кос плотный (Kuperberg, arXiv:0909.1881), отдельная коса может иметь бесконечный порядок.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "515f2491-b81e-4086-87b3-593d09f60cc3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Защитимая формулировка:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Защитимая формулировка:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " бесконечная лестница дробей — орбита модулярной группы на пространстве фаз; внутри фазы монодромия конечна; непериодичность вектора возможна только у неабелевых анионов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " бесконечная лестница дробей — орбита модулярной группы на пространстве фаз; внутри фазы монодромия конечна; непериодичность вектора возможна только у неабелевых анионов.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3bbe9080-b042-4fa8-be07-603993f0c74c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Оговорка:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Оговорка:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " у Zhao–Yan–Dong фазовый множитель понимается по модулю 360°, «управляемая диссиметрия» в их статье не подтверждается.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " у Zhao–Yan–Dong фазовый множитель понимается по модулю 360°, «управляемая диссиметрия» в их статье не подтверждается.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e1ce52c3-4e93-408d-8e70-e0232e3f6cfe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-10-19T04:51:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Уточнение:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Уточнение:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " θ из Wen–Niu — не опечатка и не та же буква, что φ₀: θ — фаза плетения квазичастиц Лафлина (корень из единицы), φ₀ — фазовый множитель из Zhao–Yan–Dong. Оба — фазовые параметры из разных контекстов; θ здесь — термин из литературы ДКЭХ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " θ из Wen–Niu — не опечатка и не та же буква, что φ₀: θ — фаза плетения квазичастиц Лафлина (корень из единицы), φ₀ — фазовый множитель из Zhao–Yan–Dong. Оба — фазовые параметры из разных контекстов; θ здесь — термин из литературы ДКЭХ",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80ec-9368-eee133dfa52d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:28:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-809f-9c4d-e2226ef1cfb6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:28:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "References (Landau Levels)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "References (Landau Levels)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-805f-9ac7-c77119fe5f6a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://link.springer.com/article/10.1007/s44214-024-00073-1",
+       "link": {
+        "url": "https://link.springer.com/article/10.1007/s44214-024-00073-1"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://link.springer.com/article/10.1007/s44214-024-00073-1",
+      "href": "https://link.springer.com/article/10.1007/s44214-024-00073-1"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-809e-8e25-f4308c1605a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/s41377-020-00377-6",
+       "link": {
+        "url": "https://www.nature.com/articles/s41377-020-00377-6"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/s41377-020-00377-6",
+      "href": "https://www.nature.com/articles/s41377-020-00377-6"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8013-84e1-e57a861201c5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://e3.eurekalert.org/news-releases/1140337",
+       "link": {
+        "url": "https://e3.eurekalert.org/news-releases/1140337"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://e3.eurekalert.org/news-releases/1140337",
+      "href": "https://e3.eurekalert.org/news-releases/1140337"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-809f-9c5c-e5b1a967a3cd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/s41567-019-0446-3",
+       "link": {
+        "url": "https://www.nature.com/articles/s41567-019-0446-3"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/s41567-019-0446-3",
+      "href": "https://www.nature.com/articles/s41567-019-0446-3"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80c9-ae94-eb3d030090cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/nphys2008",
+       "link": {
+        "url": "https://www.nature.com/articles/nphys2008"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/nphys2008",
+      "href": "https://www.nature.com/articles/nphys2008"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8045-b98c-f34a16009117",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/srep35357",
+       "link": {
+        "url": "https://www.nature.com/articles/srep35357"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/srep35357",
+      "href": "https://www.nature.com/articles/srep35357"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-806c-91a0-f090c7c3d94d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.researchgate.net/figure/Landau-fan-diagrams-and-Hall-mobilities-of-the-TBBG-devices-a-Resistance-of-the-109_fig2_341194794",
+       "link": {
+        "url": "https://www.researchgate.net/figure/Landau-fan-diagrams-and-Hall-mobilities-of-the-TBBG-devices-a-Resistance-of-the-109_fig2_341194794"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.researchgate.net/figure/Landau-fan-diagrams-and-Hall-mobilities-of-the-TBBG-devices-a-Resistance-of-the-109_fig2_341194794",
+      "href": "https://www.researchgate.net/figure/Landau-fan-diagrams-and-Hall-mobilities-of-the-TBBG-devices-a-Resistance-of-the-109_fig2_341194794"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80b9-90c5-d5a309d139c9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://ar5iv.labs.arxiv.org/html/1808.07865",
+       "link": {
+        "url": "https://ar5iv.labs.arxiv.org/html/1808.07865"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://ar5iv.labs.arxiv.org/html/1808.07865",
+      "href": "https://ar5iv.labs.arxiv.org/html/1808.07865"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80c4-963b-fee14e0ab322",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/s42005-025-02013-4",
+       "link": {
+        "url": "https://www.nature.com/articles/s42005-025-02013-4"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/s42005-025-02013-4",
+      "href": "https://www.nature.com/articles/s42005-025-02013-4"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80c6-a4db-f1cd88dc2685",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/s41566-024-01412-3",
+       "link": {
+        "url": "https://www.nature.com/articles/s41566-024-01412-3"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/s41566-024-01412-3",
+      "href": "https://www.nature.com/articles/s41566-024-01412-3"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-8040-aba8-e10866ff390e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.researchgate.net/figure/Landau-level-localization-and-polarization-Position-and-polarization-dependent_fig4_380032282",
+       "link": {
+        "url": "https://www.researchgate.net/figure/Landau-level-localization-and-polarization-Position-and-polarization-dependent_fig4_380032282"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.researchgate.net/figure/Landau-level-localization-and-polarization-Position-and-polarization-dependent_fig4_380032282",
+      "href": "https://www.researchgate.net/figure/Landau-level-localization-and-polarization-Position-and-polarization-dependent_fig4_380032282"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80b6-aed9-c4703cdcbea7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.researchgate.net/figure/Landau-levels-are-excited-at-increasing-ky-in-the-band-structure-as-the-input-beam-moves_fig4_380032351",
+       "link": {
+        "url": "https://www.researchgate.net/figure/Landau-levels-are-excited-at-increasing-ky-in-the-band-structure-as-the-input-beam-moves_fig4_380032351"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.researchgate.net/figure/Landau-levels-are-excited-at-increasing-ky-in-the-band-structure-as-the-input-beam-moves_fig4_380032351",
+      "href": "https://www.researchgate.net/figure/Landau-levels-are-excited-at-increasing-ky-in-the-band-structure-as-the-input-beam-moves_fig4_380032351"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40c90e85-1bce-80ca-9c9e-d8be7c3be7d8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fe90e85-1bce-811b-862c-d12ccbb13643"
+   },
+   "created_time": "2026-11-02T10:29:00.000Z",
+   "last_edited_time": "2026-11-02T10:29:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "https://www.nature.com/articles/s41566-024-01425-y",
+       "link": {
+        "url": "https://www.nature.com/articles/s41566-024-01425-y"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "https://www.nature.com/articles/s41566-024-01425-y",
+      "href": "https://www.nature.com/articles/s41566-024-01425-y"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 28
+}

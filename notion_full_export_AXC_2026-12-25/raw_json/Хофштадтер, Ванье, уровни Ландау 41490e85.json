@@ -1,0 +1,1499 @@
+{
+ "page": {
+  "object": "page",
+  "id": "41490e85-1bce-8196-bc21-c6aec3baaa00",
+  "created_time": "2026-11-10T00:46:00.000Z",
+  "last_edited_time": "2026-11-10T01:45:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Хофштадтер, Ванье, уровни Ландау",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Хофштадтер, Ванье, уровни Ландау",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/41490e851bce8196bc21c6aec3baaa00",
+  "public_url": null,
+  "archived": false,
+  "request_id": "65b768c6-85f6-4352-84b2-6391726fa2ee"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "3bcc8bb5-70e9-4fff-ab88-b05adf644417",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Уровни Ландау",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Уровни Ландау",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6dc0c947-ec3c-44f2-8681-2825b68933fb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Магнитное поле, перпендикулярное плоскости, квантует орбиты электрона: непрерывный спектр становится дискретной лестницей энергии. Это основа квантового эффекта Холла.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Магнитное поле, перпендикулярное плоскости, квантует орбиты электрона: непрерывный спектр становится дискретной лестницей энергии. Это основа квантового эффекта Холла.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "76d7de5f-8abf-4e57-bfaf-a554ed8fa924",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Модель Хофштадтера",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Модель Хофштадтера",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6aad4ac2-7646-4574-9d7c-06169f321d86",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Магнитное поле вшито в решётку через фазу Пеерлса: волновые функции соседних узлов получают фазовый множитель, пропорциональный потоку через ячейку. При рациональном потоке (p/q) спектр расщепляется на (q) подзон — фрактальная «бабочка Хофштадтера», самоподобная на каждом масштабе. Уровни Ландау на решётке — та же лестница в виде бабочки.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Магнитное поле вшито в решётку через фазу Пеерлса: волновые функции соседних узлов получают фазовый множитель, пропорциональный потоку через ячейку. При рациональном потоке (p/q) спектр расщепляется на (q) подзон — фрактальная «бабочка Хофштадтера», самоподобная на каждом масштабе. Уровни Ландау на решётке — та же лестница в виде бабочки.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e6bcad8c-f495-4037-8f5c-6b36fd165fa0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Центры Ванье и числа Черна",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Центры Ванье и числа Черна",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c8cfcdf0-f8eb-427c-b9c0-a13cad85bb0e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Собственные значения петли Уилсона связности Берри дают центры Ванье. Фаза Берри — локальный поворот волновой функции на петле; число Черна — сколько поворотов набегает на зону Бриллюэна (интеграл кривизны Берри по зоне, делённый на (2\\pi)).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Собственные значения петли Уилсона связности Берри дают центры Ванье. Фаза Берри — локальный поворот волновой функции на петле; число Черна — сколько поворотов набегает на зону Бриллюэна (интеграл кривизны Берри по зоне, делённый на (2\\pi)).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "70ab9529-c71b-4a7a-90a9-51bbca03e510",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "В модели Хофштадтера это связано со сдвигом центров Ванье. По ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "В модели Хофштадтера это связано со сдвигом центров Ванье. По ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Huang, Arovas, arXiv:1201.0733",
+       "link": {
+        "url": "https://arxiv.org/abs/1201.0733"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Huang, Arovas, arXiv:1201.0733",
+      "href": "https://arxiv.org/abs/1201.0733"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (опубл. как ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (опубл. как ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Phys. Rev. B",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Phys. Rev. B",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "86",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "86",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", 245109, 2012, ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", 245109, 2012, ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "DOI:10.1103/PhysRevB.86.245109",
+       "link": {
+        "url": "https://doi.org/10.1103/PhysRevB.86.245109"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "DOI:10.1103/PhysRevB.86.245109",
+      "href": "https://doi.org/10.1103/PhysRevB.86.245109"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "): для одной зоны (y)-центр Ванье равен фазе Берри (\\gamma_n(k_x)/2\\pi), а число Черна зоны есть ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "): для одной зоны (y)-центр Ванье равен фазе Берри (\\gamma_n(k_x)/2\\pi), а число Черна зоны есть ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "минус",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "минус",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " намотка этой фазы по циклу (k_x \\in [0, 2\\pi]). Поэтому центр зоны (n) сдвигается на (-C_n) магнитных ячеек за период; суммарный сдвиг всех (неэквивалентных) центров Ванье равен сумме чисел Черна занятых зон (со знаком).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " намотка этой фазы по циклу (k_x \\in [0, 2\\pi]). Поэтому центр зоны (n) сдвигается на (-C_n) магнитных ячеек за период; суммарный сдвиг всех (неэквивалентных) центров Ванье равен сумме чисел Черна занятых зон (со знаком).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e1602459-e1c2-4bec-bd51-7f0b1bda525e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с «Итератор»",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с «Итератор»",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "76cb3660-00a2-4cfe-a0a0-605cd1e4b3b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Рабочая гипотеза, не проверена.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Рабочая гипотеза, не проверена.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b796ae57-a71b-4a50-bb3e-fa9025af98e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Уровни Ландау, бабочка Хофштадтера, Ванье и Черн — один объект в трёх языках: спектр, решётка, топология. Компактификация: лишние измерения сворачиваются в дефекты; при насыщении выше порога паттерны сливаются в один уровень.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Уровни Ландау, бабочка Хофштадтера, Ванье и Черн — один объект в трёх языках: спектр, решётка, топология. Компактификация: лишние измерения сворачиваются в дефекты; при насыщении выше порога паттерны сливаются в один уровень.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a2375fae-868c-4708-b2fb-98d67fd6bbda",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:46:00.000Z",
+   "last_edited_time": "2026-11-10T00:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос: связь уровней Ландау с насыщением и деструктивной интерференцией. Это тот же узкий пробел, что на странице ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос: связь уровней Ландау с насыщением и деструктивной интерференцией. Это тот же узкий пробел, что на странице ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "41090e85-1bce-81da-bb0e-df8bba993f1c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[016] Итератор",
+      "href": "https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": «насыщение задаёт Черн насыщенной системы».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": «насыщение задаёт Черн насыщенной системы».",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6646a101-720b-49c7-ae81-b8b05d6821bf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:55:00.000Z",
+   "last_edited_time": "2026-11-10T00:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с группой Томпсона V",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с группой Томпсона V",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e3ac6b05-0246-4a6c-bbf7-519d44d6cef9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:55:00.000Z",
+   "last_edited_time": "2026-11-10T00:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Группа Томпсона V действует на канторовское множество: режет его на куски и переставляет их. Это самоподобие, вшитое в структуру, а не навешенное сверху.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Группа Томпсона V действует на канторовское множество: режет его на куски и переставляет их. Это самоподобие, вшитое в структуру, а не навешенное сверху.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1e4fe789-ed83-47a1-81e8-42410e6e47b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:55:00.000Z",
+   "last_edited_time": "2026-11-10T00:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Бабочка Хофштадтера строится из рациональных потоков (p/q) и тоже фрактальна: каждая подзона расщепляется в подзоны поменьше, самоподобно на каждом масштабе.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Бабочка Хофштадтера строится из рациональных потоков (p/q) и тоже фрактальна: каждая подзона расщепляется в подзоны поменьше, самоподобно на каждом масштабе.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "241fe947-6e6c-4702-a9bf-09c4b39d92b1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:55:00.000Z",
+   "last_edited_time": "2026-11-10T00:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Рабочая гипотеза, не проверена. Бабочка Хофштадтера и группа Томпсона V — два языка одного самоподобия. Канторовское множество V — это спектр бабочки в языке симметрий.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Рабочая гипотеза, не проверена. Бабочка Хофштадтера и группа Томпсона V — два языка одного самоподобия. Канторовское множество V — это спектр бабочки в языке симметрий.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3ff5c903-13ef-47ed-8e08-e8c6a4b6c3d1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:55:00.000Z",
+   "last_edited_time": "2026-11-10T00:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос: можно ли построить «бабочку Томпсона» — фрактальный спектр, порождённый действием V, аналогичный бабочке Хофштадтера.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос: можно ли построить «бабочку Томпсона» — фрактальный спектр, порождённый действием V, аналогичный бабочке Хофштадтера.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7b995bca-dc64-4059-bc1b-d3e5c5dac558",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:58:00.000Z",
+   "last_edited_time": "2026-11-10T00:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Квадратичная модуляция и самосинхронизация",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Квадратичная модуляция и самосинхронизация",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f12bad56-9db7-44c5-8897-ee7f188cd9a6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:58:00.000Z",
+   "last_edited_time": "2026-11-10T00:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Квадратичная модуляция: сигнал умножается сам на себя, из этого рождаются новые гармоники — паттерн синхронизирует сам себя, без внешнего чертежа. Это самосинхронизация на одном масштабе.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Квадратичная модуляция: сигнал умножается сам на себя, из этого рождаются новые гармоники — паттерн синхронизирует сам себя, без внешнего чертежа. Это самосинхронизация на одном масштабе.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f00d944c-8155-465d-8ac8-1e804b02be40",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:58:00.000Z",
+   "last_edited_time": "2026-11-10T00:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Но квадратичной модуляции недостаточно: бабочка Хофштадтера — фрактальный паттерн, самоподобный на каждом масштабе. Нужен не один шаг умножения, а фрактальная структура, которая узнаёт себя на новом уровне — как рейвер, который не считает гармоники, а узнаёт их.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Но квадратичной модуляции недостаточно: бабочка Хофштадтера — фрактальный паттерн, самоподобный на каждом масштабе. Нужен не один шаг умножения, а фрактальная структура, которая узнаёт себя на новом уровне — как рейвер, который не считает гармоники, а узнаёт их.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d63b7d14-467f-4558-bb05-71887c1e48cd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:58:00.000Z",
+   "last_edited_time": "2026-11-10T00:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Рабочая гипотеза, не проверена. Бабочка как распознанный паттерн, а не построенный объект. Система с самоподобием как аксиомой в какой-то момент видит: «это та же структура на другом масштабе» — и бабочка возникает как распознавание.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Рабочая гипотеза, не проверена. Бабочка как распознанный паттерн, а не построенный объект. Система с самоподобием как аксиомой в какой-то момент видит: «это та же структура на другом масштабе» — и бабочка возникает как распознавание.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1a57a2f0-71cc-4f65-909c-2e3c6ad6ac4b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T00:58:00.000Z",
+   "last_edited_time": "2026-11-10T00:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос: как построить механизм, где квадратичная модуляция порождает фрактальный спектр бабочки, а не только новые гармоники.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос: как построить механизм, где квадратичная модуляция порождает фрактальный спектр бабочки, а не только новые гармоники.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8334b418-1e50-447a-94cf-7663781ed3c1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T01:45:00.000Z",
+   "last_edited_time": "2026-11-10T01:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Exceptional points и фрактальное осознание",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Exceptional points и фрактальное осознание",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fc67ddc1-8cb9-45b5-b1a9-fa18d53c1e55",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T01:45:00.000Z",
+   "last_edited_time": "2026-11-10T01:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Exceptional points (особые точки) — вырождения в неэрмитовых системах, где одновременно сливаются собственное значение и собственный вектор, так что оператор перестаёт быть диагонализуемым (жорданова клетка). Это установленный факт неэрмитовой спектральной теории.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Exceptional points (особые точки) — вырождения в неэрмитовых системах, где одновременно сливаются собственное значение и собственный вектор, так что оператор перестаёт быть диагонализуемым (жорданова клетка). Это установленный факт неэрмитовой спектральной теории.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4a06cb8a-865a-4b6b-9082-4850f5505c1e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T01:45:00.000Z",
+   "last_edited_time": "2026-11-10T01:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Рабочая гипотеза, не проверена — и не часть определения exceptional points. Интерпретация: «наблюдатель и наблюдаемое становятся одним»; разница конфигураций становится заметной ровно потому, что в этих точках они уже неразличимы. Exceptional points фрактальны: осознание не привязано к моменту в 3D-реальности и может сидеть на любом масштабе, как бабочка на каждом уровне. Резонанс между слоями отождествляется с exceptional point: один слой замечает изменение конфигурации другого через резонанс, ступеньками.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Рабочая гипотеза, не проверена — и не часть определения exceptional points. Интерпретация: «наблюдатель и наблюдаемое становятся одним»; разница конфигураций становится заметной ровно потому, что в этих точках они уже неразличимы. Exceptional points фрактальны: осознание не привязано к моменту в 3D-реальности и может сидеть на любом масштабе, как бабочка на каждом уровне. Резонанс между слоями отождествляется с exceptional point: один слой замечает изменение конфигурации другого через резонанс, ступеньками.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1d558404-8ba0-45d5-9f31-c466c5f61b32",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T01:45:00.000Z",
+   "last_edited_time": "2026-11-10T01:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Наложение на спектр и дробный квантовый эффект Холла. Дробный эффект Холла даёт дробные заполнения и квазичастицы с дробным зарядом — это установлено. 🌀 Гипотеза: уровни Ландау, бабочка Хофштадтера и exceptional points — один объект в разных языках, а дробные заряды тоже могут нести «точки осознания».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Наложение на спектр и дробный квантовый эффект Холла. Дробный эффект Холла даёт дробные заполнения и квазичастицы с дробным зарядом — это установлено. 🌀 Гипотеза: уровни Ландау, бабочка Хофштадтера и exceptional points — один объект в разных языках, а дробные заряды тоже могут нести «точки осознания».",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bac3fb92-fd49-474a-a0f2-eae48486f870",
+   "parent": {
+    "type": "page_id",
+    "page_id": "41490e85-1bce-8196-bc21-c6aec3baaa00"
+   },
+   "created_time": "2026-11-10T01:45:00.000Z",
+   "last_edited_time": "2026-11-10T01:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос: как exceptional points связаны с насыщением и деструктивной интерференцией. Это тот же узкий пробел, что на странице ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос: как exceptional points связаны с насыщением и деструктивной интерференцией. Это тот же узкий пробел, что на странице ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "«Итератор»",
+       "link": {
+        "url": "https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "«Итератор»",
+      "href": "https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": «насыщение задаёт Черн насыщенной системы».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": «насыщение задаёт Черн насыщенной системы».",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 26
+}

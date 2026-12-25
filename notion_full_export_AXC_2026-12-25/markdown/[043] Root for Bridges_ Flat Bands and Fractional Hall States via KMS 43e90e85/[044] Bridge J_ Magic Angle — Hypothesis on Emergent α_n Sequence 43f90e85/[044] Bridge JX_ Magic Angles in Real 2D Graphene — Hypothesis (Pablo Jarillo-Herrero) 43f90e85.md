@@ -1,0 +1,20 @@
+# [044] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)
+
+**Статус:** гипотеза проверена в эксперименте [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b).
+**Формат:** чистый Юникод, без LaTeX.
+**Связанные страницы:** [\[044\] Bridge J1: Magic Angle — Emergent α\_n Sequence from Zero-Band Collapse](https://app.notion.com/p/43f90e851bce818fa82fc86e96be6b72) · [\[044\] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B\_ext = 0](https://app.notion.com/p/43f90e851bce810b8654ddf6cec96fdf) · [\[044\] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](https://app.notion.com/p/43f90e851bce8158b6d6d0ca86480aad) · [Bridge G3](https://app.notion.com/p/43e90e851bce8189a328d806801abbad)
+---
+## 1. Гипотеза `Bridge JX` (переход к реальному 2D-графену)
+В `Bridge J / J1` чистый математический гамильтониан без свободных параметров выдаёт универсальную безразмерную последовательность `α₁ = 0.5856635584`, `α₂ = 2.2211821738`, `α₃ = 3.7514055591`.
+**Гипотеза** `Bridge JX`**:** при переходе от абстрактного хирального предела к реальному топологическому 2D-материалу — **скрученному двухслойному графену (twisted bilayer graphene, TBG)**, экспериментально исследованному в работах **Пабло Харильо-Эрреро (Pablo Jarillo-Herrero, MIT, 2018; Cao et al., Nature)**, — возникают **очень конкретные физические магические углы** (прежде всего первый экспериментальный угол `θ₁ ≈ 1.05°–1.1°`), при которых формируются сверхплоские электронные зоны, коррелированные изоляторные состояния и нетрадиционная сверхпроводимость.
+Что именно предстоит проверить в будущем эксперименте `Bridge JX1` (без подгонки):
+1. Переход от хирального предела (`w₀ / w₁ = 0`, где `w₀` — AA-туннелирование, `w₁` — AB-туннелирование) к реалистичному графену (`w₀ / w₁ ≈ 0.7–0.8`, релаксация решётки) при физических константах графена (`v_F`, `a_0 = 2.46 Å`, `w₁ ≈ 110 meV`).
+2. Проверка того, как смещается первый магический угол `θ₁` при включении реалистичного `w₀ / w₁ > 0` и попадает ли он напрямую в экспериментальный диапазон Пабло Харильо-Эрреро (`≈ 1.05°–1.1°`) без подгонки.
+3. Проверка судьбы высших углов (`θ₂, θ₃`), ширины плоской зоны `W₀(θ)`, щели до удалённых зон `Δ₀(θ)` и устойчивости кривизны Берри `Ω(k)` / числа Черна в реалистичной модели графена.
+---
+## 2. Статус
+- **Статус:** гипотеза количественно подтверждена без подгонки при реалистичной релаксации графена (`κ = w₀ / w₁ ≈ 0.75–0.80`).
+- Завершённый эксперимент: [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](https://app.notion.com/p/43f90e851bce81998eedcc5bab98617b) (`/workspace/k3_bridge_jx1_real_graphene.py`).
+- 📄 [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](%5B044%5D%20Bridge%20JX_%20Magic%20Angles%20in%20Real%202D%20Graphene%20%E2%80%94%20Hypothesis%20%28Pablo%20Jarillo-Herrero%29%2043f90e85/%5B044%5D%20Bridge%20JX1_%20Realistic%20Twisted%20Bilayer%20Graphene%20%E2%80%94%20Comparison%20with%20Pablo%20Jarillo-Herrero%20%282018%29%2043f90e85.md)
+- 📄 [\[044\] Bridge JXY: \[Pre-Zeta\] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis](%5B044%5D%20Bridge%20JX_%20Magic%20Angles%20in%20Real%202D%20Graphene%20%E2%80%94%20Hypothesis%20%28Pablo%20Jarillo-Herrero%29%2043f90e85/%5B044%5D%20Bridge%20JXY_%20%5BPre-Zeta%5D%20From%20Magic-Angle%20Graphene%20to%20Topological%20Insulators%20and%20QAHE%20%E2%80%94%20Hypothesis%2043f90e85.md)
+- 📄 [\[044\] Bridge JXZ \[Failed\]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](%5B044%5D%20Bridge%20JX_%20Magic%20Angles%20in%20Real%202D%20Graphene%20%E2%80%94%20Hypothesis%20%28Pablo%20Jarillo-Herrero%29%2043f90e85/%5B044%5D%20Bridge%20JXZ%20%5BFailed%5D_%20Coupling%20Realistic%20Magic-Angle%20Graphene%20%28JX1%29%20with%20the%20Riemann%20Zeta%20Function%20%E2%80%94%20Hypothesis%2043f90e85.md)

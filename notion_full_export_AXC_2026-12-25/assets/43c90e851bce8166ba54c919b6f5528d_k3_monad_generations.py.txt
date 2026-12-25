@@ -1,0 +1,227 @@
+"""
+Монадные расслоения как геометрический механизм трёх поколений на K3.
+
+Метод.
+1. Эллиптическая K3: y^2 = x^3 + (t^8 - 1) x + t^12.
+   Группа Пикара решётки эллиптической фибрации порождена классом слоя F
+   и классом нулевого сечения S: F^2 = 0, F.S = 1, S^2 = -2.
+   В запросе указано S^2 = 2. Для нулевого сечения эллиптической фибрации
+   S^2 = -2, поэтому расчёт ведётся с S^2 = -2, а вариант с S^2 = +2
+   вычисляется отдельно для сравнения.
+2. Монада в запросе задана как ядро отображения
+       O(a) + O(b) -> O(c) + O(d).
+   Если отображение сюръективно, есть точная последовательность
+       0 -> E -> O(a) + O(b) -> O(c) + O(d) -> 0,
+   и ранг E равен 2 - 2 = 0. Ранг выводится вместе с классами Черна.
+3. Классы Черна из точной последовательности:
+       c(E) = c(O(a) + O(b)) / c(O(c) + O(d)),
+       ch(E) = ch(O(a) + O(b)) - ch(O(c) + O(d)).
+4. Индекс вычисляется двумя способами:
+   - по формуле из запроса (c1^2 - 2 c2) / 12;
+   - по Риману-Роху для расслоения на K3:
+       chi(E) = 2 rank(E) + c1(E)^2 / 2 - c2(E).
+   Ранее формула (c1^2 - 2 c2) / 12 дала для спинорного расслоения -4
+   вместо индекса 2, поэтому оба значения выводятся рядом.
+5. h^0 и h^1: по классам Черна определяется только
+       chi(E) = h^0 - h^1 + h^2.
+   Отдельные значения h^0 и h^1 из классов Черна не следуют.
+   Для линейного расслоения O(D) с D^2 < 0 на K3 h^0 можно оценить
+   по знаку, но для общего случая выводится только chi.
+6. Параметры (2,3,1,4), (1,1,2,0), (3,2,4,1) записаны целыми числами.
+   Класс в Pic(K3) задаётся парой коэффициентов при F и S.
+   Поэтому каждое целое число n читается тремя способами:
+   как n F, как n S и как n (F + S).
+7. Перебор ищет, есть ли набор параметров с индексом 3.
+"""
+
+import itertools
+
+import numpy as np
+
+
+def intersection_matrix(s_square):
+    return np.array([[0, 1], [1, s_square]], dtype=float)
+
+
+def dot(u, v, G):
+    return float(np.asarray(u, dtype=float) @ G @ np.asarray(v, dtype=float))
+
+
+def line_bundle_chern_character(D, G):
+    """ch = 1 + D + D^2/2; возвращает (ранг, c1, интеграл ch_2)."""
+    return 1, np.asarray(D, dtype=float), dot(D, D, G) / 2
+
+
+def kernel_data(a, b, c, d, G):
+    B = [line_bundle_chern_character(a, G), line_bundle_chern_character(b, G)]
+    C = [line_bundle_chern_character(c, G), line_bundle_chern_character(d, G)]
+    rank = sum(x[0] for x in B) - sum(x[0] for x in C)
+    c1 = sum(x[1] for x in B) - sum(x[1] for x in C)
+    ch2 = sum(x[2] for x in B) - sum(x[2] for x in C)
+    # ch_2 = (c1^2 - 2 c2) / 2  =>  c2 = c1^2 / 2 - ch_2
+    c1_sq = dot(c1, c1, G)
+    c2 = c1_sq / 2 - ch2
+    return rank, c1, c1_sq, c2
+
+
+def indices(rank, c1_sq, c2):
+    requested = (c1_sq - 2 * c2) / 12
+    rr = 2 * rank + c1_sq / 2 - c2
+    return requested, rr
+
+
+def fmt(v):
+    v = np.asarray(v)
+    return f"({v[0]:g}, {v[1]:g})"
+
+
+def main():
+    print("=== 1. Эллиптическая K3 и решётка Пикара ===")
+    print("y^2 = x^3 + (t^8 - 1) x + t^12")
+    G = intersection_matrix(-2)
+    print("Матрица пересечений F и S при S^2 = -2:")
+    print(G)
+    print("В запросе указано S^2 = 2. Стандартное значение для нулевого сечения: -2.")
+
+    examples = [(2, 3, 1, 4), (1, 1, 2, 0), (3, 2, 4, 1)]
+    readings = {
+        "n -> n F": np.array([1, 0]),
+        "n -> n S": np.array([0, 1]),
+        "n -> n (F + S)": np.array([1, 1]),
+    }
+
+    print("\n=== 2. Примеры монад из запроса ===")
+    found_requested_3 = []
+    found_rr_3 = []
+    for reading, basis in readings.items():
+        print(f"\nЧтение целых чисел: {reading}")
+        print(f"{'(a,b,c,d)':<14} | {'ранг':>4} | {'c1 (F,S)':<10} | {'c1^2':>6} | {'c2':>7} | "
+              f"{'(c1^2-2c2)/12':>13} | {'chi по РР':>9} | {'h^0':>5} | {'h^1':>5} | число поколений")
+        for ex in examples:
+            classes = [n * basis for n in ex]
+            rank, c1, c1_sq, c2 = kernel_data(*classes, G)
+            req, rr = indices(rank, c1_sq, c2)
+            if abs(req - 3) < 1e-9:
+                found_requested_3.append((reading, ex))
+            if abs(rr - 3) < 1e-9:
+                found_rr_3.append((reading, ex))
+            print(f"{str(ex):<14} | {rank:>4} | {fmt(c1):<10} | {c1_sq:>6g} | {c2:>7g} | "
+                  f"{req:>13.4f} | {rr:>9g} | {'?':>5} | {'?':>5} | не определяется по классам Черна")
+
+    print("\nh^0 и h^1 отмечены знаком ?: классы Черна определяют только")
+    print("chi(E) = h^0 - h^1 + h^2, а отдельные значения из них не следуют.")
+
+    print("\n=== 3. Ранг ядра ===")
+    print("O(a) + O(b) имеет ранг 2, O(c) + O(d) имеет ранг 2.")
+    print("Ядро сюръективного отображения между ними имеет ранг 0.")
+    print("Объект ранга 0 не является векторным расслоением положительного ранга.")
+
+    print("\n=== 4. Перебор параметров a, b, c, d от -6 до 6 ===")
+    total = 0
+    req3 = {k: 0 for k in readings}
+    rr3 = {k: 0 for k in readings}
+    rr_values = {k: set() for k in readings}
+    req_values = {k: set() for k in readings}
+    for reading, basis in readings.items():
+        for ex in itertools.product(range(-6, 7), repeat=4):
+            classes = [n * basis for n in ex]
+            rank, c1, c1_sq, c2 = kernel_data(*classes, G)
+            req, rr = indices(rank, c1_sq, c2)
+            total += 1
+            rr_values[reading].add(round(rr, 9))
+            req_values[reading].add(round(req, 9))
+            if abs(req - 3) < 1e-9:
+                req3[reading] += 1
+            if abs(rr - 3) < 1e-9:
+                rr3[reading] += 1
+    for reading in readings:
+        print(f"{reading}: наборов с (c1^2 - 2 c2)/12 = 3: {req3[reading]}; "
+              f"наборов с chi по Риману-Роху = 3: {rr3[reading]}")
+        vals = sorted(rr_values[reading])
+        print(f"   значения chi по Риману-Роху: от {vals[0]:g} до {vals[-1]:g}, различных {len(vals)}")
+        vals = sorted(req_values[reading])
+        print(f"   значения (c1^2 - 2 c2)/12: от {vals[0]:g} до {vals[-1]:g}, различных {len(vals)}")
+
+    print("\n=== 5. Перебор классов общего вида m F + n S, коэффициенты от -4 до 4 ===")
+    pairs = np.array(list(itertools.product(range(-4, 5), repeat=2)), dtype=float)
+    combos = np.array(list(itertools.product(range(len(pairs)), repeat=4)))
+    A, B, C, D = (pairs[combos[:, k]] for k in range(4))
+
+    def vector_indices(G, A, B, C, D):
+        c1 = A + B - C - D
+        sq = lambda X: np.einsum("ij,jk,ik->i", X, G, X)
+        ch2 = (sq(A) + sq(B) - sq(C) - sq(D)) / 2
+        c1_sq = sq(c1)
+        c2 = c1_sq / 2 - ch2
+        rank = 0
+        req = (c1_sq - 2 * c2) / 12
+        rr = 2 * rank + c1_sq / 2 - c2
+        return c1, c2, req, rr
+
+    c1v, c2v, reqv, rrv = vector_indices(G, A, B, C, D)
+    count = len(rrv)
+    count_req = int(np.sum(np.abs(reqv - 3) < 1e-9))
+    count_rr = int(np.sum(np.abs(rrv - 3) < 1e-9))
+    count_rr_abs = int(np.sum(np.abs(np.abs(rrv) - 3) < 1e-9))
+    example_rr = None
+    hits = np.flatnonzero(np.abs(rrv - 3) < 1e-9)
+    if len(hits):
+        i = hits[0]
+        example_rr = (A[i], B[i], C[i], D[i], c1v[i], c2v[i])
+    print("Проверено наборов:", count)
+    print("Наборов с (c1^2 - 2 c2)/12 = 3:", count_req)
+    print("Наборов с chi по Риману-Роху = 3:", count_rr)
+    print("Наборов с |chi| по Риману-Роху = 3:", count_rr_abs)
+    if example_rr:
+        a, b, c, d, c1, c2 = example_rr
+        print("Пример с chi = 3: a =", fmt(a), "b =", fmt(b), "c =", fmt(c), "d =", fmt(d),
+              ", c1 =", fmt(c1), ", c2 =", f"{c2:g}", ", ранг ядра = 0")
+
+    print("\n=== 6. Сравнение с S^2 = +2 из запроса ===")
+    G2 = intersection_matrix(2)
+    _, _, req2, rr2 = vector_indices(G2, A, B, C, D)
+    count_rr2 = int(np.sum(np.abs(rr2 - 3) < 1e-9))
+    count_req2 = int(np.sum(np.abs(req2 - 3) < 1e-9))
+    print("Наборов с (c1^2 - 2 c2)/12 = 3:", count_req2)
+    print("Наборов с chi по Риману-Роху = 3:", count_rr2)
+
+    print("\n=== 7. Монада с ненулевым рангом: 0 -> A -> B -> C -> 0, когомология в середине ===")
+    print("Для сравнения берётся B = O(a) + O(b) + O(c), A = O(p), C = O(q): ранг 3 - 1 - 1 = 1.")
+    print("Коэффициенты классов при F и S перебираются от -2 до 2.")
+    small = np.array(list(itertools.product(range(-2, 3), repeat=2)), dtype=float)
+    combos5 = np.array(list(itertools.product(range(len(small)), repeat=5)))
+    Ma, Mb, Mc, Mp, Mq = (small[combos5[:, k]] for k in range(5))
+    sq = lambda X: np.einsum("ij,jk,ik->i", X, G, X)
+    mc1 = Ma + Mb + Mc - Mp - Mq
+    mch2 = (sq(Ma) + sq(Mb) + sq(Mc) - sq(Mp) - sq(Mq)) / 2
+    mc1_sq = sq(mc1)
+    mc2 = mc1_sq / 2 - mch2
+    mreq = (mc1_sq - 2 * mc2) / 12
+    mrr = 2 * 1 + mc1_sq / 2 - mc2
+    count_monad_rr = int(np.sum(np.abs(mrr - 3) < 1e-9))
+    count_monad_req = int(np.sum(np.abs(mreq - 3) < 1e-9))
+    ex_m = None
+    hits = np.flatnonzero(np.abs(mrr - 3) < 1e-9)
+    if len(hits):
+        i = hits[0]
+        ex_m = (Ma[i], Mb[i], Mc[i], Mp[i], Mq[i], mc1[i], mc2[i], mrr[i])
+    print("Наборов с chi по Риману-Роху = 3:", count_monad_rr)
+    print("Наборов с (c1^2 - 2 c2)/12 = 3:", count_monad_req)
+    if ex_m:
+        a, b, c, p, q, c1, c2, rr = ex_m
+        print("Пример: B из", fmt(a), fmt(b), fmt(c), "; A =", fmt(p), "; C =", fmt(q),
+              "; c1 =", fmt(c1), "; c2 =", f"{c2:g}", "; chi =", f"{rr:g}")
+
+    print("\n=== Итог ===")
+    print("Ядро отображения O(a) + O(b) -> O(c) + O(d) имеет ранг 0.")
+    print("Среди трёх примеров из запроса индекс 3 по формуле (c1^2 - 2 c2)/12:",
+          found_requested_3 if found_requested_3 else "нет")
+    print("Среди трёх примеров из запроса chi = 3 по Риману-Роху:",
+          found_rr_3 if found_rr_3 else "нет")
+    print("В переборе классов общего вида наборы с chi = 3 по Риману-Роху есть:", count_rr,
+          ", но у всех у них ранг ядра равен 0.")
+    print("Число поколений как h^0 или h^1 по классам Черна не определяется.")
+
+
+if __name__ == "__main__":
+    main()

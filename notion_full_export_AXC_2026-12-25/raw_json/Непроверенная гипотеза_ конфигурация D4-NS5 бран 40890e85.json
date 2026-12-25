@@ -1,0 +1,1075 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40890e85-1bce-812e-9c17-de3d31f5a61c",
+  "created_time": "2026-10-29T17:58:00.000Z",
+  "last_edited_time": "2026-10-29T18:56:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Непроверенная гипотеза: конфигурация D4-NS5 бран",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непроверенная гипотеза: конфигурация D4-NS5 бран",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/D4-NS5-40890e851bce812e9c17de3d31f5a61c",
+  "public_url": null,
+  "archived": false,
+  "request_id": "60a1f38e-f409-47cc-89da-b3d9f615a17c"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "7296d527-c0f3-4df1-9b79-e95756e9f21f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T17:58:00.000Z",
+   "last_edited_time": "2026-10-29T17:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка) Это гипотеза, не установленный результат.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка) Это гипотеза, не установленный результат.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e72e0ad8-b0ab-426c-9fbe-11d453da7574",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T17:58:00.000Z",
+   "last_edited_time": "2026-10-29T17:58:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Гипотеза: В теории струн Type IIA конфигурация D4-бран и NS5-бран образует решётку топологических дефектов. Между бранами натягиваются минимальные поверхности (аналог мыльной плёнки между проволоками). Каждая минимальная поверхность — это виртуальное отражение. Голономия — это поворот, который накапливается при обходе дефекта по кругу. Сумма всех минимальных поверхностей даёт конфигурацию, связанную с кан-расширениями и инвариантами теории узлов (конкордантность, slice knots).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Гипотеза: В теории струн Type IIA конфигурация D4-бран и NS5-бран образует решётку топологических дефектов. Между бранами натягиваются минимальные поверхности (аналог мыльной плёнки между проволоками). Каждая минимальная поверхность — это виртуальное отражение. Голономия — это поворот, который накапливается при обходе дефекта по кругу. Сумма всех минимальных поверхностей даёт конфигурацию, связанную с кан-расширениями и инвариантами теории узлов (конкордантность, slice knots).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d4058abd-f556-438a-bb3c-c231f83b61bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:03:00.000Z",
+   "last_edited_time": "2026-10-29T18:03:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "--- Результаты поиска (29 октября 2026) ---",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "--- Результаты поиска (29 октября 2026) ---",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bd5c1d3a-a690-4a43-841f-de70e03e5bfc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:03:00.000Z",
+   "last_edited_time": "2026-10-29T18:03:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Прямых работ, связывающих конфигурации D4–NS5-бран с конкордантностью узлов, не найдено. Звено «кан-расширения → конкордантность узлов» пока не имеет литературной опоры — это часть гипотезы целиком.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Прямых работ, связывающих конфигурации D4–NS5-бран с конкордантностью узлов, не найдено. Звено «кан-расширения → конкордантность узлов» пока не имеет литературной опоры — это часть гипотезы целиком.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e640fd0b-5847-4df9-9df4-6b2f080e460d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:03:00.000Z",
+   "last_edited_time": "2026-10-29T18:03:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Ближайшая опора — Виттен, «Пятибраны и узлы» (Fivebranes and Knots): кобордизм между узлами назван главным доводом за физический смысл хомологии Хованова. Плюс Оогури–Вафа (инварианты узлов из топологических струн) и Гуков–Шварц–Вафа (хомология Хованова–Розанского как спектр BPS-состояний).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Ближайшая опора — Виттен, «Пятибраны и узлы» (Fivebranes and Knots): кобордизм между узлами назван главным доводом за физический смысл хомологии Хованова. Плюс Оогури–Вафа (инварианты узлов из топологических струн) и Гуков–Шварц–Вафа (хомология Хованова–Розанского как спектр BPS-состояний).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6a94f79f-e7ed-423c-bfe6-207dfc2560f4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:03:00.000Z",
+   "last_edited_time": "2026-10-29T18:03:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Ключевой факт для гипотезы: у Виттена D4-браны, натянутые между NS5-бранами, при подъёме в M-теорию превращаются в одну M5-брану на голоморфной кривой — это кривая Зайберга–Виттена. Значит, минимальная поверхность между бранами в этой конфигурации реальна и голоморфна.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Ключевой факт для гипотезы: у Виттена D4-браны, натянутые между NS5-бранами, при подъёме в M-теорию превращаются в одну M5-брану на голоморфной кривой — это кривая Зайберга–Виттена. Значит, минимальная поверхность между бранами в этой конфигурации реальна и голоморфна.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1b843199-1464-4258-9839-6dbd1d54c6ec",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:03:00.000Z",
+   "last_edited_time": "2026-10-29T18:03:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Цитаты из статьи Виттена: «x6 + i x10 меняется голоморфно с v — это требует суперсимметрия»; уравнение для кривой F(t, v) = 0, где степень по v равна числу D4-бран.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Цитаты из статьи Виттена: «x6 + i x10 меняется голоморфно с v — это требует суперсимметрия»; уравнение для кривой F(t, v) = 0, где степень по v равна числу D4-бран.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "02b9e46c-7ff1-4d7f-939a-4c0c2bbfb726",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:10:00.000Z",
+   "last_edited_time": "2026-10-29T18:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверяемый шаг",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверяемый шаг",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ce08619d-3c77-46b7-b567-7ebb9f1e8463",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:10:00.000Z",
+   "last_edited_time": "2026-10-29T18:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверяемый шаг: взять один простой узел (например, узел восьмёрка). Посчитать его инвариант напрямую. Посчитать тот же инвариант через последовательность кан-расширений. Сравнить числа. Совпали — гипотеза о восстановлении инварианта через кан-расширения подтверждается на этом примере. Не совпали — гипотеза неверна. Это конкретный тест, а не ощущение.\nУточнение а) Инвариант — полином Джонса узла восьмёрка: t^2 - t + 1 - t^(-1) + t^(-2).\nУточнение б) Между какими категориями и вдоль какого функтора берутся кан-расширения — открытый вопрос, уточнить.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверяемый шаг: взять один простой узел (например, узел восьмёрка). Посчитать его инвариант напрямую. Посчитать тот же инвариант через последовательность кан-расширений. Сравнить числа. Совпали — гипотеза о восстановлении инварианта через кан-расширения подтверждается на этом примере. Не совпали — гипотеза неверна. Это конкретный тест, а не ощущение.\nУточнение а) Инвариант — полином Джонса узла восьмёрка: t^2 - t + 1 - t^(-1) + t^(-2).\nУточнение б) Между какими категориями и вдоль какого функтора берутся кан-расширения — открытый вопрос, уточнить.",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🧪"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "413903e5-3da6-4566-88d6-4c1d282e791f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:23:00.000Z",
+   "last_edited_time": "2026-10-29T18:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Реальное — это инвариант: то, что общее у обоих слоёв двойного накрытия (Эскин–Окуньков) и переживает переход между ними. Не один слой и не другой, а их пересечение. Следствие: топологическая подпись — способ увидеть это общее.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Реальное — это инвариант: то, что общее у обоих слоёв двойного накрытия (Эскин–Окуньков) и переживает переход между ними. Не один слой и не другой, а их пересечение. Следствие: топологическая подпись — способ увидеть это общее.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "852c5f95-2a64-432c-bb48-93988230e704",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:33:00.000Z",
+   "last_edited_time": "2026-10-29T18:33:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Эскин–Окуньков",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Эскин–Окуньков",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ab5a4bec-c740-46db-8721-ab232b00d4bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:33:00.000Z",
+   "last_edited_time": "2026-10-29T18:33:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Эскин–Окуньков, «Pillowcases and quasimodular forms» (arXiv:math/0505545) — референс добавлен шестым пунктом.\nPillowcase — это буквально подушка: тор, сложенный пополам. Двойное накрытие получается, когда берёшь две копии и склеиваешь их вдоль разрезов. У Эскина–Окунькова монодромия ветвящегося накрытия порождает квазимодулярные формы: поворот при обходе дефекта становится числом, которое можно посчитать.\nСвязь с проверяемым шагом: инвариант — это то, что монодромия оставляет после всех обходов. Это ровно проверяемый шаг в их языке.\nВажная пометка: «пересечение двух слоёв» — это интерпретация из нашего разговора, а не утверждение Эскина–Окунькова. Их работа — про ветвящиеся накрытия и квазимодулярные формы, а не про браны D4-NS5.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Эскин–Окуньков, «Pillowcases and quasimodular forms» (arXiv:math/0505545) — референс добавлен шестым пунктом.\nPillowcase — это буквально подушка: тор, сложенный пополам. Двойное накрытие получается, когда берёшь две копии и склеиваешь их вдоль разрезов. У Эскина–Окунькова монодромия ветвящегося накрытия порождает квазимодулярные формы: поворот при обходе дефекта становится числом, которое можно посчитать.\nСвязь с проверяемым шагом: инвариант — это то, что монодромия оставляет после всех обходов. Это ровно проверяемый шаг в их языке.\nВажная пометка: «пересечение двух слоёв» — это интерпретация из нашего разговора, а не утверждение Эскина–Окунькова. Их работа — про ветвящиеся накрытия и квазимодулярные формы, а не про браны D4-NS5.",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🛏️"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "99d44e7e-762d-470b-b336-7888ba7baadb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:04:00.000Z",
+   "last_edited_time": "2026-10-29T18:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Референсы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Референсы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c388a147-6905-4cab-bbaf-f9c11aed38e3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:04:00.000Z",
+   "last_edited_time": "2026-10-29T18:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Witten, Edward. «Fivebranes and Knots». arXiv:1101.3216. (Про кобордизм между узлами как довод за физический смысл хомологии Хованова; D4-браны между NS5-бранами при подъёме в M-теорию становятся одной M5-браной на голоморфной кривой Зайберга–Виттена.)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Witten, Edward. «Fivebranes and Knots». arXiv:1101.3216. (Про кобордизм между узлами как довод за физический смысл хомологии Хованова; D4-браны между NS5-бранами при подъёме в M-теорию становятся одной M5-браной на голоморфной кривой Зайберга–Виттена.)",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "eed2276f-196c-4e61-90d8-7d6d6ea528b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:04:00.000Z",
+   "last_edited_time": "2026-10-29T18:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ooguri, Hirosi; Vafa, Cumrun. «Knot Invariants and Topological Strings». arXiv:hep-th/9912123. (Инварианты узлов из топологических струн.)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ooguri, Hirosi; Vafa, Cumrun. «Knot Invariants and Topological Strings». arXiv:hep-th/9912123. (Инварианты узлов из топологических струн.)",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fcb2f1f1-c165-44ca-bbd0-6bd6beb8a5b1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:04:00.000Z",
+   "last_edited_time": "2026-10-29T18:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Gukov, Sergei; Schwarz, Albert; Vafa, Cumrun. «Khovanov-Rozansky Homology and Topological Strings». arXiv:hep-th/0412243. (Хомология Хованова–Розанского как спектр BPS-состояний.)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Gukov, Sergei; Schwarz, Albert; Vafa, Cumrun. «Khovanov-Rozansky Homology and Topological Strings». arXiv:hep-th/0412243. (Хомология Хованова–Розанского как спектр BPS-состояний.)",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6968cba9-5b38-439a-ae71-c660f32fad72",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:04:00.000Z",
+   "last_edited_time": "2026-10-29T18:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Witten, Edward. «Quantum Field Theory and the Jones Polynomial». Communications in Mathematical Physics, 1989. (Оригинальная работа про полином Джонса и квантовую теорию поля — основа всего направления.)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Witten, Edward. «Quantum Field Theory and the Jones Polynomial». Communications in Mathematical Physics, 1989. (Оригинальная работа про полином Джонса и квантовую теорию поля — основа всего направления.)",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1c2a5f9b-a60e-46d6-8b91-b4957630ed06",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:05:00.000Z",
+   "last_edited_time": "2026-10-29T18:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Виттен, Э. «Solutions of Four-Dimensional Field Theories via M Theory». hep-th/9703166. В этой работе D4-браны, натянутые между NS5-бранами, при подъёме в M-теорию становятся одной M5-браной на голоморфной кривой Зайберга–Виттена.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Виттен, Э. «Solutions of Four-Dimensional Field Theories via M Theory». hep-th/9703166. В этой работе D4-браны, натянутые между NS5-бранами, при подъёме в M-теорию становятся одной M5-браной на голоморфной кривой Зайберга–Виттена.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "45da8c1f-cf8e-4a1d-a20e-35e76da1ca68",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:28:00.000Z",
+   "last_edited_time": "2026-10-29T18:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Eskin, A. and Okounkov, A., «Pillowcases and quasimodular forms», arXiv:math/0505545.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Eskin, A. and Okounkov, A., «Pillowcases and quasimodular forms», arXiv:math/0505545.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "61358044-2aea-41e3-9c80-e5c4079f62fb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:40:00.000Z",
+   "last_edited_time": "2026-10-29T18:40:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Eskin, A., Okounkov, A. Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials. arXiv:math/0006171.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Eskin, A., Okounkov, A. Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials. arXiv:math/0006171.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "62eaa4f1-375f-4641-b290-521caaa04ed9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:42:00.000Z",
+   "last_edited_time": "2026-10-29T18:42:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Жао Х., Янь Т., Дун Ш. Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase. arXiv:2607.04266, 2026.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Жао Х., Янь Т., Дун Ш. Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase. arXiv:2607.04266, 2026.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d4d4dadf-9b12-4bb5-a2e7-28cf7b5503b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-812e-9c17-de3d31f5a61c"
+   },
+   "created_time": "2026-10-29T18:56:00.000Z",
+   "last_edited_time": "2026-10-29T18:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bhattacharjee, Amit Kumar. \"Controlling motile disclinations in a thick nematogenic material with an electric field.\" Scientific Reports 8 (2018). DOI: 10.1038/s41598-018-19891-0.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bhattacharjee, Amit Kumar. \"Controlling motile disclinations in a thick nematogenic material with an electric field.\" Scientific Reports 8 (2018). DOI: 10.1038/s41598-018-19891-0.",
+      "href": null
+     }
+    ],
+    "color": "default",
+    "list_format": "numbers"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 22
+}

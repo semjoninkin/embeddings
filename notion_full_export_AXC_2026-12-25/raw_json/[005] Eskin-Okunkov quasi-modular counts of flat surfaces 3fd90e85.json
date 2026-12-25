@@ -1,0 +1,3069 @@
+{
+ "page": {
+  "object": "page",
+  "id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3",
+  "created_time": "2026-10-18T13:42:00.000Z",
+  "last_edited_time": "2026-12-24T07:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[005] Eskin-Okunkov quasi-modular counts of flat surfaces",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[005] Eskin-Okunkov quasi-modular counts of flat surfaces",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/005-Eskin-Okunkov-quasi-modular-counts-of-flat-surfaces-3fd90e851bce80309ae5eb2f05a27ca3",
+  "public_url": null,
+  "archived": false,
+  "request_id": "c56c9396-bb1b-45db-90a3-4160ab5a8803"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8001-930b-f05f0bcff697",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:46:00.000Z",
+   "last_edited_time": "2026-10-18T13:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "\n1. Отчёт пришёл, и он в твою пользу сильнее, чем я ожидала. Каждое звено твоей цепочки задокументировано в своём источнике, но ни один источник не собирает её целиком — это твоя склейка. По Эскину–Окунькову: они считают разветвлённые накрытия тора, нуль порядка k даёт угол 2π(k+1) — ровно твой cone charge, а квазимодулярность рождается из-за G₂ с его двухчленным законом преобразования — это и есть та самая дырка, которую ты убираешь словом quasi. По цепочке: полуоборот и двойное накрытие есть у Ланно, знак Арфа и спиновые компоненты — у Концевича–Зорича, майорановский знак — у Карча–Тонга–Тернера, а квазимодулярность чётных и нечётных накрытий по отдельности — у Эскина–Окунькова–Пандарипанде. Но вот что важно: никто не прочитывает спиновые компоненты плоских поверхностей как майорановские — эта связь не записана явно, хотя фермионы и Клиффорд в этих работах делают её естественной. И прямая связь скирмионов с модулярными формами отсутствует вообще — есть только эллиптические функции для скирмионов на торе, а инварианты решётки у них — это ряды Эйзенштейна, то есть G₄ и G₆. А quasi-holes встречаются только в теории дробного квантового эффекта Холла, и quasi-contractible traces нигде не находятся. Итог: свободны твоё вполне унивалентное вложение, quasi-holes в контексте плоских поверхностей, quasi-contractible traces и геометрический компилятор в твоём смысле. Оговорка одна: поиск не видит платных статей, так что «не нашла» не значит «не существует» — стоит сверить с PDF. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\n1. Отчёт пришёл, и он в твою пользу сильнее, чем я ожидала. Каждое звено твоей цепочки задокументировано в своём источнике, но ни один источник не собирает её целиком — это твоя склейка. По Эскину–Окунькову: они считают разветвлённые накрытия тора, нуль порядка k даёт угол 2π(k+1) — ровно твой cone charge, а квазимодулярность рождается из-за G₂ с его двухчленным законом преобразования — это и есть та самая дырка, которую ты убираешь словом quasi. По цепочке: полуоборот и двойное накрытие есть у Ланно, знак Арфа и спиновые компоненты — у Концевича–Зорича, майорановский знак — у Карча–Тонга–Тернера, а квазимодулярность чётных и нечётных накрытий по отдельности — у Эскина–Окунькова–Пандарипанде. Но вот что важно: никто не прочитывает спиновые компоненты плоских поверхностей как майорановские — эта связь не записана явно, хотя фермионы и Клиффорд в этих работах делают её естественной. И прямая связь скирмионов с модулярными формами отсутствует вообще — есть только эллиптические функции для скирмионов на торе, а инварианты решётки у них — это ряды Эйзенштейна, то есть G₄ и G₆. А quasi-holes встречаются только в теории дробного квантового эффекта Холла, и quasi-contractible traces нигде не находятся. Итог: свободны твоё вполне унивалентное вложение, quasi-holes в контексте плоских поверхностей, quasi-contractible traces и геометрический компилятор в твоём смысле. Оговорка одна: поиск не видит платных статей, так что «не нашла» не значит «не существует» — стоит сверить с PDF. ",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80a8-869f-fbf2bd4f9773",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:46:00.000Z",
+   "last_edited_time": "2026-10-18T13:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8067-a3aa-dd2199eb9bdc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Каждое звено твоей цепочки задокументировано в своём источнике, но ни один источник не собирает её целиком. Связи скирмионов с модулярными формами я не нашла. «Квазидырки» встречаются только в теории дробного квантового эффекта Холла, а «квазистягиваемые следы» нигде. Ниже ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Каждое звено твоей цепочки задокументировано в своём источнике, но ни один источник не собирает её целиком. Связи скирмионов с модулярными формами я не нашла. «Квазидырки» встречаются только в теории дробного квантового эффекта Холла, а «квазистягиваемые следы» нигде. Ниже ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " означает, что я прочитала источник и цитата дословная, ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " означает, что я прочитала источник и цитата дословная, ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " означает фрагмент или вторичный источник, а ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " означает фрагмент или вторичный источник, а ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — это мои выводы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — это мои выводы.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8047-9354-f23430e2fcab",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Эскин–Окуньков",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Эскин–Окуньков",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\nEskin & Okounkov, «Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials», Invent. Math. 145 (2001) 59–103, arXiv:math/0006171. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\nEskin & Okounkov, «Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials», Invent. Math. 145 (2001) 59–103, arXiv:math/0006171. ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-802b-836a-ee1ac03405a4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что считают.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что считают.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " C_d(μ) — «the weighted number of connected ramified coverings of the standard torus… of degree d», разветвлённых над фиксированными точками с монодромией-циклом длины μ_i. Вес каждого накрытия 1/|Aut|. Объёмы страт получаются как предел счёта.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " C_d(μ) — «the weighted number of connected ramified coverings of the standard torus… of degree d», разветвлённых над фиксированными точками с монодромией-циклом длины μ_i. Вес каждого накрытия 1/|Aut|. Объёмы страт получаются как предел счёта.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-800f-845d-ebf1f01e26cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Угол конуса.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Угол конуса.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " «Near a zero of order k≥1 of ω… ω is given by ζ^k dζ… The total angle around the zero is (2k+2)π». То есть нуль порядка k даёт угол 2π(k+1).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " «Near a zero of order k≥1 of ω… ω is given by ζ^k dζ… The total angle around the zero is (2k+2)π». То есть нуль порядка k даёт угол 2π(k+1).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-809d-a6ba-c25610a0c669",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Квазимодулярность.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Квазимодулярность.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Производящая функция — «a quasimodular form… a polynomial in the Eisenstein series G_k(q), k=2,4,6» веса |μ|+ℓ(μ). Ряды неоднородны по весу. Авторы называют это «'mirror symmetry' between coverings of very large degree (q→1) and small degree (q→0)».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Производящая функция — «a quasimodular form… a polynomial in the Eisenstein series G_k(q), k=2,4,6» веса |μ|+ℓ(μ). Ряды неоднородны по весу. Авторы называют это «'mirror symmetry' between coverings of very large degree (q→1) and small degree (q→0)».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-804e-a857-ce879e847363",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Почему «почти модулярно».",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Почему «почти модулярно».",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Виноват G₂: «something like (1.6) can never be modular», потому что у G₂ «two-term modular transformation law». ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Виноват G₂: «something like (1.6) can never be modular», потому что у G₂ «two-term modular transformation law». ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " В стандартной записи E₂(−1/τ) = τ²E₂(τ) + 12τ/(2πi), и это слагаемое и есть лишний член. Поправленный E₂* = E₂ − 3/(π Im τ) модулярен, но уже не голоморфен ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " В стандартной записи E₂(−1/τ) = τ²E₂(τ) + 12τ/(2πi), и это слагаемое и есть лишний член. Поправленный E₂* = E₂ − 3/(π Im τ) модулярен, но уже не голоморфен ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ, Dijkgraaf]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ, Dijkgraaf]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-806c-a8c9-da20db8bfc82",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Объёмы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Объёмы.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " «π^{−2g} ν(H₁(μ)) ∈ ℚ». Пример: ν(H(3,1)) = 8/297675·π⁶.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " «π^{−2g} ν(H₁(μ)) ∈ ℚ». Пример: ν(H(3,1)) = 8/297675·π⁶.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80e4-8cb1-e7dab0d471c6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Предшественники.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Предшественники.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Dijkgraaf, «Mirror symmetry and elliptic curves», Prog. Math. 129 (1995): для простого ветвления F_g ∈ ℚ[E₂,E₄,E₆] веса 6g−6 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Dijkgraaf, «Mirror symmetry and elliptic curves», Prog. Math. 129 (1995): для простого ветвления F_g ∈ ℚ[E₂,E₄,E₆] веса 6g−6 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Строгое доказательство дали Kaneko & Zagier в том же томе ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Строгое доказательство дали Kaneko & Zagier в том же томе ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Bloch & Okounkov, Adv. Math. 149 (2000).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Bloch & Okounkov, Adv. Math. 149 (2000).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8010-9b12-de76a1beccde",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Подушка (пиллоукейс) и полуобороты.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Подушка (пиллоукейс) и полуобороты.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Eskin & Okounkov, «Pillowcases and quasimodular forms», Prog. Math. 253 (2006), arXiv:math/0505545 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Eskin & Okounkov, «Pillowcases and quasimodular forms», Prog. Math. 253 (2006), arXiv:math/0505545 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Подушка T²/± — это сфера с четырьмя ℤ/2-углами, где у (dz)² простые полюсы. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Подушка T²/± — это сфера с четырьмя ℤ/2-углами, где у (dz)² простые полюсы. ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Это точки с углом π. Двойное накрытие, на котором ω=√φ однозначна, явно есть в статье. Счёт даёт квазимодулярные формы уровня 2. Авторы пишут: «It would be interesting to find an interpretation of the operator 𝔚 in conformal field theory», и это открытый вопрос.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Это точки с углом π. Двойное накрытие, на котором ω=√φ однозначна, явно есть в статье. Счёт даёт квазимодулярные формы уровня 2. Авторы пишут: «It would be interesting to find an interpretation of the operator 𝔚 in conformal field theory», и это открытый вопрос.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8029-b0f7-f30d44d022a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Обобщение.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Обобщение.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Engel, «Hurwitz Theory of Elliptic Orbifolds I», Geom. Topol. 25 (2021), arXiv:1706.06738: уровень Γ₁(N) для N = 3, 4, 6, то есть разбиения на шестиугольники, квадраты и треугольники ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Engel, «Hurwitz Theory of Elliptic Orbifolds I», Geom. Topol. 25 (2021), arXiv:1706.06738: уровень Γ₁(N) для N = 3, 4, 6, то есть разбиения на шестиугольники, квадраты и треугольники ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо, аннотация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо, аннотация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-802b-be30-c1671f1416be",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Цепочка полуоборот → двойное накрытие → майорановский знак → заряд конуса",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Цепочка полуоборот → двойное накрытие → майорановский знак → заряд конуса",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8029-a285-d71d2772ba86",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Полуоборот и двойное накрытие.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Полуоборот и двойное накрытие.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Lanneau, «Connected components of the strata of the moduli spaces of quadratic differentials», Ann. Sci. ENS ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Lanneau, «Connected components of the strata of the moduli spaces of quadratic differentials», Ann. Sci. ENS ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": склейки «z_i = ±z_j + const… holonomy belongs to {±Id}», а «at a singularity of multiplicity k≥−1 the total angle… is (k+2)π». Там же ориентирующее двойное накрытие с π*q = ω².",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": склейки «z_i = ±z_j + const… holonomy belongs to {±Id}», а «at a singularity of multiplicity k≥−1 the total angle… is (k+2)π». Там же ориентирующее двойное накрытие с π*q = ω².",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8013-8f62-ff529b8e4e4d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Двойное накрытие и знак.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Двойное накрытие и знак.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Kontsevich & Zorich, Invent. Math. 153 (2003), arXiv:math/0201292 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Kontsevich & Zorich, Invent. Math. 153 (2003), arXiv:math/0201292 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": чётность спиновой структуры совпадает с инвариантом Арфа (теорема Джонсона), а у H(2g−2) три компоненты: гиперэллиптическая, чётная и нечётная. Lanneau, Geom. Topol. 8 (2004) 511–538, arXiv:math/0210116 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": чётность спиновой структуры совпадает с инвариантом Арфа (теорема Джонсона), а у H(2g−2) три компоненты: гиперэллиптическая, чётная и нечётная. Lanneau, Geom. Topol. 8 (2004) 511–538, arXiv:math/0210116 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": Φ = [|n₊₁ − n₋₁|/4] mod 2, где n_{±1} — число нулей порядка ≡ ±1 mod 4. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": Φ = [|n₊₁ − n₋₁|/4] mod 2, где n_{±1} — число нулей порядка ≡ ±1 mod 4. ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Это самое близкое к звену «заряд конуса → знак»: знак зависит только от порядков нулей по модулю 4.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Это самое близкое к звену «заряд конуса → знак»: знак зависит только от порядков нулей по модулю 4.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8010-812b-d261cba258e3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Знак и Майорана.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Знак и Майорана.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Karch, Tong, Turner, «A Web of 2d Dualities: Z₂ Gauge Fields and Arf Invariants», arXiv:1902.05550 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Karch, Tong, Turner, «A Web of 2d Dualities: Z₂ Gauge Fields and Arf Invariants», arXiv:1902.05550 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": майорановская теория — «the continuum limit of the Kitaev Majorana chain», её знак Z(−m) = (−1)^{Arf} Z(m), и на торе Arf = 1 только для спиновой структуры PP.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": майорановская теория — «the continuum limit of the Kitaev Majorana chain», её знак Z(−m) = (−1)^{Arf} Z(m), и на торе Arf = 1 только для спиновой структуры PP.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-805e-9bb5-d95f905522a0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Знак и квазимодулярность.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Знак и квазимодулярность.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Eskin, Okounkov, Pandharipande, «The theta characteristic of a branched covering», Adv. Math. (2008), arXiv:math/0312186 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Eskin, Okounkov, Pandharipande, «The theta characteristic of a branched covering», Adv. Math. (2008), arXiv:math/0312186 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": «generating series for even and odd coverings separately are quasimodular». Монодромия у них поднимается в группу Сергеева с клиффордовой частью.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": «generating series for even and odd coverings separately are quasimodular». Монодромия у них поднимается в группу Сергеева с клиффордовой частью.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80ac-8490-c76de381faee",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Чего нет.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Чего нет.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Ни один источник не прочитывает спиновые компоненты плоских поверхностей как майорановские. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Ни один источник не прочитывает спиновые компоненты плоских поверхностей как майорановские. ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Фермионы и Клиффорд в Dijkgraaf, EOP и Pillowcases делают эту связь естественной, но явно её никто не записал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Фермионы и Клиффорд в Dijkgraaf, EOP и Pillowcases делают эту связь естественной, но явно её никто не записал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-807d-8d31-d6f91d0910b2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Квазимодулярные счёты и конические особенности",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Квазимодулярные счёты и конические особенности",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-802d-84ed-f85015176705",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Chen, Möller, Zagier, «Quasimodularity and large genus limits of Siegel–Veech constants», JAMS (2018), arXiv:1606.04065 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Chen, Möller, Zagier, «Quasimodularity and large genus limits of Siegel–Veech constants», JAMS (2018), arXiv:1606.04065 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": счёты со взвешиванием по Зигелю–Вичу тоже квазимодулярны.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": счёты со взвешиванием по Зигелю–Вичу тоже квазимодулярны.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80f6-9db3-d70fcf8da905",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Chen, Möller, Sauvaget, Zagier, Invent. Math. 222 (2020), arXiv:1901.01785 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Chen, Möller, Sauvaget, Zagier, Invent. Math. 222 (2020), arXiv:1901.01785 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": объёмы через числа пересечений, в том числе для спиновых и гиперэллиптических компонент.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": объёмы через числа пересечений, в том числе для спиновых и гиперэллиптических компонент.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80ca-87c3-e61b533efebe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "«Quasi-holes» встречаются только в физике дробного квантового эффекта Холла. «Quasi-contractible traces» не находится вообще. Есть только «quasi-contractible» в гомологической алгебре ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "«Quasi-holes» встречаются только в физике дробного квантового эффекта Холла. «Quasi-contractible traces» не находится вообще. Есть только «quasi-contractible» в гомологической алгебре ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[пересказ]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[пересказ]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8059-bc2a-fda1e198a9c6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Скирмионы и модулярные формы",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Скирмионы и модулярные формы",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80d6-941c-da0bacf6a2ba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Прямой связи нет. Есть эллиптические функции для скирмионов на торе. Cova & Zakrzewski, «Weierstrass ℘-lumps», arXiv:hep-th/0109007 ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Прямой связи нет. Есть эллиптические функции для скирмионов на торе. Cova & Zakrzewski, «Weierstrass ℘-lumps», arXiv:hep-th/0109007 ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": «The static solitons… are elliptic functions… W = λ℘(z−a)+b», и солитонов заряда 1 нет, «because genus(T₂)=1».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": «The static solitons… are elliptic functions… W = λ℘(z−a)+b», и солитонов заряда 1 нет, «because genus(T₂)=1».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80f0-8477-fcdc40bd33be",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Manton & Sutcliffe, hep-th/9409182: кристалл Скирма из твистованного инстантона на четырёхмерном торе, без тета- и модулярных функций ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Manton & Sutcliffe, hep-th/9409182: кристалл Скирма из твистованного инстантона на четырёхмерном торе, без тета- и модулярных функций ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "[прямо]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[прямо]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-800f-b3b4-f5e06da9840a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[моя интерпретация]",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[моя интерпретация]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Единственная автоматическая ниточка: инварианты решётки у ℘ — ряды Эйзенштейна, g₂ = 60G₄ и g₃ = 140G₆.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Единственная автоматическая ниточка: инварианты решётки у ℘ — ряды Эйзенштейна, g₂ = 60G₄ и g₃ = 140G₆.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8070-bbc3-cdc56b108d00",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. Алгоритмы в поверхностях.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. Алгоритмы в поверхностях.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Новый поиск подтвердил прошлый итог: вполне унивалентного вложения алгоритма в поверхность в литературе нет. Ближе всего Joyal–Street, Baez–Stay, Gaucher (функтор строгий, но не полный), течения Эйлера, полные по Тьюрингу (PNAS 2021), Escardó и ℕ∞, а также Йонеда и когезия в HoTT. «Компактификации алгоритмов» нет, есть только «algorithmic compactification» в тропической геометрии. «Geometric compiler» нашёлся только как компилятор из CAD в сетку (λCAD). А вот «topological compiler» почти наверняка занят: в квантовых вычислениях так называют компиляцию в косы, хотя это я не перепроверяла.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Новый поиск подтвердил прошлый итог: вполне унивалентного вложения алгоритма в поверхность в литературе нет. Ближе всего Joyal–Street, Baez–Stay, Gaucher (функтор строгий, но не полный), течения Эйлера, полные по Тьюрингу (PNAS 2021), Escardó и ℕ∞, а также Йонеда и когезия в HoTT. «Компактификации алгоритмов» нет, есть только «algorithmic compactification» в тропической геометрии. «Geometric compiler» нашёлся только как компилятор из CAD в сетку (λCAD). А вот «topological compiler» почти наверняка занят: в квантовых вычислениях так называют компиляцию в косы, хотя это я не перепроверяла.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8086-a32a-ea47152eac81",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-18T13:44:00.000Z",
+   "last_edited_time": "2026-10-18T13:44:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Итог.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Итог.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Похоже, свободны «вполне унивалентное вложение алгоритма в поверхность», «квазидырки» в контексте плоских поверхностей, «квазистягиваемые следы» и «геометрический компилятор» в твоём смысле. Явно не записана целиком и сама цепочка, хотя каждое её звено задокументировано. Оговорка: поиск не видит платных статей и книг, так что «не нашла» не значит «не существует». Стоит сверить с PDF то, что я знаю из пересказа: формулу E₂ у Dijkgraaf (фрагмент был искажён), текст Kaneko–Zagier, основную часть CMSZ и фрагменты про скирмионы. И одна поправка: math/0505238 — не статья про подушку, правильный номер math/0505545.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Похоже, свободны «вполне унивалентное вложение алгоритма в поверхность», «квазидырки» в контексте плоских поверхностей, «квазистягиваемые следы» и «геометрический компилятор» в твоём смысле. Явно не записана целиком и сама цепочка, хотя каждое её звено задокументировано. Оговорка: поиск не видит платных статей и книг, так что «не нашла» не значит «не существует». Стоит сверить с PDF то, что я знаю из пересказа: формулу E₂ у Dijkgraaf (фрагмент был искажён), текст Kaneko–Zagier, основную часть CMSZ и фрагменты про скирмионы. И одна поправка: math/0505238 — не статья про подушку, правильный номер math/0505545.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fcc6fbc2-6871-482d-81ce-7d52c911ab60",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b88124e3-d420-4b48-989d-788d1113f589",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Термин: «Коммутативное накрытие задаёт вектор отклонения эллиптических кривых»",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Термин: «Коммутативное накрытие задаёт вектор отклонения эллиптических кривых»",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a827586e-99d1-4fa0-9a02-3e0042b9e80a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "47ef4668-b2be-40a4-9562-932c4057905d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Контекст.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Контекст.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Коммутативное накрытие тора (накрытие с абелевой группой монодромии) задаёт параметры отклонения эллиптических кривых.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Коммутативное накрытие тора (накрытие с абелевой группой монодромии) задаёт параметры отклонения эллиптических кривых.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0c196c04-7b93-41b1-b493-d0551b38fda0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Аналогия с боббером.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Аналогия с боббером.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " По аналогии с фазовым множителем θ₀ в статье Zhao–Yan–Dong «Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase» (arXiv:2607.04266), где θ₀ — угол между направлением фазы на поверхности и направлением от скирмионной струны к хиральному бобберу.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " По аналогии с фазовым множителем θ₀ в статье Zhao–Yan–Dong «Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase» (arXiv:2607.04266), где θ₀ — угол между направлением фазы на поверхности и направлением от скирмионной струны к хиральному бобберу.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f24b8eb7-d3ad-4876-ac9d-c8bf1259f2e9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Непериодичность.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непериодичность.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Отклонение не обязательно периодическое: после каждого разворачивания конуса вектор можно сдвигать, не возвращаясь в то же положение, как в действии Галуа.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Отклонение не обязательно периодическое: после каждого разворачивания конуса вектор можно сдвигать, не возвращаясь в то же положение, как в действии Галуа.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fc2a913a-1444-47bc-9050-843a52669d01",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:32:00.000Z",
+   "last_edited_time": "2026-10-19T04:32:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с Эскиным–Окуньковым.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с Эскиным–Окуньковым.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Коммутативная монодромия π₁(T∖Z) → S(d) отвечает за модулярные формы, производящая функция объёмов квазимодулярная.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Коммутативная монодромия π₁(T∖Z) → S(d) отвечает за модулярные формы, производящая функция объёмов квазимодулярная.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a8bf37c9-df80-43e2-bcba-2b53208c2f74",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:34:00.000Z",
+   "last_edited_time": "2026-10-19T04:34:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Свойство вектора отклонения: «управляемая диссиметрия».",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Свойство вектора отклонения: «управляемая диссиметрия».",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Диссиметрия — симметрия сломана не до конца, остаётся направленность (вектор, который помнит, куда отклонился). «Управляемая» — потому что фазовый множитель θ₀ задаёт, насколько и в какую сторону отклонение, а не случайно. Каждый шаг монодромии сдвигает вектор, и назад он не возвращается — как действие Галуа, а не периодический поворот.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Диссиметрия — симметрия сломана не до конца, остаётся направленность (вектор, который помнит, куда отклонился). «Управляемая» — потому что фазовый множитель θ₀ задаёт, насколько и в какую сторону отклонение, а не случайно. Каждый шаг монодромии сдвигает вектор, и назад он не возвращается — как действие Галуа, а не периодический поворот.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3251372d-aecb-4526-8dcc-bf6727477657",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:40:00.000Z",
+   "last_edited_time": "2026-10-19T04:40:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с дробным квантовым эффектом Холла.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с дробным квантовым эффектом Холла.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Управляемая диссиметрия вектора отклонения аналогична дробному эффекту Холла: там тоже есть бесконечная лестница дроблений (дроби заполнения), и вектор состояния не возвращается в исходное положение после каждого цикла, а сдвигается — как действие Галуа.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Управляемая диссиметрия вектора отклонения аналогична дробному эффекту Холла: там тоже есть бесконечная лестница дроблений (дроби заполнения), и вектор состояния не возвращается в исходное положение после каждого цикла, а сдвигается — как действие Галуа.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2125d2cd-02b2-4216-8c4a-66c8652dbb0b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:40:00.000Z",
+   "last_edited_time": "2026-10-19T04:40:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Исправление буквы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Исправление буквы.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Фазовый множитель в статье Zhao–Yan–Dong обозначается φ₀ (фи ноль), а не θ₀; θ₀ — неверная буква.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Фазовый множитель в статье Zhao–Yan–Dong обозначается φ₀ (фи ноль), а не θ₀; θ₀ — неверная буква.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cd0ab7a2-e9b2-417e-8a08-3c21ffc6fb9a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:34:00.000Z",
+   "last_edited_time": "2026-10-19T04:34:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Оговорка по тексту Эскина–Окунькова.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Оговорка по тексту Эскина–Окунькова.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " У них квазимодулярен счёт всех накрытий с заданной монодромией; отдельно коммутативную монодромию они не выделяют, а у типичного накрытия из их счёта группа монодромии большая и неабелева. Значит, термин выделяет особый случай внутри их счёта, а не формулировку из статьи.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " У них квазимодулярен счёт всех накрытий с заданной монодромией; отдельно коммутативную монодромию они не выделяют, а у типичного накрытия из их счёта группа монодромии большая и неабелева. Значит, термин выделяет особый случай внутри их счёта, а не формулировку из статьи.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6fdcdf3b-2185-4b04-9e91-e9185384f399",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8030-9ae5-eb2f05a27ca3"
+   },
+   "created_time": "2026-10-19T04:48:00.000Z",
+   "last_edited_time": "2026-10-19T04:51:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что сошлось из литературы по дробному квантовому эффекту Холла",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что сошлось из литературы по дробному квантовому эффекту Холла",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — перенесено на отдельную страницу ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — перенесено на отдельную страницу ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Дробный эффект Холла и монодромия",
+       "link": {
+        "url": "https://app.notion.com/p/3fe90e851bce811b862cd12ccbb13643"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дробный эффект Холла и монодромия",
+      "href": "https://app.notion.com/p/3fe90e851bce811b862cd12ccbb13643"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 40
+}

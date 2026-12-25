@@ -1,0 +1,115 @@
+# hofstadter_butterfly.py
+# Бабочка Хофштадтера: спектр оператора Харпера на квадратной решётке.
+#
+# Комментарии к смыслу построения:
+#   1. Оператор Харпера можно рассматривать как дискретный аналог
+#      самодуальной связности: магнитный поток через ячейку решётки
+#      входит в фазу перескока, то есть в дискретную связность.
+#      Это аналогия для визуализации, а не вычисленная связность
+#      Плебанского или твисторное преобразование.
+#   2. Спектр рассматривается как пакет данных: для каждого потока
+#      phi = p/q набор собственных значений энергии.
+#   3. Подсветка уровней при phi = 1/2, 1/3 и 2/5 обозначает «маски»:
+#      выделение отдельных сечений спектра среди остальных потоков.
+#      Она не вычисляет действие группы Галуа.
+#
+# Запуск: python3 hofstadter_butterfly.py
+# Результат: hofstadter_butterfly.png
+
+from fractions import Fraction
+from math import gcd
+
+import numpy as np
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+Q_MAX = 50
+N_K = 12  # число значений каждого квазиимпульса
+MASK_FLUXES = {Fraction(1, 2), Fraction(1, 3), Fraction(2, 5)}
+
+
+def harper_matrix(phi, kx, ky):
+    """Матрица Харпера q x q для потока phi = p/q и квазиимпульсов kx, ky."""
+    q = phi.denominator
+    p = phi.numerator
+    H = np.zeros((q, q), dtype=complex)
+    m = np.arange(q)
+    # Диагональ: перескоки вдоль одного направления с магнитной фазой.
+    np.fill_diagonal(H, 2.0 * np.cos(2.0 * np.pi * phi * m + ky))
+    # Перескоки вдоль другого направления.
+    for i in range(q - 1):
+        H[i, i + 1] += 1.0
+        H[i + 1, i] += 1.0
+    if q == 1:
+        # При q = 1 оба перескока замыкаются на тот же узел.
+        H[0, 0] += 2.0 * np.cos(kx)
+    else:
+        # Замыкание по границе магнитной ячейки с фазой kx.
+        H[q - 1, 0] += np.exp(1j * q * kx)
+        H[0, q - 1] += np.exp(-1j * q * kx)
+    return H
+
+
+def spectrum(phi):
+    """Все собственные значения энергии для потока phi по сетке квазиимпульсов."""
+    q = phi.denominator
+    ks = 2.0 * np.pi * np.arange(N_K) / (N_K * q)
+    energies = []
+    for kx in ks:
+        for ky in 2.0 * np.pi * np.arange(N_K) / N_K:
+            energies.append(np.linalg.eigvalsh(harper_matrix(phi, kx, ky)))
+    return np.concatenate(energies)
+
+
+def main():
+    fluxes = sorted({
+        Fraction(p, q)
+        for q in range(1, Q_MAX + 1)
+        for p in range(0, q + 1)
+        if gcd(p, q) == 1
+    })
+
+    xs, ys = [], []
+    mx, my = [], []
+    mask_counts = {}
+    for phi in fluxes:
+        e = spectrum(phi)
+        if phi in MASK_FLUXES:
+            mx.extend([float(phi)] * len(e))
+            my.extend(e)
+            mask_counts[str(phi)] = len(e)
+        else:
+            xs.extend([float(phi)] * len(e))
+            ys.extend(e)
+
+    fig, ax = plt.subplots(figsize=(10, 7), dpi=150)
+    ax.scatter(xs, ys, s=0.15, c="#1f3b73", marker=".", linewidths=0,
+               label="спектр оператора Харпера")
+    ax.scatter(mx, my, s=3.0, c="#e4572e", marker=".", linewidths=0,
+               label="«маски»: phi = 1/2, 1/3, 2/5", zorder=3)
+    ax.set_xlabel("магнитный поток phi = p/q")
+    ax.set_ylabel("энергия E")
+    ax.set_title("Бабочка Хофштадтера, q от 1 до 50")
+    ax.set_xlim(0, 1)
+    ax.legend(loc="upper right", markerscale=6)
+    fig.tight_layout()
+    fig.savefig("hofstadter_butterfly.png")
+
+    print("Число различных потоков phi = p/q при q от 1 до", Q_MAX, ":", len(fluxes))
+    print("Всего точек спектра:", len(xs) + len(mx))
+    print("Диапазон энергий:", float(min(min(ys), min(my))), "...",
+          float(max(max(ys), max(my))))
+    for name in ["1/2", "1/3", "2/5"]:
+        phi = Fraction(name)
+        e = spectrum(phi)
+        print("Маска phi =", name, ": q =", phi.denominator,
+              ", точек:", mask_counts[name],
+              ", энергия от", round(float(e.min()), 6),
+              "до", round(float(e.max()), 6))
+    print("Изображение сохранено: hofstadter_butterfly.png")
+
+
+if __name__ == "__main__":
+    main()

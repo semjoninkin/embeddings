@@ -1,0 +1,1059 @@
+{
+ "page": {
+  "object": "page",
+  "id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b",
+  "created_time": "2026-10-18T12:47:00.000Z",
+  "last_edited_time": "2026-12-24T07:30:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[004] Fully faithful embedding",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[004] Fully faithful embedding",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/004-Fully-faithful-embedding-3fd90e851bce8068b271fcd19ab4ea6b",
+  "public_url": null,
+  "archived": false,
+  "request_id": "e917ed67-475a-4bf0-88cc-e63c16b33b4e"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80d7-a1e6-c4f842bf880f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Готового языка для вполне унивалентного вложения алгоритма в поверхность или многообразие нет ни у Шульмана, ни в HoTT, ни в теории категорий. Ближе всего два реальных результата: дискретные типы вкладываются в «пространства» в когезивной теории типов, а прекатегория вкладывается в предпучки через Йонеду и пополнение Резка. Программ на входе нет ни там, ни там. Всё, что не помечено как пересказ, я прочитала в тексте сама.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Готового языка для вполне унивалентного вложения алгоритма в поверхность или многообразие нет ни у Шульмана, ни в HoTT, ни в теории категорий. Ближе всего два реальных результата: дискретные типы вкладываются в «пространства» в когезивной теории типов, а прекатегория вкладывается в предпучки через Йонеду и пополнение Резка. Программ на входе нет ни там, ни там. Всё, что не помечено как пересказ, я прочитала в тексте сама.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8006-b242-d50171a0f1cb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Шульман",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Шульман",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80ec-8c33-d8ae2781edcf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "«Brouwer's fixed-point theorem in real-cohesive homotopy type theory», arXiv:1509.07584, прочитаны введение и §§2–3. О цепочке из четырёх сопряжённых функторов Ловера: «p^* (hence also p^!) is fully faithful. The idea is that p_* finds the underlying set of a space, p^* equips a set with the discrete topology, and p^! equips it with the indiscrete topology». Модальность формы ʃ — только рефлектор, не вложение, и в статье доказано ʃ𝕊¹ = S¹. Самое важное для твоего вопроса: «a theorem in synthetic homotopy theory is a different statement about different objects than a theorem of the same name in classical homotopy theory», а слова «path» и «circle» в HoTT «have a priori nothing to do with their topological versions». Модальности ♭ и ♯ там «'reify' judgments involving crisp hypotheses», то есть слово «reify» Шульман употребляет сам.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "«Brouwer's fixed-point theorem in real-cohesive homotopy type theory», arXiv:1509.07584, прочитаны введение и §§2–3. О цепочке из четырёх сопряжённых функторов Ловера: «p^* (hence also p^!) is fully faithful. The idea is that p_* finds the underlying set of a space, p^* equips a set with the discrete topology, and p^! equips it with the indiscrete topology». Модальность формы ʃ — только рефлектор, не вложение, и в статье доказано ʃ𝕊¹ = S¹. Самое важное для твоего вопроса: «a theorem in synthetic homotopy theory is a different statement about different objects than a theorem of the same name in classical homotopy theory», а слова «path» и «circle» в HoTT «have a priori nothing to do with their topological versions». Модальности ♭ и ♯ там «'reify' judgments involving crisp hypotheses», то есть слово «reify» Шульман употребляет сам.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80a1-8591-e94c078c42e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Riehl & Shulman, «A type theory for synthetic ∞-categories», Higher Structures 1(1) (2017), arXiv:1705.07442. Направленная лемма Йонеды и такая фраза: «simplicial sets can then be embedded in the categorical direction as discrete simplicial spaces or in the spatial direction as constant simplicial spaces».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Riehl & Shulman, «A type theory for synthetic ∞-categories», Higher Structures 1(1) (2017), arXiv:1705.07442. Направленная лемма Йонеды и такая фраза: «simplicial sets can then be embedded in the categorical direction as discrete simplicial spaces or in the spatial direction as constant simplicial spaces».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-803f-982d-d1798ce3a3d6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Rijke, Shulman, Spitters, «Modalities in homotopy type theory», LMCS 16(1) (2020), arXiv:1706.07526: лексические модальности «correspond to subtoposes», то есть к геометрическим вложениям.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Rijke, Shulman, Spitters, «Modalities in homotopy type theory», LMCS 16(1) (2020), arXiv:1706.07526: лексические модальности «correspond to subtoposes», то есть к геометрическим вложениям.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-806c-9b74-f50dfd79799b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "«All (∞,1)-toposes have strict univalent universes», arXiv:1904.07004. HoTT здесь внутренний язык (∞,1)-топосов, утверждения о вложении в статье нет.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "«All (∞,1)-toposes have strict univalent universes», arXiv:1904.07004. HoTT здесь внутренний язык (∞,1)-топосов, утверждения о вложении в статье нет.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80a9-8915-ee5fcb39bc7b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пост в n-Category Café «Ternary Factorization Systems» (2010): любой функтор раскладывается как A → im₂(f) → im₁(f) → B, где последний шаг «full and faithful».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пост в n-Category Café «Ternary Factorization Systems» (2010): любой функтор раскладывается как A → im₂(f) → im₁(f) → B, где последний шаг «full and faithful».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8057-b3c6-edf220321828",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Вполне унивалентные вложения в HoTT",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Вполне унивалентные вложения в HoTT",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (книга HoTT, 2013; читала зеркала, а не PDF)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (книга HoTT, 2013; читала зеркала, а не PDF)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80bd-a96d-c5fed7433008",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Опр. 4.6.1: f — вложение, если ap_f:(x=y)→(f(x)=f(y)) — эквивалентность. То есть сохраняются все высшие пути.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Опр. 4.6.1: f — вложение, если ap_f:(x=y)→(f(x)=f(y)) — эквивалентность. То есть сохраняются все высшие пути.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8000-9028-d3b4c43f4b22",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Опр. 9.4.3: «If it is both [full and faithful] (hence each F_{a,b} is an equivalence) we say F is fully faithful». Вполне унивалентный функтор даёт биекцию на hom-множествах и сохраняет тождества и композицию.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Опр. 9.4.3: «If it is both [full and faithful] (hence each F_{a,b} is an equivalence) we say F is fully faithful». Вполне унивалентный функтор даёт биекцию на hom-множествах и сохраняет тождества и композицию.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8045-a0d9-ce493098b3cc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Лемма 9.4.7: для категорий слабая эквивалентность равна эквивалентности, хотя в обычной теории это равносильно аксиоме выбора, а «Here we have it for free».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Лемма 9.4.7: для категорий слабая эквивалентность равна эквивалентности, хотя в обычной теории это равносильно аксиоме выбора, а «Here we have it for free».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80e6-b8a8-df95f4c97afa",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Сл. 9.5.6: «The Yoneda embedding 𝐲 : A→Set^{A^op} is fully faithful».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Сл. 9.5.6: «The Yoneda embedding 𝐲 : A→Set^{A^op} is fully faithful».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80c9-bde4-ede68df3d972",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Теор. 9.9.5 (пополнение Резка): любая прекатегория слабо эквивалентна категории, и любой функтор в категорию единственным образом пропускается через неё.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Теор. 9.9.5 (пополнение Резка): любая прекатегория слабо эквивалентна категории, и любой функтор в категорию единственным образом пропускается через неё.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8013-ab76-f1fc9017b3ad",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Фреймворк для «алгоритма в поверхности»:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Фреймворк для «алгоритма в поверхности»:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " не нашла. Ближе всего Baez & Stay, «Physics, Topology, Logic and Computation: A Rosetta Stone», arXiv:0903.0340 (2009). Их таблица ставит в один ряд «morphism | process | cobordism | proof | program», то есть процесс, кобордизм, доказательство и программу, и объединяет их общим типом структуры, замкнутыми симметричными моноидальными категориями. Но вполне унивалентного функтора из программ в кобордизмы там нет. Функтор у них — «a picture, or 'representation', of C in D». «Holy Trinity» Харпера (2011) — это лозунг, а не функтор; знаю его из пересказа.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " не нашла. Ближе всего Baez & Stay, «Physics, Topology, Logic and Computation: A Rosetta Stone», arXiv:0903.0340 (2009). Их таблица ставит в один ряд «morphism | process | cobordism | proof | program», то есть процесс, кобордизм, доказательство и программу, и объединяет их общим типом структуры, замкнутыми симметричными моноидальными категориями. Но вполне унивалентного функтора из программ в кобордизмы там нет. Функтор у них — «a picture, or 'representation', of C in D». «Holy Trinity» Харпера (2011) — это лозунг, а не функтор; знаю его из пересказа.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8045-9b6c-f9b5f83510ab",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Вполне унивалентное вложение против реализации",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Вполне унивалентное вложение против реализации",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8034-b5ad-d945ad23a1f6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Плотные функторы (TAC 44(1)): каждый объект — канонический копредел образов F тогда и только тогда, когда нерв N_F вполне унивалентен. Вложение Йонеды плотно.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Плотные функторы (TAC 44(1)): каждый объект — канонический копредел образов F тогда и только тогда, когда нерв N_F вполне унивалентен. Вложение Йонеды плотно.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80e2-b23a-e197022bb296",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "nLab, «geometric embedding»: геометрический морфизм — вложение тогда и только тогда, когда f_* «full and faithful». Это подтопос пучков, рефлективная локализация.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "nLab, «geometric embedding»: геометрический морфизм — вложение тогда и только тогда, когда f_* «full and faithful». Это подтопос пучков, рефлективная локализация.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80a0-869e-d05650ab4134",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Lawvere, «Metric spaces, generalized logic, and closed categories» (1973; TAC Reprints 1, 2002): «This connection is more fruitful than a mere analogy, because it provides a sequence of mathematical theorems».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Lawvere, «Metric spaces, generalized logic, and closed categories» (1973; TAC Reprints 1, 2002): «This connection is more fruitful than a mere analogy, because it provides a sequence of mathematical theorems».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80a4-9239-cc58d0c7f536",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Из прошлого поиска: нерв сопряжён реализации, двойственность Исбелла, а геометрическая реализация sSet → Top строгая, но не полная.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Из прошлого поиска: нерв сопряжён реализации, двойственность Исбелла, а геометрическая реализация sSet → Top строгая, но не полная.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80c3-bc65-fbf10edfe9f3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Явнее всех противопоставление проводит Шульман: синтетические отождествления не равны топологическим путям. Формальной дихотомии «вполне унивалентное вложение против реификации» именно для алгоритмов я не нашла.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Явнее всех противопоставление проводит Шульман: синтетические отождествления не равны топологическим путям. Формальной дихотомии «вполне унивалентное вложение против реификации» именно для алгоритмов я не нашла.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8070-9c6e-d890d659de1e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8068-b271-fcd19ab4ea6b"
+   },
+   "created_time": "2026-10-18T12:47:00.000Z",
+   "last_edited_time": "2026-10-18T12:47:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пробелы:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пробелы:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " длинные страницы arXiv подгрузились не до конца. Schreiber dcct, книгу Риль и синтетическую дифференциальную геометрию я не открывала.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " длинные страницы arXiv подгрузились не до конца. Schreiber dcct, книгу Риль и синтетическую дифференциальную геометрию я не открывала.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 21
+}

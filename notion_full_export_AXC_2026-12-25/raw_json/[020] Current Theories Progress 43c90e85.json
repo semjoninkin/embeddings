@@ -1,0 +1,328 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43c90e85-1bce-818c-b463-e06f31725551",
+  "created_time": "2026-12-20T11:15:00.000Z",
+  "last_edited_time": "2026-12-24T07:34:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[020] Current Theories Progress",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[020] Current Theories Progress",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/020-Current-Theories-Progress-43c90e851bce818cb463e06f31725551",
+  "public_url": null,
+  "archived": false,
+  "request_id": "5689baee-5681-49a1-804b-198651ce9f7f"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-8141-9dc4-f6611aafa3c4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Сейчас в работе находятся пять теорий.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Сейчас в работе находятся пять теорий.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-8160-9591-f870c20e794d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Relational thermodynamics (реляционная термодинамика)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Relational thermodynamics (реляционная термодинамика)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-8131-931b-e2712e1a697d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Virtual reflection theory (теория виртуального отражения)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Virtual reflection theory (теория виртуального отражения)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-816a-be51-ddafb4362283",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Theory of semantic relativity (теория семантической относительности)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Theory of semantic relativity (теория семантической относительности)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-813d-9c21-cb513a0f2f58",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Langlands program with non-linear dynamics (программа Ленглендса с нелинейной динамикой)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Langlands program with non-linear dynamics (программа Ленглендса с нелинейной динамикой)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43c90e85-1bce-81b4-82b4-f2d812760934",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43c90e85-1bce-818c-b463-e06f31725551"
+   },
+   "created_time": "2026-12-20T11:15:00.000Z",
+   "last_edited_time": "2026-12-20T11:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hopfionic string theory (хопфионная теория струн). Черновик, ещё не завершён. Также называется skyrmionic string theory (скирмионная теория струн).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hopfionic string theory (хопфионная теория струн). Черновик, ещё не завершён. Также называется skyrmionic string theory (скирмионная теория струн).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 6
+}

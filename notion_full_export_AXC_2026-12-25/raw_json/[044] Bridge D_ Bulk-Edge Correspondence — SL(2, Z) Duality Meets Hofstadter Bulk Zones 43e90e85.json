@@ -1,0 +1,4548 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90",
+  "created_time": "2026-12-22T13:24:00.000Z",
+  "last_edited_time": "2026-12-24T07:46:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/044-Bridge-D-Bulk-Edge-Correspondence-SL-2-Z-Duality-Meets-Hofstadter-Bulk-Zones-43e90e851bce81b7b8d8f4eb5ad37d90",
+  "public_url": null,
+  "archived": false,
+  "request_id": "e26a491a-df41-44bb-9749-100294eab165"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-813b-84bf-e300a2ad2703",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "quote",
+   "quote": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: Index Hub — All Three Tests Completed (Bridge D1, D2, D3 Verified with Zero Free Parameters)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Status: Index Hub — All Three Tests Completed (Bridge D1, D2, D3 Verified with Zero Free Parameters)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\nThis hub tracks ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\nThis hub tracks ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge D",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bridge D",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", deepening ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", deepening ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8123-ab26-d9068d6771c7"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary",
+      "href": "https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " into the physical mechanism of ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " into the physical mechanism of ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "bulk–edge correspondence",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "bulk–edge correspondence",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": how ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": how ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8189-83e5-ce5831b9e74b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81c1-9dfd-cd838e1ed2ec",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Working Hypothesis (Bulk–Edge Correspondence)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Working Hypothesis (Bulk–Edge Correspondence)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ec-850f-edee1b7cf7e2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "From Pre-Root, Pre-Bridge 0, Bridge A, and Bridge C, we established a sharp spectral boundary:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "From Pre-Root, Pre-Bridge 0, Bridge A, and Bridge C, we established a sharp spectral boundary:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8192-9b8e-fbd1ccaa6f97",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Exact ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Exact ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " modular KMS ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " modular KMS ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "S",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "S",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-duality (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-duality (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "χ_a(i β / 2π) = ∑_b S_{ab} χ_b(i · 2π / β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "χ_a(i β / 2π) = ∑_b S_{ab} χ_b(i · 2π / β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", error ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", error ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1.02 × 10⁻¹⁵",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1.02 × 10⁻¹⁵",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") and Kitaev–Preskill topological entanglement entropy ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") and Kitaev–Preskill topological entanglement entropy ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "γ = ln(2) = (1/2) ln(|A_M|)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "γ = ln(2) = (1/2) ln(|A_M|)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " live ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " live ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "strictly on the gapless 1D chiral edge (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "strictly on the gapless 1D chiral edge (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "U(1)₄",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "U(1)₄",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " CFT)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " CFT)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8171-aac3-d6548de4ea63",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "The 2D bulk Harper–Hofstadter tight-binding partition function ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "The 2D bulk Harper–Hofstadter tight-binding partition function ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z_Hof(β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z_Hof(β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " is ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " is ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "entire and bounded",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "entire and bounded",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E ∈ [−4, +4]",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E ∈ [−4, +4]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), with no finite-",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), with no finite-",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " KMS poles and no ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " KMS poles and no ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "S",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "S",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-duality.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-duality.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81f8-b972-c5dbd834932d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Working Hypothesis (Unverified as a Whole; Testing in Three Steps):",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Working Hypothesis (Unverified as a Whole; Testing in Three Steps):",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\nThe gapless 1D chiral ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\nThe gapless 1D chiral ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " KMS edge and the gapped 2D Hofstadter bulk Chern zones meet exclusively through ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " KMS edge and the gapped 2D Hofstadter bulk Chern zones meet exclusively through ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "topological bulk–edge correspondence",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "topological bulk–edge correspondence",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ": open-boundary chiral edge modes traverse every bulk Chern gap with net chirality ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ": open-boundary chiral edge modes traverse every bulk Chern gap with net chirality ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "N_R − N_L = ∑ C_n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "N_R − N_L = ∑ C_n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", linearize in the infrared into the ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", linearize in the infrared into the ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "c = 1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "c = 1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " chiral edge CFT carrying ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " chiral edge CFT carrying ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " KMS duality, and encounter an honest lattice UV cutoff at ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " KMS duality, and encounter an honest lattice UV cutoff at ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "T ~ Δ_gap",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "T ~ Δ_gap",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8119-bc0d-ff201226fd02",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81c4-bee2-f3fb6be7d528",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Bridge D Test Index (D1 – D3)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Bridge D Test Index (D1 – D3)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-819c-85f2-f62fce2ebc3e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge D1 — Open-Boundary Hofstadter Cylinder & Chiral Edge Modes (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bridge D1 — Open-Boundary Hofstadter Cylinder & Chiral Edge Modes (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: Completed",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Status: Completed",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-810c-a6ac-f25899fb24e0",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-819c-85f2-f62fce2ebc3e"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:24:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Page: ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Page: ",
+        "href": null
+       },
+       {
+        "type": "mention",
+        "mention": {
+         "type": "page",
+         "page": {
+          "id": "43e90e85-1bce-81e2-b087-f84ba7686d8f"
+         }
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes",
+        "href": "https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f"
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81ae-9b1a-f44f22cc35bb",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-819c-85f2-f62fce2ebc3e"
+     },
+     "created_time": "2026-12-22T13:35:00.000Z",
+     "last_edited_time": "2026-12-22T13:35:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Analysis note (unverified hypothesis): ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Analysis note (unverified hypothesis): ",
+        "href": null
+       },
+       {
+        "type": "mention",
+        "mention": {
+         "type": "page",
+         "page": {
+          "id": "43e90e85-1bce-81c3-8d00-d0311cd360f2"
+         }
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States",
+        "href": "https://app.notion.com/p/43e90e851bce81c38d00d0311cd360f2"
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8169-8a83-d3d98e7a54e5",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-819c-85f2-f62fce2ebc3e"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:24:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Summary:",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Summary:",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " Exact ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " Exact ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "L_x = 80",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "L_x = 80",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " cylinder spectrum at ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " cylinder spectrum at ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Φ = 1/4, 1/8",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Φ = 1/4, 1/8",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "t_x = t_y = 1",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "t_x = t_y = 1",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", zero free parameters): ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", zero free parameters): ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "0",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "0",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " bulk states inside the 1st Chern gap, localized Left/Right chiral edge modes (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " bulk states inside the 1st Chern gap, localized Left/Right chiral edge modes (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "W = 99.99%–100.00%",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "W = 99.99%–100.00%",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "), net chirality ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "), net chirality ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "±1 = |C₀|",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "±1 = |C₀|",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", and IR chiral edge ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", and IR chiral edge ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "SL(2, ℤ)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "SL(2, ℤ)",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "S",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "S",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "-duality verified to ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "-duality verified to ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "5.57 × 10⁻¹⁶",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "5.57 × 10⁻¹⁶",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Φ = 1/4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Φ = 1/4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") and ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") and ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "1.59 × 10⁻¹⁵",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "1.59 × 10⁻¹⁵",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Φ = 1/8",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Φ = 1/8",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "), with lattice UV cutoff at ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "), with lattice UV cutoff at ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Δ_gap ≈ 1.2–1.4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Δ_gap ≈ 1.2–1.4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ".",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ".",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8196-a57a-c154d61f136e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge D2 — Edge Thermal & Peschel von Neumann Entropy vs. Chiral ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bridge D2 — Edge Thermal & Peschel von Neumann Entropy vs. Chiral ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " KMS (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " KMS (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: Completed",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Status: Completed",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8126-bdf8-d16f60ce22a2",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8196-a57a-c154d61f136e"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:28:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Page: ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Page: ",
+        "href": null
+       },
+       {
+        "type": "mention",
+        "mention": {
+         "type": "page",
+         "page": {
+          "id": "43e90e85-1bce-8163-b6eb-e5d3bf730483"
+         }
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "[044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy",
+        "href": "https://app.notion.com/p/43e90e851bce8163b6ebe5d3bf730483"
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-814c-9c94-fc86e1461641",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8196-a57a-c154d61f136e"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:28:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Summary:",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Summary:",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " Exact Peschel area-law entanglement entropy gives ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " Exact Peschel area-law entanglement entropy gives ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "γ_free = 0",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "γ_free = 0",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "−1.43 × 10⁻⁴",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "−1.43 × 10⁻⁴",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " at ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " at ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Φ = 1/4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Φ = 1/4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "−7.23 × 10⁻⁶",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "−7.23 × 10⁻⁶",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " at ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " at ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Φ = 1/8",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Φ = 1/8",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "), and lattice chiral edge thermal entropy matches ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "), and lattice chiral edge thermal entropy matches ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "c = 1",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "c = 1",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "U(1)₁",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(1)₁",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "γ = 0",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "γ = 0",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") KMS to ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") KMS to ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "0.5%",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "0.5%",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", cleanly proving that the ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", cleanly proving that the ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "−ln(2)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "−ln(2)",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " Kitaev–Preskill shift belongs strictly to interacting ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " Kitaev–Preskill shift belongs strictly to interacting ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "U(1)₄",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(1)₄",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "|A_M| = 4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "|A_M| = 4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") topological order rather than free hopping.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") topological order rather than free hopping.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8187-b23c-ddb429059c51",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Bridge D3 — Li–Haldane Entanglement Spectrum (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Bridge D3 — Li–Haldane Entanglement Spectrum (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: Completed",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Status: Completed",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81a0-8f82-fcc5c5ca4874",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8187-b23c-ddb429059c51"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:31:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Page: ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Page: ",
+        "href": null
+       },
+       {
+        "type": "mention",
+        "mention": {
+         "type": "page",
+         "page": {
+          "id": "43e90e85-1bce-8199-b9f2-ce2d2869373b"
+         }
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "[044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting",
+        "href": "https://app.notion.com/p/43e90e851bce8199b9f2ce2d2869373b"
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81f5-a339-fe656543d9eb",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8187-b23c-ddb429059c51"
+     },
+     "created_time": "2026-12-22T13:33:00.000Z",
+     "last_edited_time": "2026-12-22T13:33:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Analysis note (unverified hypothesis): ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Analysis note (unverified hypothesis): ",
+        "href": null
+       },
+       {
+        "type": "mention",
+        "mention": {
+         "type": "page",
+         "page": {
+          "id": "43e90e85-1bce-8190-b59a-cdebd758788c"
+         }
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS",
+        "href": "https://app.notion.com/p/43e90e851bce8190b59acdebd758788c"
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-817e-abdc-f759e283c234",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-8187-b23c-ddb429059c51"
+     },
+     "created_time": "2026-12-22T13:24:00.000Z",
+     "last_edited_time": "2026-12-22T13:31:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Summary:",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": true,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Summary:",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " Exact Peschel entanglement spectrum across the half-cylinder cut reproduces a single chiral crossing at ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " Exact Peschel entanglement spectrum across the half-cylinder cut reproduces a single chiral crossing at ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "ξ = 0",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ξ = 0",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "|chirality| = 1 = |C₀|",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "|chirality| = 1 = |C₀|",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") and the exact ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") and the exact ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "c = 1",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "c = 1",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " chiral oscillator partition counting ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " chiral oscillator partition counting ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "1, 1, 2, 3, 5, 7, 11",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "1, 1, 2, 3, 5, 7, 11",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "ΔK = 0..6",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ΔK = 0..6",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "), while cleanly separating the 1-sector free Chern insulator (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "), while cleanly separating the 1-sector free Chern insulator (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "U(1)₁",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(1)₁",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") from the 4-sector interacting ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") from the 4-sector interacting ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "U(1)₄",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U(1)₄",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "|A_M| = 4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "|A_M| = 4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "h_a = 0, 1/8, 1/2, 1/8",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "h_a = 0, 1/8, 1/2, 1/8",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ") KMS theory.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ") KMS theory.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b2-914f-cf18fa527ed0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-817a-b63e-ca9f9a424e26",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Related Pages",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Related Pages",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8123-9ddb-f714cd3610f4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-23T07:40:00.000Z",
+   "last_edited_time": "2026-12-23T07:40:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-818d-a495-df8969cf815a"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24",
+      "href": "https://app.notion.com/p/43f90e851bce818da495df8969cf815a"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-81c7-a51b-c4859a4fd1c1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-23T07:30:00.000Z",
+   "last_edited_time": "2026-12-23T07:30:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43f90e85-1bce-815a-bd8f-c84bfee50506"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)",
+      "href": "https://app.notion.com/p/43f90e851bce815abd8fc84bfee50506"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8122-b19f-fbe1a17e2a93",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:28:00.000Z",
+   "last_edited_time": "2026-12-22T14:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-817a-8137-ce1bedfde2c4"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure",
+      "href": "https://app.notion.com/p/43e90e851bce817a8137ce1bedfde2c4"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-814a-849a-f40cee000b8d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:25:00.000Z",
+   "last_edited_time": "2026-12-22T14:25:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81c8-8c70-feb31daee014"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24",
+      "href": "https://app.notion.com/p/43e90e851bce81c88c70feb31daee014"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ef-bea3-fb15ec96c242",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:21:00.000Z",
+   "last_edited_time": "2026-12-22T14:21:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-814b-9770-cb48856aa7fa"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex",
+      "href": "https://app.notion.com/p/43e90e851bce814b9770cb48856aa7fa"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-818a-a521-f42d3eeea677",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:14:00.000Z",
+   "last_edited_time": "2026-12-22T14:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81f6-86ea-d2232cd6dc60"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition",
+      "href": "https://app.notion.com/p/43e90e851bce81f686ead2232cd6dc60"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8100-af7f-d6b1a5730502",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:10:00.000Z",
+   "last_edited_time": "2026-12-22T14:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-818d-8e62-f5655c0d639f"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge H: Jacobi Identities and Theta Functions",
+      "href": "https://app.notion.com/p/43e90e851bce818d8e62f5655c0d639f"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8157-86c3-f4782f568155",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:05:00.000Z",
+   "last_edited_time": "2026-12-22T14:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-814e-f88d8248021e"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series",
+      "href": "https://app.notion.com/p/43e90e851bce815f814ef88d8248021e"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81bf-bdfb-d31febbe5828",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:37:00.000Z",
+   "last_edited_time": "2026-12-22T13:37:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8130-adbb-d6bb69a52568"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry",
+      "href": "https://app.notion.com/p/43e90e851bce8130adbbd6bb69a52568"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8180-a5d9-c5f657811e74",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:55:00.000Z",
+   "last_edited_time": "2026-12-22T13:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-819a-a781-f19da27a8739"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search",
+      "href": "https://app.notion.com/p/43e90e851bce819aa781f19da27a8739"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8102-a60d-c1dceb2eda5b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:48:00.000Z",
+   "last_edited_time": "2026-12-22T13:48:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-814a-aeb4-cfe08a221126"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair",
+      "href": "https://app.notion.com/p/43e90e851bce814aaeb4cfe08a221126"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8135-8361-c2706a7dda0b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:55:00.000Z",
+   "last_edited_time": "2026-12-22T13:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8156-9e0d-fd19f1e1ca1b"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator",
+      "href": "https://app.notion.com/p/43e90e851bce81569e0dfd19f1e1ca1b"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81af-b13c-eab3a4cf6a1f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:55:00.000Z",
+   "last_edited_time": "2026-12-22T13:55:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8180-8e82-e6d7823b6fc3"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin",
+      "href": "https://app.notion.com/p/43e90e851bce81808e82e6d7823b6fc3"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8101-9cef-f607e973a3b0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:59:00.000Z",
+   "last_edited_time": "2026-12-22T13:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-815f-b871-f4e119e20c17"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange",
+      "href": "https://app.notion.com/p/43e90e851bce815fb871f4e119e20c17"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-816f-864f-f474bb491d7f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T14:01:00.000Z",
+   "last_edited_time": "2026-12-22T14:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8149-b5e7-db11f4168396"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding",
+      "href": "https://app.notion.com/p/43e90e851bce8149b5e7db11f4168396"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-818f-b4ad-f42de9f8d7f5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:35:00.000Z",
+   "last_edited_time": "2026-12-22T13:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81c3-8d00-d0311cd360f2"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States",
+      "href": "https://app.notion.com/p/43e90e851bce81c38d00d0311cd360f2"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8119-af6d-f317c1a3ef51",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:33:00.000Z",
+   "last_edited_time": "2026-12-22T13:33:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8190-b59a-cdebd758788c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS",
+      "href": "https://app.notion.com/p/43e90e851bce8190b59acdebd758788c"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e5-9258-f7978425a8de",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:31:00.000Z",
+   "last_edited_time": "2026-12-22T13:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8199-b9f2-ce2d2869373b"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting",
+      "href": "https://app.notion.com/p/43e90e851bce8199b9f2ce2d2869373b"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b9-9d0f-cbccb790837e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:28:00.000Z",
+   "last_edited_time": "2026-12-22T13:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8163-b6eb-e5d3bf730483"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy",
+      "href": "https://app.notion.com/p/43e90e851bce8163b6ebe5d3bf730483"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8125-bb61-c1b497fa1375",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81e2-b087-f84ba7686d8f"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes",
+      "href": "https://app.notion.com/p/43e90e851bce81e2b087f84ba7686d8f"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-818c-b8b5-dddddcc98ee2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8123-ab26-d9068d6771c7"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary",
+      "href": "https://app.notion.com/p/43e90e851bce8123ab26d9068d6771c7"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8198-8f8a-cc1f494d6fe2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-b421-d26722dd1cf2"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge B: V_odd Galois Motive and Automorphic Form",
+      "href": "https://app.notion.com/p/43e90e851bce81bab421d26722dd1cf2"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e5-beff-c728518f6cdf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8173-84b5-dd93f5bb6b1b"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3",
+      "href": "https://app.notion.com/p/43e90e851bce817384b5dd93f5bb6b1b"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8120-adc6-e5d391aae53f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81ba-bc54-d77c13df4768"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[041] Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy",
+      "href": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8131-a846-d68cff2f284c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8196-8e14-f4faae634187"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS",
+      "href": "https://app.notion.com/p/43e90e851bce81968e14f4faae634187"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e8-8cbc-fb56dab9f9be",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-22T13:24:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81a2-8fc8-f0f0db1de201"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[042] Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison",
+      "href": "https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81e2-b087-f84ba7686d8f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:17:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8163-b6eb-e5d3bf730483",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:27:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8199-b9f2-ce2d2869373b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90"
+   },
+   "created_time": "2026-12-22T13:30:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 51
+}

@@ -1,0 +1,693 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40890e85-1bce-813f-ad2d-d844e87f4bcb",
+  "created_time": "2026-10-29T06:56:00.000Z",
+  "last_edited_time": "2026-10-29T06:56:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Скирмионы как физическая реализация грамматики ручек",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Скирмионы как физическая реализация грамматики ручек",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/40890e851bce813fad2dd844e87f4bcb",
+  "public_url": null,
+  "archived": false,
+  "request_id": "8726d880-fb26-4eb9-a64d-0b02bac3b692"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "ba5be958-4cb7-41ef-bfe4-377c821fd219",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1bbb33a9-8480-4ef8-8569-fd7856513985",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Рабочая заметка. Это непроверенная гипотеза автора, а не доказанная математика.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Рабочая заметка. Это непроверенная гипотеза автора, а не доказанная математика.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bdfafa00-6d51-4e6e-8513-06198977c001",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Скирмион — топологический дефект",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Скирмион — топологический дефект",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a93f1912-1eb1-4753-970e-8b2ddb049fe1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Его стабильность задаётся топологическим зарядом, а не энергией; развязать его можно только через сингулярность.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Его стабильность задаётся топологическим зарядом, а не энергией; развязать его можно только через сингулярность.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1d87f3f3-93d9-4914-aea9-d2b6bed49811",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Это та же логика, что у кодов Китаева с анионами: информация живёт в топологии, а не в состоянии.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Это та же логика, что у кодов Китаева с анионами: информация живёт в топологии, а не в состоянии.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5262f6e6-d2b9-4d48-9e5f-e0bdf0d7f92d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Боббер Жао — скирмион на латисе",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Боббер Жао — скирмион на латисе",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "847eeb93-77ed-406e-929e-59710a86ac44",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Латис даёт символическое кодирование; грамматика слов говорит, какие конфигурации скирмионов реализуемы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Латис даёт символическое кодирование; грамматика слов говорит, какие конфигурации скирмионов реализуемы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a99eca1f-1eff-4020-9e38-0112b36fac4d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Скирмионы — физическая реализация той же грамматики, что и коды Китаева, только в магнитных материалах вместо кубитов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Скирмионы — физическая реализация той же грамматики, что и коды Китаева, только в магнитных материалах вместо кубитов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3cac0df8-cf12-4c02-b136-a98c34b9429e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Дробный угол",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Дробный угол",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d6729af2-ce48-4781-87bb-bc9d8b2fde9f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дробный угол дефекта задаёт дробный спин и дробный заряд (стандартно в теории скирмионов).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дробный угол дефекта задаёт дробный спин и дробный заряд (стандартно в теории скирмионов).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c6999a7d-ad86-41fc-b4d4-a5b3441fa209",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Грамматика слов должна показывать, какие дробные углы реализуемы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Грамматика слов должна показывать, какие дробные углы реализуемы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4ea70e4d-4d5e-405b-b23f-66da16f80a10",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Угол больше двух пи живёт вне диаграммы Фарея — это гипотеза, не теорема.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Угол больше двух пи живёт вне диаграммы Фарея — это гипотеза, не теорема.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2eaca12f-86fd-4d14-a259-7da89507bc6b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c004ab23-d227-46eb-b57f-39f4943c457b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-813f-ad2d-d844e87f4bcb"
+   },
+   "created_time": "2026-10-29T06:56:00.000Z",
+   "last_edited_time": "2026-10-29T06:56:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Предсказывает ли грамматика, какие конфигурации скирмионов (бобберы, сцепление со струной) реализуемы экспериментально?",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Предсказывает ли грамматика, какие конфигурации скирмионов (бобберы, сцепление со струной) реализуемы экспериментально?",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 14
+}

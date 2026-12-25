@@ -1,0 +1,1109 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40b90e85-1bce-8140-8766-ca63fa2e144f",
+  "created_time": "2026-11-01T23:01:00.000Z",
+  "last_edited_time": "2026-12-24T07:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[010] Минимальные поверхности, двойные накрытия и хопфионы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[010] Минимальные поверхности, двойные накрытия и хопфионы",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/010-40b90e851bce81408766ca63fa2e144f",
+  "public_url": null,
+  "archived": false,
+  "request_id": "12719b97-7156-4fd4-adcc-a68effebe332"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "5646cd97-6d93-4931-bbfc-c3e3b48989a9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связанные страницы: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связанные страницы: ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "40b90e85-1bce-8165-bff9-c9f206a7a134"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Helicity and twisted Seifert surfaces",
+      "href": "https://app.notion.com/p/40b90e851bce8165bff9c9f206a7a134"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " · ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " · ",
+      "href": null
+     },
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "40a90e85-1bce-819a-99b2-f91d11e728c9"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "KMS energy states",
+      "href": "https://app.notion.com/p/40a90e851bce819a99b2f91d11e728c9"
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fb45234e-f4d5-4093-ab4d-33e292d08c12",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Хопфион как трубка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Хопфион как трубка",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e2fba7ab-c0b8-4e5d-b5b5-983ef60aaf8e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Hopfion — струноподобный солитон: его положение задаётся замкнутой кривой (прообраз точки, противоположной вакууму), вокруг которой на рисунках — трубка (Sutcliffe, arXiv:0705.1468; Battye–Sutcliffe, hep-th/9808129).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Hopfion — струноподобный солитон: его положение задаётся замкнутой кривой (прообраз точки, противоположной вакууму), вокруг которой на рисунках — трубка (Sutcliffe, arXiv:0705.1468; Battye–Sutcliffe, hep-th/9808129).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "46752117-c250-4cd1-b9ef-93ee0e0f5df5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В сечении трубки — baby skyrmion, фаза закручивается вдоль кривой; Q = nm.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В сечении трубки — baby skyrmion, фаза закручивается вдоль кривой; Q = nm.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e1ebd8eb-3bb3-4c03-8f92-a181b58f401f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Hopf charge = linking number двух прообразов — инвариант зацепления (helicity).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Hopf charge = linking number двух прообразов — инвариант зацепления (helicity).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5a13c19a-aaab-4a10-b081-c52361dd014c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Минимальные поверхности как матрица вихря",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Минимальные поверхности как матрица вихря",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0f833959-c1a7-44af-bfd2-236cc1fcbca3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Zuccher & Ricca, «Creation of quantum knots and links driven by minimal surfaces» (JFM 942, A8, 2022): в расчётах Gross–Pitaevskii изофазовые поверхности — Seifert surfaces вихревого узла.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Zuccher & Ricca, «Creation of quantum knots and links driven by minimal surfaces» (JFM 942, A8, 2022): в расчётах Gross–Pitaevskii изофазовые поверхности — Seifert surfaces вихревого узла.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "51400e20-ff6c-4e96-9cd1-f0e1e2703c7b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Площадь минимальной изофазовой поверхности монотонно падает, моменты reconnection совпадают с её критическими точками.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Площадь минимальной изофазовой поверхности монотонно падает, моменты reconnection совпадают с её критическими точками.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "774bdc84-08d5-4849-ba3e-791c66fd34e8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В статье речь о квантовых вихрях в модели GP (сверхтекучая жидкость/BEC); «зародыш вихрей» — формулировка заголовка, а не отдельная теорема.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В статье речь о квантовых вихрях в модели GP (сверхтекучая жидкость/BEC); «зародыш вихрей» — формулировка заголовка, а не отдельная теорема.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8f6b2a77-04ff-4a7c-8d18-cec5cf46d456",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Двойное разветвлённое накрытие",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Двойное разветвлённое накрытие",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cd76ca0d-86eb-4fc4-a007-185f3716c803",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Гипотеза Ким: double branched covering превращает минимальную поверхность в закрученную трубку — твист несёт накрытие, база остаётся почти плоской.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Гипотеза Ким: double branched covering превращает минимальную поверхность в закрученную трубку — твист несёт накрытие, база остаётся почти плоской.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bb517e4f-54b3-4c2e-bbe0-fed7dafc1949",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Eskin–Okounkov используют разветвлённые накрытия (pillowcase, оригами) для подсчёта объёмов пространств модулей.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Eskin–Okounkov используют разветвлённые накрытия (pillowcase, оригами) для подсчёта объёмов пространств модулей.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "911e3805-158b-4f41-bbc9-ab5735f61192",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Связка «Eskin–Okounkov + KMS-состояния + ручки Кассона» как три опоры — рамка Ким, в литературе не найдена.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Связка «Eskin–Okounkov + KMS-состояния + ручки Кассона» как три опоры — рамка Ким, в литературе не найдена.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "288c32f3-ed5d-4ea8-8e1d-7f483a18fdd8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Закрученные поверхности Зейферта — дом для helicity",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Закрученные поверхности Зейферта — дом для helicity",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "fae42a6b-429a-4297-83c2-1abb262f7d28",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Salman, arXiv:1706.03257: helicity через twisted Seifert surfaces (writhe + twist).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Salman, arXiv:1706.03257: helicity через twisted Seifert surfaces (writhe + twist).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5e83c2ac-5928-4b66-b52f-0faee570f60f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Kauffman, arXiv:2206.03056: reconnection как седло на «мировой поверхности».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Kauffman, arXiv:2206.03056: reconnection как седло на «мировой поверхности».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bd2abf52-dac7-46f2-b14d-b09d9dd7b858",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. Открытый вопрос: Penrose и хопфионы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. Открытый вопрос: Penrose и хопфионы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d8e69a6e-2915-4f14-ae48-e6b550d6dabf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Связи мозаики Пенроуза с хопфионами не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Связи мозаики Пенроуза с хопфионами не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "56117d26-60ae-4436-b244-8867004a8e99",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Для скирмионов есть квазикристаллы: arXiv:2607.07948, arXiv:2409.03932.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Для скирмионов есть квазикристаллы: arXiv:2607.07948, arXiv:2409.03932.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8c5a3052-7ace-413a-a57a-3d14897d8268",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "6. Открытый вопрос: спонтанные образы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "6. Открытый вопрос: спонтанные образы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "425c61f1-f3ed-41a2-83d1-08cb882c65ed",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Достоверных свидетельств математиков о спонтанном видении гиперболических мозаик, многообразий, минимальных поверхностей или солитонов с закрытыми глазами без психоделиков не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Достоверных свидетельств математиков о спонтанном видении гиперболических мозаик, многообразий, минимальных поверхностей или солитонов с закрытыми глазами без психоделиков не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e201e0e1-c977-452c-a541-f111b7e4675d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40b90e85-1bce-8140-8766-ca63fa2e144f"
+   },
+   "created_time": "2026-11-01T23:01:00.000Z",
+   "last_edited_time": "2026-11-01T23:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Ближайшее: гиперболические планформы V1 (Chossat–Faugeras, arXiv:0907.0963) и «hyperbolic patterns» в Dreamachine (у обычных людей).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Ближайшее: гиперболические планформы V1 (Chossat–Faugeras, arXiv:0907.0963) и «hyperbolic patterns» в Dreamachine (у обычных людей).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 22
+}

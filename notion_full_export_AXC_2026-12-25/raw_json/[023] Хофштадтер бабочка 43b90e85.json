@@ -1,0 +1,3609 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43b90e85-1bce-81a5-975f-d01298378a83",
+  "created_time": "2026-12-19T10:04:00.000Z",
+  "last_edited_time": "2026-12-24T07:35:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[023] Хофштадтер бабочка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[023] Хофштадтер бабочка",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/023-43b90e851bce81a5975fd01298378a83",
+  "public_url": null,
+  "archived": false,
+  "request_id": "434cb3c5-63c2-47bf-9c86-863d08d3bb6f"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8182-abb0-c514daf92b67",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверка гипотезы: S-преобразование и нули дзета-функции Римана",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверка гипотезы: S-преобразование и нули дзета-функции Римана",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81f5-9375-f46ef12297e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверка гипотезы: является ли S-преобразование (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверка гипотезы: является ли S-преобразование (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "z \\to -1/z"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "z \\to -1/z",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") автоморфизмом множества нетривиальных нулей дзета-функции Римана.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") автоморфизмом множества нетривиальных нулей дзета-функции Римана.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81e8-b050-d8c3ad2d43a2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Взяты первые 10 нулей на критической прямой ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Взяты первые 10 нулей на критической прямой ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{Re}(s) = 1/2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{Re}(s) = 1/2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (мнимые части: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (мнимые части: ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "14.134725",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "14.134725",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "21.022040",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "21.022040",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "25.010858",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "25.010858",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "30.424876",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "30.424876",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "32.935062",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "32.935062",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "37.586178",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "37.586178",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "40.918719",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "40.918719",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "43.327073",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "43.327073",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "48.005151",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "48.005151",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "49.773832",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "49.773832",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81e5-a0ac-d6364969640d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Результат:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Результат:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " S-преобразование ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " S-преобразование ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "НЕ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "НЕ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " является автоморфизмом множества нулей — ни один образ не оказался нулём. Оно уводит критическую прямую в левую полуплоскость, стягивая нули к нулю (мнимая часть падает как ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " является автоморфизмом множества нулей — ни один образ не оказался нулём. Оно уводит критическую прямую в левую полуплоскость, стягивая нули к нулю (мнимая часть падает как ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "1/\\mathrm{Im}(\\rho)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1/\\mathrm{Im}(\\rho)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", от ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", от ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "0.07",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "0.07",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " до ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " до ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "0.02",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "0.02",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", а ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", а ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "|\\zeta(S(\\rho))| \\to 1/2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "|\\zeta(S(\\rho))| \\to 1/2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-815d-8847-cc74a3c57404",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Функциональное уравнение:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Функциональное уравнение:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " отражение ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " отражение ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "1 - \\rho"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1 - \\rho",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " сохраняет все нули с точностью ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " сохраняет все нули с точностью ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "10^{-30}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "10^{-30}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8171-8cae-e56439d70a13",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вывод:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вывод:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " inner автоморфизм множества нулей — не ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " inner автоморфизм множества нулей — не ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "S"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "S",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", а функциональное уравнение.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", а функциональное уравнение.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-811d-a156-f1945bef5ba9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дальнейшая работа",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дальнейшая работа",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81c6-9230-eb04467db2c8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:04:00.000Z",
+   "last_edited_time": "2026-12-19T10:04:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Работа не закончена: требуется проверить, как бабочка Хофштадтера (дроби Фарея, круги Форда) соотносится с этой симметрией, и связана ли она с нулевым уровнем Ландау через предел больших потоков. Страница создана для продолжения.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Работа не закончена: требуется проверить, как бабочка Хофштадтера (дроби Фарея, круги Форда) соотносится с этой симметрией, и связана ли она с нулевым уровнем Ландау через предел больших потоков. Страница создана для продолжения.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81a1-8773-dda317ea60c5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:07:00.000Z",
+   "last_edited_time": "2026-12-19T10:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверка инвариантов множества нулей дзеты под действием SL(2,Z)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверка инвариантов множества нулей дзеты под действием SL(2,Z)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8168-9cd5-e0bee96c8f0d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:07:00.000Z",
+   "last_edited_time": "2026-12-19T10:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверены все 35 неединичных слов в генераторах S, T модулярной группы длины до 4 на первых 20 нетривиальных нулях дзета-функции (через ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверены все 35 неединичных слов в генераторах S, T модулярной группы длины до 4 на первых 20 нетривиальных нулях дзета-функции (через ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "mpmath.zetazero",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "mpmath.zetazero",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ").",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ").",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8120-a229-c3aa7af7946d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:07:00.000Z",
+   "last_edited_time": "2026-12-19T10:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Результат:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Результат:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ни одно слово (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ни одно слово (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "T, S, ST, TS, STS"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "T, S, ST, TS, STS",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и др.) не сохраняет ни одного нуля — ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и др.) не сохраняет ни одного нуля — ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "0 из 20",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "0 из 20",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". Центральная инверсия ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". Центральная инверсия ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "-z"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-z",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и инверсия в единичном круге ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и инверсия в единичном круге ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "1/\\bar{z}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1/\\bar{z}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — тоже ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — тоже ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "0 из 20",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "0 из 20",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81d5-ab7f-e6c066f41b18",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:07:00.000Z",
+   "last_edited_time": "2026-12-19T10:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Множество нулей сохраняют только отражение ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Множество нулей сохраняют только отражение ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "1 - z"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1 - z",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (функциональное уравнение) и комплексное сопряжение ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (функциональное уравнение) и комплексное сопряжение ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\bar{z}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\bar{z}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "20 из 20",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "20 из 20",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81e9-9885-dccba05e71b0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:07:00.000Z",
+   "last_edited_time": "2026-12-19T10:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вывод:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вывод:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{SL}(2,\\mathbb{Z})"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{SL}(2,\\mathbb{Z})",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " не действует напрямую на нули дзеты. Связь идёт через автоморфные формы и ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " не действует напрямую на нули дзеты. Связь идёт через автоморфные формы и ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функции (программа Ленглендса), как в поправке в разделе «Тета-ряды как недостающее звено». Это подтверждает гипотезу: для ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функции (программа Ленглендса), как в поправке в разделе «Тета-ряды как недостающее звено». Это подтверждает гипотезу: для ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "j"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "j",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-инварианта и Монстра мост модулярный, а для нулей дзеты — арифметический. Работа продолжается.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-инварианта и Монстра мост модулярный, а для нулей дзеты — арифметический. Работа продолжается.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81a8-8e55-c06146b514a0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Мост Вирасоро → L-функции через программу Ленглендса: полный разбор",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Мост Вирасоро → L-функции через программу Ленглендса: полный разбор",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8132-b08b-d4ac35347176",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Честный вердикт:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Честный вердикт:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " звено от тета-ряда решётки Лича к ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " звено от тета-ряда решётки Лича к ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функциям и программе Ленглендса полностью доказано и численно вычислимо.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функциям и программе Ленглендса полностью доказано и численно вычислимо.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81d1-8b28-fe1707a3a348",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Тета-ряд решётки Лича веса 12 точно раскладывается в ряд Эйзенштейна ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Тета-ряд решётки Лича веса 12 точно раскладывается в ряд Эйзенштейна ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "E_{12}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "E_{12}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " минус ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " минус ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\frac{65520}{691}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\frac{65520}{691}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " на параболическую форму Рамануджана ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " на параболическую форму Рамануджана ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\Delta"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\Delta",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ":\n$",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ":\n$",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\Theta_{\\Lambda_{24}}(\\tau) = E_{12}(\\tau) - \\frac{65520}{691}\\,\\Delta(\\tau).$"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\Theta_{\\Lambda_{24}}(\\tau) = E_{12}(\\tau) - \\frac{65520}{691}\\,\\Delta(\\tau).$",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-811c-98a1-cd3c79f24f18",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Через преобразование Меллина получается точное тождество: ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Через преобразование Меллина получается точное тождество: ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функция тета-ряда Лича равна линейной комбинации ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функция тета-ряда Лича равна линейной комбинации ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\zeta(s)\\,\\zeta(s-11)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\zeta(s)\\,\\zeta(s-11)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функции Рамануджана ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функции Рамануджана ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L(\\Delta, s)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L(\\Delta, s)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ":\n$",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ":\n$",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L(\\Theta_{\\Lambda_{24}}, s) = \\frac{65520}{691}\\bigl(\\zeta(s)\\,\\zeta(s-11) - L(\\Delta, s)\\bigr).$"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L(\\Theta_{\\Lambda_{24}}, s) = \\frac{65520}{691}\\bigl(\\zeta(s)\\,\\zeta(s-11) - L(\\Delta, s)\\bigr).$",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8146-b170-ffb010c85998",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функция ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функция ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L(\\Delta, s)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L(\\Delta, s)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — классическая автоморфная ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — классическая автоморфная ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функция для ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функция для ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{GL}(2)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{GL}(2)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " с представлением Галуа в этальной когомологии по теореме Делиня.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " с представлением Галуа в этальной когомологии по теореме Делиня.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81e0-8630-f410f4391a70",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "На числах:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "На числах:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " коэффициенты тета-ряда Лича — ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " коэффициенты тета-ряда Лича — ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "196 560",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "196 560",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "16 773 120",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "16 773 120",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "398 034 000",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "398 034 000",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — не совпадают со значениями дзеты на критической прямой, а служат коэффициентами ряда Дирихле этой ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — не совпадают со значениями дзеты на критической прямой, а служат коэффициентами ряда Дирихле этой ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функции, точно складываясь из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функции, точно складываясь из ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\sigma_{11}(n)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\sigma_{11}(n)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (сумма делителей в 11-й степени) и рамануджанова ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (сумма делителей в 11-й степени) и рамануджанова ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\tau(n)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\tau(n)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ":\n$",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ":\n$",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "N_{2n} = \\frac{65520}{691}\\bigl(\\sigma_{11}(n) - \\tau(n)\\bigr).$"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "N_{2n} = \\frac{65520}{691}\\bigl(\\sigma_{11}(n) - \\tau(n)\\bigr).$",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8141-9555-e7350f375d8e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Оговорка:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Оговорка:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " переход от самой алгебры Вирасоро к ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " переход от самой алгебры Вирасоро к ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "L"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "L",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "-функциям работает только для конкретной решёточной модели Лича при ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "-функциям работает только для конкретной решёточной модели Лича при ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "c = 24"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "c = 24",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " через числитель характера (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " через числитель характера (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\chi_{V_{\\Lambda_{24}}} = \\Theta_{\\Lambda_{24}}/\\Delta"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\chi_{V_{\\Lambda_{24}}} = \\Theta_{\\Lambda_{24}}/\\Delta",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), а не как универсальный мост для произвольных характеров Вирасоро.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), а не как универсальный мост для произвольных характеров Вирасоро.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-815d-a47f-fe361c7647fe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:10:00.000Z",
+   "last_edited_time": "2026-12-19T10:10:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вывод для нашей конструкции:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вывод для нашей конструкции:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " мост через Ленглендс вычислим и проверяем прямо сейчас на числах — это сильный аргумент, что направление верное, при условии работы с решёткой Лича, а не с абстрактным характером.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " мост через Ленглендс вычислим и проверяем прямо сейчас на числах — это сильный аргумент, что направление верное, при условии работы с решёткой Лича, а не с абстрактным характером.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8193-97c6-f687e281911e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:14:00.000Z",
+   "last_edited_time": "2026-12-19T10:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Откуда 24 измерения: бозонная струна vs M-теория",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Откуда 24 измерения: бозонная струна vs M-теория",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8134-a39e-fffbc871c3f6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:14:00.000Z",
+   "last_edited_time": "2026-12-19T10:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "24 измерения берутся не из ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "24 измерения берутся не из ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "11 + 1"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "11 + 1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (M-теория — другая история). Цепочка: бозонная струна — духи (ghosts) дают центральный заряд ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (M-теория — другая история). Цепочка: бозонная струна — духи (ghosts) дают центральный заряд ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "c = -26"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "c = -26",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "; для сокращения аномалии нужно 26 измерений; вычитаем время и одну продольную моду — остаётся 24 поперечных измерения. Это критическая размерность бозонной струны. Вес тета-ряда решётки Лича ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "; для сокращения аномалии нужно 26 измерений; вычитаем время и одну продольную моду — остаётся 24 поперечных измерения. Это критическая размерность бозонной струны. Вес тета-ряда решётки Лича ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "= 24 / 2 = 12"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "= 24 / 2 = 12",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-81d2-910a-d638ea724f73",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:14:00.000Z",
+   "last_edited_time": "2026-12-19T10:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пересечение с M-теорией:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пересечение с M-теорией:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " не вся M-теория, а точка пересечения — 24-мерная решётка Лича как скелет, на котором бозонная конструкция (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " не вся M-теория, а точка пересечения — 24-мерная решётка Лича как скелет, на котором бозонная конструкция (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "c = 24"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "c = 24",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") встречается с более высокой теорией. M-теория живёт в 11 измерениях, но 24-мерная структура Лича — это не прямое продолжение 11, а отдельная ветка через бозонную струну.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") встречается с более высокой теорией. M-теория живёт в 11 измерениях, но 24-мерная структура Лича — это не прямое продолжение 11, а отдельная ветка через бозонную струну.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-819a-bb71-e2c4b09c2936",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:14:00.000Z",
+   "last_edited_time": "2026-12-19T10:14:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Рамануджан:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Рамануджан:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " его тау-функция и дзета-ряды — арифметическое ядро, через которое 24-мерная симметрия читается численно (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " его тау-функция и дзета-ряды — арифметическое ядро, через которое 24-мерная симметрия читается численно (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\sigma_{11}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\sigma_{11}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " и ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " и ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\tau"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\tau",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " как коэффициенты).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " как коэффициенты).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-803b-8927-dca5919e33af",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:11:00.000Z",
+   "last_edited_time": "2026-12-19T10:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-806b-a376-f211495524ab",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:11:00.000Z",
+   "last_edited_time": "2026-12-19T10:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-804d-807e-e9fecb269bcb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:11:00.000Z",
+   "last_edited_time": "2026-12-19T10:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "=======",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "=======",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8061-aac6-ee4e0fc7bc8e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:11:00.000Z",
+   "last_edited_time": "2026-12-19T10:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Вердикт пришёл, и он хороший. Звено от тета-ряда Лича к L-функциям доказано и вычислимо: тета-ряд веса двенадцать раскладывается в Эйзенштейн минус константа на дельту Рамануджана, и через преобразование Меллина получается точное тождество — L-функция тета-ряда равна комбинации дзеты на дзету сдвинутое на одиннадцать плюс L-функция дельты, а она по теореме Делиня — автоморфная с представлением Галуа в этальной когомологии. На числах коэффициенты — ноль, сто девяносто шесть тысяч пятьсот шестьдесят, шестнадцать миллионов — не равны значениям дзеты, а выступают коэффициентами Дирихле-ряда, складываясь из сигма-одиннадцать и тау Рамануджана. Единственная честная оговорка: мост от Вирасоро к L-функциям работает для конкретной решётки Лича при c равном двадцати четырём через числитель характера, а не универсально для любых характеров",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Вердикт пришёл, и он хороший. Звено от тета-ряда Лича к L-функциям доказано и вычислимо: тета-ряд веса двенадцать раскладывается в Эйзенштейн минус константа на дельту Рамануджана, и через преобразование Меллина получается точное тождество — L-функция тета-ряда равна комбинации дзеты на дзету сдвинутое на одиннадцать плюс L-функция дельты, а она по теореме Делиня — автоморфная с представлением Галуа в этальной когомологии. На числах коэффициенты — ноль, сто девяносто шесть тысяч пятьсот шестьдесят, шестнадцать миллионов — не равны значениям дзеты, а выступают коэффициентами Дирихле-ряда, складываясь из сигма-одиннадцать и тау Рамануджана. Единственная честная оговорка: мост от Вирасоро к L-функциям работает для конкретной решётки Лича при c равном двадцати четырём через числитель характера, а не универсально для любых характеров",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43b90e85-1bce-8018-a303-e43651523424",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43b90e85-1bce-81a5-975f-d01298378a83"
+   },
+   "created_time": "2026-12-19T10:11:00.000Z",
+   "last_edited_time": "2026-12-19T10:12:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "=======",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "=======",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 30
+}

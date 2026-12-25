@@ -1,0 +1,1359 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40990e85-1bce-810b-913d-c6c310bbe1e7",
+  "created_time": "2026-10-30T15:45:00.000Z",
+  "last_edited_time": "2026-10-30T15:45:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Ручки, башня Кэссона и экзотическая R⁴ — краткие заметки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ручки, башня Кэссона и экзотическая R⁴ — краткие заметки",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/R-40990e851bce810b913dc6c310bbe1e7",
+  "public_url": null,
+  "archived": false,
+  "request_id": "c40bc3a3-4162-4873-a104-976d4287bdfe"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "23e74783-971e-49bd-91b0-c9a1908b74f7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Заметки с звонка 30.10.2026, продолжение темы Гомпфа/экзотических R⁴.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Заметки с звонка 30.10.2026, продолжение темы Гомпфа/экзотических R⁴.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "29cda416-1acf-449e-9662-e55c4b77265e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пометки: ✅ установлено; ⚠️ в записи звонка, но расходится со стандартными фактами — проверить; 🌀 собственная интерпретация.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пометки: ✅ установлено; ⚠️ в записи звонка, но расходится со стандартными фактами — проверить; 🌀 собственная интерпретация.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8ea3a99d-c564-4a2c-a4e3-f8377f02de01",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Узел 9₄₆",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Узел 9₄₆",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "80b6d1d2-0912-4cfd-8c9b-55ccec136637",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В записи: «прецель (−3,−3,−3), топологически срезаемый, не гладко, сигнатура −8, теорема Ливингстона–Роземана».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В записи: «прецель (−3,−3,−3), топологически срезаемый, не гладко, сигнатура −8, теорема Ливингстона–Роземана».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5fdcb9de-26e3-4abd-ac5f-308dcd56899e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартно: 9₄₆ — это прецель (3,3,−3) (с точностью до зеркала), он гладко срезаемый (ленточный), сигнатура 0. Прецель (−3,−3,−3) — другой узел. «Теорему Ливингстона–Роземана» не проверяли.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартно: 9₄₆ — это прецель (3,3,−3) (с точностью до зеркала), он гладко срезаемый (ленточный), сигнатура 0. Прецель (−3,−3,−3) — другой узел. «Теорему Ливингстона–Роземана» не проверяли.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ffa7a63d-0b23-4c96-b6d7-6eaa5fcbd936",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартный пример «топологически, но не гладко срезаемого» узла — удвоение Уайтхеда трилистника.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартный пример «топологически, но не гладко срезаемого» узла — удвоение Уайтхеда трилистника.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3a8757dc-210a-46df-8369-b9e3cb37acde",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Конструкция Гомпфа",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Конструкция Гомпфа",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e98a3cd5-83d7-42cd-b3cf-1c9c9f609099",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Работает в одну сторону: из топологически, но не гладко срезаемого узла получается экзотическая R⁴.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Работает в одну сторону: из топологически, но не гладко срезаемого узла получается экзотическая R⁴.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "955033bd-d9fe-4b26-bdd6-d6ea71c9f4c0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В записи: «вырезаем трубчатую окрестность узла и вклеиваем гладкий диск». ✅ Точнее: берём след узла (4-шар с 2-ручкой вдоль узла), он топологически вкладывается в R⁴; гладкую структуру продолжаем на дополнение (теорема Куинна). Результат гомеоморфен R⁴, но не диффеоморфен — иначе узел был бы гладко срезаемым.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В записи: «вырезаем трубчатую окрестность узла и вклеиваем гладкий диск». ✅ Точнее: берём след узла (4-шар с 2-ручкой вдоль узла), он топологически вкладывается в R⁴; гладкую структуру продолжаем на дополнение (теорема Куинна). Результат гомеоморфен R⁴, но не диффеоморфен — иначе узел был бы гладко срезаемым.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "df99c5f2-5377-4e83-8e2b-0c3892ad6db1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Ручка Кэссона",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Ручка Кэссона",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "be944946-7821-4f0f-8d1b-5e93d9d219e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Бесконечная башня ручек (диски с самопересечениями, на каждом уровне — новые ручки). Фридман: топологически она гомеоморфна открытой 2-ручке; гладко — вообще говоря нет.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Бесконечная башня ручек (диски с самопересечениями, на каждом уровне — новые ручки). Фридман: топологически она гомеоморфна открытой 2-ручке; гладко — вообще говоря нет.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ee03071c-18e5-44f7-88be-46e0007e3f0a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Для меня это рекурсивная петля; бесконечность — её родная форма.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Для меня это рекурсивная петля; бесконечность — её родная форма.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "79eeec2a-ad5c-4a86-bd78-b1ffc5260818",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Мостик «ручки ↔ гладкость»",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Мостик «ручки ↔ гладкость»",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3464eaf3-f930-44a0-89e2-d6a08b227c05",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Ручки — топологическая склейка, они не «записывают» окрестности точек; гладкость выпадает при склейке. Открытый вопрос, не утверждение из литературы.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Ручки — топологическая склейка, они не «записывают» окрестности точек; гладкость выпадает при склейке. Открытый вопрос, не утверждение из литературы.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3ea3d0ae-944d-4f62-8be5-0055969d5c06",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. L-space conjecture",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. L-space conjecture",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cb10b38c-babb-4432-9474-c62f2369f2f2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ В записи: «L-space ⇔ фундаментальная группа почти абелева (Бойер–Гордон)».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ В записи: «L-space ⇔ фундаментальная группа почти абелева (Бойер–Гордон)».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "740b8af1-3d83-4271-96c7-7e5bdddd3a6b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Стандартно (Бойер–Гордон–Уотсон): для неприводимой рациональной гомологической сферы — L-пространство ⇔ фундаментальная группа не левоупорядочиваема (⇔ нет кооориентируемого тугого слоения, вариант Юхаса). Связь со срезанием через Озсвата–Сабо (не «Шабтаи») — в записи без деталей, не проверено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Стандартно (Бойер–Гордон–Уотсон): для неприводимой рациональной гомологической сферы — L-пространство ⇔ фундаментальная группа не левоупорядочиваема (⇔ нет кооориентируемого тугого слоения, вариант Юхаса). Связь со срезанием через Озсвата–Сабо (не «Шабтаи») — в записи без деталей, не проверено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3e400c0a-266c-4a34-8f22-e957e9888e0b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "6. Физическая ассоциация",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "6. Физическая ассоциация",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0a3f9db8-832c-464a-9dba-b3efc75ba86f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "363a340b-aacf-4e22-bdff-929797d65b4b",
+     "parent": {
+      "type": "block_id",
+      "block_id": "0a3f9db8-832c-464a-9dba-b3efc75ba86f"
+     },
+     "created_time": "2026-10-30T15:45:00.000Z",
+     "last_edited_time": "2026-10-30T15:45:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "D-браны (D5–NS5), минимальные поверхности, тета-функции, exceptional theta correspondence.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "D-браны (D5–NS5), минимальные поверхности, тета-функции, exceptional theta correspondence.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "f196022b-8234-4e24-9c65-6589c2f82329",
+     "parent": {
+      "type": "block_id",
+      "block_id": "0a3f9db8-832c-464a-9dba-b3efc75ba86f"
+     },
+     "created_time": "2026-10-30T15:45:00.000Z",
+     "last_edited_time": "2026-10-30T15:45:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Экзотическая R⁴ как тета-ряд, сходящийся топологически и расходящийся гладко.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Экзотическая R⁴ как тета-ряд, сходящийся топологически и расходящийся гладко.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "dd1fe1f4-5f2c-46e9-978d-1a22904bb563",
+     "parent": {
+      "type": "block_id",
+      "block_id": "0a3f9db8-832c-464a-9dba-b3efc75ba86f"
+     },
+     "created_time": "2026-10-30T15:45:00.000Z",
+     "last_edited_time": "2026-10-30T15:45:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Хирургия Дена как вырезание колмогоровской сложности.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Хирургия Дена как вырезание колмогоровской сложности.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "75fd7fda-872a-4a6c-8ab0-43f475d70df5",
+     "parent": {
+      "type": "block_id",
+      "block_id": "0a3f9db8-832c-464a-9dba-b3efc75ba86f"
+     },
+     "created_time": "2026-10-30T15:45:00.000Z",
+     "last_edited_time": "2026-10-30T15:45:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Всё это собственные ассоциации, в литературе не найдено.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Всё это собственные ассоциации, в литературе не найдено.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "6b27b9ee-355c-4f8b-885a-c062da7023fe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "7. Открытые проблемы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "7. Открытые проблемы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2f1f90ff-c846-49c1-9326-f031d57b0826",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Граница между «узловыми» (большими) и малыми экзотическими R⁴ — открытые вопросы классификации.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Граница между «узловыми» (большими) и малыми экзотическими R⁴ — открытые вопросы классификации.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "23f97cc1-0ee0-4447-a32a-fe740dbde783",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Гладкая гипотеза Пуанкаре в 4D открыта; топологическую доказал Фридман (1982).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Гладкая гипотеза Пуанкаре в 4D открыта; топологическую доказал Фридман (1982).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "29f3369d-6fc3-4977-9d2b-646398601b7c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⚠️ Заявленное доказательство Акбулута (arXiv:2209.09968) — не проверено и сообществом не принято.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⚠️ Заявленное доказательство Акбулута (arXiv:2209.09968) — не проверено и сообществом не принято.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0a06a510-342b-4dce-ac13-459735f7bf02",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "8. Связь с принципом неопределённости",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "8. Связь с принципом неопределённости",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f2e8fd1c-7691-4db6-984a-fc77d2db1f8c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-810b-913d-c6c310bbe1e7"
+   },
+   "created_time": "2026-10-30T15:45:00.000Z",
+   "last_edited_time": "2026-10-30T15:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Экзотическая R⁴ как пример расхождения топологии и гладкости — аналогия с принципом Хайзенберга. Собственная интерпретация, в литературе не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Экзотическая R⁴ как пример расхождения топологии и гладкости — аналогия с принципом Хайзенберга. Собственная интерпретация, в литературе не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 29
+}

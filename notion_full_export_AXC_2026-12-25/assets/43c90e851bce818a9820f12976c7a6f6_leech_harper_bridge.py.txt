@@ -1,0 +1,248 @@
+# leech_harper_bridge.py
+#
+# Модельная попытка связать решётку Лича, 22-мерный срез и спектр типа Харпера.
+#
+# ЧЕСТНАЯ ОГОВОРКА:
+#   Это модельная аналогия, а не доказанная связь решётки Лича
+#   со спектром оператора Харпера.
+#
+# Шаг 1. Сначала проверяется конструкция, заданная в запросе:
+#   D24 (векторы из Z^24 с чётной суммой координат) плюс векторы
+#   вида (+-1/2, ..., +-1/2) с чётным числом минусов.
+#   Затем строится стандартная решётка Лича через расширенный
+#   двоичный код Голея [24, 12, 8], и число её минимальных векторов
+#   сравнивается с 196560.
+#
+# Запуск: python3 leech_harper_bridge.py
+
+from fractions import Fraction
+from itertools import combinations, product
+from math import gcd
+
+import numpy as np
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+Q_MAX = 30
+MASK_FLUXES = {Fraction(1, 2), Fraction(1, 3), Fraction(2, 5)}
+
+
+# ---------------------------------------------------------------
+# Шаг 1а. Конструкция из запроса: D24 + полуцелые векторы
+# ---------------------------------------------------------------
+def check_requested_construction():
+    # Минимальные векторы D24: перестановки (+-1, +-1, 0, ..., 0).
+    d24_min = 4 * (24 * 23 // 2)  # выбор двух позиций и двух знаков
+    d24_norm = 2
+
+    # Полуцелый вектор (+-1/2)^24 имеет квадрат длины 24 * 1/4 = 6.
+    half_norm = 24 * 0.25
+    half_count_even_minus = 2 ** 23
+
+    print("=== 1а. Конструкция из запроса: D24 + (+-1/2, ..., +-1/2) ===")
+    print("Минимальных векторов D24 с квадратом длины", d24_norm, ":", d24_min)
+    print("Квадрат длины полуцелого вектора (+-1/2)^24:", half_norm)
+    print("Число полуцелых векторов с чётным числом минусов:", half_count_even_minus)
+    print("Векторов с квадратом длины 2 в этой конструкции:", d24_min)
+    print("Совпадает с 196560:", d24_min == 196560)
+    return d24_min
+
+
+# ---------------------------------------------------------------
+# Шаг 1б. Расширенный код Голея и решётка Лича
+# ---------------------------------------------------------------
+def golay_code():
+    """Расширенный двоичный код Голея [24, 12, 8] через квадратичные вычеты по модулю 23."""
+    residues = {(i * i) % 23 for i in range(1, 23)}
+    # Строка для циклического кода: позиции квадратичных невычетов и 0 — нет,
+    
+    # Порождающая строка: единицы на позициях квадратичных вычетов.
+    base = np.zeros(23, dtype=np.int8)
+    for i in residues:
+        base[i] = 1
+    rows = []
+    for shift in range(23):
+        r = np.roll(base, shift)
+        rows.append(np.concatenate([r, [r.sum() % 2]]))
+    # Линейная оболочка над F_2
+    words = set()
+    G = np.array(rows, dtype=np.int8)
+    # Базис через исключение Гаусса
+    basis = []
+    for row in G:
+        v = row.copy()
+        for b in basis:
+            piv = np.flatnonzero(b)[0]
+            if v[piv]:
+                v ^= b
+        if v.any():
+            basis.append(v)
+    basis = np.array(basis)
+    for coeffs in product([0, 1], repeat=len(basis)):
+        w = np.zeros(24, dtype=np.int8)
+        for c, b in zip(coeffs, basis):
+            if c:
+                w ^= b
+        words.add(tuple(int(x) for x in w))
+    code = np.array(sorted(words), dtype=np.int8)
+    weights = code.sum(axis=1)
+    dist = {}
+    for w in weights:
+        dist[int(w)] = dist.get(int(w), 0) + 1
+    return code, len(basis), dist
+
+
+def leech_minimal_vectors(code):
+    """Минимальные векторы решётки Лича в масштабе, где квадрат длины равен 4.
+    Координаты хранятся умноженными на sqrt(8), то есть целочисленно,
+    а квадрат длины делится на 8.
+
+    Три типа:
+      (a) (+-4^2, 0^22): 2 позиции, независимые знаки;
+      (b) (+-2^8, 0^16) на октадах кода Голея, с чётным числом минусов;
+      (c) (-+3, +-1^23), где позиции с -+3 и знаки связаны с кодовым словом.
+    """
+    vectors = []
+
+    # (a)
+    for i, j in combinations(range(24), 2):
+        for si, sj in product([-1, 1], repeat=2):
+            v = np.zeros(24, dtype=np.int16)
+            v[i] = 4 * si
+            v[j] = 4 * sj
+            vectors.append(v)
+
+    # (b)
+    octads = [np.flatnonzero(w) for w in code if w.sum() == 8]
+    for supp in octads:
+        for signs in product([-1, 1], repeat=8):
+            if signs.count(-1) % 2 == 0:
+                v = np.zeros(24, dtype=np.int16)
+                v[supp] = 2 * np.array(signs)
+                vectors.append(v)
+
+    # (c) x = c + 4 e_i  (mod 8 покомпонентно в смысле знаков),
+    # стандартный вид: координаты +-1, кроме одной координаты +-3;
+    # знак координаты +-3 противоположен, а набор знаков задаётся словом кода.
+    for w in code:
+        base = np.where(w == 1, -1, 1).astype(np.int16)
+        for i in range(24):
+            v = base.copy()
+            v[i] = -3 * base[i]
+            vectors.append(v)
+
+    V = np.array(vectors, dtype=np.int16)
+    norms = (V.astype(np.int64) ** 2).sum(axis=1) / 8.0
+    V = np.unique(V, axis=0)
+    norms = (V.astype(np.int64) ** 2).sum(axis=1) / 8.0
+    return V, norms, len(octads)
+
+
+# ---------------------------------------------------------------
+# Шаг 2. 22-мерная проекция
+# ---------------------------------------------------------------
+def slice_22(V):
+    """Удаляем два последних координатных направления («скрытые корни»)
+    и оставляем векторы, у которых обе удалённые координаты равны нулю."""
+    mask = (V[:, 22] == 0) & (V[:, 23] == 0)
+    return V[mask][:, :22]
+
+
+# ---------------------------------------------------------------
+# Шаг 3. Матрица типа Харпера
+# ---------------------------------------------------------------
+def model_matrix(phi, coords, k):
+    """Матрица 22 x 22.
+    Диагональ: 2 cos(2 pi phi * c_m + k), где c_m — координаты
+    выбранного вектора 22-мерного среза.
+    Внедиагональные элементы: перескоки к соседям, как в матрице Харпера.
+    """
+    n = len(coords)
+    H = np.diag(2.0 * np.cos(2.0 * np.pi * float(phi) * coords + k)).astype(complex)
+    for i in range(n - 1):
+        H[i, i + 1] += 1
+        H[i + 1, i] += 1
+    H[n - 1, 0] += 1
+    H[0, n - 1] += 1
+    return H
+
+
+def main():
+    check_requested_construction()
+
+    code, dim, dist = golay_code()
+    print()
+    print("=== 1б. Расширенный код Голея ===")
+    print("Размерность кода:", dim, "; число слов:", len(code))
+    print("Распределение весов:", dict(sorted(dist.items())))
+
+    V, norms, n_octads = leech_minimal_vectors(code)
+    print()
+    print("=== 1б. Решётка Лича ===")
+    print("Число октад:", n_octads)
+    print("Число различных минимальных векторов:", len(V))
+    print("Квадраты длин этих векторов:", sorted(set(np.round(norms, 9))))
+    print("Совпадает с 196560:", len(V) == 196560)
+
+    S = slice_22(V)
+    print()
+    print("=== 2. 22-мерный срез ===")
+    print("Удалены координатные направления 23 и 24 («скрытые корни»).")
+    print("Минимальных векторов Лича, у которых обе удалённые координаты равны 0:", len(S))
+
+    # Базисный набор: для фаз берём координаты одного вектора среза,
+    # усреднённые по... используем вектор с наибольшим числом ненулевых координат,
+    # а также суммируем спектры по нескольким векторам среза.
+    rng = np.random.default_rng(0)
+    chosen_idx = rng.choice(len(S), size=min(12, len(S)), replace=False)
+    chosen = S[chosen_idx].astype(float) / np.sqrt(8.0)
+    print("Для фаз взято векторов среза:", len(chosen))
+
+    fluxes = sorted({
+        Fraction(p, q)
+        for q in range(1, Q_MAX + 1)
+        for p in range(0, q + 1)
+        if gcd(p, q) == 1
+    })
+    ks = np.linspace(0, 2 * np.pi, 8, endpoint=False)
+
+    xs, ys, mx, my = [], [], [], []
+    for phi in fluxes:
+        vals = []
+        for coords in chosen:
+            for k in ks:
+                vals.append(np.linalg.eigvalsh(model_matrix(phi, coords, k)))
+        vals = np.concatenate(vals)
+        if phi in MASK_FLUXES:
+            mx.extend([float(phi)] * len(vals))
+            my.extend(vals)
+        else:
+            xs.extend([float(phi)] * len(vals))
+            ys.extend(vals)
+
+    fig, ax = plt.subplots(figsize=(10, 7), dpi=150)
+    ax.scatter(xs, ys, s=0.3, c="#1f3b73", marker=".", linewidths=0,
+               label="спектр модельной матрицы на 22-мерном срезе")
+    ax.scatter(mx, my, s=3, c="#e4572e", marker=".", linewidths=0,
+               label="phi = 1/2, 1/3, 2/5", zorder=3)
+    ax.set_xlim(0, 1)
+    ax.set_xlabel("поток phi = p/q")
+    ax.set_ylabel("энергия E")
+    ax.set_title("Модельный спектр на 22-мерном срезе решётки Лича, q до 30")
+    ax.legend(loc="upper right", markerscale=6)
+    fig.tight_layout()
+    fig.savefig("leech_harper_bridge.png")
+
+    allv = np.array(ys + my)
+    print()
+    print("=== 3–4. Спектр ===")
+    print("Число потоков:", len(fluxes))
+    print("Число точек спектра:", len(allv))
+    print("Диапазон энергий:", round(float(allv.min()), 6), "...", round(float(allv.max()), 6))
+    print("Изображение сохранено: leech_harper_bridge.png")
+
+
+if __name__ == "__main__":
+    main()

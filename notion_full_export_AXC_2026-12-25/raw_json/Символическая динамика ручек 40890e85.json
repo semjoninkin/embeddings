@@ -1,0 +1,488 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40890e85-1bce-81cc-9d95-e7e88cd11377",
+  "created_time": "2026-10-29T06:41:00.000Z",
+  "last_edited_time": "2026-10-29T06:41:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Символическая динамика ручек",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Символическая динамика ручек",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/40890e851bce81cc9d95e7e88cd11377",
+  "public_url": null,
+  "archived": false,
+  "request_id": "a27863de-6537-4c92-911a-48864b6399f9"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "02c1cd41-1117-4fec-b1a5-c3d8707c9a48",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4869dd49-bd6b-4e82-9d04-96d1fbf96a69",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Символическая динамика как грамматика elbow",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Символическая динамика как грамматика elbow",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0053ba2f-69e8-4541-b62e-a89a59dc24bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Каждый elbow — это слово в конечном алфавите. Не каждое слово разрешено: разрешённые слова образуют язык, и этот язык определяет, какие elbow существуют. Это язык описания, а не список.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Каждый elbow — это слово в конечном алфавите. Не каждое слово разрешено: разрешённые слова образуют язык, и этот язык определяет, какие elbow существуют. Это язык описания, а не список.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bc4b02ab-f6d5-446b-a93f-413387e21fb4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Группы Шоттки как геометрия склейки",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Группы Шоттки как геометрия склейки",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "64c362bb-fc28-4829-a2cd-ac7f8c7e5102",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Фундаментальная область — это склейка кусков. В диаграмме Фарея соседние дроби = касающиеся окружности = один оборот, угол ровно 2π. Угол больше 2π не помещается внутри диаграммы Фарея и живёт вне её — там, где пересечения разрешены (сравни с виртуальными перекрёстками виртуальных узлов).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Фундаментальная область — это склейка кусков. В диаграмме Фарея соседние дроби = касающиеся окружности = один оборот, угол ровно 2π. Угол больше 2π не помещается внутри диаграммы Фарея и живёт вне её — там, где пересечения разрешены (сравни с виртуальными перекрёстками виртуальных узлов).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9a15dea3-1fde-4597-abf1-14911b2707ca",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Конусное поле как направление без метрики",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Конусное поле как направление без метрики",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6163ffa3-64de-413b-b92d-9429892cc41a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Непроверенная гипотеза автора.",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непроверенная гипотеза автора.",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "\nКонусы вместо сфер. Перрон–Фробениус даёт доминирующее направление, к которому всё схлопывается. Elbow — это конус с углом больше 2π, а «суммирование в ноль» — схлопывание к доминирующему направлению.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\nКонусы вместо сфер. Перрон–Фробениус даёт доминирующее направление, к которому всё схлопывается. Elbow — это конус с углом больше 2π, а «суммирование в ноль» — схлопывание к доминирующему направлению.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "28394f74-56a0-4b3a-82b6-c3de5944ce60",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Открытый вопрос",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Открытый вопрос",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f262c025-7a58-4fc0-a1a4-52993eb28e9a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81cc-9d95-e7e88cd11377"
+   },
+   "created_time": "2026-10-29T06:41:00.000Z",
+   "last_edited_time": "2026-10-29T06:41:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Предсказывает ли грамматика разрешённых слов, какие конфигурации elbow физически реализуемы?",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Предсказывает ли грамматика разрешённых слов, какие конфигурации elbow физически реализуемы?",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 9
+}

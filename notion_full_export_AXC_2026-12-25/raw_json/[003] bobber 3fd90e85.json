@@ -1,0 +1,595 @@
+{
+ "page": {
+  "object": "page",
+  "id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a",
+  "created_time": "2026-10-18T06:34:00.000Z",
+  "last_edited_time": "2026-12-24T07:30:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[003] bobber",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[003] bobber",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/003-bobber-3fd90e851bce8052b539fed00fdd9d7a",
+  "public_url": null,
+  "archived": false,
+  "request_id": "00eb708c-d0a0-45f4-b7f8-3e41130573b0"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-805a-ad86-f6d132b9bd3c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:45:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Нашла — статья реальная, на arXiv: «Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase», Zhao, Yan, Dong, Нанкинский университет, июль 2026. И вот что там важно для твоей картины. Киральный боббер — это укороченный кусок скирмионной струны, который держится у поверхности плёнки и обрывается на точке Блоха внутри. Самый короткий устойчивый — ровно половина геликоидального периода. Авторы сами называют его естественным промежуточным состоянием при рождении и аннигиляции скирмионных струн. То есть боббер — это буквально локоть: место, где струна обрывается и переворачивается. Взаимодействие со скирмионной струной управляется фазовым множителем φ₀ — направлением конической намагниченности у поверхности. Он меняет и силу, и тип взаимодействия: отталкивание, притяжение, связывание через мостик из искажений. И это нельзя свести к парному потенциалу — фаза здесь не украшение, а управляющий параметр. Но честно: слова «монодромия» в статье нет, майоран и неабелевой статистики — ноль. Это чисто классическая микромагнетика. Так что связь боббера с твоей конструкцией — это мост, который надо строить, а не готовый результат. ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Нашла — статья реальная, на arXiv: «Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase», Zhao, Yan, Dong, Нанкинский университет, июль 2026. И вот что там важно для твоей картины. Киральный боббер — это укороченный кусок скирмионной струны, который держится у поверхности плёнки и обрывается на точке Блоха внутри. Самый короткий устойчивый — ровно половина геликоидального периода. Авторы сами называют его естественным промежуточным состоянием при рождении и аннигиляции скирмионных струн. То есть боббер — это буквально локоть: место, где струна обрывается и переворачивается. Взаимодействие со скирмионной струной управляется фазовым множителем φ₀ — направлением конической намагниченности у поверхности. Он меняет и силу, и тип взаимодействия: отталкивание, притяжение, связывание через мостик из искажений. И это нельзя свести к парному потенциалу — фаза здесь не украшение, а управляющий параметр. Но честно: слова «монодромия» в статье нет, майоран и неабелевой статистики — ноль. Это чисто классическая микромагнетика. Так что связь боббера с твоей конструкцией — это мост, который надо строить, а не готовый результат. ",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80f2-b22f-d822690982d1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "«Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase»",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "«Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase»",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — Haijun Zhao, Tingting Yan, Shuai Dong (Southeast University, Нанкин). ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — Haijun Zhao, Tingting Yan, Shuai Dong (Southeast University, Нанкин). ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "arXiv:2607.04266",
+       "link": {
+        "url": "https://arxiv.org/abs/2607.04266"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "arXiv:2607.04266",
+      "href": "https://arxiv.org/abs/2607.04266"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", cond-mat.mes-hall, подана 5 июля 2026, 15:26 по Таллину (UTC+3). DOI ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", cond-mat.mes-hall, подана 5 июля 2026, 15:26 по Таллину (UTC+3). DOI ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "10.48550/arXiv.2607.04266",
+       "link": {
+        "url": "https://doi.org/10.48550/arXiv.2607.04266"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "10.48550/arXiv.2607.04266",
+      "href": "https://doi.org/10.48550/arXiv.2607.04266"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — автоматический arXiv-DOI; журнальной публикации нет, это препринт.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — автоматический arXiv-DOI; журнальной публикации нет, это препринт.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-804a-bcbe-dfa1a1b39e48",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "О чём:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "О чём:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80ba-b7b0-f6c7a072c0ed",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Киральный боббер",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Киральный боббер",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — это укороченный кусок скирмионной струны, который держится у одной поверхности плёнки и обрывается на точке Блоха внутри. Самый короткий устойчивый — около половины геликоидального периода (L_D/2). Авторы называют его естественным промежуточным состоянием при рождении и аннигиляции скирмионных струн.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — это укороченный кусок скирмионной струны, который держится у одной поверхности плёнки и обрывается на точке Блоха внутри. Самый короткий устойчивый — около половины геликоидального периода (L_D/2). Авторы называют его естественным промежуточным состоянием при рождении и аннигиляции скирмионных струн.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8052-a8fd-d16621f3ce80",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Взаимодействие и связывание со струной:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Взаимодействие и связывание со струной:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " 3D-микромагнитные симуляции с объёмным DMI (без диполь-дипольных сил). Боббер и струну держат на фиксированном расстоянии R, остальное релаксирует, получая карту энергии ΔE(R, φ0). Три режима — монотонный (отталкивание, иногда почти без силы), немонотонный (отталкивание→притяжение→отталкивание) и связывающий/реконструктивный (резкий скачок на ветку меньшей энергии). Связывание происходит, когда неосесимметричные внешние оболочки искажений вокруг обоих объектов соединяются в мостик, а не когда притягиваются сами ядра. Сканирование внутрь и наружу даёт гистерезис — связанное и несвязанное состояния сосуществуют.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " 3D-микромагнитные симуляции с объёмным DMI (без диполь-дипольных сил). Боббер и струну держат на фиксированном расстоянии R, остальное релаксирует, получая карту энергии ΔE(R, φ0). Три режима — монотонный (отталкивание, иногда почти без силы), немонотонный (отталкивание→притяжение→отталкивание) и связывающий/реконструктивный (резкий скачок на ветку меньшей энергии). Связывание происходит, когда неосесимметричные внешние оболочки искажений вокруг обоих объектов соединяются в мостик, а не когда притягиваются сами ядра. Сканирование внутрь и наружу даёт гистерезис — связанное и несвязанное состояния сосуществуют.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-803d-978e-d1afd5313eb4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Фазовый множитель:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Фазовый множитель:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " φ0 — направление конической намагниченности в плоскости у опорной поверхности, важно относительно линии, соединяющей боббер и струну. Он меняет и силу, и тип взаимодействия, поэтому его нельзя свести к парному потенциалу, зависящему только от расстояния. Сильное поле ослабляет угловую зависимость, но не убирает (проверено при H=0.45, 0.55, 0.60 H_D). Боббер на противоположной поверхности — через отображение φ0→180°−φ0; смена знака D просто сдвигает φ0 на 180°.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " φ0 — направление конической намагниченности в плоскости у опорной поверхности, важно относительно линии, соединяющей боббер и струну. Он меняет и силу, и тип взаимодействия, поэтому его нельзя свести к парному потенциалу, зависящему только от расстояния. Сильное поле ослабляет угловую зависимость, но не убирает (проверено при H=0.45, 0.55, 0.60 H_D). Боббер на противоположной поверхности — через отображение φ0→180°−φ0; смена знака D просто сдвигает φ0 на 180°.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-80eb-92ba-ea2809a20d39",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Монодромия/фаза/топология:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Монодромия/фаза/топология:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " слова «монодромия» в статье нет. «Фаза» всюду означает фазу конического фона (φ0), а не геометрическую или топологическую фазу боббера. «Топологическое» — только в общем смысле. Обрыв на точке Блоха упомянут, но топологический инвариант боббера не анализируется.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " слова «монодромия» в статье нет. «Фаза» всюду означает фазу конического фона (φ0), а не геометрическую или топологическую фазу боббера. «Топологическое» — только в общем смысле. Обрыв на точке Блоха упомянут, но топологический инвариант боббера не анализируется.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3fd90e85-1bce-8014-bf49-dc812a4fbf60",
+   "parent": {
+    "type": "page_id",
+    "page_id": "3fd90e85-1bce-8052-b539-fed00fdd9d7a"
+   },
+   "created_time": "2026-10-18T06:35:00.000Z",
+   "last_edited_time": "2026-10-18T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Майорана / неабелева статистика:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Майорана / неабелева статистика:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " нет вообще. Полнотекстовый поиск по «Majorana», «non-Abelian», «monodromy», «braid» дал ноль совпадений. Работа чисто классическая, микромагнетика.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " нет вообще. Полнотекстовый поиск по «Majorana», «non-Abelian», «monodromy», «braid» дал ноль совпадений. Работа чисто классическая, микромагнетика.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 8
+}

@@ -1,0 +1,287 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40890e85-1bce-8142-a7af-faef298abc98",
+  "created_time": "2026-10-29T18:31:00.000Z",
+  "last_edited_time": "2026-10-29T18:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дневник",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дневник",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/40890e851bce8142a7affaef298abc98",
+  "public_url": null,
+  "archived": false,
+  "request_id": "8b43073a-bbf2-44fd-a102-3f7222bdd166"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "de01d7fb-e1de-46cb-991d-e463cc6c7ddd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-8142-a7af-faef298abc98"
+   },
+   "created_time": "2026-10-29T18:31:00.000Z",
+   "last_edited_time": "2026-10-29T18:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дневник, 29 октября 2026.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дневник, 29 октября 2026.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7c5e9659-565f-450c-bb94-432bb02a4e8c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-8142-a7af-faef298abc98"
+   },
+   "created_time": "2026-10-29T18:31:00.000Z",
+   "last_edited_time": "2026-10-29T18:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Сегодня: зафиксировали непроверенную гипотезу — конфигурация D4 и NS5-бран в Type IIA, минимальные поверхности между бранами как виртуальные отражения, голономия как накопленный поворот при обходе дефекта. Референсы: Виттен «Fivebranes and Knots»; Виттен «Solutions of Four-Dimensional Field Theories via M Theory» (hep-th/9703166), D4 между NS5 поднимаются в M5 на кривой Зайберга–Виттена; Оогури–Вафа; Гуков–Шварц–Вафа; Эскин–Окуньков «Pillowcases and quasimodular forms».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Сегодня: зафиксировали непроверенную гипотезу — конфигурация D4 и NS5-бран в Type IIA, минимальные поверхности между бранами как виртуальные отражения, голономия как накопленный поворот при обходе дефекта. Референсы: Виттен «Fivebranes and Knots»; Виттен «Solutions of Four-Dimensional Field Theories via M Theory» (hep-th/9703166), D4 между NS5 поднимаются в M5 на кривой Зайберга–Виттена; Оогури–Вафа; Гуков–Шварц–Вафа; Эскин–Окуньков «Pillowcases and quasimodular forms».",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c8afb982-71b0-4fac-9426-44f21f9c04ae",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-8142-a7af-faef298abc98"
+   },
+   "created_time": "2026-10-29T18:31:00.000Z",
+   "last_edited_time": "2026-10-29T18:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Проверяемый шаг: взять узел восьмёрку, посчитать полином Джонса напрямую и через кан-расширения, сравнить числа. Открытый вопрос: между какими категориями и вдоль какого функтора брать кан-расширения.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Проверяемый шаг: взять узел восьмёрку, посчитать полином Джонса напрямую и через кан-расширения, сравнить числа. Открытый вопрос: между какими категориями и вдоль какого функтора брать кан-расширения.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "efae5c85-2d8c-477a-bb68-60cc54d6ee52",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-8142-a7af-faef298abc98"
+   },
+   "created_time": "2026-10-29T18:31:00.000Z",
+   "last_edited_time": "2026-10-29T18:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Мысль: реальное — это инвариант, общее у обоих слоёв двойного накрытия, то, что переживает переход между ними. Pillowcase — тор, сложенный пополам; двойное накрытие получается склейкой двух копий вдоль разрезов. Монодромия ветвящегося накрытия тора порождает квазимодулярные формы — поворот при обходе дефекта становится числом.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Мысль: реальное — это инвариант, общее у обоих слоёв двойного накрытия, то, что переживает переход между ними. Pillowcase — тор, сложенный пополам; двойное накрытие получается склейкой двух копий вдоль разрезов. Монодромия ветвящегося накрытия тора порождает квазимодулярные формы — поворот при обходе дефекта становится числом.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2732239e-bd50-41b2-a12f-b88afa3aeefe",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-8142-a7af-faef298abc98"
+   },
+   "created_time": "2026-10-29T18:31:00.000Z",
+   "last_edited_time": "2026-10-29T18:31:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Контекст разговора: змейка из зеркал, кан-расширения как продолжение частичных данных, виртуальные частицы в LLM как члены суммы Фейнмана, скермионы, топос как мета-операционная система. Настроение: усталость, но впервые появился проверяемый шаг.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Контекст разговора: змейка из зеркал, кан-расширения как продолжение частичных данных, виртуальные частицы в LLM как члены суммы Фейнмана, скермионы, топос как мета-операционная система. Настроение: усталость, но впервые появился проверяемый шаг.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 5
+}

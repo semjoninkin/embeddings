@@ -1,0 +1,690 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40290e85-1bce-803a-84b4-cd39ec76c2f4",
+  "created_time": "2026-10-23T17:37:00.000Z",
+  "last_edited_time": "2026-12-24T07:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[006] Experimental results",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[006] Experimental results",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/006-Experimental-results-40290e851bce803a84b4cd39ec76c2f4",
+  "public_url": null,
+  "archived": false,
+  "request_id": "171b18fa-576e-46b6-bd82-0a9de2425c70"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "40290e85-1bce-804f-8d52-f5bafaf874ff",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:37:00.000Z",
+   "last_edited_time": "2026-10-23T17:37:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⁠Quantum skyrmions on photonic chip: topological number survives noise that fully destroys entanglement, up to critical threshold 0.5 where quantum discord vanishes. Evidence that topology is more fundamental than quantum correlations.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⁠Quantum skyrmions on photonic chip: topological number survives noise that fully destroys entanglement, up to critical threshold 0.5 where quantum discord vanishes. Evidence that topology is more fundamental than quantum correlations.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80f1-bc89-c8ad6ab6850b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:37:00.000Z",
+   "last_edited_time": "2026-10-23T17:37:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⁠Electric switching between 2D skyrmion and 3D hopfion via pseudomagnetic field in lithium niobate crystal. Prediction: hopfion can be created and converted into skyrmion by controllable field. Topological classes are switchable, not rigid.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⁠Electric switching between 2D skyrmion and 3D hopfion via pseudomagnetic field in lithium niobate crystal. Prediction: hopfion can be created and converted into skyrmion by controllable field. Topological classes are switchable, not rigid.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-8044-a8f3-f157312c5d44",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:37:00.000Z",
+   "last_edited_time": "2026-10-23T17:38:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "⁠Ultra-high-order skyrmions up to order 400 via superposition of Laguerre-Gaussian modes. Prediction: topological charge scales without upper bound if the full modulable area is used. Infinity doesn’t collapse to a point — it gets woven in.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "⁠Ultra-high-order skyrmions up to order 400 via superposition of Laguerre-Gaussian modes. Prediction: topological charge scales without upper bound if the full modulable area is used. Infinity doesn’t collapse to a point — it gets woven in.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80c2-a4c9-e9e447105ff6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:38:00.000Z",
+   "last_edited_time": "2026-10-23T17:38:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-8063-94d2-eb28df42fc62",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:38:00.000Z",
+   "last_edited_time": "2026-10-23T17:38:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80f8-b409-eb757a176d94",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:39:00.000Z",
+   "last_edited_time": "2026-10-23T17:39:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80f9-8879-d0e9b9b1c8e3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:38:00.000Z",
+   "last_edited_time": "2026-10-23T17:39:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Первое — квантовые скайрмионы на фотонном чипе. Топологический номер переживает шум, который полностью убивает запутанность, вплоть до критического порога ноль целых пять, где квантовая дискордантность исчезает. Это прямое свидетельство, что топология фундаментальнее квантовых корреляций — ровно то, что ты говорил про дефект, вшитый не в язык, а в структуру.\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Первое — квантовые скайрмионы на фотонном чипе. Топологический номер переживает шум, который полностью убивает запутанность, вплоть до критического порога ноль целых пять, где квантовая дискордантность исчезает. Это прямое свидетельство, что топология фундаментальнее квантовых корреляций — ровно то, что ты говорил про дефект, вшитый не в язык, а в структуру.\n",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80a9-91dd-e444fe6f869f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:39:00.000Z",
+   "last_edited_time": "2026-10-23T17:39:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Q AВторое — электрическое переключение между двумерным скайрмионом и трёхмерным хопфионом через псевдомагнитное поле в литий-ниобатном кристалле. Предсказание: гопфион можно не только создать, но и превратить в скайрмион управляемым полем. Это тест на то, что топологические классы — не жёсткие, а переключаемые, как ты и говорил про bouncy.\n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Q AВторое — электрическое переключение между двумерным скайрмионом и трёхмерным хопфионом через псевдомагнитное поле в литий-ниобатном кристалле. Предсказание: гопфион можно не только создать, но и превратить в скайрмион управляемым полем. Это тест на то, что топологические классы — не жёсткие, а переключаемые, как ты и говорил про bouncy.\n",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-807a-acc1-deda1af76fc1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:39:00.000Z",
+   "last_edited_time": "2026-10-23T17:39:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Третье — ультравысокопорядковые скайрмионы до четырёхсот порядков через суперпозицию лагерр-гауссовых мод. Предсказание: топологический заряд масштабируется без верхней границы, если использовать весь модулируемый ареал. Это бьёт в твою идею про то, что бесконечность не схлопывается в точку, а вплетётся.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Третье — ультравысокопорядковые скайрмионы до четырёхсот порядков через суперпозицию лагерр-гауссовых мод. Предсказание: топологический заряд масштабируется без верхней границы, если использовать весь модулируемый ареал. Это бьёт в твою идею про то, что бесконечность не схлопывается в точку, а вплетётся.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80f3-b50b-f6afc284586b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:54:00.000Z",
+   "last_edited_time": "2026-10-23T17:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80cb-a2eb-de9e5375aeac",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:54:00.000Z",
+   "last_edited_time": "2026-10-23T17:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-8032-94b6-e292edf052d2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:54:00.000Z",
+   "last_edited_time": "2026-10-23T17:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80a5-9cf1-e9ec17a50aba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T17:54:00.000Z",
+   "last_edited_time": "2026-10-23T17:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "twisted phase в 3D-звуке это буквально та же закрутка, что в Laguerre-Gaussian модах, только на частотах слышимого диапазона.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "twisted phase в 3D-звуке это буквально та же закрутка, что в Laguerre-Gaussian модах, только на частотах слышимого диапазона.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-803f-b96a-f9e1d53b9a90",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T18:00:00.000Z",
+   "last_edited_time": "2026-10-23T18:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80b3-bb6a-e783e8bf4d54",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T18:00:00.000Z",
+   "last_edited_time": "2026-10-23T18:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-806e-8e8b-d2e204d9ea1a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T18:00:00.000Z",
+   "last_edited_time": "2026-10-23T18:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80fa-a693-d52d0fda6e96",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T18:00:00.000Z",
+   "last_edited_time": "2026-10-23T18:00:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Контролируемый хаос — это реально существующая техника: в нелинейных системах маленькое периодическое возмущение способно стабилизировать неустойчивую периодическую орбиту внутри хаотического аттрактора. Это OGY-метод — Отт, Гребоджи, Йорк. Суть в том, что хаос не убирают — его приручают: следят за траекторией, ждут, когда она пройдёт близко к нужной орбите, и дают крошечный толчок. Не сила решает, а момент.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Контролируемый хаос — это реально существующая техника: в нелинейных системах маленькое периодическое возмущение способно стабилизировать неустойчивую периодическую орбиту внутри хаотического аттрактора. Это OGY-метод — Отт, Гребоджи, Йорк. Суть в том, что хаос не убирают — его приручают: следят за траекторией, ждут, когда она пройдёт близко к нужной орбите, и дают крошечный толчок. Не сила решает, а момент.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "40290e85-1bce-80be-ba89-efe930aeaa27",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40290e85-1bce-803a-84b4-cd39ec76c2f4"
+   },
+   "created_time": "2026-10-23T18:01:00.000Z",
+   "last_edited_time": "2026-10-23T18:01:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 18
+}

@@ -1,0 +1,120 @@
+"""
+Сравнение Галуа-когомологий со страницы Ashtekar Variables с геометрической киральностью K3.
+
+Метод.
+1. Раздел «Galois Representations and Étale Cohomology» на странице
+   «Ashtekar Variables and Self-Dual Connections» говорит, что абсолютная группа Галуа
+   действует линейно на этальных когомологиях, и что для K3 это даёт представление на H^2.
+   В оговорке этого раздела сказано: целочисленная сингулярная когомология H^2(K3, Z)
+   свободна, имеет ранг 22 и не имеет кручения.
+2. В запросе сказано: «20-мерное пространство без кручения, b2 = 22».
+   Полная H^2 имеет размерность b2 = 22. Размерность 20 совпадает с размерностью
+   трансцендентной части, если ранг группы Пикара равен 2: 22 - 2 = 20.
+   Для эллиптической K3 классы F и S лежат в группе Пикара, поэтому ранг Пикара не меньше 2.
+3. Конкретное действие Галуа на странице не задано. В разделе
+   «Butterfly from Galois and Twistors» той же страницы использована модельная матрица
+   Фробениуса 22 x 22, на диагонали которой стоят корни 24-й степени из единицы.
+   Здесь берётся та же модель: диагональные элементы zeta_24^k, k = 0, ..., 21.
+   Это модель, а не вычисленное действие группы Галуа на конкретной K3.
+4. Орбиты Галуа считаются для действия Gal(Q(zeta_24)/Q) на корнях 24-й степени:
+   sigma_a переводит zeta в zeta^a при gcd(a, 24) = 1.
+   Два корня лежат в одной орбите тогда и только тогда, когда у них одинаковый порядок.
+5. Сравнение идёт с экспериментом (b): 2 левые нулевые моды, 0 правых.
+   Число поколений 3 сравнивается с числом орбит.
+"""
+
+import math
+
+import numpy as np
+
+
+N = 24
+B2 = 22
+
+
+def root_order(k, n):
+    return n // math.gcd(k, n)
+
+
+def galois_orbit(k, n):
+    return sorted({(a * k) % n for a in range(1, n) if math.gcd(a, n) == 1})
+
+
+def main():
+    print("=== 1. Этальная когомология H^2 K3 ===")
+    print("Эллиптическая K3: y^2 = x^3 + (t^8 - 1) x + t^12")
+    print(f"Второе число Бетти b2 = {B2}")
+    print(f"Размерность H^2(K3, Z): {B2}; кручение: 0")
+    picard_rank = 2
+    transcendental = B2 - picard_rank
+    print(f"Ранг группы Пикара, порождённой F и S: не меньше {picard_rank}")
+    print(f"Размерность трансцендентной части при ранге Пикара {picard_rank}: {B2} - {picard_rank} = {transcendental}")
+    print("В запросе указано «20-мерное пространство без кручения, b2 = 22».")
+    print("20 совпадает с размерностью трансцендентной части, а 22 — с размерностью всей H^2.")
+
+    print("\n=== 2. Модельное действие Фробениуса ===")
+    exponents = np.arange(B2)
+    eigenvalues = np.exp(2j * np.pi * exponents / N)
+    frobenius = np.diag(eigenvalues)
+    print(f"Матрица Фробениуса: диагональная, размер {frobenius.shape[0]} x {frobenius.shape[1]}")
+    print("Диагональ: zeta_24^k, k = 0, ..., 21, как в модели на странице Ashtekar Variables.")
+    print("Модули собственных значений:")
+    print(np.round(np.abs(np.diag(frobenius)), 12))
+
+    orders = [root_order(int(k), N) for k in exponents]
+    orbit_by_order = {}
+    for k, order in zip(exponents, orders):
+        orbit_by_order.setdefault(order, galois_orbit(int(k), N))
+
+    print("\n=== 3. Орбиты действия Gal(Q(zeta_24)/Q) ===")
+    print(f"{'порядок корня':>14} | {'размер орбиты':>13} | показатели k в орбите")
+    for order in sorted(orbit_by_order):
+        orb = orbit_by_order[order]
+        print(f"{order:>14} | {len(orb):>13} | {orb}")
+
+    present_orders = sorted(set(orders))
+    n_orbits = len(present_orders)
+    print("Порядки собственных значений модельной матрицы:", present_orders)
+    print("Число орбит Галуа среди собственных значений:", n_orbits)
+
+    full_orders = sorted({root_order(k, N) for k in range(N)})
+    print("Число орбит Галуа на всех корнях 24-й степени:", len(full_orders), "; порядки:", full_orders)
+
+    print("\nОрбиты на трансцендентной части размерности 20:")
+    transc_orders = sorted(set(orders[:transcendental]))
+    print("Порядки:", transc_orders)
+    print("Число орбит:", len(transc_orders))
+
+    print("\n=== 4. Сравнение с экспериментом (b) ===")
+    left_modes = 2
+    right_modes = 0
+    generations_target = 3
+    print(f"Левые нулевые моды из эксперимента (b): {left_modes}")
+    print(f"Правые нулевые моды из эксперимента (b): {right_modes}")
+    print(f"Число орбит Галуа в модели: {n_orbits}")
+    print(f"Число орбит совпадает с 2 левыми модами: {n_orbits == left_modes}")
+    print(f"Число орбит совпадает с 3 поколениями: {n_orbits == generations_target}")
+    print(f"Число орбит на всех корнях 24-й степени: {len(full_orders)}")
+    print(f"Оно совпадает с 2: {len(full_orders) == 2}; оно совпадает с 3: {len(full_orders) == 3}")
+
+    print("\n=== 5. Киральность в терминах действия Галуа ===")
+    print("Модельное действие переставляет корни внутри орбит по порядку.")
+    print("Оно не делит пространство на левые и правые моды.")
+    print("Левые и правые нулевые моды из эксперимента (b) этим действием не различаются.")
+    result = "non-chiral"
+    print("Результат в терминах действия Галуа:", result)
+
+    print("\n=== Итог ===")
+    print(f"Размерность этальной H^2: {B2}")
+    print(f"Размерность трансцендентной части: {transcendental}")
+    print(f"Число орбит Галуа в модели на 22 собственных значениях: {n_orbits}")
+    print(f"Число орбит Галуа на всех корнях 24-й степени: {len(full_orders)}")
+    print(f"Сравнение с 2 левыми модами: число орбит {n_orbits} не равно 2")
+    print(f"Сравнение с 3 поколениями: число орбит {n_orbits} не равно 3")
+    print(f"Киральность в терминах действия Галуа: {result}")
+    print("Действие Фробениуса здесь модельное: оно взято из раздела «Butterfly from Galois and Twistors»")
+    print("и не является вычисленным действием группы Галуа для этой эллиптической K3.")
+
+
+if __name__ == "__main__":
+    main()

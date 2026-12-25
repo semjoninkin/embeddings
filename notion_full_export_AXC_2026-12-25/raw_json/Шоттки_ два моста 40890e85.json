@@ -1,0 +1,517 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02",
+  "created_time": "2026-10-29T06:35:00.000Z",
+  "last_edited_time": "2026-10-29T06:35:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Шоттки: два моста",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Шоттки: два моста",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/40890e851bce81a6a0b5dcdb8437ab02",
+  "public_url": null,
+  "archived": false,
+  "request_id": "c544dca1-be85-4c2e-9f27-0040445adda4"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "13b980ec-fe2b-43f1-ba41-52dd76a7c743",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "(непроверенная заметка)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(непроверенная заметка)",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4c0b0fc9-e425-4fcd-8045-be34ad056645",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Мост первый — символическая динамика",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Мост первый — символическая динамика",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "21aff4a3-8b21-4e4e-9172-c1434f450d36",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дзета-функция Сельберга для группы Шоттки строится через трансфер-оператор, где траектории кодируются словами из образующих группы (arXiv math/0211041). У Гиса узлы Лоренца оказываются модулярными узлами — замкнутыми орбитами модулярного потока.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дзета-функция Сельберга для группы Шоттки строится через трансфер-оператор, где траектории кодируются словами из образующих группы (arXiv math/0211041). У Гиса узлы Лоренца оказываются модулярными узлами — замкнутыми орбитами модулярного потока.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f6893571-a671-4cb1-bff2-a994ee6cd900",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Источник: поиск по Шоттки-группам, символической динамике и контролируемому хаосу, октябрь 2026.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Источник: поиск по Шоттки-группам, символической динамике и контролируемому хаосу, октябрь 2026.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "010d84bd-8eb9-4ee7-80c3-a99eb829d36a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Мост второй — голография",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Мост второй — голография",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8486ff06-d26d-455b-b948-7855803cdd2c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Евклидовы решения AdS₃ с ручками — это H³, поделённый на группу Шоттки; многограничные червоточины строятся как фактор AdS₃ (arXiv hep-th/0005106 и 1406.2663).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Евклидовы решения AdS₃ с ручками — это H³, поделённый на группу Шоттки; многограничные червоточины строятся как фактор AdS₃ (arXiv hep-th/0005106 и 1406.2663).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0be839c5-186a-435d-93b8-4913ec04dac7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Открытая ниша",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Открытая ниша",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0dff40bf-87db-4cf6-9037-239804dbbf87",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Метод OGY (Отт, Гребоджи, Йорке, 1990) стабилизирует периодические орбиты малым возмущением параметра, и при символическом кодировании они записываются конечными словами, но применения к системам Шоттки нет. Это непроверенная ниша.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Метод OGY (Отт, Гребоджи, Йорке, 1990) стабилизирует периодические орбиты малым возмущением параметра, и при символическом кодировании они записываются конечными словами, но применения к системам Шоттки нет. Это непроверенная ниша.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "77b5794a-c442-4953-8bfb-cec6b0becc62",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Контекст разговора",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Контекст разговора",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4297fc43-5a85-4a8d-ac56-33b76772848d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40890e85-1bce-81a6-a0b5-dcdb8437ab02"
+   },
+   "created_time": "2026-10-29T06:35:00.000Z",
+   "last_edited_time": "2026-10-29T06:35:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пользователь видит сквозную топологию на всех уровнях скейлинга как наблюдение, не как доказанную гипотезу. Угол больше двух пи не влезает в диаграмму Фарея (теорема о непересечении: рёбра не пересекаются никогда), значит он живёт вне Фареевской геометрии — возможно, в виртуальных узлах. Конусное поле и теорема Перрона–Фробениуса в контролируемом хаосе — гипотеза пользователя, не проверенная.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пользователь видит сквозную топологию на всех уровнях скейлинга как наблюдение, не как доказанную гипотезу. Угол больше двух пи не влезает в диаграмму Фарея (теорема о непересечении: рёбра не пересекаются никогда), значит он живёт вне Фареевской геометрии — возможно, в виртуальных узлах. Конусное поле и теорема Перрона–Фробениуса в контролируемом хаосе — гипотеза пользователя, не проверенная.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 10
+}

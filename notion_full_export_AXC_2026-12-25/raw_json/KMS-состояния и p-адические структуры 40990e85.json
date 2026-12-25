@@ -1,0 +1,3843 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40990e85-1bce-8166-b5df-f716a926ce27",
+  "created_time": "2026-10-30T06:22:00.000Z",
+  "last_edited_time": "2026-10-30T12:05:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "page_id",
+   "page_id": "3f890e85-1bce-81d0-8660-ee2291a2d147"
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "KMS-состояния и p-адические структуры",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "KMS-состояния и p-адические структуры",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/KMS-p-40990e851bce8166b5dff716a926ce27",
+  "public_url": null,
+  "archived": false,
+  "request_id": "c1637843-563f-4a1a-ac85-c1c22b925e4f"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "8046e5b3-d5c9-445e-a14b-9a7f69855faa",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Пометки: ✅ установлено (теорема, опубликовано); 🔶 опубликованная аналогия или замечание; 🌀 собственная интерпретация, не из литературы. 30 октября 2026.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Пометки: ✅ установлено (теорема, опубликовано); 🔶 опубликованная аналогия или замечание; 🌀 собственная интерпретация, не из литературы. 30 октября 2026.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "12d2b747-66d7-40c4-a6d6-65f98d9f923a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Система Боста–Конна и KMS-состояния",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Система Боста–Конна и KMS-состояния",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a9f3a5bf-0831-4f0a-bd46-2bc7b41d9662",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ KMS-состояние — строгое определение теплового равновесия при обратной температуре β для системы с эволюцией σ_t: φ(x σ_{iβ}(y)) = φ(yx). Для конечной системы это ровно состояние Гиббса e^{−βH}/Z. Несколько крайних KMS-состояний при одном β означают фазовый переход.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ KMS-состояние — строгое определение теплового равновесия при обратной температуре β для системы с эволюцией σ_t: φ(x σ_{iβ}(y)) = φ(yx). Для конечной системы это ровно состояние Гиббса e^{−βH}/Z. Несколько крайних KMS-состояний при одном β означают фазовый переход.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "02d63e0f-eb05-48a1-9546-4f9688985c54",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Алгебра: C*(Q/Z) ⋊ ℕ ≅ C(Ẑ) ⋊ ℕ, образующие μ_n и e(r). Эволюция σ_t(μ_n) = n^{it} μ_n.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Алгебра: C*(Q/Z) ⋊ ℕ ≅ C(Ẑ) ⋊ ℕ, образующие μ_n и e(r). Эволюция σ_t(μ_n) = n^{it} μ_n.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e078be46-6273-4346-a68a-85dbb2085fbb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Гамильтониан H ε_n = log n · ε_n, статсумма Tr e^{−βH} = ζ(β) — дзета-функция Римана.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Гамильтониан H ε_n = log n · ε_n, статсумма Tr e^{−βH} = ζ(β) — дзета-функция Римана.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2c1a7b79-c2fe-4925-8398-c090474a3fcd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ При 0 < β ≤ 1 KMS-состояние единственно; при β = 1 фазовый переход.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ При 0 < β ≤ 1 KMS-состояние единственно; при β = 1 фазовый переход.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "794f0bba-1bce-4a6d-a20a-b58e9ffcb204",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ При β > 1 крайние состояния нумеруются Ẑ* ≅ C_Q/D_Q ≅ Gal(Q^ab/Q). Группа действует на них свободно и транзитивно — это спонтанное нарушение симметрии. Выделенного состояния нет, пока не выбрано вложение Q^cycl → ℂ.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ При β > 1 крайние состояния нумеруются Ẑ* ≅ C_Q/D_Q ≅ Gal(Q^ab/Q). Группа действует на них свободно и транзитивно — это спонтанное нарушение симметрии. Выделенного состояния нет, пока не выбрано вложение Q^cycl → ℂ.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5bfffb7c-c1d2-421a-9448-1d31fa923308",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ При β = ∞ «fabulous»-основные состояния: их значения на арифметической подалгебре лежат в Q^cycl (корни из единицы), и действие Галуа на значения совпадает с действием симметрий.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ При β = ∞ «fabulous»-основные состояния: их значения на арифметической подалгебре лежат в Q^cycl (корни из единицы), и действие Галуа на значения совпадает с действием симметрий.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e6a2ce11-ceb7-4b78-966f-7d86fe94d98c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Дерево Брюа–Титса для PGL₂(Q_p)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Дерево Брюа–Титса для PGL₂(Q_p)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "bec80241-3070-4051-a53f-fb5c036ce67b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Ультраметрика d(x,z) ≤ max(d(x,y), d(y,z)): шары либо вложены, либо не пересекаются; любая точка шара — его центр.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Ультраметрика d(x,z) ≤ max(d(x,y), d(y,z)): шары либо вложены, либо не пересекаются; любая точка шара — его центр.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "00e65362-947c-4010-9a82-fb4e263447f1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Шар радиуса p^{−n} делится ровно на p шаров следующего уровня (по следующей p-адической цифре). У шара p «детей» и один «родитель» — всего p+1 сосед.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Шар радиуса p^{−n} делится ровно на p шаров следующего уровня (по следующей p-адической цифре). У шара p «детей» и один «родитель» — всего p+1 сосед.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0eb5cb8f-b72a-43f6-886f-feb2c811a454",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Концы дерева — проективная прямая P¹(Q_p).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Концы дерева — проективная прямая P¹(Q_p).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2a0f2c5c-13e3-4957-998c-58c2794ac44e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Хаусдорфова размерность границы равна 1 (p кусков, каждый сжат в p раз). Формула log(p+1)/log p неверна: p+1 ветвей есть только у первого шага.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Хаусдорфова размерность границы равна 1 (p кусков, каждый сжат в p раз). Формула log(p+1)/log p неверна: p+1 ветвей есть только у первого шага.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3d686958-e2c4-4086-bd93-2f1497436548",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Диэдральные группы как калейдоскопы",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Диэдральные группы как калейдоскопы",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f1eda799-fe16-461b-b54b-71b45f3164e7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Диэдральная группа порождается двумя отражениями — калейдоскоп из двух зеркал.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Диэдральная группа порождается двумя отражениями — калейдоскоп из двух зеркал.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "42d8946f-70bc-4e1e-b9c4-066774baaec6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Квартиры дерева — бесконечные прямые, комплексы Коксетера бесконечной диэдральной группы (аффинная группа Вейля, два отражения). Толщина здания p+1.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Квартиры дерева — бесконечные прямые, комплексы Коксетера бесконечной диэдральной группы (аффинная группа Вейля, два отражения). Толщина здания p+1.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3aa2f9ff-b749-4ac5-9744-0fed439b80e8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Формулировка «две диэдральные группы дают аффинную группу Вейля» — моя запись; точнее: аффинная группа Вейля для SL₂ — бесконечная диэдральная, порождённая двумя отражениями.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Формулировка «две диэдральные группы дают аффинную группу Вейля» — моя запись; точнее: аффинная группа Вейля для SL₂ — бесконечная диэдральная, порождённая двумя отражениями.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b19f1c01-7fcc-444f-99ab-c29e923af9c9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Формула Бурдона",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Формула Бурдона",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e714449e-7193-42e2-8df3-33cb3db9099b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Для фуксовых зданий I_{m,q} (квартира — гиперболическая плоскость, замощённая прямоугольными m-угольниками, толщина q) конформная размерность границы: Q = 1 + log(q−1)/arccosh((m−2)/2). Q > 1 и не целое; граница гомеоморфна кривой Менгера. Связь «фрактальная размерность ↔ многоугольник Коксетера + толщина» доказана.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Для фуксовых зданий I_{m,q} (квартира — гиперболическая плоскость, замощённая прямоугольными m-угольниками, толщина q) конформная размерность границы: Q = 1 + log(q−1)/arccosh((m−2)/2). Q > 1 и не целое; граница гомеоморфна кривой Менгера. Связь «фрактальная размерность ↔ многоугольник Коксетера + толщина» доказана.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "5f5470ea-0799-4a3c-9002-5b951b5a123f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Слагаемое 1 похоже на размерность границы квартиры (окружность), log(q−1) — на ветвление. Для дерева граница квартиры — две точки, ветвление p, отсюда log p. Так нигде не сформулировано.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Слагаемое 1 похоже на размерность границы квартиры (окружность), log(q−1) — на ветвление. Для дерева граница квартиры — две точки, ветвление p, отсюда log p. Так нигде не сформулировано.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f7190731-19c5-4ef8-ab83-4abadda0e9af",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "5. Арифметическая топология",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "5. Арифметическая топология",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4542c937-330c-4f1b-8bab-7990de0dc889",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Простое число ↔ узел; меридиан ↔ инерция (монодромия); долгота ↔ Фробениус. Соотношение τ^{q−1}[τ,σ] = 1 — точная алгебра (✅), но сам словарь — концептуальная аналогия (Морисита).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Простое число ↔ узел; меридиан ↔ инерция (монодромия); долгота ↔ Фробениус. Соотношение τ^{q−1}[τ,σ] = 1 — точная алгебра (✅), но сам словарь — концептуальная аналогия (Морисита).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "828e1dff-1b3e-42be-95fd-861498411e87",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Символ Лежандра ↔ коэффициент зацепления; «борромеевы простые» 13, 61, 937; многочлен Ивасавы ↔ многочлен Александера.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Символ Лежандра ↔ коэффициент зацепления; «борромеевы простые» 13, 61, 937; многочлен Ивасавы ↔ многочлен Александера.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f684981d-76bc-4b2d-8ef8-6793fd1cfe31",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "6. Векторы Витта — опубликованный мост",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "6. Векторы Витта — опубликованный мост",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "03230626-516a-48f0-953e-22da43553092",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Фонтен–Винтенбергер: группа Галуа Q_p(ζ_{p^∞}) изоморфна группе Галуа F_p((t)). Пополнение циклотомического поля перфектоидно, его тилт — пополненная совершенная оболочка F_p((t)).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Фонтен–Винтенбергер: группа Галуа Q_p(ζ_{p^∞}) изоморфна группе Галуа F_p((t)). Пополнение циклотомического поля перфектоидно, его тилт — пополненная совершенная оболочка F_p((t)).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "707bd50d-a819-434b-b3ff-9da1650bf586",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Кучарчик–Шольце: система из рациональных векторов Витта Q(ζ_∞) с операторами Фробениуса — «одна из форм системы Боста–Конна». Замечание в тексте, не теорема.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Кучарчик–Шольце: система из рациональных векторов Витта Q(ζ_∞) с операторами Фробениуса — «одна из форм системы Боста–Конна». Замечание в тексте, не теорема.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "86c83741-5dce-4f6d-8cb7-8db74adc3e76",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Конн–Консани: p-адические аналоги KMS∞-состояний через кольцо Витта над F̄_p, роль ζ(β) играют p-адические L-функции.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Конн–Консани: p-адические аналоги KMS∞-состояний через кольцо Витта над F̄_p, роль ζ(β) играют p-адические L-функции.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "29c17edb-9bbd-45f2-8bdc-08244843fe55",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Прямой опубликованной связи «перфектоиды ↔ Бост–Конн / KMS / тепловое время» нет.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Прямой опубликованной связи «перфектоиды ↔ Бост–Конн / KMS / тепловое время» нет.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9167effc-6fcd-4375-9edc-984fad053057",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Важно: перфектоиды — локально (p-степенные корни, Q_p); Бост–Конн — глобально (все корни из единицы, Q^cycl).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Важно: перфектоиды — локально (p-степенные корни, Q_p); Бост–Конн — глобально (все корни из единицы, Q^cycl).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3c646c88-9acd-418d-8ab3-554b1aa48d8c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "7. Собственная схема (непроверено)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "7. Собственная схема (непроверено)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "36dc624b-47f4-47bd-b013-aa9e8fcbd000",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "11d2c062-2c98-434d-86f9-610a890cb78e",
+     "parent": {
+      "type": "block_id",
+      "block_id": "36dc624b-47f4-47bd-b013-aa9e8fcbd000"
+     },
+     "created_time": "2026-10-30T06:22:00.000Z",
+     "last_edited_time": "2026-10-30T06:22:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Виртуальные отражения как цепочки зеркал; угол преломления = монодромия. В p-адическом мире нет евклидовых углов — отражения в дереве комбинаторные, не оптические. Честная формализация: «зеркало» → стенка квартиры в здании, «угол» → элемент группы монодромии или Вейля.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Виртуальные отражения как цепочки зеркал; угол преломления = монодромия. В p-адическом мире нет евклидовых углов — отражения в дереве комбинаторные, не оптические. Честная формализация: «зеркало» → стенка квартиры в здании, «угол» → элемент группы монодромии или Вейля.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "41e379d4-c16b-4bac-9fae-7de300d14f9a",
+     "parent": {
+      "type": "block_id",
+      "block_id": "36dc624b-47f4-47bd-b013-aa9e8fcbd000"
+     },
+     "created_time": "2026-10-30T06:22:00.000Z",
+     "last_edited_time": "2026-10-30T06:22:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Группа Галуа — это симметрия, а не сама конфигурация. Ближе всего к «конфигурации» — KMS-состояния, на которые Галуа действует.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Группа Галуа — это симметрия, а не сама конфигурация. Ближе всего к «конфигурации» — KMS-состояния, на которые Галуа действует.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "0babfd11-782f-437d-948e-f137c928558e",
+     "parent": {
+      "type": "block_id",
+      "block_id": "36dc624b-47f4-47bd-b013-aa9e8fcbd000"
+     },
+     "created_time": "2026-10-30T06:22:00.000Z",
+     "last_edited_time": "2026-10-30T06:22:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "KMS как «энергетическая цена команды» — собственная интерпретация, в литературе не найдена.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "KMS как «энергетическая цена команды» — собственная интерпретация, в литературе не найдена.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "506ce2c8-7cbc-4ce4-be68-ccd7c9fcda82",
+     "parent": {
+      "type": "block_id",
+      "block_id": "36dc624b-47f4-47bd-b013-aa9e8fcbd000"
+     },
+     "created_time": "2026-10-30T06:22:00.000Z",
+     "last_edited_time": "2026-10-30T06:22:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Перфектоидные пространства в этой схеме — собственная интерпретация; опора в литературе только через векторы Витта.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Перфектоидные пространства в этой схеме — собственная интерпретация; опора в литературе только через векторы Витта.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "123d8077-a590-45c1-8784-70ab9df5ae47",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "8. Сны сегодня",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "8. Сны сегодня",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4164d286-8519-4132-b95e-4c6dbd2210a3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:22:00.000Z",
+   "last_edited_time": "2026-10-30T06:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Гладкие узлы. Уровни Ландау. Elbow. Рогатая сфера. «Змейки из зеркал» — цепочки зеркал, преломление = монодромия. Сегодня — «змейки отражений» в других представлениях. «Впечатанные». Приземление.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Гладкие узлы. Уровни Ландау. Elbow. Рогатая сфера. «Змейки из зеркал» — цепочки зеркал, преломление = монодромия. Сегодня — «змейки отражений» в других представлениях. «Впечатанные». Приземление.",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌙"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "952a0fa3-b6b2-4f28-9454-a44a601fc112",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "9. Открытая гипотеза: Ricci flow на комплексах Коксетера",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "9. Открытая гипотеза: Ricci flow на комплексах Коксетера",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dfbe67d0-a569-4a65-bef5-6c23b7d0ef40",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Гипотеза (собственная схема, не из литературы).",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Гипотеза (собственная схема, не из литературы).",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Риччи-поток на комплексах Коксетера / зданиях Брюа–Титса может быть механизмом за образами из снов: гладкие узлы, которые разглаживаются.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Риччи-поток на комплексах Коксетера / зданиях Брюа–Титса может быть механизмом за образами из снов: гладкие узлы, которые разглаживаются.",
+      "href": null
+     }
+    ],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6693c1cf-2898-4f23-9e1f-e248465709ec",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Установленные соседи в литературе",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Установленные соседи в литературе",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "827f471f-7654-4e83-bbaa-a7ecf7861bc4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Дискретная кривизна Риччи на графах (Оливье — через расстояние Вассерштейна). Формула Жоста–Лю для дерева: κ(x,y) = −2(1 − 1/d_x − 1/d_y)₊.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Дискретная кривизна Риччи на графах (Оливье — через расстояние Вассерштейна). Формула Жоста–Лю для дерева: κ(x,y) = −2(1 − 1/d_x − 1/d_y)₊.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "45ab07a9-0276-4f88-8416-adcd919b389f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Дерево Брюа–Титса PGL₂(Q_p) (p+1)-регулярно, поэтому на каждом ребре κ = −2(p−1)/(p+1) < 0 — отрицательная кривизна везде. Это прямое следствие формулы Жоста–Лю, отдельной публикацией не оформлено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Дерево Брюа–Титса PGL₂(Q_p) (p+1)-регулярно, поэтому на каждом ребре κ = −2(p−1)/(p+1) < 0 — отрицательная кривизна везде. Это прямое следствие формулы Жоста–Лю, отдельной публикацией не оформлено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ab7a3308-1965-47c8-ae17-839584d9ba11",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 Отрицательная кривизна согласуется с ролью дерева как «объёма» в p-адическом AdS/CFT — это эвристика, не теорема.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 Отрицательная кривизна согласуется с ролью дерева как «объёма» в p-адическом AdS/CFT — это эвристика, не теорема.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "413e86b5-dec9-4961-bd37-e72549bcf8dd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Дискретный Риччи-поток на взвешенных графах существует и единственен (Бай–Лин–Лу–Ван–Яу).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Дискретный Риччи-поток на взвешенных графах существует и единственен (Бай–Лин–Лу–Ван–Яу).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8ded85a5-aebb-4b62-969a-f2c12e48e754",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Комбинаторный Риччи-поток на поверхностях (Чоу–Луо) сходится к упаковкам кругов Тёрстона.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Комбинаторный Риччи-поток на поверхностях (Чоу–Луо) сходится к упаковкам кругов Тёрстона.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3db374f2-be4e-4d47-8927-185ee4289422",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🔶 «p-адическая кривизна» Гарланда для зданий: спектральная щель в линках → исчезновение когомологий. Аналог метода Бохнера, а не кривизна Риччи и не поток.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🔶 «p-адическая кривизна» Гарланда для зданий: спектральная щель в линках → исчезновение когомологий. Аналог метода Бохнера, а не кривизна Риччи и не поток.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7c5107fc-d0c7-44e7-a38e-73e848caf5f5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Риччи-поток сохраняет редукцию голономии (например, кэлерова метрика остаётся кэлеровой).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Риччи-поток сохраняет редукцию голономии (например, кэлерова метрика остаётся кэлеровой).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9510e8a9-341e-49d8-b70a-ff8f40fa54d0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Конические точки на поверхностях: поток существует и при условии Трояннова сходится к постоянной кривизне (Маццео–Рубинштейн–Сесум).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Конические точки на поверхностях: поток существует и при условии Трояннова сходится к постоянной кривизне (Маццео–Рубинштейн–Сесум).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "dd72669c-29a3-4bac-96d9-3b1f0c5ec9f9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В любой размерности изолированные конические точки с неотрицательно искривлённым конусом сразу сглаживаются потоком (Джаннотис–Шульце).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В любой размерности изолированные конические точки с неотрицательно искривлённым конусом сразу сглаживаются потоком (Джаннотис–Шульце).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "017234a0-e8ad-48e3-b9f5-fc922adc7922",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Клейнер–Лотт: геометризация замкнутых ориентируемых 3-орбифолдов через Риччи-поток. Зеркал нет (локальные группы в SO(3)), многогранники Кокстера напрямую не покрыты.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Клейнер–Лотт: геометризация замкнутых ориентируемых 3-орбифолдов через Риччи-поток. Зеркал нет (локальные группы в SO(3)), многогранники Кокстера напрямую не покрыты.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "905e7baa-373e-4259-8b7c-1b5af4430711",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Не найдено",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Не найдено",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "279032f9-9b75-4577-a278-76c0b0b3ab3e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Риччи-поток на зданиях или комплексах Кокстера.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Риччи-поток на зданиях или комплексах Кокстера.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7540490b-7b78-4e00-bcc8-587d201804c5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Связь Риччи-потока с монодромией.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Связь Риччи-потока с монодромией.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "7c1d6538-75c3-44f3-b9f4-8de85e9c74b9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Риччи-поток, адаптированный к фундаментальным камерам групп отражений.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Риччи-поток, адаптированный к фундаментальным камерам групп отражений.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "c3a456b9-bf87-4075-ba34-1b9a48a86089",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Собственная рамка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Собственная рамка",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "4efede05-7992-4590-84b4-9f2724c22456",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T06:49:00.000Z",
+   "last_edited_time": "2026-10-30T06:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "d31bfdd2-8b57-46a4-8842-da0cf0e72d95",
+     "parent": {
+      "type": "block_id",
+      "block_id": "4efede05-7992-4590-84b4-9f2724c22456"
+     },
+     "created_time": "2026-10-30T06:49:00.000Z",
+     "last_edited_time": "2026-10-30T06:49:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Риччи-поток как разглаживание узлов и «локтей» (elbow) на комплексе Кокстера.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Риччи-поток как разглаживание узлов и «локтей» (elbow) на комплексе Кокстера.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "5d5ff5ab-d218-4cf0-917f-35a5075e6bac",
+     "parent": {
+      "type": "block_id",
+      "block_id": "4efede05-7992-4590-84b4-9f2724c22456"
+     },
+     "created_time": "2026-10-30T06:49:00.000Z",
+     "last_edited_time": "2026-10-30T06:49:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Угол голономии = монодромия = та самая метрика, которую поток разглаживает.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Угол голономии = монодромия = та самая метрика, которую поток разглаживает.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "4e38dc77-b99a-486f-aaea-054b149a5b97",
+     "parent": {
+      "type": "block_id",
+      "block_id": "4efede05-7992-4590-84b4-9f2724c22456"
+     },
+     "created_time": "2026-10-30T06:49:00.000Z",
+     "last_edited_time": "2026-10-30T06:49:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Тензоры в вершинах — спекулятивная идея, в литературе не найдена.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Тензоры в вершинах — спекулятивная идея, в литературе не найдена.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "60f6c47f-4f06-4a27-8912-81d961ae4eeb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "10. Whitney trick, slice knots и монодромия",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "10. Whitney trick, slice knots и монодромия",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d79a1f69-ad3e-4d63-8c67-a434db9cd4bd",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Трюк Уитни",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Трюк Уитни",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "420b15ee-fcb5-497a-8552-ea6982a36efb",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Трюк Уитни — техника топологии. Если два подмногообразия дополнительных размерностей пересекаются в паре точек с противоположными знаками, их можно «развести»: найти вложенный двумерный диск Уитни, ограниченный дугами между этими точками, и изотопией вдоль него убрать обе точки пересечения.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Трюк Уитни — техника топологии. Если два подмногообразия дополнительных размерностей пересекаются в паре точек с противоположными знаками, их можно «развести»: найти вложенный двумерный диск Уитни, ограниченный дугами между этими точками, и изотопией вдоль него убрать обе точки пересечения.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "8496c872-39cf-4fe8-976a-b079719343ba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Трюк работает, когда размерность объемлющего многообразия не меньше пяти (при условии односвязности). Это основа h-кобордизма Смейла и обобщённой гипотезы Пуанкаре в размерностях ≥ 5.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Трюк работает, когда размерность объемлющего многообразия не меньше пяти (при условии односвязности). Это основа h-кобордизма Смейла и обобщённой гипотезы Пуанкаре в размерностях ≥ 5.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f8e01527-d300-4707-8d72-10e52490433b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ В размерности четыре трюк ломается: двумерный диск в четырёхмерном пространстве в общем положении пересекает сам себя, и убрать эти самопересечения нельзя. Именно поэтому четырёхмерная топология такая «дикая». Фридман обошёл это топологически (ручки Кассона), но гладко трюк в размерности четыре не работает (Дональдсон, экзотические R⁴).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ В размерности четыре трюк ломается: двумерный диск в четырёхмерном пространстве в общем положении пересекает сам себя, и убрать эти самопересечения нельзя. Именно поэтому четырёхмерная топология такая «дикая». Фридман обошёл это топологически (ручки Кассона), но гладко трюк в размерности четыре не работает (Дональдсон, экзотические R⁴).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "58db5f07-c594-44d9-bb21-f2b4c15faa4e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Срезанные узлы (slice knots)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Срезанные узлы (slice knots)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "19877fd4-5e45-46e7-ad25-7efb5f58493b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Узел K в трёхмерной сфере (границе четырёхмерного шара) называется срезанным (slice), если он ограничивает гладко вложенный диск в четырёхмерном шаре.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Узел K в трёхмерной сфере (границе четырёхмерного шара) называется срезанным (slice), если он ограничивает гладко вложенный диск в четырёхмерном шаре.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "9104e6ee-c28b-43f2-a4c2-4b4a332001ee",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Эквивалентно: K конкордантен тривиальному узлу, то есть в группе конкордантности он равен нулю. Неформально: на одну размерность выше узел «развязывается».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Эквивалентно: K конкордантен тривиальному узлу, то есть в группе конкордантности он равен нулю. Неформально: на одну размерность выше узел «развязывается».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "3ed49c40-04e0-49cf-837a-471403793ffa",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Седловая точка",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Седловая точка",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e280b75a-5fce-4301-ab5d-2934cd19d3ac",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Седловая точка — критическая точка индекса один функции высоты на поверхности (например, на поверхности Зейферта или на поверхности в четырёхмерном шаре). В ней меняется топология сечения: две окружности сливаются в одну (или одна распадается на две).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Седловая точка — критическая точка индекса один функции высоты на поверхности (например, на поверхности Зейферта или на поверхности в четырёхмерном шаре). В ней меняется топология сечения: две окружности сливаются в одну (или одна распадается на две).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e8e879c5-3199-464b-ab21-54331a44e6e1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "🌀 Седловая точка — это тот самый «локоть» (elbow) из снов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "🌀 Седловая точка — это тот самый «локоть» (elbow) из снов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "da73cb0d-1f5c-4dca-89da-c8d6dde2eab5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Собственная интерпретация",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Собственная интерпретация",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "014789da-bc2b-4a01-aafd-a9fe643d900e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "callout",
+   "callout": {
+    "rich_text": [],
+    "icon": {
+     "type": "emoji",
+     "emoji": "🌀"
+    },
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43ea8088-3874-4953-8bad-db79f23f7da2",
+     "parent": {
+      "type": "block_id",
+      "block_id": "014789da-bc2b-4a01-aafd-a9fe643d900e"
+     },
+     "created_time": "2026-10-30T07:07:00.000Z",
+     "last_edited_time": "2026-10-30T07:07:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Трюк Уитни убирает пересечения, не трогая монодромию. Монодромия живёт «на бесконечности» — в том, как ведёт себя петля при обходе, а не в конечных точках пересечения.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Трюк Уитни убирает пересечения, не трогая монодромию. Монодромия живёт «на бесконечности» — в том, как ведёт себя петля при обходе, а не в конечных точках пересечения.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "37474ff9-6c54-4032-9ab0-667b6dffa425",
+     "parent": {
+      "type": "block_id",
+      "block_id": "014789da-bc2b-4a01-aafd-a9fe643d900e"
+     },
+     "created_time": "2026-10-30T07:07:00.000Z",
+     "last_edited_time": "2026-10-30T07:07:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Убрать пересечения — значит разгладить узел, не меняя его «углового» характера.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Убрать пересечения — значит разгладить узел, не меняя его «углового» характера.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "0c847c48-cf9c-411a-8441-c03a60628643",
+     "parent": {
+      "type": "block_id",
+      "block_id": "014789da-bc2b-4a01-aafd-a9fe643d900e"
+     },
+     "created_time": "2026-10-30T07:07:00.000Z",
+     "last_edited_time": "2026-10-30T07:07:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Это формализует сон об узлах, которые разглаживаются, а монодромия остаётся.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Это формализует сон об узлах, которые разглаживаются, а монодромия остаётся.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "ace2f1d6-63e0-450f-935f-3c1070c1bf48",
+     "parent": {
+      "type": "block_id",
+      "block_id": "014789da-bc2b-4a01-aafd-a9fe643d900e"
+     },
+     "created_time": "2026-10-30T07:07:00.000Z",
+     "last_edited_time": "2026-10-30T07:07:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Связь с виртуальными отражениями: угол голономии/монодромии сохраняется при разглаживании.",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Связь с виртуальными отражениями: угол голономии/монодромии сохраняется при разглаживании.",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "8be30495-3e14-45f6-a010-e51a7c8438a3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Не найдено",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Не найдено",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "311f88ec-2eee-4330-9d58-e141ca3044cf",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T07:07:00.000Z",
+   "last_edited_time": "2026-10-30T07:07:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ Утверждение, что трюк Уитни сохраняет монодромию в смысле этой схемы, в литературе не найдено. Это собственная интерпретация, а не теорема.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ Утверждение, что трюк Уитни сохраняет монодромию в смысле этой схемы, в литературе не найдено. Это собственная интерпретация, а не теорема.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "d82c5d0f-e900-4b05-8e17-dca00987a0b4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "11. Гомпф, экзотические R⁴ и конкордантность (кратко)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "11. Гомпф, экзотические R⁴ и конкордантность (кратко)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "73ba63f0-a827-4b50-9089-c562e991b3b1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Теорема Гомпфа (1985) работает в одну сторону: топологически, но не гладко срезаемый узел даёт экзотическую R⁴. Соответствия «классы конкордантности ↔ экзотические R⁴» нет.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Теорема Гомпфа (1985) работает в одну сторону: топологически, но не гладко срезаемый узел даёт экзотическую R⁴. Соответствия «классы конкордантности ↔ экзотические R⁴» нет.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "16ee1b07-8b2b-4974-9be5-79b19fdf4f8e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Причина — провал трюка Уитни в 4D: обход Фридмана только топологический. Пример: удвоение Уайтхеда трилистника.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Причина — провал трюка Уитни в 4D: обход Фридмана только топологический. Пример: удвоение Уайтхеда трилистника.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "77f70b0b-97a5-4a69-bce2-acb4b5231ef1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "✅ Та же идея — в поиске экзотических 4-сфер (Манолеску–Пиччирилло) и в доказательстве, что узел Конвея не срезаем (Пиччирилло).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "✅ Та же идея — в поиске экзотических 4-сфер (Манолеску–Пиччирилло) и в доказательстве, что узел Конвея не срезаем (Пиччирилло).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ef75104a-bbfe-435f-af6b-816fa98c0361",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "❌ P-адических и арифметических связей не найдено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "❌ P-адических и арифметических связей не найдено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "859d7c78-1ead-4f9a-a11f-fe2605e79291",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40990e85-1bce-8166-b5df-f716a926ce27"
+   },
+   "created_time": "2026-10-30T12:05:00.000Z",
+   "last_edited_time": "2026-10-30T12:05:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Подробнее — отдельная страница «Гомпф, экзотические R⁴ и конкордантность (30.10.2026)» в разделе research.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Подробнее — отдельная страница «Гомпф, экзотические R⁴ и конкордантность (30.10.2026)» в разделе research.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 84
+}

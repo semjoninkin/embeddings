@@ -1,0 +1,124 @@
+# hofstadter_from_twistors.py
+#
+# Грубая модель: попытка получить «спектр» в направлении
+# от группы Галуа и твисторов к бабочке Хофштадтера.
+#
+# ЧЕСТНАЯ ОГОВОРКА:
+#   Это аналогия, а не вычисление твисторного преобразования,
+#   действия группы Галуа или спектра оператора Харпера.
+#   Матрица Фробениуса здесь задана вручную как диагональная
+#   матрица из корней из единицы 24-го порядка. Это не настоящие
+#   собственные значения Фробениуса на H^2 конкретной K3 над F_p.
+#   По теореме Вейля модули собственных значений Фробениуса
+#   на H^2 поверхности над F_p равны p, а не 1.
+#   Твисторное расслоение здесь только названо моделью;
+#   голоморфное расслоение на CP^3 и самодуальная связность
+#   не строятся.
+#
+# Проблема заданного правила:
+#   модуль любого корня из единицы равен 1, поэтому
+#   log |период| = 0 для всех периодов. Такой спектр вырождается
+#   в одну горизонтальную линию на уровне 0.
+#
+# Запуск: python3 hofstadter_from_twistors.py
+
+from fractions import Fraction
+from math import gcd
+
+import numpy as np
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+PRIMES = [p for p in range(5, 14) if all(p % d for d in range(2, int(p ** 0.5) + 1))]
+RANK_H2 = 22  # размерность H^2 поверхности K3
+ROOT_ORDER = 24
+Q_MAX = 50
+
+
+def frobenius_matrix(p):
+    """Диагональная матрица 22 x 22 из корней из единицы 24-го порядка.
+    Выбор показателей зависит от p, чтобы разные поля давали разные наборы.
+    Это модельный выбор, а не вычисление Фробениуса."""
+    exponents = [(p * (j + 1) + j * j) % ROOT_ORDER for j in range(RANK_H2)]
+    eigenvalues = np.exp(2j * np.pi * np.array(exponents) / ROOT_ORDER)
+    return np.diag(eigenvalues), exponents
+
+
+def rational_fluxes():
+    return sorted({
+        Fraction(a, q)
+        for q in range(1, Q_MAX + 1)
+        for a in range(0, q + 1)
+        if gcd(a, q) == 1
+    })
+
+
+def main():
+    print("Простые числа p:", PRIMES)
+    all_moduli = []
+    phase_points = []  # (поток, аргумент/(2*pi)) — дополнительная проверка фаз
+
+    fluxes = rational_fluxes()
+
+    for p in PRIMES:
+        F, exponents = frobenius_matrix(p)
+        # «Периоды» модельного твисторного расслоения = собственные значения.
+        periods = np.linalg.eigvals(F)
+        moduli = np.abs(periods)
+        log_moduli = np.log(moduli)
+        all_moduli.extend(log_moduli)
+        phases = np.angle(periods) / (2 * np.pi) % 1.0
+
+        print(f"p = {p}: показатели корней {sorted(set(exponents))}")
+        print(f"   модули периодов от {moduli.min():.12f} до {moduli.max():.12f};"
+              f" log модулей от {log_moduli.min():.3e} до {log_moduli.max():.3e}")
+
+        # Масштабирование к потоку: каждому рациональному потоку
+        # сопоставляется весь набор значений log |период|.
+        for i, phi in enumerate(fluxes):
+            for ph in phases:
+                phase_points.append((float(phi), float(ph)))
+
+    all_moduli = np.array(all_moduli)
+    print("Всего значений log |период|:", len(all_moduli))
+    print("Максимальное отклонение log |период| от нуля:",
+          float(np.max(np.abs(all_moduli))))
+
+    # Спектр по заданному правилу: log модулей периодов против потока.
+    xs = []
+    ys = []
+    for phi in fluxes:
+        for value in np.unique(np.round(all_moduli, 12)):
+            xs.append(float(phi))
+            ys.append(float(value))
+
+    fig, axes = plt.subplots(2, 1, figsize=(10, 10), dpi=150)
+    axes[0].scatter(xs, ys, s=2, c="#b3261e")
+    axes[0].set_ylim(-4, 4)
+    axes[0].set_xlim(0, 1)
+    axes[0].set_xlabel("поток phi = p/q")
+    axes[0].set_ylabel("log |период|")
+    axes[0].set_title("Спектр по правилу log |период|: все значения равны 0\n"
+                      "(шкала по вертикали от -4 до 4, как у бабочки)")
+
+    px = [a for a, b in phase_points]
+    py = [b for a, b in phase_points]
+    axes[1].scatter(px, py, s=1, c="#1f3b73")
+    axes[1].set_xlim(0, 1)
+    axes[1].set_ylim(0, 1)
+    axes[1].set_xlabel("поток phi = p/q")
+    axes[1].set_ylabel("аргумент периода / (2 pi)")
+    axes[1].set_title("Для сравнения: фазы периодов (не входят в заданное правило)\n"
+                      "горизонтальные линии, бабочки нет")
+
+    fig.suptitle("Грубая модель: от модельных собственных значений Фробениуса к спектру")
+    fig.tight_layout()
+    fig.savefig("hofstadter_from_twistors.png")
+    print("Различных фаз периодов:", len(set(round(b, 10) for b in py)))
+    print("Изображение сохранено: hofstadter_from_twistors.png")
+
+
+if __name__ == "__main__":
+    main()

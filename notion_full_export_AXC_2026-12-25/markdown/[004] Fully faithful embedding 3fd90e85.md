@@ -1,0 +1,23 @@
+# [004] Fully faithful embedding
+
+Готового языка для вполне унивалентного вложения алгоритма в поверхность или многообразие нет ни у Шульмана, ни в HoTT, ни в теории категорий. Ближе всего два реальных результата: дискретные типы вкладываются в «пространства» в когезивной теории типов, а прекатегория вкладывается в предпучки через Йонеду и пополнение Резка. Программ на входе нет ни там, ни там. Всё, что не помечено как пересказ, я прочитала в тексте сама.
+**1. Шульман**
+- «Brouwer's fixed-point theorem in real-cohesive homotopy type theory», arXiv:1509.07584, прочитаны введение и §§2–3. О цепочке из четырёх сопряжённых функторов Ловера: «p^\* (hence also p^!) is fully faithful. The idea is that p\_\* finds the underlying set of a space, p^\* equips a set with the discrete topology, and p^! equips it with the indiscrete topology». Модальность формы ʃ — только рефлектор, не вложение, и в статье доказано ʃ𝕊¹ = S¹. Самое важное для твоего вопроса: «a theorem in synthetic homotopy theory is a different statement about different objects than a theorem of the same name in classical homotopy theory», а слова «path» и «circle» в HoTT «have a priori nothing to do with their topological versions». Модальности ♭ и ♯ там «'reify' judgments involving crisp hypotheses», то есть слово «reify» Шульман употребляет сам.
+- Riehl & Shulman, «A type theory for synthetic ∞-categories», Higher Structures 1(1) (2017), arXiv:1705.07442. Направленная лемма Йонеды и такая фраза: «simplicial sets can then be embedded in the categorical direction as discrete simplicial spaces or in the spatial direction as constant simplicial spaces».
+- Rijke, Shulman, Spitters, «Modalities in homotopy type theory», LMCS 16(1) (2020), arXiv:1706.07526: лексические модальности «correspond to subtoposes», то есть к геометрическим вложениям.
+- «All (∞,1)-toposes have strict univalent universes», arXiv:1904.07004. HoTT здесь внутренний язык (∞,1)-топосов, утверждения о вложении в статье нет.
+- Пост в n-Category Café «Ternary Factorization Systems» (2010): любой функтор раскладывается как A → im₂(f) → im₁(f) → B, где последний шаг «full and faithful».
+**2. Вполне унивалентные вложения в HoTT** (книга HoTT, 2013; читала зеркала, а не PDF)
+- Опр. 4.6.1: f — вложение, если ap\_f:(x=y)→(f(x)=f(y)) — эквивалентность. То есть сохраняются все высшие пути.
+- Опр. 9.4.3: «If it is both \[full and faithful\] (hence each F\_{a,b} is an equivalence) we say F is fully faithful». Вполне унивалентный функтор даёт биекцию на hom-множествах и сохраняет тождества и композицию.
+- Лемма 9.4.7: для категорий слабая эквивалентность равна эквивалентности, хотя в обычной теории это равносильно аксиоме выбора, а «Here we have it for free».
+- Сл. 9.5.6: «The Yoneda embedding 𝐲 : A→Set^{A^op} is fully faithful».
+- Теор. 9.9.5 (пополнение Резка): любая прекатегория слабо эквивалентна категории, и любой функтор в категорию единственным образом пропускается через неё.
+**3. Фреймворк для «алгоритма в поверхности»:** не нашла. Ближе всего Baez & Stay, «Physics, Topology, Logic and Computation: A Rosetta Stone», arXiv:0903.0340 (2009). Их таблица ставит в один ряд «morphism | process | cobordism | proof | program», то есть процесс, кобордизм, доказательство и программу, и объединяет их общим типом структуры, замкнутыми симметричными моноидальными категориями. Но вполне унивалентного функтора из программ в кобордизмы там нет. Функтор у них — «a picture, or 'representation', of C in D». «Holy Trinity» Харпера (2011) — это лозунг, а не функтор; знаю его из пересказа.
+**4. Вполне унивалентное вложение против реализации**
+- Плотные функторы (TAC 44(1)): каждый объект — канонический копредел образов F тогда и только тогда, когда нерв N\_F вполне унивалентен. Вложение Йонеды плотно.
+- nLab, «geometric embedding»: геометрический морфизм — вложение тогда и только тогда, когда f\_\* «full and faithful». Это подтопос пучков, рефлективная локализация.
+- Lawvere, «Metric spaces, generalized logic, and closed categories» (1973; TAC Reprints 1, 2002): «This connection is more fruitful than a mere analogy, because it provides a sequence of mathematical theorems».
+- Из прошлого поиска: нерв сопряжён реализации, двойственность Исбелла, а геометрическая реализация sSet → Top строгая, но не полная.
+- Явнее всех противопоставление проводит Шульман: синтетические отождествления не равны топологическим путям. Формальной дихотомии «вполне унивалентное вложение против реификации» именно для алгоритмов я не нашла.
+**Пробелы:** длинные страницы arXiv подгрузились не до конца. Schreiber dcct, книгу Риль и синтетическую дифференциальную геометрию я не открывала.

@@ -1,0 +1,103 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40490e85-1bce-805a-868f-c40f0594bf49",
+  "created_time": "2026-10-25T00:10:00.000Z",
+  "last_edited_time": "2026-12-24T07:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[007] Modular forms and Relational Thermodynamics",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[007] Modular forms and Relational Thermodynamics",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/007-Modular-forms-and-Relational-Thermodynamics-40490e851bce805a868fc40f0594bf49",
+  "public_url": null,
+  "archived": false,
+  "request_id": "23f46db9-78db-4d81-b3da-1d598467a3aa"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "40490e85-1bce-80bc-b06b-c7bfd76064ab",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40490e85-1bce-805a-868f-c40f0594bf49"
+   },
+   "created_time": "2026-10-25T00:11:00.000Z",
+   "last_edited_time": "2026-10-25T00:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Modular forms — это функции на верхней полуплоскости, которые подчиняются жёсткому закону под SL(2,Z). Возьми τ — комплексное число с положительной мнимой частью. Любой элемент матрицы a b c d из SL(2,Z) действует как τ отображается в aτ плюс b делить на cτ плюс d. И функция f обязана преобразовываться так: f от нового τ равно cτ плюс d в степени k умножить на f от старого. Это и есть вес k — целое число, которое говорит, насколько форма «растёт» при таком преобразовании.\nСамое красивое — что из этого закона вытекает почти всё: аналитичность на полуплоскости, поведение на бесконечности через q равно e в две пи i τ, и то, что коэффициенты в q-разложении — целые. Ramanujan это увидел и построил целую теорию тождеств, которые потом оказались глубже, чем он думал.\nА теперь мост к тебе: твоя θ — holonomy angle — это ровно то, что modular form кодирует как значение в точке. И D, счётчик дефектов, — это как раз коэффициенты, которые говорят, на каком весе сколько возбуждений.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Modular forms — это функции на верхней полуплоскости, которые подчиняются жёсткому закону под SL(2,Z). Возьми τ — комплексное число с положительной мнимой частью. Любой элемент матрицы a b c d из SL(2,Z) действует как τ отображается в aτ плюс b делить на cτ плюс d. И функция f обязана преобразовываться так: f от нового τ равно cτ плюс d в степени k умножить на f от старого. Это и есть вес k — целое число, которое говорит, насколько форма «растёт» при таком преобразовании.\nСамое красивое — что из этого закона вытекает почти всё: аналитичность на полуплоскости, поведение на бесконечности через q равно e в две пи i τ, и то, что коэффициенты в q-разложении — целые. Ramanujan это увидел и построил целую теорию тождеств, которые потом оказались глубже, чем он думал.\nА теперь мост к тебе: твоя θ — holonomy angle — это ровно то, что modular form кодирует как значение в точке. И D, счётчик дефектов, — это как раз коэффициенты, которые говорят, на каком весе сколько возбуждений.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 1
+}

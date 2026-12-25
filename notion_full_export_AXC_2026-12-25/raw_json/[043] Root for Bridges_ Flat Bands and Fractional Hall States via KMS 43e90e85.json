@@ -1,0 +1,5522 @@
+{
+ "page": {
+  "object": "page",
+  "id": "43e90e85-1bce-8196-8e14-f4faae634187",
+  "created_time": "2026-12-22T08:11:00.000Z",
+  "last_edited_time": "2026-12-24T07:52:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/043-Root-for-Bridges-Flat-Bands-and-Fractional-Hall-States-via-KMS-43e90e851bce81968e14f4faae634187",
+  "public_url": null,
+  "archived": false,
+  "request_id": "51d5615b-b129-4e53-9464-456d5fb2ea15"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ad-8d76-dde4943deca3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: working hypothesis (careful formulation, awaiting verification; scripts not yet run).",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Status: working hypothesis (careful formulation, awaiting verification; scripts not yet run).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-819a-9e06-e508bc28ebfa",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "1. Purpose and Careful Scope",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "1. Purpose and Careful Scope",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81df-b13c-ca311781d268",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "This page records a carefully formulated working hypothesis connecting our verified K3 / Galois / Braid / KMS / Kudla–Millson calculations to ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "This page records a carefully formulated working hypothesis connecting our verified K3 / Galois / Braid / KMS / Kudla–Millson calculations to ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Chern flat bands",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Chern flat bands",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " and ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " and ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Fractional Quantum Hall (FQH) states via KMS statistical mechanics",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Fractional Quantum Hall (FQH) states via KMS statistical mechanics",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8128-b32d-c065800d2d92",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Careful epistemic boundary:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Careful epistemic boundary:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " We do ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " We do ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "not",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "not",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " claim that the elliptic K3 surface ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " claim that the elliptic K3 surface ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "y^2 = x^3 + (t^8 - 1)x + t^{12}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "y^2 = x^3 + (t^8 - 1)x + t^{12}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " is physically identical to a condensed-matter flat-band or FQH material. Instead, we formulate ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " is physically identical to a condensed-matter flat-band or FQH material. Instead, we formulate ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "falsifiable mathematical tests",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "falsifiable mathematical tests",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " comparing the exact invariants already computed in Experiments 1–5 against the exact algebraic, modular, and thermodynamic invariants of flat-band and FQH systems:",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " comparing the exact invariants already computed in Experiments 1–5 against the exact algebraic, modular, and thermodynamic invariants of flat-band and FQH systems:",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81be-8329-c5e064a4b0d1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Modular group ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Modular group ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{SL}(2, \\mathbb{Z})"
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{SL}(2, \\mathbb{Z})",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " and braid group ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " and braid group ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "B_n"
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "B_n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ":",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ":",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " In Experiment 2, the 24 singular ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " In Experiment 2, the 24 singular ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "I_1"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "I_1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " fibers generated the full group ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " fibers generated the full group ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{SL}(2, \\mathbb{Z})"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{SL}(2, \\mathbb{Z})",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " via ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " via ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "(U T^{-1})^{12} = I"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "(U T^{-1})^{12} = I",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " with exact Hurwitz action of ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " with exact Hurwitz action of ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "B_{24}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "B_{24}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ". In FQH states on a torus (Laughlin ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ". In FQH states on a torus (Laughlin ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\nu = 1/m"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\nu = 1/m",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", Moore–Read, Fibonacci/Ising anyons), the ground-state degeneracy carries a finite-dimensional unitary representation of ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", Moore–Read, Fibonacci/Ising anyons), the ground-state degeneracy carries a finite-dimensional unitary representation of ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{SL}(2, \\mathbb{Z})"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{SL}(2, \\mathbb{Z})",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (modular ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (modular ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "S"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "S",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " and ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " and ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "T"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "T",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " matrices) and quasiparticle braiding is governed by ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " matrices) and quasiparticle braiding is governed by ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "B_n"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "B_n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81d3-92c8-ec8c5906a7a8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Noncommutative torus ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Noncommutative torus ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "A_\\theta"
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "A_\\theta",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", Hofstadter butterfly, and Chern flat bands:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", Hofstadter butterfly, and Chern flat bands:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " In Bellissard's and Connes–Marcolli's noncommutative-geometry formulation of the Quantum Hall Effect (already referenced in ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " In Bellissard's and Connes–Marcolli's noncommutative-geometry formulation of the Quantum Hall Effect (already referenced in ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Ashtekar Variables and Self-Dual Connections",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": true,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Ashtekar Variables and Self-Dual Connections",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", \"Butterfly from Galois and Twistors\"), the magnetic translation algebra at flux ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", \"Butterfly from Galois and Twistors\"), the magnetic translation algebra at flux ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\theta = p/q"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\theta = p/q",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " generates the Hofstadter butterfly and topological flat bands with nonzero Chern number ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " generates the Hofstadter butterfly and topological flat bands with nonzero Chern number ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "C"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "C",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " and quantum-geometry trace condition ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " and quantum-geometry trace condition ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\mathrm{tr}(g) = |\\Omega|"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\mathrm{tr}(g) = |\\Omega|",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-810d-8db0-ed19154c9a91",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Theta series and ideal flat-band / Laughlin wavefunctions:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Theta series and ideal flat-band / Laughlin wavefunctions:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " On an elliptic curve ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " On an elliptic curve ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "E_\\tau"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "E_\\tau",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (such as our CM fibers at ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (such as our CM fibers at ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "j(0) = 1728"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "j(0) = 1728",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " and ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " and ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "j(\\zeta_8^k) = 0"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "j(\\zeta_8^k) = 0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " from Experiment 5), Laughlin ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " from Experiment 5), Laughlin ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\nu = 1/m"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\nu = 1/m",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " FQH states and ideal Chern flat-band wavefunctions are expressed via Jacobi theta functions and 1D/2D lattice theta series — directly comparable to our rank-1 lattice theta series ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " FQH states and ideal Chern flat-band wavefunctions are expressed via Jacobi theta functions and 1D/2D lattice theta series — directly comparable to our rank-1 lattice theta series ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\Theta_{\\langle v \\rangle}(q) = 1 + 2 q^2 + 2 q^8 + \\dots"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\Theta_{\\langle v \\rangle}(q) = 1 + 2 q^2 + 2 q^8 + \\dots",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "v^2 = -4"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "v^2 = -4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "d = 2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "d = 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", matching a bosonic ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", matching a bosonic ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\nu = 1/4"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\nu = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " or ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " or ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "m = 4"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "m = 4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " even-lattice pairing!).",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " even-lattice pairing!).",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8165-af83-dbfb305863e5",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "numbered_list_item",
+   "numbered_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "KMS states and thermal phase transitions:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "KMS states and thermal phase transitions:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " In Experiment 3, the Hasse–Weil zeta function ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " In Experiment 3, the Hasse–Weil zeta function ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "Z(\\mathrm{K3}, \\beta)"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Z(\\mathrm{K3}, \\beta)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " showed stratified KMS critical inverse temperatures at ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " showed stratified KMS critical inverse temperatures at ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\beta_c = 1, 2, 3"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\beta_c = 1, 2, 3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " with pure-state Galois action on the transcendental block ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " with pure-state Galois action on the transcendental block ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "V_{\\text{odd}}"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "V_{\\text{odd}}",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (proved ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (proved ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\dim(V_1) \\ge 2"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\dim(V_1) \\ge 2",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\dim(V_{\\text{odd}}) \\ge 8"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\dim(V_{\\text{odd}}) \\ge 8",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " in Experiment 5). We test how the KMS partition function and mean energy ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " in Experiment 5). We test how the KMS partition function and mean energy ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\langle H \\rangle_\\beta"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\langle H \\rangle_\\beta",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " behave for a concrete Harper–Hofstadter / Chern flat-band Hamiltonian and for an FQH torus modular representation.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " behave for a concrete Harper–Hofstadter / Chern flat-band Hamiltonian and for an FQH torus modular representation.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-813c-acae-c7c499a24353",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81a7-8924-ddec90bf4dcc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "2. Experiment 6A: Clean Harper–Hofstadter Butterfly, Chern Flat Bands, and KMS Test — Completed (Zero Fitting)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "2. Experiment 6A: Clean Harper–Hofstadter Butterfly, Chern Flat Bands, and KMS Test — Completed (Zero Fitting)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-817e-ab33-cdbaa491c14f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Status: completed (standard tight-binding model ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Status: completed (standard tight-binding model ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "t_x = t_y = 1",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "t_x = t_y = 1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", zero free parameters).",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", zero free parameters).",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8122-ad94-f861bce5cb07",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "The script ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "The script ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "k3_hofstadter_flatbands_kms.py",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "k3_hofstadter_flatbands_kms.py",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " computed the exact Hofstadter butterfly (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " computed the exact Hofstadter butterfly (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "q ≤ 36",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "q ≤ 36",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), exact band edges and flatness ratios ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), exact band edges and flatness ratios ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Δ₀ / W₀",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Δ₀ / W₀",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", exact Fukui–Hatsugai–Suzuki discrete Chern numbers ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", exact Fukui–Hatsugai–Suzuki discrete Chern numbers ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C_n",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C_n",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", and KMS thermodynamics (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", and KMS thermodynamics (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z(β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z(β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "⟨H⟩_β",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "⟨H⟩_β",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C_V(β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C_V(β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") at the K3-motivated rational fluxes ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") at the K3-motivated rational fluxes ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "θ = 1/4",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "θ = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1/8",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1/8",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", and ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", and ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "1/24",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "1/24",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8139-8447-fe668952ff18",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Clean Test Results",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Clean Test Results",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-812f-b816-e5d0e6fb69ba",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "table",
+   "table": {
+    "table_width": 6,
+    "has_column_header": true,
+    "has_row_header": false,
+    "merged_cells": []
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8159-a936-e6ecf8c5932b",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-812f-b816-e5d0e6fb69ba"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Flux ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Flux ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "θ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "θ",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Lowest band ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Lowest band ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "W₀",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "W₀",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "First gap ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "First gap ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "Δ₀",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "Δ₀",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Flatness ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Flatness ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "Δ₀ / W₀",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "Δ₀ / W₀",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Chern numbers ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Chern numbers ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "C_n",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "C_n",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (middle Dirac pair grouped)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (middle Dirac pair grouped)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "Total ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "Total ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "∑ C_n",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "∑ C_n",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8185-8196-c8406863705a",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-812f-b816-e5d0e6fb69ba"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1/4",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1/4",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (`",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (`",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "v²",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "v²",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "= 4`)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": "= 4`)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.21530",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.21530",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.53073",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.53073",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "7.11",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "7.11",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81c6-9954-f7290d0c85a5",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-812f-b816-e5d0e6fb69ba"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1/8",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1/8",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "ℤ/8ℤ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "ℤ/8ℤ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.00167",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.00167",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.26496",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.26496",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "758.87",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "758.87",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "[-1, -1, -1, (+6), -1, -1, -1]",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "[-1, -1, -1, (+6), -1, -1, -1]",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.000000",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.000000",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-8194-a59c-f7783a46c41e",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-812f-b816-e5d0e6fb69ba"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "table_row",
+     "table_row": {
+      "cells": [
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1/24",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1/24",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (24 ",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (24 ",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": "I₁",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "I₁",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": ")",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": ")",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "4.34 × 10⁻¹²",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "4.34 × 10⁻¹²",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.49003",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.49003",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "1.13 × 10¹¹",
+          "link": null
+         },
+         "annotations": {
+          "bold": true,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "1.13 × 10¹¹",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "C₀ = C₁ = C₂ = -1",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "C₀ = C₁ = C₂ = -1",
+         "href": null
+        },
+        {
+         "type": "text",
+         "text": {
+          "content": " (ultra-flat Landau limit)",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": false,
+          "color": "default"
+         },
+         "plain_text": " (ultra-flat Landau limit)",
+         "href": null
+        }
+       ],
+       [
+        {
+         "type": "text",
+         "text": {
+          "content": "0.000000",
+          "link": null
+         },
+         "annotations": {
+          "bold": false,
+          "italic": false,
+          "strikethrough": false,
+          "underline": false,
+          "code": true,
+          "color": "default"
+         },
+         "plain_text": "0.000000",
+         "href": null
+        }
+       ]
+      ]
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-812c-a71e-d69057f25ea6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Honest Distinction Found by the Clean Test (KMS Thermodynamics)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Honest Distinction Found by the Clean Test (KMS Thermodynamics)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8168-ac9e-dd58ba60e93d",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "What works cleanly without fitting:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "What works cleanly without fitting:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " The exact Hofstadter butterfly emerges directly from the parameter-free magnetic Bloch Hamiltonian, and at ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " The exact Hofstadter butterfly emerges directly from the parameter-free magnetic Bloch Hamiltonian, and at ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "θ = 1/8",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "θ = 1/8",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Δ₀/W₀ ≈ 759",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Δ₀/W₀ ≈ 759",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") and ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") and ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "θ = 1/24",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "θ = 1/24",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Δ₀/W₀ ≈ 1.13 × 10¹¹",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Δ₀/W₀ ≈ 1.13 × 10¹¹",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") the lowest bands are genuinely ultra-flat topological Chern bands with exact quantized integer Chern number ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") the lowest bands are genuinely ultra-flat topological Chern bands with exact quantized integer Chern number ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C₀ = −1",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C₀ = −1",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8197-9cac-daabf224182b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "What differs honestly from K3 Hasse–Weil KMS:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "What differs honestly from K3 Hasse–Weil KMS:",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Because the lattice Harper–Hofstadter Hamiltonian is ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Because the lattice Harper–Hofstadter Hamiltonian is ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "bounded",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "bounded",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "E ∈ [−4, 4]",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "E ∈ [−4, 4]",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "), its KMS partition function ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "), its KMS partition function ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z(β) = Tr(e^{−β H})",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z(β) = Tr(e^{−β H})",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " is ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " is ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "entire",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "entire",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " for all finite ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " for all finite ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — it has ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — it has ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "no finite-",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "no finite-",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " pole",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " pole",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", only a smooth Schottky peak in the specific heat ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", only a smooth Schottky peak in the specific heat ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "C_V(β) = β² Var_β(H)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "C_V(β) = β² Var_β(H)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " near ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " near ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β ≈ 1.0",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β ≈ 1.0",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " across the Chern gap (followed by smooth freezing into the lowest flat band as ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " across the Chern gap (followed by smooth freezing into the lowest flat band as ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β → ∞",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β → ∞",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "). By contrast, the arithmetic K3 Hasse–Weil zeta ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "). By contrast, the arithmetic K3 Hasse–Weil zeta ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "Z(K3, β)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "Z(K3, β)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Experiment 3) has unbounded energies ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Experiment 3) has unbounded energies ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "log p",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "log p",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", which is what produces sharp KMS poles at ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", which is what produces sharp KMS poles at ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "β_c = 1, 2, 3",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "β_c = 1, 2, 3",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ".",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ".",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8146-936e-e490ee662a9a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Script Source Code (",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Script Source Code (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "k3_hofstadter_flatbands_kms.py",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "k3_hofstadter_flatbands_kms.py",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ")",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ")",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-819b-b8bd-c49bf27f62b4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "code",
+   "code": {
+    "caption": [],
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "\"\"\"\nExperiment 6A (Clean Test — Zero Parameter Fitting):\nExact Harper-Hofstadter spectrum (Hofstadter butterfly), band flatness ratios,\nFukui-Hatsugai-Suzuki discrete Chern numbers, and KMS thermodynamics\nat K3-motivated rational fluxes theta = 1/4, 1/8, 1/24 (t_x = t_y = 1).\n\"\"\"\n\nimport math\nimport numpy as np\n\n\ndef harper_bloch_matrix(kx, ky, p, q):\n    H = np.zeros((q, q), dtype=np.complex128)\n    for m in range(q):\n        H[m, m] = 2.0 * math.cos(ky + 2.0 * math.pi * m * p / q)\n    if q == 2:\n        H[0, 1] = 1.0 + np.exp(-1j * kx)\n        H[1, 0] = 1.0 + np.exp(1j * kx)\n    else:\n        for m in range(q - 1):\n            H[m, m + 1] = 1.0\n            H[m + 1, m] = 1.0\n        H[0, q - 1] = np.exp(-1j * kx)\n        H[q - 1, 0] = np.exp(1j * kx)\n    return H",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\"\"\"\nExperiment 6A (Clean Test — Zero Parameter Fitting):\nExact Harper-Hofstadter spectrum (Hofstadter butterfly), band flatness ratios,\nFukui-Hatsugai-Suzuki discrete Chern numbers, and KMS thermodynamics\nat K3-motivated rational fluxes theta = 1/4, 1/8, 1/24 (t_x = t_y = 1).\n\"\"\"\n\nimport math\nimport numpy as np\n\n\ndef harper_bloch_matrix(kx, ky, p, q):\n    H = np.zeros((q, q), dtype=np.complex128)\n    for m in range(q):\n        H[m, m] = 2.0 * math.cos(ky + 2.0 * math.pi * m * p / q)\n    if q == 2:\n        H[0, 1] = 1.0 + np.exp(-1j * kx)\n        H[1, 0] = 1.0 + np.exp(1j * kx)\n    else:\n        for m in range(q - 1):\n            H[m, m + 1] = 1.0\n            H[m + 1, m] = 1.0\n        H[0, q - 1] = np.exp(-1j * kx)\n        H[q - 1, 0] = np.exp(1j * kx)\n    return H",
+      "href": null
+     }
+    ],
+    "language": "python"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8188-89b4-dc650f0f0db7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "divider",
+   "divider": {},
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8167-b843-faf7c0a0e66a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ed-9090-eb3e33df7ff0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Experiment 6B — FQH Torus Modular ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Experiment 6B — FQH Torus Modular ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "SL(2, ℤ)",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "SL(2, ℤ)",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Representation (",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Representation (",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "ν = 1/4",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "ν = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ", ",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ", ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "v² = −4",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": true,
+       "color": "default"
+      },
+      "plain_text": "v² = −4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": ") vs. K3 Monodromy:",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": ") vs. K3 Monodromy:",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": [
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-812a-9248-c9ce18f1b3bb",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-81ed-9090-eb3e33df7ff0"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Build the exact 4-dimensional unitary modular representation ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Build the exact 4-dimensional unitary modular representation ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(S, T)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "(S, T)",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " of ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " of ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "SL(2, ℤ)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "SL(2, ℤ)",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " for the even lattice ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " for the even lattice ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "Λ = ⟨v⟩",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "Λ = ⟨v⟩",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " with Gram matrix ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " with Gram matrix ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(4)",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "(4)",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " (discriminant ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " (discriminant ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", matching our Experiment 4 Picard orthogonal vector ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", matching our Experiment 4 Picard orthogonal vector ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "v = P − S − 2F",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "v = P − S − 2F",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " and bosonic Laughlin ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " and bosonic Laughlin ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "ν = 1/4",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "ν = 1/4",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " state).",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " state).",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    },
+    {
+     "object": "block",
+     "id": "43e90e85-1bce-81f6-9400-ca4b826e0330",
+     "parent": {
+      "type": "block_id",
+      "block_id": "43e90e85-1bce-81ed-9090-eb3e33df7ff0"
+     },
+     "created_time": "2026-12-22T08:15:00.000Z",
+     "last_edited_time": "2026-12-22T08:15:00.000Z",
+     "created_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "last_edited_by": {
+      "object": "user",
+      "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+     },
+     "has_children": false,
+     "in_trash": false,
+     "type": "bulleted_list_item",
+     "bulleted_list_item": {
+      "rich_text": [
+       {
+        "type": "text",
+        "text": {
+         "content": "Verify ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": "Verify ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(ST)³ = e^{2π i c / 8} S²",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "(ST)³ = e^{2π i c / 8} S²",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "S² = C",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "S² = C",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ", and test the exact image of our K3 monodromy generators ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ", and test the exact image of our K3 monodromy generators ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "U = [[1,0],[1,1]]",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "U = [[1,0],[1,1]]",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " and ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " and ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "T⁻¹ = [[1,-1],[0,1]]",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "T⁻¹ = [[1,-1],[0,1]]",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": " and ",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": " and ",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": "(U T⁻¹)¹²",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": true,
+         "color": "default"
+        },
+        "plain_text": "(U T⁻¹)¹²",
+        "href": null
+       },
+       {
+        "type": "text",
+        "text": {
+         "content": ".",
+         "link": null
+        },
+        "annotations": {
+         "bold": false,
+         "italic": false,
+         "strikethrough": false,
+         "underline": false,
+         "code": false,
+         "color": "default"
+        },
+        "plain_text": ".",
+        "href": null
+       }
+      ],
+      "color": "default"
+     },
+     "archived": false,
+     "_children": []
+    }
+   ]
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8160-b446-c39e0a9d31f1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:15:00.000Z",
+   "last_edited_time": "2026-12-22T08:15:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "4. Related Pages",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "4. Related Pages",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81cd-9cd1-c3d13f5fc250",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:19:00.000Z",
+   "last_edited_time": "2026-12-22T08:19:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "FQH Modular SL(2, Z) Representation and K3 Monodromy",
+       "link": {
+        "url": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "FQH Modular SL(2, Z) Representation and K3 Monodromy",
+      "href": "https://app.notion.com/p/43e90e851bce81babc54d77c13df4768"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — dedicated page for Experiment 6B (bosonic Laughlin ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — dedicated page for Experiment 6B (bosonic Laughlin ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "\\nu = 1/4"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "\\nu = 1/4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " / ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " / ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "U(1)_4"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "U(1)_4",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " modular ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " modular ",
+      "href": null
+     },
+     {
+      "type": "equation",
+      "equation": {
+       "expression": "S, T"
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "S, T",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " matrices vs. K3 24-fiber monodromy)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " matrices vs. K3 24-fiber monodromy)",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81d0-8b06-f771769c09f9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:17:00.000Z",
+   "last_edited_time": "2026-12-22T08:17:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison",
+       "link": {
+        "url": "https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison",
+      "href": "https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201"
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815c-b3db-d19befca23ac",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-8102-9865-e6d78240aa53"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[040] Monstrous Moonshine to Galois Representations",
+      "href": "https://app.notion.com/p/43e90e851bce81029865e6d78240aa53"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-810f-96a3-e25162d4bb86",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-817a-a6cb-d574589de098"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis",
+      "href": "https://app.notion.com/p/43e90e851bce817aa6cbd574589de098"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81c7-b263-c9db99d4f390",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43e90e85-1bce-81dc-a7db-c26f63eadb03"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[038] Frobenius Traces and Lefschetz Formula on K3",
+      "href": "https://app.notion.com/p/43e90e851bce81dca7dbc26f63eadb03"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81da-9c64-d7623c224fa6",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43c90e85-1bce-81cd-9dc9-c261cdc3c079"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[036] Ashtekar Variables and Self-Dual Connections",
+      "href": "https://app.notion.com/p/43c90e851bce81cd9dc9c261cdc3c079"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8160-87c7-dfe93bf41d4c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T08:11:00.000Z",
+   "last_edited_time": "2026-12-22T08:11:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "mention",
+      "mention": {
+       "type": "page",
+       "page": {
+        "id": "43c90e85-1bce-81d5-b93e-df9cab873d2c"
+       }
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[032] K3 Surface Analysis",
+      "href": "https://app.notion.com/p/43c90e851bce81d5b93edf9cab873d2c"
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8173-84b5-dd93f5bb6b1b",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T12:38:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81ba-b421-d26722dd1cf2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T12:51:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge B: V_odd Galois Motive and Automorphic Form"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8123-ab26-d9068d6771c7",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T12:51:00.000Z",
+   "last_edited_time": "2026-12-24T16:22:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "43fd872b-594c-8196-bd9c-00024fa615bf"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-81b7-b8d8-f4eb5ad37d90",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T13:24:00.000Z",
+   "last_edited_time": "2026-12-24T07:46:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-8130-adbb-d6bb69a52568",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T13:37:00.000Z",
+   "last_edited_time": "2026-12-24T07:48:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-815f-814e-f88d8248021e",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T14:05:00.000Z",
+   "last_edited_time": "2026-12-24T07:49:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-817a-8137-ce1bedfde2c4",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T14:27:00.000Z",
+   "last_edited_time": "2026-12-24T07:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43e90e85-1bce-818d-8e62-f5655c0d639f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-22T14:09:00.000Z",
+   "last_edited_time": "2026-12-24T07:50:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge H: Jacobi Identities and Theta Functions"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8144-9c13-c5d48a4bd419",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-23T08:49:00.000Z",
+   "last_edited_time": "2026-12-24T07:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "43f90e85-1bce-8199-84db-f8a9a07c9277",
+   "parent": {
+    "type": "page_id",
+    "page_id": "43e90e85-1bce-8196-8e14-f4faae634187"
+   },
+   "created_time": "2026-12-23T11:36:00.000Z",
+   "last_edited_time": "2026-12-24T07:54:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": true,
+   "in_trash": false,
+   "type": "child_page",
+   "child_page": {
+    "title": "[044] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 46
+}

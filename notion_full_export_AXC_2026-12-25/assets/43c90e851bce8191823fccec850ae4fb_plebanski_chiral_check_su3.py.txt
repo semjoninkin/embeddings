@@ -1,0 +1,235 @@
+# plebanski_chiral_check_su3.py
+# Запуск: python3 plebanski_chiral_check_su3.py
+# Нужны только numpy и matplotlib.
+#
+# Проверка киральной структуры расщепления собственных значений
+# сечений связности на эллиптической K3, с алгеброй su(3)
+# вместо su(2): восемь генераторов.
+#
+# Эллиптическая K3 та же, что в plebanski_connection_section_k3.py:
+#   y^2 = x^3 + (t^8 - 1) x + t^12.
+#
+# Генераторы: i * lambda_a, где lambda_a — восемь матриц Гелл-Манна.
+# Они антиэрмитовы и имеют нулевой след, то есть лежат в su(3).
+#
+# Параметризация: сечение задаётся единичным вектором в восьмимерном
+# пространстве su(3). Вектор строится из точки комплексного
+# проективного пространства CP^2 и угла, который задаёт общую фазу.
+# Дополнительно проверяется случайная выборка направлений по всей
+# единичной сфере в su(3).
+#
+# Классификация: собственное значение с отрицательной мнимой частью —
+# «левое», с положительной — «правое». Это соглашение о названиях.
+#
+# Ограничение: это модельная параметризация сечения матрицами su(3).
+# Уравнения Плебанского скрипт не решает, и связь этих матриц
+# с эллиптической K3 не вычисляется.
+
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+np.set_printoptions(precision=6, suppress=True, linewidth=150)
+
+# ---------------------------------------------------------------
+# Эллиптическая K3
+# ---------------------------------------------------------------
+def f(t):
+    return t**8 - 1
+
+def g(t):
+    return t**12
+
+def j_invariant(t):
+    return 1728 * 4 * f(t)**3 / (4 * f(t)**3 + 27 * g(t)**2)
+
+print("=== Эллиптическая K3 ===")
+print("y^2 = x^3 + (t^8 - 1) x + t^12")
+delta_coeffs = -16 * np.polynomial.polynomial.polyadd(
+    4 * np.polynomial.polynomial.polypow(np.array([-1] + [0]*7 + [1], dtype=float), 3),
+    27 * np.polynomial.polynomial.polypow(np.array([0]*12 + [1], dtype=float), 2))
+print("Степень дискриминанта:", len(np.trim_zeros(delta_coeffs, 'b')) - 1)
+for t in [0.0, 0.75, 1.5]:
+    print(f"  t = {t:4.2f}: j = {j_invariant(t):.6f}")
+
+# ---------------------------------------------------------------
+# Генераторы su(3): матрицы Гелл-Манна, умноженные на i
+# ---------------------------------------------------------------
+l1 = np.array([[0, 1, 0], [1, 0, 0], [0, 0, 0]], dtype=complex)
+l2 = np.array([[0, -1j, 0], [1j, 0, 0], [0, 0, 0]], dtype=complex)
+l3 = np.array([[1, 0, 0], [0, -1, 0], [0, 0, 0]], dtype=complex)
+l4 = np.array([[0, 0, 1], [0, 0, 0], [1, 0, 0]], dtype=complex)
+l5 = np.array([[0, 0, -1j], [0, 0, 0], [1j, 0, 0]], dtype=complex)
+l6 = np.array([[0, 0, 0], [0, 0, 1], [0, 1, 0]], dtype=complex)
+l7 = np.array([[0, 0, 0], [0, 0, -1j], [0, 1j, 0]], dtype=complex)
+l8 = np.array([[1, 0, 0], [0, 1, 0], [0, 0, -2]], dtype=complex) / np.sqrt(3)
+gell_mann = [l1, l2, l3, l4, l5, l6, l7, l8]
+generators = [1j * L for L in gell_mann]
+
+print()
+print("=== Генераторы su(3) ===")
+print("Число генераторов:", len(generators))
+print("Все генераторы антиэрмитовы:",
+      all(np.allclose(G.conj().T, -G) for G in generators))
+print("След каждого генератора равен нулю:",
+      all(abs(np.trace(G)) < 1e-12 for G in generators))
+gram = np.array([[np.real(np.trace(A @ B.conj().T)) for B in gell_mann] for A in gell_mann])
+print("Нормировка tr(lambda_a lambda_b) = 2 delta_ab:",
+      np.allclose(gram, 2 * np.eye(8)))
+
+def section_from_vector(v, gens=generators):
+    v = np.asarray(v, dtype=float)
+    v = v / np.linalg.norm(v)
+    M = np.zeros_like(gens[0], dtype=complex)
+    for c, G in zip(v, gens):
+        M = M + c * G
+    return M
+
+TOL = 1e-9
+
+def classify(M):
+    ev = np.linalg.eigvals(M)
+    right = int(np.sum(ev.imag > TOL))
+    left = int(np.sum(ev.imag < -TOL))
+    zero = int(np.sum(np.abs(ev.imag) <= TOL))
+    return ev, left, right, zero
+
+# ---------------------------------------------------------------
+# Параметризация через CP^2
+# ---------------------------------------------------------------
+# Точка CP^2: [z0 : z1 : z2], |z0|^2 + |z1|^2 + |z2|^2 = 1.
+# z0 = cos(a)
+# z1 = sin(a) cos(b) exp(i c)
+# z2 = sin(a) sin(b) exp(i d)
+# Из неё строится эрмитова матрица z z^*, след которой равен 1.
+# Бесследовая часть, умноженная на i, лежит в su(3).
+
+def cp2_vector(a, b, c, d):
+    z = np.array([np.cos(a),
+                  np.sin(a) * np.cos(b) * np.exp(1j * c),
+                  np.sin(a) * np.sin(b) * np.exp(1j * d)])
+    H = np.outer(z, z.conj())
+    H0 = H - np.trace(H) / 3 * np.eye(3)
+    X = 1j * H0  # антиэрмитова бесследовая матрица
+    # Координаты в базисе i * lambda_a: tr(lambda_a lambda_b) = 2 delta_ab
+    v = np.array([np.real(np.trace((-1j * X) @ L)) / 2 for L in gell_mann])
+    return v, X
+
+def verdict_from(diffs):
+    diffs = np.asarray(diffs)
+    if np.all(diffs != 0) and np.all(diffs == diffs[0]):
+        return "chiral"
+    return "non-chiral"
+
+print()
+print("=== Сечения по параметрам CP^2 ===")
+a_vals = np.linspace(0.05, np.pi / 2 - 0.05, 5)
+b_vals = np.linspace(0.05, np.pi / 2 - 0.05, 4)
+c_vals = [0.0, np.pi / 2]
+d_vals = [0.0, np.pi / 3]
+print(f"{'a':>7} {'b':>7} {'c':>7} {'d':>7} {'левых':>6} {'правых':>7} {'нулевых':>8} {'разность':>9}   мнимые части собственных значений")
+rows = []
+diffs = []
+max_reconstruction_error = 0.0
+for a in a_vals:
+    for b in b_vals:
+        for c in c_vals:
+            for d in d_vals:
+                v, X = cp2_vector(a, b, c, d)
+                M = section_from_vector(v)
+                max_reconstruction_error = max(max_reconstruction_error,
+                                               np.max(np.abs(M - X / np.linalg.norm(
+                                                   [np.real(np.trace((-1j * X) @ L)) / 2 for L in gell_mann]))))
+                ev, left, right, zero = classify(M)
+                diff = right - left
+                diffs.append(diff)
+                rows.append((a, b, c, d, left, right, zero, diff))
+                ims = ", ".join(f"{z.imag:+.6f}" for z in sorted(ev, key=lambda z: z.imag))
+                print(f"{a:7.4f} {b:7.4f} {c:7.4f} {d:7.4f} {left:6d} {right:7d} {zero:8d} {diff:9d}   {ims}")
+
+diffs = np.array(diffs)
+print()
+print("Число наборов параметров CP^2:", len(diffs))
+values, counts = np.unique(diffs, return_counts=True)
+print("Разность (правых − левых) и число наборов:")
+for val, cnt in zip(values, counts):
+    print(f"  разность {int(val):+d}: {int(cnt)} наборов")
+verdict_cp2 = verdict_from(diffs)
+print("Итог по параметрам CP^2:", verdict_cp2)
+
+# ---------------------------------------------------------------
+# Случайные направления по всей единичной сфере в su(3)
+# ---------------------------------------------------------------
+rng = np.random.default_rng(20261220)
+N = 20000
+random_diffs = []
+spectra_types = {}
+for _ in range(N):
+    v = rng.normal(size=8)
+    ev, left, right, zero = classify(section_from_vector(v))
+    random_diffs.append(right - left)
+    key = (left, right, zero)
+    spectra_types[key] = spectra_types.get(key, 0) + 1
+random_diffs = np.array(random_diffs)
+print()
+print("=== Случайные направления на единичной сфере в su(3) ===")
+print("Число направлений:", N)
+print("Сочетания (левых, правых, нулевых) и число направлений:")
+for key in sorted(spectra_types):
+    print(f"  {key}: {spectra_types[key]}")
+values, counts = np.unique(random_diffs, return_counts=True)
+print("Разность (правых − левых):")
+for val, cnt in zip(values, counts):
+    print(f"  разность {int(val):+d}: {int(cnt)} направлений")
+verdict_random = verdict_from(random_diffs)
+print("Итог по случайным направлениям:", verdict_random)
+
+# Пример направления с асимметрией, если оно есть
+example = None
+for v_try in [np.array([0, 0, 0, 0, 0, 0, 0, 1.0]),
+              np.array([0, 0, 1.0, 0, 0, 0, 0, 0])]:
+    ev, left, right, zero = classify(section_from_vector(v_try))
+    print(f"Направление {v_try.astype(int).tolist()}: левых {left}, правых {right}, "
+          "мнимые части " + ", ".join(f"{z.imag:+.6f}" for z in sorted(ev, key=lambda z: z.imag)))
+
+# ---------------------------------------------------------------
+# График
+# ---------------------------------------------------------------
+fig, axes = plt.subplots(1, 2, figsize=(14, 5.5))
+
+# Левый график: разность вдоль изменения угла a при фиксированных остальных
+a_dense = np.linspace(0.001, np.pi / 2 - 0.001, 400)
+for b, col in zip([0.2, 0.6, 1.0, 1.4], ["tab:blue", "tab:orange", "tab:green", "tab:red"]):
+    ds = []
+    for a in a_dense:
+        v, _ = cp2_vector(a, b, 0.3, 0.7)
+        _, left, right, _ = classify(section_from_vector(v))
+        ds.append(right - left)
+    axes[0].plot(a_dense, ds, color=col, linewidth=2, label=f"b = {b}")
+axes[0].axhline(0, color="black", linewidth=0.8)
+axes[0].set_title("su(3): разность правых и левых мод\nвдоль угла a параметризации CP^2")
+axes[0].set_xlabel("угол a")
+axes[0].set_ylabel("правых − левых")
+axes[0].set_yticks([-2, -1, 0, 1, 2])
+axes[0].grid(alpha=0.3)
+axes[0].legend()
+
+vals, cnts = np.unique(random_diffs, return_counts=True)
+axes[1].bar([str(int(v)) for v in vals], cnts, color="tab:purple")
+axes[1].set_title(f"su(3): распределение разности\nпо {N} случайным направлениям")
+axes[1].set_xlabel("правых − левых")
+axes[1].set_ylabel("число направлений")
+axes[1].grid(alpha=0.3, axis="y")
+
+fig.suptitle("Проверка киральности сечений с алгеброй su(3)")
+fig.tight_layout()
+out = "/workspace/plebanski_chiral_check_su3.png"
+fig.savefig(out, dpi=160)
+
+print()
+print("=== Итоги ===")
+print("По параметрам CP^2:", verdict_cp2)
+print("По случайным направлениям:", verdict_random)
+print("График:", out)
+print("Это модельный расчёт: уравнения Плебанского скрипт не решает.")

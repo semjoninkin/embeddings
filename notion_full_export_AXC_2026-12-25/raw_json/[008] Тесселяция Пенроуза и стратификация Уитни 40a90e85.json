@@ -1,0 +1,1305 @@
+{
+ "page": {
+  "object": "page",
+  "id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1",
+  "created_time": "2026-10-31T09:59:00.000Z",
+  "last_edited_time": "2026-12-24T07:31:00.000Z",
+  "created_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "last_edited_by": {
+   "object": "user",
+   "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+  },
+  "cover": null,
+  "icon": null,
+  "parent": {
+   "type": "workspace",
+   "workspace": true
+  },
+  "in_trash": false,
+  "is_archived": false,
+  "is_locked": false,
+  "properties": {
+   "title": {
+    "id": "title",
+    "type": "title",
+    "title": [
+     {
+      "type": "text",
+      "text": {
+       "content": "[008] Тесселяция Пенроуза и стратификация Уитни",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "[008] Тесселяция Пенроуза и стратификация Уитни",
+      "href": null
+     }
+    ]
+   }
+  },
+  "url": "https://app.notion.com/p/008-40a90e851bce81089f2cf7e3228a25c1",
+  "public_url": null,
+  "archived": false,
+  "request_id": "ed34fce1-c50a-4b12-8ad6-ade1d24b60b5"
+ },
+ "blocks": [
+  {
+   "object": "block",
+   "id": "9fb8e7ad-5fed-493c-a8d5-1936c43d7401",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Тесселяция Пенроуза → стратификация Уитни",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Тесселяция Пенроуза → стратификация Уитни",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "04b86b7e-f2ee-4493-b663-ac75429dbfb9",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Идея",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Идея",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1fd231a9-23ed-47d3-8998-4b8625764f83",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Поднять апериодическую тесселяцию Пенроуза в Уитни-стратификацию: тайлы как многообразия, склейка на границах как правила стратификации.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Поднять апериодическую тесселяцию Пенроуза в Уитни-стратификацию: тайлы как многообразия, склейка на границах как правила стратификации.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "0848a528-a277-418b-9c8d-78fa937c145a",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Что уже есть в литературе (tiling spaces)",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Что уже есть в литературе (tiling spaces)",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "e2812b00-aa9b-4c11-b2cc-7fc256daa79c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Непрерывный hull",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Непрерывный hull",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Ω_T замощения — не просто Cantor set, а ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Ω_T замощения — не просто Cantor set, а ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "расслоение над тором с волокном Cantor",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "расслоение над тором с волокном Cantor",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (Sadun & Williams). Пунктированный hull гомеоморфен Cantor set.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (Sadun & Williams). Пунктированный hull гомеоморфен Cantor set.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "b288b3b7-c715-4947-aae3-c1941b0f7d15",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Hull представим как ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Hull представим как ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "проективный предел последовательности ветвящихся ориентированных плоских компактных многообразий",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "проективный предел последовательности ветвящихся ориентированных плоских компактных многообразий",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (branched oriented flat manifolds) с субмерсиями между ними. Источник: «Spaces of Tilings, Finite Telescopic Approximations and Gap-Labeling».",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (branched oriented flat manifolds) с субмерсиями между ними. Источник: «Spaces of Tilings, Finite Telescopic Approximations and Gap-Labeling».",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1cbdd164-03e9-4e4a-bf83-e169d893c667",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Иерархия ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Иерархия ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "инфляции",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "инфляции",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " Пенроуза даёт приближения: грубые патчи → тонкие. Вопрос о ",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " Пенроуза даёт приближения: грубые патчи → тонкие. Вопрос о ",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": "фронтирном условии Уитни",
+       "link": null
+      },
+      "annotations": {
+       "bold": true,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "фронтирном условии Уитни",
+      "href": null
+     },
+     {
+      "type": "text",
+      "text": {
+       "content": " (если слой A лежит в замыкании B, то B лежит в замыкании A) для hull Пенроуза — похоже сходится через инфляцию, но в печати не проверено.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": " (если слой A лежит в замыкании B, то B лежит в замыкании A) для hull Пенроуза — похоже сходится через инфляцию, но в печати не проверено.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "30bb2329-09b5-46a2-8ffa-d259c6037eb2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "6a602289-42cc-407c-b7dc-1671c435fc0f",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Выполняется ли условие фронтира Уитни на слоях, заданных типом локального патча в hull Пенроуза?",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Выполняется ли условие фронтира Уитни на слоях, заданных типом локального патча в hull Пенроуза?",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "340f5076-7262-440c-a9d1-1186d4554bb0",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Связь с остальным",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Связь с остальным",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "1abd1de7-b76b-4531-bc88-c464e16c4ad2",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Шлирен-оптика: визуализация градиентов, дифракция квазикристаллов.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Шлирен-оптика: визуализация градиентов, дифракция квазикристаллов.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cbd45d59-9f3f-487d-a5d0-93937d44d5bc",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Уитни-стратификация: пространство режется на слои разной размерности, на границах поведение меняется.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Уитни-стратификация: пространство режется на слои разной размерности, на границах поведение меняется.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "a99fd1c9-61aa-471d-811a-ab292fb40534",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Аналогия: стратификация как тесселяция, где тайлы — не фигуры, а многообразия.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Аналогия: стратификация как тесселяция, где тайлы — не фигуры, а многообразия.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f721e2e9-f0a5-4bea-8c7a-7643433dd012",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T09:59:00.000Z",
+   "last_edited_time": "2026-10-31T09:59:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дата: 2026-10-31",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дата: 2026-10-31",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "49badfff-6b04-4843-95d6-ec7ff80061b1",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_2",
+   "heading_2": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Инстантоны как фрактоны",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Инстантоны как фрактоны",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "44f71871-64ea-4eef-9d97-2bed5c0ad993",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Идея",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Идея",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "f080e28a-3eeb-42b0-90d9-ef297fccf4d3",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Поднять инстантоны Янга-Миллса в фрактоны: топологический переход между вакуумами как квазичастица с дробным зарядом, локализованная на дефекте.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Поднять инстантоны Янга-Миллса в фрактоны: топологический переход между вакуумами как квазичастица с дробным зарядом, локализованная на дефекте.",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "363c78ed-e95b-4242-807f-6db0b4898900",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Почему это важно",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Почему это важно",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "2cccf096-c945-41dc-84ea-7cf0eb53084c",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Инстантонная энергия — не электромагнетизм и не чистая гравитация. Это нечто между калибровкой и топологией.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Инстантонная энергия — не электромагнетизм и не чистая гравитация. Это нечто между калибровкой и топологией.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "69f37dda-2fc8-4b9b-9aba-4586eeee7a42",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Фрактоны дают естественный язык: возбуждение, которое нельзя создать локально, только парой, и которое «живёт» на подрешётке.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Фрактоны дают естественный язык: возбуждение, которое нельзя создать локально, только парой, и которое «живёт» на подрешётке.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "cc737a49-891c-4865-b6f8-6a9d629c95d8",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "bulleted_list_item",
+   "bulleted_list_item": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Если инстантон = фрактон, то энергия глобального перехода (монодромия между слоями) описывается той же алгеброй, что и трэппинг в FQHE.",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Если инстантон = фрактон, то энергия глобального перехода (монодромия между слоями) описывается той же алгеброй, что и трэппинг в FQHE.",
+      "href": null
+     }
+    ],
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "ef29bd80-a2e3-448f-8a8f-43065b211986",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "heading_3",
+   "heading_3": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Открытый вопрос",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Открытый вопрос",
+      "href": null
+     }
+    ],
+    "is_toggleable": false,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "52ebb33d-8496-4e75-b6f6-03e8ac3e7531",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Какая именно сила отвечает за энергию подъёма — Янг-Миллс, Хокинг (полуклассическая гравитация), или новая?",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Какая именно сила отвечает за энергию подъёма — Янг-Миллс, Хокинг (полуклассическая гравитация), или новая?",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  },
+  {
+   "object": "block",
+   "id": "de22f529-a0f8-41f5-8900-ff8237e81f15",
+   "parent": {
+    "type": "page_id",
+    "page_id": "40a90e85-1bce-8108-9f2c-f7e3228a25c1"
+   },
+   "created_time": "2026-10-31T10:28:00.000Z",
+   "last_edited_time": "2026-10-31T10:28:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3e8d872b-594c-8126-a08e-0002e6c195db"
+   },
+   "has_children": false,
+   "in_trash": false,
+   "type": "paragraph",
+   "paragraph": {
+    "rich_text": [
+     {
+      "type": "text",
+      "text": {
+       "content": "Дата: 2026-10-31",
+       "link": null
+      },
+      "annotations": {
+       "bold": false,
+       "italic": false,
+       "strikethrough": false,
+       "underline": false,
+       "code": false,
+       "color": "default"
+      },
+      "plain_text": "Дата: 2026-10-31",
+      "href": null
+     }
+    ],
+    "icon": null,
+    "color": "default"
+   },
+   "archived": false,
+   "_children": []
+  }
+ ],
+ "block_count": 24
+}
