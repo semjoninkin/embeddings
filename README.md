@@ -118,6 +118,7 @@ embeddings/
     │   ├── casson_handles/
     │   └── kms_states_p_adic_structures.md
     ├── virtual_reflection_theory/
+    │   ├── virtual_reflection_conspectus.md
     │   └── relational_thermodynamics/
     └── cohesive_hott/
 ```
