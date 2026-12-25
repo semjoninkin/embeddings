@@ -15,4 +15,4 @@ All of this is one and the same winding, seen in different materials.
 - Symbolic dynamics is the common language of description.
 - Allowed words = allowed configurations of the winding.
 
-The mentions of anyons and the Kitaev code above are kept here as part of the winding chain. Notes on Majorana particles, anyons and the Kitaev code are collected in [`../majorana_particles/`](../majorana_particles/README.md).
+The mentions of anyons and the Kitaev code above are kept here as part of the winding chain. Notes on Majorana particles, anyons and the Kitaev code are collected in [`../../majorana_particles/`](../../majorana_particles/README.md).

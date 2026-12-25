@@ -1,0 +1,1 @@
+The sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” have been moved to [`../../../majorana_particles/majorana_knot_quasiholes.md`](../../../majorana_particles/majorana_knot_quasiholes.md).
