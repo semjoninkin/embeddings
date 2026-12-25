@@ -116,7 +116,8 @@ embeddings/
     ├── perfectoid_spaces/
     │   ├── casson_handles/
     │   └── kms_states_p_adic_structures.md
-    └── virtual_reflection_theory/
+    ├── virtual_reflection_theory/
+    └── cohesive_hott/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
