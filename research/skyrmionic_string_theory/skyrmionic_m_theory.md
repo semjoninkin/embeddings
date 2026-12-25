@@ -117,7 +117,7 @@
 - The space of all possible configurations obtained in this way is a Calabi–Yau manifold.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the configuration of flags determines how the space is arranged, and the potential difference dictates how the path lies on the surface.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- Connection with Bousfield localization: there is no separate section on Bousfield localization on this page. It is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](https://app.notion.com/p/43a90e851bce81249a02ec0879f4a19f).
+- Connection with Bousfield localization: there is no separate section on Bousfield localization on this page. It is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
 - Connection with the section “K3 as a Calabi–Yau manifold, the 4D Lorentz factor, Minkowski space-time and the Plebański complex” on this page: K3 is recorded there as a Calabi–Yau manifold.
 
 ### Chain of flags, saddle points and a single surface
@@ -127,7 +127,7 @@
 - Continuation of the section “Sequence of flags, gradual descent and the Calabi–Yau manifold” on this page: it is recorded there that Bousfield localization declares the morphisms of flags to be equivalences, and the Kuramoto model closes the chain as dynamics on the resulting local objects.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the path on the surface passes through local minima, saddle points and global minima.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- Bousfield localization is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](https://app.notion.com/p/43a90e851bce81249a02ec0879f4a19f).
+- Bousfield localization is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
 
 ### Gradual descent, the Ricci tensor and the Plebański complex
 - The section begins with the open discrepancy about the Plebański complex. Earlier on this page it is recorded that the projection is not constructed through the Plebański complex, and it is also recorded that all of this goes through the Plebański complex. This discrepancy remains open, and the earlier records are kept unchanged.
@@ -184,7 +184,7 @@ A review of the sections of the page [\[033\] Skyrmionic M-theory — draft](#pa
 - **Gradual descent, the Ricci tensor and the Plebański complex.** Partially: Yau’s theorem on a Ricci-flat Kähler metric when the first Chern class vanishes. The statement that gradual descent flattens the Ricci tensor to zero remains a working hypothesis.
 - **Working hypothesis: flags and the Hofstadter butterfly in reciprocal space.** Partially: the Harper–Hofstadter model itself is known in the literature, but transferring it to the phases of flags is a hypothesis.
 
-The Eskin–Okounkov double branched coverings are not mentioned on the draft page. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](https://app.notion.com/p/43a90e851bce81249a02ec0879f4a19f), but its application to the morphisms of flags is part of the working hypothesis.
+The Eskin–Okounkov double branched coverings are not mentioned on the draft page. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md), but its application to the morphisms of flags is part of the working hypothesis.
 
 ### 2. Working hypotheses that have not yet been checked
 - **Proposal.** Promote the topological texture on K3 to a fundamental variable.
@@ -225,4 +225,4 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83) — not yet migrated.
-- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](https://app.notion.com/p/43a90e851bce81249a02ec0879f4a19f) — not yet migrated.
+- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../perfectoid_spaces/`](../perfectoid_spaces/README.md).

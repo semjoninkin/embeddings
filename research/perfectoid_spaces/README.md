@@ -14,6 +14,7 @@ The section is connected with **Virtual Reflection Theory** ([`../virtual_reflec
 | --- | --- |
 | [`casson_handles/`](./casson_handles/README.md) | Casson handles and everything about handles: the bubble counter and defect configurations, the handle and angle, the Casson tower and exotic R⁴, the symbolic dynamics and grammar of handles, the monodromy of Casson handles, and the Grothendieck threshold with semantic tension. Casson handles serve as a bridge to perfectoid spaces. |
 | [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) | KMS states and $p$-adic structures: the Bost–Connes system, the Bruhat–Tits tree, Witt vectors, perfectoids, the own scheme with virtual reflections, and sections 10–11 on the Whitney trick, Casson handles, Gompf, exotic R⁴ and concordance. Moved here from `kms_states/`. |
+| [`homomorphism_diagram_p_adic_numbers.md`](./homomorphism_diagram_p_adic_numbers.md) | Diagram of homomorphisms (Endo / Mono / Epi) and $p$-adic numbers (`[021]`): the Venn diagram of endomorphisms, monomorphisms and epimorphisms, the two unnamed lenses realized by multiplication by $p$ on $\mathbb{Z}_p$ and on the Prüfer $p$-group, Hopfian and co-Hopfian structures, Bousfield localization and the Whitehead theorem (with a parallel to axiom 3 of Virtual Reflection), dihedral groups and ADE singularities, heterotic strings and the Green–Schwarz mechanism, $E_8$, Hecke operators and $L$-packets in the Langlands program, and Monstrous Moonshine with the Leech lattice. |
 
 ## Related sections
 
