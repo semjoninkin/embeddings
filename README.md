@@ -110,7 +110,6 @@ embeddings/
     ├── holographic_principle/
     ├── exceptional_points/
     ├── semantic_spin_foam/
-    ├── relational_thermodynamics/
     ├── majorana_particles/
     ├── group_theory/
     │   ├── galois_representations/
@@ -119,6 +118,7 @@ embeddings/
     │   ├── casson_handles/
     │   └── kms_states_p_adic_structures.md
     ├── virtual_reflection_theory/
+    │   └── relational_thermodynamics/
     └── cohesive_hott/
 ```
 

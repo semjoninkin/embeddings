@@ -17,4 +17,4 @@ The section “Percolation and transitivity” has been moved to [`../../semanti
 
 ## Relational Thermodynamics
 
-The section “Relational Thermodynamics” has been moved to [`../../relational_thermodynamics/relational_thermodynamics.md`](../../relational_thermodynamics/relational_thermodynamics.md).
+The section “Relational Thermodynamics” has been moved to [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md).
