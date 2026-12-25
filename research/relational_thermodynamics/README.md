@@ -1,0 +1,23 @@
+# Relational Thermodynamics
+
+This folder collects research notes on **Relational Thermodynamics**: the unverified idea that entropy is not a property of a system, but a property of comparison, namely how much semantic information is needed to distinguish one configuration from another. This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md), [`../quasi_modular_forms/`](../quasi_modular_forms/README.md), [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md), [`../kuramoto_oscillators/`](../kuramoto_oscillators/README.md), [`../holographic_principle/`](../holographic_principle/README.md), [`../exceptional_points/`](../exceptional_points/README.md) and [`../semantic_spin_foam/`](../semantic_spin_foam/README.md).
+
+The first file here holds the section “Relational Thermodynamics”, extracted from the bubble counter note in [`../casson_handles/`](../casson_handles/README.md). Its plan is to develop the idea starting from E7 and then move toward SL(2,Z), and it connects the idea with percolation and transitivity of monodromy, now in [`../semantic_spin_foam/`](../semantic_spin_foam/README.md).
+
+The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`relational_thermodynamics.md`](./relational_thermodynamics.md) | Bubble counter (`40090e85`), extracted from [`../casson_handles/bubble_counter.md`](../casson_handles/bubble_counter.md) | *(unverified note)* Entropy as a property of comparison rather than of a system; the plan to develop this starting from E7 and then move toward SL(2,Z); the connection with percolation and transitivity of monodromy, tubes in the holes, and Kuramoto on random lifts near the transitivity threshold |
+
+The extracted block is kept verbatim; no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+
+## Related sections
+
+- [`../casson_handles/bubble_counter.md`](../casson_handles/bubble_counter.md) — the bubble counter, from which the Relational Thermodynamics section was extracted; it keeps a cross-link here.
+- [`../semantic_spin_foam/README.md`](../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy, which Relational Thermodynamics names among the sections it connects with.
+- [`../kms_states/README.md`](../kms_states/README.md) — KMS states, the thermodynamic setting of the research notes.
+- [`../casson_handles/casson_handle_monodromy_galois.md`](../casson_handles/casson_handle_monodromy_galois.md) — the monodromy of Casson handles and Galois representations, including E7 and SL(2,ℤ), the route of the Relational Thermodynamics plan (E7 → SL(2,ℤ)).
+- [`../kuramoto_oscillators/README.md`](../kuramoto_oscillators/README.md) — Kuramoto oscillators and synchronization; Relational Thermodynamics mentions Kuramoto on random lifts near the transitivity threshold.

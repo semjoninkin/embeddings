@@ -69,6 +69,10 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 - [`../casson_handles/symbolic_dynamics_of_handles.md`](../casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
 - See [`../casson_handles/`](../casson_handles/README.md).
 
+## Related sections
+
+- [`../semantic_spin_foam/`](../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy; [`05_worldsheet_strings_monodromy.md`](05_worldsheet_strings_monodromy.md) describes the worldsheet as referring to counters and holes, semantic foam in analogy with spin foam in LQG.
+
 ## Names
 
 Both elbow pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov), plus one mention of a time zone: “15:26 Tallinn time (UTC+3)” in the section `## Chiral bobber`. Everything is kept as in the original.

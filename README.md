@@ -107,7 +107,9 @@ embeddings/
     ├── motivic_homotopy_theory/
     ├── kuramoto_oscillators/
     ├── holographic_principle/
-    └── exceptional_points/
+    ├── exceptional_points/
+    ├── semantic_spin_foam/
+    └── relational_thermodynamics/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
