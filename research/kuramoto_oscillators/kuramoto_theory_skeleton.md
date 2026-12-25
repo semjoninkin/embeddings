@@ -1,6 +1,6 @@
 # Kuramoto: Theory Skeleton
 
-*Translated from `[029] Курамото: скелет теории` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
+*Translated from `[029] Kuramoto: theory skeleton` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
 
 ## 1. Winfree Reduction (1975)
 
