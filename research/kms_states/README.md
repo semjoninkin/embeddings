@@ -1,6 +1,6 @@
 # KMS states
 
-Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), and the literature check on the Hawking flux, KMS states and Landau levels.
+Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), the literature check on the Hawking flux, KMS states and Landau levels, Schottky: two bridges (moved from `casson_handles/`), and Hofstadter, Wannier and Landau levels.
 
 The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
@@ -12,6 +12,7 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 | [`kms_energy_states.md`](./kms_energy_states.md) | KMS energy states (`40a90e85`) | Check of claims about KMS states and the energy of operations (31.10.2026): definition and formula of the KMS condition, generator of the dynamics, “cost of an operation”, negative energy and passivity, connection with Landau levels, sources; pairwise connections of the Hawking flux, KMS and Landau levels; surface gravity, minimal surfaces and dynamics; Wilson loops, Landau levels and thermal states |
 | [`hawking_flux_kms_landau_levels.md`](./hawking_flux_kms_landau_levels.md) | Hawking flux, KMS, Landau levels (`40a90e85`) | Literature check (31.10.2026): Hawking flux as a flux of negative energy, KMS states on the horizon, formalization of the flux (modular/KMS dynamics vs “parallel transport”), Landau levels near the horizon, Landau levels and KMS, all three together |
 | [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`), moved here from [`../casson_handles/`](../casson_handles/README.md) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
+| [`hofstadter_wannier_landau_levels.md`](./hofstadter_wannier_landau_levels.md) | Hofstadter, Wannier, Landau levels (`41490e85`) | Landau levels; the Hofstadter model and the Hofstadter butterfly; Wannier centers and Chern numbers (Huang–Arovas); connection to “Iterator”; connection to Thompson’s group V; quadratic modulation and self-synchronization; exceptional points and fractal awareness |
 
 Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
@@ -32,4 +33,4 @@ Other Notion pages outside `[002] research` concern KMS states and have not yet 
 - `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison
 - `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS
 
-Inside `[002] research`, “Motive as a process” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is not included here.
+Inside `[002] research`, “[Motive as a process](../motive/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../motive/`](../motive/README.md).
