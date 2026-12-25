@@ -27,3 +27,4 @@ Each source page is kept as a single file. The text is a complete translation: n
 ## Subsections
 
 - [`k3/`](./k3/README.md) — reserved for future work on K3 surfaces; the content will be added later.
+- [`../quasi_modular_forms/minimal_surfaces_double_coverings_hopfions.md`](../quasi_modular_forms/minimal_surfaces_double_coverings_hopfions.md) — minimal surfaces as vortex matrices (Seifert surfaces), double branched coverings turning minimal surfaces into twisted hopfion tubes, and helicity.
