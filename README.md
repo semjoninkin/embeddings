@@ -97,7 +97,8 @@ embeddings/
         └── JXZ/               Bridge JXZ [Failed]
             └── JXZ1/
 └── research/
-    └── elbow/                 Notion pages "elbow" and "Elbow — winding and viewpoint"
+    ├── elbow/
+    └── semantic_tension/                 Notion pages "elbow" and "Elbow — winding and viewpoint"
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
