@@ -1,6 +1,6 @@
 # Self-Dual Gravity
 
-This folder collects research notes on **self-dual gravity**, the gauge formulation of four-dimensional gravity in loop quantum gravity: **Ashtekar variables** (self-dual connections with values in the Lie algebra of SL(2, ℂ), with a densitized triad as the conjugate variable) and the **Plebański formalism** (gravity written as a gauge theory on SL(2) through self-dual 2-forms, a connection and a conformal factor). It sits inside [`../`](../README.md), Loop Quantum Gravity (LQG), alongside [`../semantic_spin_foam/`](../semantic_spin_foam/README.md).
+This folder collects research notes on **self-dual gravity**, the gauge formulation of four-dimensional gravity in loop quantum gravity: **Ashtekar variables** (self-dual connections with values in the Lie algebra of SL(2, ℂ), with a densitized triad as the conjugate variable) and the **Plebański formalism** (gravity written as a gauge theory on SL(2) through self-dual 2-forms, a connection and a conformal factor). It sits inside [`../`](../README.md), Loop Quantum Gravity (LQG).
 
 The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
@@ -38,7 +38,7 @@ The scripts and tables were attached in Notion with Russian comments, printed st
 
 ## Related sections
 
-- [`../semantic_spin_foam/README.md`](../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy.
+- [`../../low_dimensional_topology/percolation_and_transitivity.md`](../../low_dimensional_topology/percolation_and_transitivity.md) — percolation and transitivity of monodromy (semantic spin foam).
 - [`../../minimal_surfaces/k3/k3_surface.md`](../../minimal_surfaces/k3/k3_surface.md) — K3 Surface (`[030]`).
 - [`../../minimal_surfaces/k3/k3_surface_analysis.md`](../../minimal_surfaces/k3/k3_surface_analysis.md) — K3 Surface Analysis (`[032]`), which cross-links to `[036]` and `[037]`.
 - [`../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md`](../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md) — Frobenius traces and the Lefschetz formula on K3 (`[038]`), which cross-links to `[036]`.

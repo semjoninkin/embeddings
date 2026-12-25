@@ -12,13 +12,13 @@ K3 appears as a building block in compactifications.
 - The heterotic string on the Leech lattice.
 - K3 obtained from a quotient by a group.
 - The elliptic fibration of K3 connects 26, 24, and 22 dimensions.
-See [\[037\] Plebanski Complex and Self-Dual Gravity](../../lqg/self_dual_gravity/plebanski_complex_self_dual_gravity.md), section «4. Ladder of Dimensions».
+See [\[037\] Plebanski Complex and Self-Dual Gravity](../../loop_quantum_gravity/self_dual_gravity/plebanski_complex_self_dual_gravity.md), section «4. Ladder of Dimensions».
 ## 3. Open Experiments
 Experiments to carry out:
 - (a) Compactification of the heterotic string on K3 and extraction of the spectrum of gauge bosons. **Completed.** See «Experiment (a): Heterotic Spectrum on Leech Lattice» below.
 - (b) Check whether a chiral spectrum of fermions arises from the compactification itself, without a manual choice of section. **Completed, with a positive result.** See «Experiment (b): Dirac Index Chirality from K3 Geometry — Positive Result» below. Whether the asymmetry passes into the chiral spectrum of fermions after compactification remains an open next step.
 - (c) ~~The relation of a monad bundle on K3 to generations.~~ **Completed, with a negative result.** See «Experiment (c): Monad Bundles on K3 and Generations — Negative Result» below.
-- (d) Comparison with the results on [\[036\] Ashtekar Variables and Self-Dual Connections](../../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md), section «Galois Representations and Étale Cohomology».
+- (d) Comparison with the results on [\[036\] Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md), section «Galois Representations and Étale Cohomology».
 ### Experiment (a): Heterotic Spectrum on Leech Lattice
 **Status: completed.**
 **Note.** This is a real calculation based on known mathematics, not a model calculation. However, the geometry of K3 has not yet been included.
@@ -104,8 +104,8 @@ Console output `k3_monad_generations_output.txt`:
 [`k3_monad_generations_output.txt`](./k3_monad_generations_output.txt)
 ### Experiment (d): Galois Representations Comparison — Negative Result
 **Status: completed, with a negative result.**
-**Note.** The Galois action used here is a model. It is taken from the section «Butterfly from Galois and Twistors» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md), where the model Frobenius matrix is diagonal, of size 22 × 22, with 24th roots of unity on the diagonal. It is not a computed Galois action for this elliptic K3.
-The script `k3_galois_comparison.py` compared the results of the section «Galois Representations and Étale Cohomology» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md) with the current conclusions on K3.
+**Note.** The Galois action used here is a model. It is taken from the section «Butterfly from Galois and Twistors» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md), where the model Frobenius matrix is diagonal, of size 22 × 22, with 24th roots of unity on the diagonal. It is not a computed Galois action for this elliptic K3.
+The script `k3_galois_comparison.py` compared the results of the section «Galois Representations and Étale Cohomology» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md) with the current conclusions on K3.
 - The caveat in that section says that the integral singular cohomology H²(K3, ℤ) is free, of rank 22, and has no torsion. The dimension of étale H² is therefore 22.
 - The request describes a 20-dimensional torsion-free space with b2 = 22. The dimension 20 matches the transcendental part when the Picard rank is 2: 22 − 2 = 20. For the elliptic K3, the classes F and S lie in the Picard group, so the Picard rank is at least 2.
 - The Galois orbits were counted for the action of Gal(Q(ζ₂₄)/Q) on the 24th roots of unity. Two roots lie in one orbit exactly when they have the same order.
