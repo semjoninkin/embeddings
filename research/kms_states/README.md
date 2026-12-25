@@ -19,6 +19,10 @@ Each source page is kept as a single file. The text is a complete translation: n
 
 - [`landau_levels/`](./landau_levels/README.md) — Landau levels. Holds [`landau_levels/hofstadter_wannier_landau_levels.md`](./landau_levels/hofstadter_wannier_landau_levels.md), Hofstadter, Wannier and Landau levels (moved here from this folder), and [`landau_levels/minimal_orbit_landau_levels.md`](./landau_levels/minimal_orbit_landau_levels.md), the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, extracted from [`../casson_handles/casson_handle_monodromy_galois.md`](../casson_handles/casson_handle_monodromy_galois.md).
 
+## Galois representations
+
+[`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) mentions the Galois action on KMS states and Galois groups in passing, inside its KMS and p-adic sections; those paragraphs are kept intact. The notes on Galois representations, the exceptional Lie algebras and the theta correspondence are collected in [`../galois_representations/`](../galois_representations/README.md).
+
 ## Connection to Casson handles
 
 [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) connects KMS states with [`../casson_handles/`](../casson_handles/README.md) through section 10, “Whitney trick, slice knots, and monodromy”: in dimension four the Whitney trick breaks down, and Freedman bypassed this topologically with **Casson handles**. Section 11 summarizes Gompf, exotic R⁴ and concordance, which is kept in [`../casson_handles/gompf_exotic_r4_concordance.md`](../casson_handles/gompf_exotic_r4_concordance.md). [`schottky_two_bridges.md`](./schottky_two_bridges.md) also connects to the Schottky-group sections of [`../casson_handles/symbolic_dynamics_of_handles.md`](../casson_handles/symbolic_dynamics_of_handles.md) and [`../casson_handles/theta_function_and_grammar_of_handles.md`](../casson_handles/theta_function_and_grammar_of_handles.md).

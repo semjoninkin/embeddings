@@ -109,7 +109,8 @@ embeddings/
     ├── holographic_principle/
     ├── exceptional_points/
     ├── semantic_spin_foam/
-    └── relational_thermodynamics/
+    ├── relational_thermodynamics/
+    └── galois_representations/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
