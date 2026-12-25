@@ -98,13 +98,13 @@ embeddings/
             └── JXZ1_FAIL/
 └── research/
     ├── hopfionic_string_theory/
-    │   └── skyrmionic_string_theory/
-    │       ├── chiral_bobber/
-    │       └── brane_structure/
+    │   ├── skyrmionic_string_theory/
+    │   │   ├── chiral_bobber/
+    │   │   └── brane_structure/
+    │   └── quasi_modular_forms/
     ├── kms_states/
     │   └── landau_levels/
     ├── minimal_surfaces/
-    ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/
     ├── kuramoto_model/
     ├── holographic_principle/

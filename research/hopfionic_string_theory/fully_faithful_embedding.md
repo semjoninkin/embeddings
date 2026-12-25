@@ -45,5 +45,5 @@ Long arXiv pages did not load completely during the review. Schreiber’s *Diffe
 ## Cross-References
 
 - [`./README.md`](./README.md) — `hopfionic_string_theory/` overview.
-- [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
+- [`./quasi_modular_forms/README.md`](./quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
 - [`../cohesive_hott/cohesive_hott.md`](../cohesive_hott/cohesive_hott.md) — Schreiber & Shulman references on cohesive HoTT cited in this literature review.
