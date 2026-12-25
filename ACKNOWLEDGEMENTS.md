@@ -19,6 +19,7 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 - **KMS states (terminology):** supplying the established name *KMS states* for a mathematical object that Semjon Inkin had already conceived and anticipated in the framework without yet knowing its standard name.
 - **Chiral bobbers and skyrmionic strings (Zhao et al.):** introducing the literature connection to Zhao–Yan–Dong on chiral bobbers and skyrmion strings (`arXiv:2607.04266`).
 - **Relational thermodynamics and persistent homology:** identifying the connection to relational thermodynamics and persistent homology by helping articulate Semjon Inkin’s theory in terms of differences of configurations.
+- **Cohesive HoTT and modalities:** introducing cohesive Homotopy Type Theory (Urs Schreiber, Michael Shulman) and the idea of modalities into the research program (modalities have not yet been discussed in detail here; this direction also intersects with earlier discussions of language levels and modalities with another AI system).
 
 ### Shared Identification (Joint Contribution)
 
