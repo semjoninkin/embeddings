@@ -111,9 +111,11 @@ embeddings/
     ├── semantic_spin_foam/
     ├── relational_thermodynamics/
     ├── majorana_particles/
-    └── group_theory/
-        ├── galois_representations/
-        └── thompson_group/
+    ├── group_theory/
+    │   ├── galois_representations/
+    │   └── thompson_group/
+    ├── perfectoid_spaces/
+    └── virtual_reflection_theory/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

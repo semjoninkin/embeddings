@@ -42,3 +42,8 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 ## KMS states
 
 The page “KMS states and p-adic structures” has been moved to [`../kms_states/kms_states_p_adic_structures.md`](../kms_states/kms_states_p_adic_structures.md). It stays connected to Casson handles through section 10 (the Whitney trick fails in dimension four; Freedman’s workaround is the Casson handle) and section 11 (Gompf, exotic R⁴ and concordance; see [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md)). “Schottky: two bridges” has also been moved to [`../kms_states/schottky_two_bridges.md`](../kms_states/schottky_two_bridges.md). See [`../kms_states/`](../kms_states/README.md).
+
+## Virtual reflections and perfectoid spaces
+
+- [`../virtual_reflection_theory/README.md`](../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Notion conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there.
+- [`../perfectoid_spaces/README.md`](../perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.

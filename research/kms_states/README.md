@@ -41,3 +41,8 @@ Other Notion pages outside `[002] research` concern KMS states and have not yet 
 - `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS
 
 Inside `[002] research`, “[Motive as a process](../motivic_homotopy_theory/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md).
+
+## Perfectoid spaces and virtual reflections
+
+- [`../perfectoid_spaces/README.md`](../perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers; [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) discusses perfectoids (Fontaine–Wintenberger, Witt vectors) and places perfectoid spaces in its own unverified scheme.
+- [`../virtual_reflection_theory/README.md`](../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) mentions virtual reflections in section 7 (combinatorial reflections in a $p$-adic tree, walls of an apartment in a building) and in section 10 (the holonomy/monodromy angle preserved under the smoothing of knots).
