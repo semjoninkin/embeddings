@@ -124,7 +124,8 @@ embeddings/
     │   ├── virtual_reflection_conspectus.md
     │   └── relational_thermodynamics/
     ├── cohesive_hott/
-    └── lossless_compression/
+    ├── lossless_compression/
+    └── gradual_descent/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

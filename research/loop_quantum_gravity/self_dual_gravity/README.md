@@ -22,7 +22,7 @@ The figures attached to the source pages are kept in this folder and shown as in
 
 ## Scripts and tables
 
-- [`k3_mask_check.py`](./k3_mask_check.py) and [`sage_k3_mask_check.sage`](./sage_k3_mask_check.sage) — the Python and SageMath monodromy checks on the elliptic K3 described in `[036]`; the SageMath file is attached on `[035]` Flag Configurations.
+- [`k3_mask_check.py`](./k3_mask_check.py) and [`sage_k3_mask_check.sage`](./sage_k3_mask_check.sage) — the Python and SageMath monodromy checks on the elliptic K3 described in `[036]`; the SageMath file is attached on [\[035\] Flag Configurations](../../gradual_descent/flag_configurations.md).
 - [`hofstadter_butterfly.py`](./hofstadter_butterfly.py) — the Hofstadter butterfly from the Harper operator (`[036]`).
 - [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) — the model from 24th roots of unity (`[036]`; attached as `hofstadter_from_twistors.py`). An identical copy is kept as [`hofstadter_from_twistors.py`](./hofstadter_from_twistors.py), the name used in the note.
 - [`hofstadter_from_twistors_b22.py`](./hofstadter_from_twistors_b22.py) — the rerun with 22nd roots of unity (`[036]`).
