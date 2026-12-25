@@ -98,8 +98,7 @@ embeddings/
             └── JXZ1/
 └── research/
     ├── elbow/
-    ├── semantic_tension/                 Notion pages "elbow" and "Elbow — winding and viewpoint"
-    └── topological_defect_configurations/
+    └── casson_handles/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

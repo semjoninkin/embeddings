@@ -1,0 +1,39 @@
+# Casson handles
+
+Working research notes on **Casson handles** and everything about handles in the Notion folder `[002] research`: the bubble counter, the handle and angle (including *Virtual crossing as a defect trace*), the Casson tower and exotic R⁴, the symbolic dynamics and grammar of handles, the monodromy of Casson handles and Galois representations, and the Grothendieck threshold with **semantic tension**.
+
+The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`bubble_counter.md`](./bubble_counter.md) | Bubble counter (`40090e85`) | Bubble counter vs. Bianchi’s polymer-conformation counter; tessellation on the other side of the fiber; Erdős–Rényi and transitivity of monodromy; percolation and transitivity; Relational Thermodynamics |
+| [`handle_and_angle.md`](./handle_and_angle.md) | Handle and angle (`40890e85`) | Virtual crossing as a defect trace (section 1); the angle as a projection of what passed through the handle; the break of continuity as an artifact of the viewpoint; the horn sphere; context |
+| [`casson_tower_exotic_r4.md`](./casson_tower_exotic_r4.md) | Handles, the Casson tower, and exotic R⁴ — brief notes (`40990e85`) | Knot 9₄₆; Gompf’s construction; the Casson handle as an infinite tower; handles and smoothness; L-space conjecture; physical associations; open problems; uncertainty principle |
+| [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md) | Gompf, exotic R⁴, and concordance, October 30, 2026 (`40990e85`) | Gompf’s theorem, the failure of the Whitney trick in 4D and Freedman’s Casson-handle workaround, concordance, current research |
+| [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) | KMS states and p-adic structures (`40990e85`) | Bost–Connes KMS states, Bruhat–Tits tree, arithmetic topology, Witt vectors, Ricci flow on Coxeter complexes; section 10 (Whitney trick, slice knots, monodromy; Freedman’s Casson handles) and section 11 (Gompf summary) |
+| [`casson_handle_monodromy_galois.md`](./casson_handle_monodromy_galois.md) | Monodromy of Casson handles and Galois representations (`40a90e85`) | E₇½ and the theta correspondence, Kitaev and the braid group, SL(2,ℤ) and finite fields, PGSp₆, Eskin–Okounkov and Teichmüller curves, the minimal-orbit hypothesis, the decomposition of 190, searches on topological trapping, exotic R⁴, FQHE, Whitney stratification, YBE, and Landau levels |
+| [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md) | Symbolic dynamics of handles (`40890e85`) | Symbolic dynamics as the grammar of the elbow; Schottky groups and the Farey diagram; the cone field; open question |
+| [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) | Theta function and the grammar of handles (`40890e85`) | Theta function, lattice, and handles; transfer operator and Perron–Frobenius; symbolic dynamics as the language of handles; Schottky and the cone field |
+| [`skyrmions_grammar_of_handles.md`](./skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
+| [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
+| [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Grothendieck threshold (`40090e85`), moved here from the former semantic tension folder | Ryu–Takayanagi surfaces summary (items 1–10), Grothendieck threshold & semantic tension, Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
+
+Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+
+The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already translated in [`../elbow/`](../elbow/README.md) and are not duplicated here.
+
+## Bubble counter and defect configurations
+
+`bubble_counter.md` and defect configurations describe the same underlying object: a **weaved-together lattice of defects**. The bubble counter counts the shapes of this lattice of defects.
+
+## Connection to the soliton and semantic tension
+
+**Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../elbow/`](../elbow/README.md) (winding and viewpoint).
+
+## Related Notion pages (not transferred)
+
+- Other Notion pages explicitly mentioning `Semantic Tension`:
+  - `[018] Virtual Reflection` — conspectus (2 mentions)
+  - `[019] Virtual Reflection` — conspectus v2 (2 mentions)
