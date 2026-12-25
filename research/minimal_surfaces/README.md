@@ -22,3 +22,7 @@ Each source page is kept as a single file. The text is a complete translation: n
 - [`../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber, the Bloch point and the *distortion sheath*; part of the numbered elbow sequence, so it stays in `skyrmionic_strings/`.
 - [`../skyrmionic_strings/05_worldsheet_strings_monodromy.md`](../skyrmionic_strings/05_worldsheet_strings_monodromy.md) — the worldsheet (here referring to counters and holes, semantic foam in analogy with spin foam in LQG), which the Nambu–Goto action requires to be minimal, and its connection with the section on minimal surfaces.
 - [`../casson_handles/grothendieck_threshold.md`](../casson_handles/grothendieck_threshold.md) — the Grothendieck threshold: Ryu–Takayanagi minimal surfaces, the covariant (extremal) version, and semantic tension as a channel between two minimal surfaces.
+
+## Subsections
+
+- [`k3/`](./k3/README.md) — reserved for future work on K3 surfaces; the content will be added later.
