@@ -12,11 +12,11 @@
 ## Related
 
 - Parent: [Bridge GG](../bridge_gg_page.md)
-- Original setup revisited: [Bridge GG1](../GG1/bridge_gg1_page.md)
-- 2D horizon and holographic entropy: [Bridge GG2](../GG2/bridge_gg2_page.md)
-- Effective metric, surface gravity, Hawking/KMS temperature: [Bridge GG3](../GG3/bridge_gg3_page.md)
-- Static Schwarzschild analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
+- Original setup revisited: [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md)
+- 2D horizon and holographic entropy: [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md)
+- Effective metric, surface gravity, Hawking/KMS temperature: [Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)
+- Static Schwarzschild analogue: [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)
 - Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
-- Empirical EHT benchmark (M87* and Sgr A*): [Bridge GG6](../GG6/bridge_gg6_page.md)
-- 3D defect lattice: [Bridge GG7](../GG7/bridge_gg7_page.md)
+- Empirical EHT benchmark (M87* and Sgr A*): [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)
+- 3D defect lattice: [Bridge GG7](../GG7_FAIL/bridge_gg7_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

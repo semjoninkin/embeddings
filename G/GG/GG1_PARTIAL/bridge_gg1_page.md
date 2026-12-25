@@ -59,7 +59,7 @@ All parameters are fixed geometric or minimal-model definitions, **with zero par
 
 ---
 
-## 6. Files in GitHub (`semjoninkin/embeddings`, `G/GG/GG1/`)
+## 6. Files in GitHub (`semjoninkin/embeddings`, `G/GG/GG1_PARTIAL/`)
 
 - Script: [k3_bridge_gg1_bobber_3d.py](./k3_bridge_gg1_bobber_3d.py)
 - Run log: [bridge_gg1_run.txt](./bridge_gg1_run.txt)

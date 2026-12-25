@@ -1,9 +1,9 @@
 # Bridge GG7.1 — Clean Fix for Bridge GG7 ({7, 3, 3} Induced Closure & Factorial Controls)
 
 - **Status:** Skeleton prepared — **NOT run yet** (`py_compile`, `--help`, and `--dry-check` verified; `--run` awaits explicit green light).
-- **Predecessor (untouched):** `../GG7/` (commit `9e81e09`, Block 1 geometry gate FAIL).
+- **Predecessor (untouched):** `../GG7_FAIL/` (commit `9e81e09`, Block 1 geometry gate FAIL).
 - **Next step (untouched):** `../GG8/` (synthesis stub).
-- **Empirical input (read-only):** `../GG6/bridge_gg6_run.txt` (commit `99a971b`).
+- **Empirical input (read-only):** `../GG6_PARTIAL/bridge_gg6_run.txt` (commit `99a971b`).
 
 ## Files
 

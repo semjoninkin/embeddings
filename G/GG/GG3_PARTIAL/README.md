@@ -28,10 +28,10 @@ Full numbers and interpretation: [Results in bridge_gg3_page.md](./bridge_gg3_pa
 ## Related
 
 - Parent: [Bridge GG](../bridge_gg_page.md)
-- Earlier experiment: [Bridge GG1](../GG1/bridge_gg1_page.md)
-- Predecessor (2D horizon and holographic entropy): [Bridge GG2](../GG2/bridge_gg2_page.md)
-- Next step (static Schwarzschild analogue): [Bridge GG4](../GG4/bridge_gg4_page.md)
+- Earlier experiment: [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md)
+- Predecessor (2D horizon and holographic entropy): [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md)
+- Next step (static Schwarzschild analogue): [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)
 - Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
-- 3D defect lattice: [Bridge GG7](../GG7/bridge_gg7_page.md)
+- 3D defect lattice: [Bridge GG7](../GG7_FAIL/bridge_gg7_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

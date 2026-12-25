@@ -42,13 +42,13 @@ Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Se
 
 ## 6. Bridge GG Chain Index
 
-1. [Bridge GG1](./GG1/bridge_gg1_page.md) — 3D chiral bobber in `{7, 3, 3}` honeycomb (initial test; PARTIAL).
-2. [Bridge GG2](./GG2/bridge_gg2_page.md) — topological defect as a 2D horizon and holographic entropy (PARTIAL: `R_H` plateau at `z = −7, −6`, no ring mid-gap LDOS enhancement).
-3. [Bridge GG3](./GG3/bridge_gg3_page.md) — effective metric, surface gravity, and Hawking/KMS temperature (PARTIAL: `T_KMS` does not track `T_H`, `corr = −0.53`).
-4. [Bridge GG4](./GG4/bridge_gg4_page.md) — static Schwarzschild analogue (PARTIAL: `2.6e−6` horizon quadrature residual; `T_KMS / T_H ≈ 6.2`).
+1. [Bridge GG1](./GG1_PARTIAL/bridge_gg1_page.md) — 3D chiral bobber in `{7, 3, 3}` honeycomb (initial test; PARTIAL).
+2. [Bridge GG2](./GG2_PARTIAL/bridge_gg2_page.md) — topological defect as a 2D horizon and holographic entropy (PARTIAL: `R_H` plateau at `z = −7, −6`, no ring mid-gap LDOS enhancement).
+3. [Bridge GG3](./GG3_PARTIAL/bridge_gg3_page.md) — effective metric, surface gravity, and Hawking/KMS temperature (PARTIAL: `T_KMS` does not track `T_H`, `corr = −0.53`).
+4. [Bridge GG4](./GG4_PARTIAL/bridge_gg4_page.md) — static Schwarzschild analogue (PARTIAL: `2.6e−6` horizon quadrature residual; `T_KMS / T_H ≈ 6.2`).
 5. [Bridge GG5](./GG5/bridge_gg5_page.md) — rotating Kerr analogue (PASS 13/13; same UV bulk entropy caveat as `GG3`/`GG4`).
-6. [Bridge GG6](./GG6/bridge_gg6_page.md) — empirical benchmark against published EHT data (`M87*` and `Sgr A*`, PARTIAL: bare `|β_2| = 1.0` gap `4.2–14.3×`, shadow non-unique vs GR).
-7. [Bridge GG7](./GG7/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; preserved untouched).
+6. [Bridge GG6](./GG6_PARTIAL/bridge_gg6_page.md) — empirical benchmark against published EHT data (`M87*` and `Sgr A*`, PARTIAL: bare `|β_2| = 1.0` gap `4.2–14.3×`, shadow non-unique vs GR).
+7. [Bridge GG7](./GG7_FAIL/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; preserved untouched).
 8. [Bridge GG7.1](./GG7.1/bridge_gg7_1_page.md) — clean fix skeleton for `GG7`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
 9. [Bridge GG8](./GG8/bridge_gg8_page.md) — synthesis stub revisiting `GG1` with `GG2–GG7` (preserved untouched).
 

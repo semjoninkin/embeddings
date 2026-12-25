@@ -9,7 +9,7 @@
 ## Files
 
 - [bridge_gg6_page.md](./bridge_gg6_page.md) — full English hypothesis page with the verified EHT citations and values (links-not-copies, clean Unicode math, no LaTeX).
-- [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) — autonomous benchmark script (stdlib + `numpy`, `matplotlib` only); reads [../GG4/bridge_gg4_run.txt](../GG4/bridge_gg4_run.txt) and [../GG5/bridge_gg5_run.txt](../GG5/bridge_gg5_run.txt).
+- [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) — autonomous benchmark script (stdlib + `numpy`, `matplotlib` only); reads [../GG4_PARTIAL/bridge_gg4_run.txt](../GG4_PARTIAL/bridge_gg4_run.txt) and [../GG5/bridge_gg5_run.txt](../GG5/bridge_gg5_run.txt).
 - [bridge_gg6_run.txt](./bridge_gg6_run.txt) — run log.
 - [bridge_gg6_eht.png](./bridge_gg6_eht.png) — block summary figure.
 - [bridge_gg6_rainbow.png](./bridge_gg6_rainbow.png) — heatmap, sky-plane and polarization figure.
@@ -31,7 +31,7 @@ Details: [bridge_gg6_page.md](./bridge_gg6_page.md), Section 5.
 ## Related
 
 - Parent: [Bridge GG](../bridge_gg_page.md)
-- Static Schwarzschild analogue: [Bridge GG4](../GG4/bridge_gg4_page.md)
+- Static Schwarzschild analogue: [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)
 - Rotating Kerr analogue: [Bridge GG5](../GG5/bridge_gg5_page.md)
-- 3D defect lattice: [Bridge GG7](../GG7/bridge_gg7_page.md)
+- 3D defect lattice: [Bridge GG7](../GG7_FAIL/bridge_gg7_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
