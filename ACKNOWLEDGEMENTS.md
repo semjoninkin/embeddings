@@ -18,6 +18,7 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 - **Kuramoto model:** introducing the Kuramoto oscillator model into the research program.
 - **KMS states (terminology):** supplying the established name *KMS states* for a mathematical object that Semjon Inkin had already conceived and anticipated in the framework without yet knowing its standard name.
 - **Chiral bobbers and skyrmionic strings (Zhao et al.):** introducing the literature connection to Zhao–Yan–Dong on chiral bobbers and skyrmion strings (`arXiv:2607.04266`).
+- **Relational thermodynamics and persistent homology:** identifying the connection to relational thermodynamics and persistent homology by helping articulate Semjon Inkin’s theory in terms of differences of configurations.
 
 ### Clear Attribution Boundary (Originating in Semjon Inkin’s Own Research)
 
