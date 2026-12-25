@@ -104,7 +104,7 @@ embeddings/
     ├── minimal_surfaces/
     ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/
-    ├── kuramoto_oscillators/
+    ├── kuramoto_model/
     ├── holographic_principle/
     ├── exceptional_points/
     ├── semantic_spin_foam/

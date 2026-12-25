@@ -1,4 +1,4 @@
-# Kuramoto Oscillators
+# Kuramoto Model
 
 This folder collects research notes on **Kuramoto oscillators**, synchronization, and exceptional points. All future materials on Kuramoto oscillators will be moved into this folder. This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md), [`../quasi_modular_forms/`](../quasi_modular_forms/README.md), [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md), [`../holographic_principle/`](../holographic_principle/README.md), [`../exceptional_points/`](../exceptional_points/README.md), [`../semantic_spin_foam/`](../semantic_spin_foam/README.md), [`../relational_thermodynamics/`](../relational_thermodynamics/README.md), [`../majorana_particles/`](../majorana_particles/README.md), [`../group_theory/`](../group_theory/README.md), [`../perfectoid_spaces/`](../perfectoid_spaces/README.md) and [`../virtual_reflection_theory/`](../virtual_reflection_theory/README.md).
 
