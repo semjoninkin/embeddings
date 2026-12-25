@@ -20,4 +20,4 @@ There are no direct works “Kuramoto → K-groups” in the literature. The bri
 ## References
 
 - Data References: [\[000\] Data References](https://app.notion.com/p/3f690e851bce81429018f6caf0c1618a) (external Notion page)
-- Related: the Kuramoto thread map, [../quasi_modular_forms/kuramoto_thread_map.md](../quasi_modular_forms/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)
+- Related: the Kuramoto thread map, [../kuramoto_oscillators/kuramoto_thread_map.md](../kuramoto_oscillators/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)
