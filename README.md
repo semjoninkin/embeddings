@@ -103,7 +103,8 @@ embeddings/
     │   ├── chiral_bobber/
     │   └── brane_structure/
     ├── kms_states/
-    │   └── landau_levels/
+    │   ├── landau_levels/
+    │   └── fractional_quantum_hall/
     ├── minimal_surfaces/
     ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/

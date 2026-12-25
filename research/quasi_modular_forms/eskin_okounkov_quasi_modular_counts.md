@@ -64,7 +64,7 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 - **Letter correction.** The phase factor in the Zhao–Yan–Dong paper is denoted $\varphi_0$ (phi zero), not $\theta_0$; $\theta_0$ is the wrong letter.
 - **Caveat on the Eskin–Okounkov text.** In their work, the count of all coverings with a given monodromy is quasi-modular; they do not single out commutative monodromy separately, and for a typical covering in their count the monodromy group is large and non-abelian. Thus the term singles out a special case within their count, rather than a formulation from the paper.
 
-**What matched from the literature on the fractional quantum Hall effect** — moved to a separate page, [Fractional quantum Hall effect and monodromy](https://app.notion.com/p/3fe90e851bce811b862cd12ccbb13643).
+**What matched from the literature on the fractional quantum Hall effect** — moved to a separate page, [Fractional quantum Hall effect and monodromy](../kms_states/fractional_quantum_hall/fractional_quantum_hall_monodromy.md).
 
 ## Open Terminology Notes
 
