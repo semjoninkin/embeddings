@@ -13,6 +13,9 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 | [`kms_states_p_adic_structures.md`](../perfectoid_spaces/kms_states_p_adic_structures.md) (moved to [`../perfectoid_spaces/`](../perfectoid_spaces/README.md)) | KMS states and p-adic structures (`40990e85`), moved here from [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md) | Bost–Connes KMS states, Bruhat–Tits tree, dihedral groups as kaleidoscopes, Bourdon’s formula, arithmetic topology, Witt vectors, own scheme, Ricci flow on Coxeter complexes; section 10 (Whitney trick, slice knots, monodromy; Freedman’s Casson handles) and section 11 (Gompf summary) |
 | [`kms_energy_states.md`](./kms_energy_states.md) | KMS energy states (`40a90e85`) | Check of claims about KMS states and the energy of operations (31.10.2026): definition and formula of the KMS condition, generator of the dynamics, “cost of an operation”, negative energy and passivity, connection with Landau levels, sources; pairwise connections of the Hawking flux, KMS and Landau levels; surface gravity, minimal surfaces and dynamics; Wilson loops, Landau levels and thermal states |
 | [`hawking_flux_kms_landau_levels.md`](./hawking_flux_kms_landau_levels.md) | Hawking flux, KMS, Landau levels (`40a90e85`) | Literature check (31.10.2026): Hawking flux as a flux of negative energy, KMS states on the horizon, formalization of the flux (modular/KMS dynamics vs “parallel transport”), Landau levels near the horizon, Landau levels and KMS, all three together |
+| [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md) | `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis (`43e90e85`), outside `[002] research` | Working hypothesis connecting the elliptic K3 y² = x³ + (t⁸ − 1)x + t¹² to orthogonal Shimura varieties, Kuga–Satake, Galois representations, the spherical braid group B₂₄ and KMS states, with the Kudla–Millson Thom form on Noether–Lefschetz special divisors; Experiments 1–4 (twisted Frobenius traces under ℤ/8ℤ, the 24 discriminant roots and exact SL(2, ℤ) monodromy, Hasse–Weil partial Euler products and stratified KMS critical inverse temperatures with ρ(ℚ) = 3, the Picard Gram matrix and the Kudla–Millson Thom class index d = 2); the four embedded scripts are kept as separate files |
+
+Scripts of `[039]`, kept as separate files and linked from the note: [`k3_twisted_frobenius_z8.py`](./k3_twisted_frobenius_z8.py) (Experiment 1), [`k3_braid_monodromy_24.py`](./k3_braid_monodromy_24.py) (Experiment 2), [`k3_hasse_weil_kms.py`](./k3_hasse_weil_kms.py) (Experiment 3) and [`k3_thom_picard_gram.py`](./k3_thom_picard_gram.py) (Experiment 4).
 
 Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
@@ -41,7 +44,7 @@ KMS states also appear in the bridge experiments; see the [bridges table of cont
 Other Notion pages outside `[002] research` concern KMS states and have not yet been transferred:
 
 - `[027]` KMS states: Landau levels and Virasoro — migrated to [`../algebras/kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md)
-- `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
+- `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis — migrated to [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md)
 - `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison
 - `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS
 
