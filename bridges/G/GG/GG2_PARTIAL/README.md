@@ -33,4 +33,4 @@ Full numbers and interpretation: [Results in bridge_gg2_page.md](./bridge_gg2_pa
 - Black-hole analogues: [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md) · [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
 - Defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
-- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root/root_for_bridges.md)
+- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root_for_bridges/root_for_bridges.md)

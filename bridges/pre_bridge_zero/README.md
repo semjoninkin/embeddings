@@ -1,4 +1,4 @@
-# bridge_zero — Pre-Bridge 0
+# pre_bridge_zero — Pre-Bridge 0
 
 This folder holds the Pre-Bridge 0 page on the fractional quantum Hall modular representation and K3 monodromy, together with its script. The page was migrated from the Notion page `[041]`. It is in English, with clean Unicode math (no LaTeX).
 
@@ -11,6 +11,6 @@ This folder holds the Pre-Bridge 0 page on the fractional quantum Hall modular r
 
 ## Related
 
-- [`../root/root_for_bridges.md`](../root/root_for_bridges.md) — `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS.
-- [`../root/pre_root_hofstadter_kms.md`](../root/pre_root_hofstadter_kms.md) — `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison.
+- [`../root_for_bridges/root_for_bridges.md`](../root_for_bridges/root_for_bridges.md) — `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS.
+- [`../root_for_bridges/pre_root_hofstadter_kms.md`](../root_for_bridges/pre_root_hofstadter_kms.md) — `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison.
 - [bridges/TABLE_OF_CONTENTS.md](../TABLE_OF_CONTENTS.md)

@@ -41,4 +41,4 @@ Caveats: the Block 1 metric check fails only on the strict pre-registered tolera
 - Defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - EHT comparison: [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)
-- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root/root_for_bridges.md)
+- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root_for_bridges/root_for_bridges.md)

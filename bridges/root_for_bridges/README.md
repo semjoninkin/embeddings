@@ -1,4 +1,4 @@
-# root — Root for Bridges and Pre-Root
+# root_for_bridges — Root for Bridges and Pre-Root
 
 This folder holds the root hub of the bridge programme and the Pre-Root results page, together with the Experiment 6A script and figure. The pages were migrated from the Notion pages `[043]` and `[042]`. They are in English, with clean Unicode math (no LaTeX).
 
@@ -13,5 +13,5 @@ This folder holds the root hub of the bridge programme and the Pre-Root results 
 
 ## Related
 
-- [`../bridge_zero/fqh_modular_monodromy.md`](../bridge_zero/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
+- [`../pre_bridge_zero/fqh_modular_monodromy.md`](../pre_bridge_zero/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
 - [bridges/TABLE_OF_CONTENTS.md](../TABLE_OF_CONTENTS.md)

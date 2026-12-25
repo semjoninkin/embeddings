@@ -245,5 +245,5 @@ The `{7, 3, 3}` builder now produces a 53-vertex lattice with uniform edges, deg
 - [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../../G2/bridge_g2_page.md)
 - [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../../F/F2/bridge_f2_page.md)
 - [[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../../../I/bridge_i_page.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../root/root_for_bridges.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../root_for_bridges/root_for_bridges.md)
 - Russian Notion page: [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)

@@ -70,4 +70,4 @@ Full source code: [`k3_bridge_i2_defect_lattice.py`](./k3_bridge_i2_defect_latti
 - [Bridge I1: 2D Multi-Defect Configuration — Berry Braiding and Direct Level-4 KMS Test](../I1/bridge_i1_page.md)
 - [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md)
 - [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root/root_for_bridges.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root_for_bridges/root_for_bridges.md)
