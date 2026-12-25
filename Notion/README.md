@@ -81,12 +81,7 @@ Lossless export through the official Notion API (`Notion-Version: 2022-06-28`) w
 
 | Path | Title | ID | Parent | Blocks | Markdown bytes | Assets |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| markdown/1_1 notes 8a190e85.md | 1:1 notes | 8a190e85-1bce-8303-9b26-0136aa8dee9b | (workspace) | 11 | 261 | 0 |
 | markdown/Getting Started on Mobile 43f90e85.md | Getting Started on Mobile | 43f90e85-1bce-8087-9e41-e52c2c87d9be | (workspace) | 11 | 793 | 0 |
-| markdown/People d3d90e85/Kairi Arvusepp 0b790e85.md | Kairi Arvusepp | 0b790e85-1bce-82e0-931e-819868fe233b | People | 0 | 163 | 0 |
-| markdown/People d3d90e85/Semjon Inkin 8d690e85.md | Semjon Inkin | 8d690e85-1bce-8283-bc21-816d2ab55e68 | People | 0 | 141 | 0 |
-| markdown/People d3d90e85/_database.md | People | d3d90e85-1bce-82df-b0d8-014512d331ec | (workspace) | 0 | 361 | 0 |
-| markdown/Scratchpad a9c90e85.md | Scratchpad | a9c90e85-1bce-82fa-b52c-81a2374c2c0c | (workspace) | 4 | 102 | 0 |
 | markdown/[000] Data References 3f690e85.md | [000] Data References | 3f690e85-1bce-8142-9018-f6caf0c1618a | (workspace) | 32 | 6019 | 0 |
 | markdown/[001] Kuramoto_ compilation 3fa90e85.md | [001] Kuramoto: compilation | 3fa90e85-1bce-81ab-a5cb-c49a4b0504c7 | (workspace) | 31 | 5235 | 0 |
 | markdown/[002] research 3f890e85.md | [002] research | 3f890e85-1bce-81d0-8660-ee2291a2d147 | (workspace) | 70 | 10264 | 0 |
