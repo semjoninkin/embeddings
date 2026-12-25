@@ -20,6 +20,10 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 - **Chiral bobbers and skyrmionic strings (Zhao et al.):** introducing the literature connection to Zhao–Yan–Dong on chiral bobbers and skyrmion strings (`arXiv:2607.04266`).
 - **Relational thermodynamics and persistent homology:** identifying the connection to relational thermodynamics and persistent homology by helping articulate Semjon Inkin’s theory in terms of differences of configurations.
 
+### Shared Identification (Joint Contribution)
+
+- **K3 surface (shared equally):** Semjon Inkin originally encountered and conceived the underlying geometric object in 2021 without knowing its established name; Kairi Arvusepp identified it as a **K3 surface**, which opened the subsequent K3 research thread. This contribution is shared equally between the two.
+
 ### Clear Attribution Boundary (Originating in Semjon Inkin’s Own Research)
 
 - **Yoneda lemma:** not a contribution of Kairi Arvusepp.
