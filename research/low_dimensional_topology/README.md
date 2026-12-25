@@ -17,7 +17,7 @@ The embedded Python scripts of the original page are kept as separate files (lin
 
 ## Related sections
 
-- [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces, reserved for future work on K3.
+- [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces, including the [internal arithmetic of the chain K3 / Co₀ / E₈](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md).
 - [`../perfectoid_spaces/casson_handles/README.md`](../perfectoid_spaces/casson_handles/README.md) — Casson handles, including the [Casson tower and exotic R⁴](../perfectoid_spaces/casson_handles/casson_tower_exotic_r4.md) and [Gompf, exotic R⁴ and concordance](../perfectoid_spaces/casson_handles/gompf_exotic_r4_concordance.md).
 - [`../perfectoid_spaces/kms_states_p_adic_structures.md`](../perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures; sections 10–11 cover the Whitney trick, slice knots and monodromy, and Gompf, exotic R⁴ and concordance.
 - [`../majorana_particles/kitaev_and_the_braid_group.md`](../majorana_particles/kitaev_and_the_braid_group.md) — Kitaev and the braid group (anyons, topological quantum computation).
