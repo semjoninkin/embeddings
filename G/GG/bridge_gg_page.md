@@ -48,9 +48,10 @@ Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Se
 4. [Bridge GG4](./GG4_PARTIAL/bridge_gg4_page.md) — static Schwarzschild analogue (PARTIAL: `2.6e−6` horizon quadrature residual; `T_KMS / T_H ≈ 6.2`).
 5. [Bridge GG5](./GG5_PARTIAL/bridge_gg5_page.md) — rotating Kerr analogue (PARTIAL (formal 13/13 checks passed, tagged `PARTIAL` for inherited `GG3`/`GG4` UV bulk entanglement dominance and `GG6` bare `|beta_2| = 1.0` gap)).
 6. [Bridge GG6](./GG6_PARTIAL/bridge_gg6_page.md) — empirical benchmark against published EHT data (`M87*` and `Sgr A*`, PARTIAL: bare `|β_2| = 1.0` gap `4.2–14.3×`, shadow non-unique vs GR).
-7. [Bridge GG7](./GG7_FAIL/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; preserved untouched).
-8. [Bridge GG7.1](./GG7.1/bridge_gg7_1_page.md) — clean fix skeleton for `GG7`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
-9. [Bridge GG8](./GG8/bridge_gg8_page.md) — synthesis stub revisiting `GG1` with `GG2–GG7` (preserved untouched).
+7. [Bridge GGX](./GGX/bridge_ggx_page.md) — sub-branch for the 3D lattice of interacting chiral bobbers in `{7, 3, 3}`:
+   - [Bridge GGX1](./GGX/GGX1_FAIL/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (formerly `GG7`, commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; script, log, and figures preserved byte-identical).
+   - [Bridge GGX2](./GGX/GGX2/bridge_gg7_1_page.md) — formerly `GG7.1`, clean fix skeleton for `GGX1`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
+8. [Bridge GG8](./GG8/bridge_gg8_page.md) — synthesis stub revisiting `GG1` with `GG2–GG7` (preserved untouched).
 
 ---
 
@@ -60,4 +61,4 @@ Tracked explicitly (flagged 2026-12-25) so they are addressed before or during t
 
 1. **GG2 — Horizon ring shrinkage & mid-gap LDOS (`PARTIAL`):** `R_H_shrinks_to_BP = False` (plateau `R_H = 4.9953` at `z = −7, −6`) and `midgap_ldos_on_ring = False` (mid-gap LDOS on the ring `0.200` is slightly below bulk `0.206`, so no localized horizon edge modes emerged on the ring).
 2. **GG3 — `T_KMS` vs `T_H` tracking (`PARTIAL`, primary open question between `GG2` and `GG3`):** `T_KMS_tracks_T_H = False` with negative correlation `corr(T_KMS, T_H_geom) = −0.5317` (`T_H` increases `0.088 → 0.265` as `R_H` shrinks, while lattice `T_KMS = 1 / β_eff` moves `0.292 → 0.202 → 0.259`) because UV bulk lattice entanglement dominates `S_ent`. Echoed in `GG4`/`GG5`, where `T_KMS / T_H ≈ 6.2` and the area law fits the uniform no-defect control nearly as well (`R² ≈ 0.959` vs `0.955`).
-3. **GG6 — Bare `|β_2|` gap & shadow non-uniqueness (`PARTIAL`):** A single isolated vacuum bobber gives bare `|β_2| = 1.000`, overpredicting EHT observations by `4.2–14.3×` (`M87*`: `0.04–0.07`, `Sgr A*`: `0.14–0.24`; collective multi-bobber depolarization is being tested in `GG7.1` Block 4b). In addition, matching EHT shadow diameter and circularity does not distinguish `GG4`/`GG5` from standard GR Schwarzschild/Kerr because their null-geodesic sectors coincide analytically.
+3. **GG6 — Bare `|β_2|` gap & shadow non-uniqueness (`PARTIAL`):** A single isolated vacuum bobber gives bare `|β_2| = 1.000`, overpredicting EHT observations by `4.2–14.3×` (`M87*`: `0.04–0.07`, `Sgr A*`: `0.14–0.24`; collective multi-bobber depolarization is to be tested in `GGX2` (formerly `GG7.1`) Block 4b). In addition, matching EHT shadow diameter and circularity does not distinguish `GG4`/`GG5` from standard GR Schwarzschild/Kerr because their null-geodesic sectors coincide analytically.

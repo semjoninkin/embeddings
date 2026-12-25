@@ -1,12 +1,14 @@
 # [044] Bridge GG7.1: Clean Fix for Bridge GG7 — Induced {7, 3, 3} Boundary Closure and Factorial Link-vs-Texture Controls
 
-**Status:** Skeleton prepared — **NOT run yet** (only `py_compile`, `--help`, and `--dry-check` verified; `--run` awaits explicit green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (preserved untouched):** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GG7_FAIL/bridge_gg7_page.md) (commit `9e81e09`, Block 1 geometry gate FAIL)<br>**Next step (preserved untouched):** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Empirical input (read-only):** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../GG6_PARTIAL/bridge_gg6_page.md) (commit `99a971b`; run log [bridge_gg6_run.txt](../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Skeleton script:** [k3_bridge_gg7_1_bobber_lattice_3d.py](./k3_bridge_gg7_1_bobber_lattice_3d.py) · [README.md](./README.md)
+**Location note:** this folder is `Bridge GGX2` (formerly `G/GG/GG7.1/`), inside the [`GGX/`](../README.md) sub-branch next to [`GGX1_FAIL/`](../GGX1_FAIL/) (formerly `GG7_FAIL/`). Internal file names are kept unchanged. The default read-only `GG6` log path in the skeleton is now `../../GG6_PARTIAL/bridge_gg6_run.txt`.
+
+**Status:** Skeleton prepared — **NOT run yet** (only `py_compile`, `--help`, and `--dry-check` verified; `--run` awaits explicit green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor (preserved untouched):** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX1_FAIL/bridge_gg7_page.md) (commit `9e81e09`, Block 1 geometry gate FAIL)<br>**Next step (preserved untouched):** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../../GG8/bridge_gg8_page.md)<br>**Empirical input (read-only):** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Skeleton script:** [k3_bridge_gg7_1_bobber_lattice_3d.py](./k3_bridge_gg7_1_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
 ## 1. Exact Diagnosis of Bridge GG7 (commit `9e81e09`)
 
-Both `G/GG/GG7_FAIL/` and `G/GG/GG8/` remain **completely untouched**. Read-only inspection of [k3_bridge_gg7_bobber_lattice_3d.py](../GG7_FAIL/k3_bridge_gg7_bobber_lattice_3d.py) and [bridge_gg7_run.txt](../GG7_FAIL/bridge_gg7_run.txt) identifies three exact, non-parameter causes behind `GG7`'s FAIL verdict and ambiguous controls:
+Both `G/GG/GGX/GGX1_FAIL/` (formerly `G/GG/GG7_FAIL/`) and `G/GG/GG8/` remain **completely untouched**. Read-only inspection of [k3_bridge_gg7_bobber_lattice_3d.py](../GGX1_FAIL/k3_bridge_gg7_bobber_lattice_3d.py) and [bridge_gg7_run.txt](../GGX1_FAIL/bridge_gg7_run.txt) identifies three exact, non-parameter causes behind `GG7`'s FAIL verdict and ambiguous controls:
 
 ### 1.1 Block 1 — `bfs_vs_dist_edge_mismatch = 6` (pure boundary-closure bug, NOT a geometry error)
 
@@ -29,7 +31,7 @@ Both `G/GG/GG7_FAIL/` and `G/GG/GG8/` remain **completely untouched**. Read-only
 
 - The Hamiltonian is `H = −t Σ_⟨ij⟩ (|i⟩⟨j| ⊗ U_ij + h.c.) + J Σ_i |i⟩⟨i| ⊗ (n(x_i) · σ)` with `t = J = 1`.
 - **Root cause:** In `GG7`, setting `use_spin_connection = False` replaced only the **link** connection `U_ij → I₂`. It left the **non-collinear on-site chiral bobber Zeeman term** `J Σ_i n(x_i) · σ` fully active — and moving along both the `orbit` and `exchange` adiabatic parameter loops!
-- Consequences observed in [bridge_gg7_run.txt](../GG7_FAIL/bridge_gg7_run.txt):
+- Consequences observed in [bridge_gg7_run.txt](../GGX1_FAIL/bridge_gg7_run.txt):
   - For `M = 0` (`uniform_0`, `n = (0, 0, 1)`): `flat I₂` gave exact zero (`bare = 0`, `occ = 0`, `param = 0`, `dS_KMS = 0`).
   - For `M = 1` (`single_1`): non-collinear `n(x_i)` broke `[H, σ_z] = 0`, producing `occ_face_comm_F = 0.0338`, while axial symmetry kept `param_loop_comm_F = 9.70 × 10⁻¹⁶`.
   - For `M ≥ 2` (`pair_2`): moving non-collinear bobber centers drove non-commuting Berry–Wilczek–Zee adiabatic holonomies directly from the on-site texture (`param_loop_comm_F = 1.696`, even larger than `0.225` with `SU(2)` links!).
@@ -38,7 +40,7 @@ Both `G/GG/GG7_FAIL/` and `G/GG/GG8/` remain **completely untouched**. Read-only
 
 ### 1.3 Block 4b figure legend overlap
 
-- Visual inspection of [bridge_gg7_eht_beta2.png](../GG7_FAIL/bridge_gg7_eht_beta2.png) confirmed legends overlapped data curves/markers in **3 of 4 panels**: top-left (`M = 2–5`), top-right (`M = 1–10`), and bottom-left (`M = 2–5` scatter cluster).
+- Visual inspection of [bridge_gg7_eht_beta2.png](../GGX1_FAIL/bridge_gg7_eht_beta2.png) confirmed legends overlapped data curves/markers in **3 of 4 panels**: top-left (`M = 2–5`), top-right (`M = 1–10`), and bottom-left (`M = 2–5` scatter cluster).
 
 ---
 
@@ -59,7 +61,7 @@ All physical constants remain fixed and identical to `GG7`: `schlafli = (7, 3, 3
    - Reports separate `face_non_abelian_flag`, `param_non_abelian_flag`, and `non_abelian_flag`.
    - New `summarize_factorial_isolation` block computes `delta_occ_link`, `occ_interaction`, `delta_param_link`, `delta_dS_link = ΔS_KMS(su2_texture) − ΔS_KMS(flat_texture)`, `link_share_|ΔS|`, `z_only_share_|ΔS|`, and `delta_mi_link` at `β = 4`.
 3. **Block 4b — Preserved read-only `GG6` EHT diagnostic & clean legends:**
-   - Identical read-only parser for `../GG6_PARTIAL/bridge_gg6_run.txt` (`γ_EHT = −72.5°`, midpoint of `M87*` window `[−81.5°, −63.5°]`; zero fitting).
+   - Identical read-only parser for `../../GG6_PARTIAL/bridge_gg6_run.txt` (`γ_EHT = −72.5°`, midpoint of `M87*` window `[−81.5°, −63.5°]`; zero fitting).
    - Widens `bridge_gg7_1_eht_beta2.png` to `(17.2, 10.5)` with `constrained_layout=True` and places **all 4 panel legends outside right** (`bbox_to_anchor=(1.02, 1.0)`, `loc="upper left"`).
 4. **Main figure (`bridge_gg7_1_bobber_lattice_3d.png`):**
    - Uses `constrained_layout=True` and updated panels 3–4 displaying the 5-mode factorial holonomy commutators and `ΔS_KMS` link-vs-texture isolation with non-overlapping outside-right legends.

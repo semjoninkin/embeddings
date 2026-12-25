@@ -136,7 +136,7 @@ class GG71Config:
     tol_commutator: float = 1e-6
     tol_kms_excess: float = 1e-4
     # Block 4b: EHT-linked collective beta_2 diagnostic (unfitted external input from GG6).
-    gg6_log_relpath: str = os.path.join("..", "GG6_PARTIAL", "bridge_gg6_run.txt")
+    gg6_log_relpath: str = os.path.join("..", "..", "GG6_PARTIAL", "bridge_gg6_run.txt")
     # Verified fallback constants transcribed from G/GG/GG6/bridge_gg6_run.txt (commit 99a971b).
     gg6_bare_beta2_abs: float = 1.0000000
     gg6_m87_gamma_window_deg: Tuple[float, float] = (-81.5, -63.5)
@@ -1290,7 +1290,7 @@ def load_gg6_eht_inputs(cfg: GG71Config) -> Dict[str, object]:
     if text is None:
         notes.append("GG6 log not found; verified fallback constants from GG6 (commit 99a971b) used")
     else:
-        notes.append("GG6 log parsed (read-only): ../GG6_PARTIAL/bridge_gg6_run.txt")
+        notes.append("GG6 log parsed (read-only): ../../GG6_PARTIAL/bridge_gg6_run.txt")
         num = r"([-+]?\d+(?:\.\d+)?)"
         parsed: Dict[str, object] = {}
         m = re.search(r"bare GG5 \|beta_2\| = " + num, text)
@@ -1767,7 +1767,7 @@ def describe_plan(cfg: GG71Config = GG71Config()) -> str:
         "    2. 3D lattice of interacting chiral bobbers (0, 1, 2, 3, 4, star-5, interior-17) + 2D control",
         "    3. Factorial Wilson-loop & adiabatic holonomy commutators + Abelian null verification",
         "    4. Emergent KMS excess entropy dS_KMS, Peschel mutual info I_F(A:B), modular-flow commutator + link-vs-texture isolation",
-        "    4b. EHT-linked collective beta_2 diagnostic (unfitted external GG6 input: ../GG6_PARTIAL/bridge_gg6_run.txt)",
+        "    4b. EHT-linked collective beta_2 diagnostic (unfitted external GG6 input: ../../GG6_PARTIAL/bridge_gg6_run.txt)",
         f"    5. Figures: {cfg.fig_main_name}, {cfg.fig_rainbow_name}, {cfg.fig_eht_name}; log: {cfg.log_name}",
         "  Calculations run ONLY when invoked with --run after explicit user approval.",
     ])

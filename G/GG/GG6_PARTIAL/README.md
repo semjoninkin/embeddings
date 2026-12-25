@@ -33,5 +33,5 @@ Details: [bridge_gg6_page.md](./bridge_gg6_page.md), Section 5.
 - Parent: [Bridge GG](../bridge_gg_page.md)
 - Static Schwarzschild analogue: [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)
 - Rotating Kerr analogue: [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
-- 3D defect lattice: [Bridge GG7](../GG7_FAIL/bridge_gg7_page.md)
+- 3D defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_gg7_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
