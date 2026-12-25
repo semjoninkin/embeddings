@@ -15,13 +15,16 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 | [`casson_handle_monodromy_galois.md`](./casson_handle_monodromy_galois.md) | Monodromy of Casson handles and Galois representations (`40a90e85`) | E₇½ and the theta correspondence, Kitaev and the braid group, SL(2,ℤ) and finite fields, PGSp₆, Eskin–Okounkov and Teichmüller curves, the minimal-orbit hypothesis, the decomposition of 190, searches on topological trapping, exotic R⁴, FQHE, Whitney stratification, YBE, and Landau levels |
 | [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md) | Symbolic dynamics of handles (`40890e85`) | Symbolic dynamics as the grammar of the elbow; Schottky groups and the Farey diagram; the cone field; open question |
 | [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) | Theta function and the grammar of handles (`40890e85`) | Theta function, lattice, and handles; transfer operator and Perron–Frobenius; symbolic dynamics as the language of handles; Schottky and the cone field |
-| [`skyrmions_grammar_of_handles.md`](./skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
 | [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Grothendieck threshold (`40090e85`), moved here from the former semantic tension folder | Ryu–Takayanagi surfaces summary (items 1–10), Grothendieck threshold & semantic tension, Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
 
 Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
-The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already translated in [`../elbow/`](../elbow/README.md) and are not duplicated here.
+The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already translated in [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) and are not duplicated here.
+
+## Skyrmions
+
+“Skyrmions as a physical realization of the grammar of handles” has been moved to [`../skyrmionic_strings/skyrmions_grammar_of_handles.md`](../skyrmionic_strings/skyrmions_grammar_of_handles.md). It stays connected to the grammar of handles in [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) and [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md). See [`../skyrmionic_strings/`](../skyrmionic_strings/README.md).
 
 ## Bubble counter and defect configurations
 
@@ -29,7 +32,7 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 
 ## Connection to the soliton and semantic tension
 
-**Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../elbow/`](../elbow/README.md) (winding and viewpoint).
+**Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) (winding and viewpoint).
 
 ## Related Notion pages (not transferred)
 
