@@ -21,7 +21,7 @@ Each source page is kept as a single file. The text is a complete translation: n
 
 ## Galois representations
 
-[`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) mentions the Galois action on KMS states and Galois groups in passing, inside its KMS and p-adic sections; those paragraphs are kept intact. The notes on Galois representations, the exceptional Lie algebras and the theta correspondence are collected in [`../galois_representations/`](../galois_representations/README.md).
+[`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) mentions the Galois action on KMS states and Galois groups in passing, inside its KMS and p-adic sections; those paragraphs are kept intact. The notes on Galois representations, the exceptional Lie algebras and the theta correspondence are collected in [`../group_theory/galois_representations/`](../group_theory/galois_representations/README.md).
 
 ## Connection to Casson handles
 

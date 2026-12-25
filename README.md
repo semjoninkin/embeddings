@@ -110,9 +110,10 @@ embeddings/
     ├── exceptional_points/
     ├── semantic_spin_foam/
     ├── relational_thermodynamics/
-    ├── galois_representations/
     ├── majorana_particles/
     └── group_theory/
+        ├── galois_representations/
+        └── thompson_group/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

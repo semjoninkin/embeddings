@@ -12,7 +12,7 @@ In the Hofstadter model this is related to the shift of the Wannier centers. Acc
 Landau levels, the Hofstadter butterfly, Wannier and Chern are one object in three languages: spectrum, lattice, topology. Compactification: extra dimensions curl up into defects; at saturation above the threshold the patterns merge into a single level.
 Open question: the connection of Landau levels with saturation and destructive interference. This is the same narrow gap as on the page [\[016\] Iterator](https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c): “saturation sets the Chern number of the saturated system”.
 ## Connection to Thompson’s group V
-The section “Connection to Thompson’s group V” has been moved to [`../../group_theory/thompson_group_v_hofstadter_butterfly.md`](../../group_theory/thompson_group_v_hofstadter_butterfly.md).
+The section “Connection to Thompson’s group V” has been moved to [`../../group_theory/thompson_group/thompson_group_v_hofstadter_butterfly.md`](../../group_theory/thompson_group/thompson_group_v_hofstadter_butterfly.md).
 ## Quadratic modulation and self-synchronization
 Quadratic modulation: the signal is multiplied by itself, and new harmonics are born from this — the pattern synchronizes itself, without an external blueprint. This is self-synchronization at a single scale.
 But quadratic modulation is not enough: the Hofstadter butterfly is a fractal pattern, self-similar at every scale. What is needed is not a single multiplication step, but a fractal structure that recognizes itself at a new level — like a self-referential analysis function that does not count harmonics but recognizes them.

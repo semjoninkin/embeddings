@@ -1,6 +1,6 @@
 # Thompson’s group V and the Hofstadter butterfly
 
-*Extracted verbatim from [`hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), the section “Connection to Thompson’s group V”, of the Notion `[002] research` page “Hofstadter, Wannier, Landau levels” (`41490e85`). The source note keeps a cross-link here: [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md).*
+*Extracted verbatim from [`hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), the section “Connection to Thompson’s group V”, of the Notion `[002] research` page “Hofstadter, Wannier, Landau levels” (`41490e85`). The source note keeps a cross-link here: [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md).*
 
 ## Connection to Thompson’s group V
 Thompson’s group V acts on the Cantor set: it cuts it into pieces and permutes them. This is self-similarity built into the structure, not imposed from above.
