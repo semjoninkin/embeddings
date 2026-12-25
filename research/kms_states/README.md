@@ -46,8 +46,8 @@ Other Notion pages outside `[002] research` concern KMS states and have not yet 
 
 - `[027]` KMS states: Landau levels and Virasoro — migrated to [`../algebras/kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md)
 - `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis — migrated to [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md)
-- `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — migrated to [`../../bridges/root/pre_root_hofstadter_kms.md`](../../bridges/root/pre_root_hofstadter_kms.md)
-- `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS — migrated to [`../../bridges/root/root_for_bridges.md`](../../bridges/root/root_for_bridges.md)
+- `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — migrated to [`../../bridges/root_to_zero/pre_root_hofstadter_kms.md`](../../bridges/root_to_zero/pre_root_hofstadter_kms.md)
+- `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS — migrated to [`../../bridges/root_to_zero/root_for_bridges.md`](../../bridges/root_to_zero/root_for_bridges.md)
 
 Inside `[002] research`, “[Motive as a process](../motivic_homotopy_theory/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md).
 

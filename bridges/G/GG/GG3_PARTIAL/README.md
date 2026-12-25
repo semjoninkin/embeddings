@@ -34,4 +34,4 @@ Full numbers and interpretation: [Results in bridge_gg3_page.md](./bridge_gg3_pa
 - Rotating Kerr analogue: [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
 - 3D defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
-- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root/root_for_bridges.md)
+- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root_to_zero/root_for_bridges.md)

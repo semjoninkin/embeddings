@@ -1,12 +1,12 @@
 **Status:** Completed — Clean Test Executed (Zero Free Parameters; `k3_bridge_f2_odd_sector.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero/fqh_modular_monodromy.md)
+**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero_to_A/fqh_modular_monodromy.md)
 
 ---
 
 ## 1. Working hypothesis and setup of the clean test (zero free parameters)
 
-In [Bridge F1](../F1/bridge_f1_page.md), the vacuum theta series `Θ_{⟨v⟩}(q)` from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero/fqh_modular_monodromy.md) was decomposed as `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, and in [Bridge G1](../../G/G1/bridge_g1_page.md), in the flat band of the twisted bilayer at the verified magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`), a vortex zero with phase winding `+1` was found at the AB-stacking point `(1/3, 2/3)`.
+In [Bridge F1](../F1/bridge_f1_page.md), the vacuum theta series `Θ_{⟨v⟩}(q)` from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero_to_A/fqh_modular_monodromy.md) was decomposed as `θ₀(τ) = (ϑ₃(0 | τ) + ϑ₄(0 | τ)) / 2`, and in [Bridge G1](../../G/G1/bridge_g1_page.md), in the flat band of the twisted bilayer at the verified magic angle `θ₁ = 1.06326°` (`α₁ = 0.58566356`), a vortex zero with phase winding `+1` was found at the AB-stacking point `(1/3, 2/3)`.
 
 In `Bridge F2`, with not a single free parameter, the following were checked:
 1. Whether the decompositions of the odd and complementary `U(1)₄` sectors — `θ₂(τ) = (ϑ₃(0 | τ) − ϑ₄(0 | τ)) / 2`, `θ₁(τ) = θ₃(τ) = ϑ₂(0 | τ) / 2`, the half-period shift `ϑ₃(z + (1 + τ)/2 | τ) = i q^{−1/8} e^{−iπ z} ϑ₁(z | τ)`, and the identity `∂_z ϑ₁(0 | τ) = 2π η(τ)³` — hold at all **six points of the upper half-plane** from `Bridge F1` (`0.3i`, `0.5i`, `1.0i`, `2.0i`, `0.25 + 0.3i`, and the hexagonal torus `τ = e^{2πi/3}`).
@@ -83,6 +83,6 @@ Full source code: [`k3_bridge_f2_odd_sector.py`](./k3_bridge_f2_odd_sector.py) �
 - [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
 - [Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
 - [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero/fqh_modular_monodromy.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root/root_for_bridges.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../root/pre_root_hofstadter_kms.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero_to_A/fqh_modular_monodromy.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root_to_zero/root_for_bridges.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../root_to_zero/pre_root_hofstadter_kms.md)

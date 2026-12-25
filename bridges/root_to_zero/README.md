@@ -1,8 +1,8 @@
-# root — Root for Bridges and Pre-Root
+# root_to_zero — Root for Bridges and Pre-Root
 
-Chain: **zero → root → zero_to_A → bridges (A–J)**. This folder is the second step of the foundation pipeline, after [`../zero/`](../zero/README.md): it holds the root hub of the bridge programme, [`root_for_bridges.md`](./root_for_bridges.md) (`[043]`), and the Pre-Root results page, [`pre_root_hofstadter_kms.md`](./pre_root_hofstadter_kms.md) (`[042]`), together with the Experiment 6A script and figure. Both pages are in English, with clean Unicode math (no LaTeX).
+Chain: **root_to_zero → zero_to_A → bridges (A–J)**. This folder is the first step of the foundation pipeline: it holds the root hub of the bridge programme, [`root_for_bridges.md`](./root_for_bridges.md) (`[043]`), and the Pre-Root results page, [`pre_root_hofstadter_kms.md`](./pre_root_hofstadter_kms.md) (`[042]`), together with the Experiment 6A script and figure. Both pages are in English, with clean Unicode math (no LaTeX).
 
-The next step of the pipeline is [`../zero_to_A/`](../zero_to_A/README.md), which leads on to the bridge folders `A`–`J`.
+The next step of the pipeline is [`../zero_to_A/`](../zero_to_A/README.md) (Pre-Bridge 0, `[041]`), which leads on to the bridge folders `A`–`J`.
 
 ## Files
 
@@ -15,6 +15,6 @@ The next step of the pipeline is [`../zero_to_A/`](../zero_to_A/README.md), whic
 
 ## Related
 
-- [`../zero_to_A/`](../zero_to_A/README.md) — third step of the foundation pipeline, towards Bridge A.
-- [`../zero/fqh_modular_monodromy.md`](../zero/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
+- [`../zero_to_A/`](../zero_to_A/README.md) — second step of the foundation pipeline (Pre-Bridge 0), towards Bridge A.
+- [`../zero_to_A/fqh_modular_monodromy.md`](../zero_to_A/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
 - [bridges/TABLE_OF_CONTENTS.md](../TABLE_OF_CONTENTS.md)
