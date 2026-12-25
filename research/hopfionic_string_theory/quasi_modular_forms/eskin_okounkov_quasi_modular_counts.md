@@ -72,7 +72,7 @@ The following three terms remain open working renderings and are not finalized:
 
 - **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
 - **ladder of fractionings** *(open — not finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and how the cylinder is sliced into filling fractions. Candidate renderings to evaluate later include `fractional ladder` and `Farey dissection ladder`.
-- **synthesis** *(provisionally accepted, kept open)*: working rendering for the original Russian term denoting gluing/combining independent links into one chain.
+- **tunneling** *(open — replaces `synthesis`)*: working rendering for the original Russian term denoting gluing; specifically refers to **tunneling** in the pillowcase-cover framework.
 
 ## Cross-References
 
