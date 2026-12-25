@@ -18,7 +18,7 @@ The text is a complete translation: no paragraph, list item, quotation, equation
 
 - [`../README.md`](../README.md) — skyrmionic string theory (elbow, windings and skyrmions).
 - [`../../minimal_surfaces/`](../../minimal_surfaces/README.md) — minimal surfaces and the sheath: the hypothesis describes minimal surfaces stretched between the branes.
-- [`../04_mobius_covering_minimal_surfaces.md`](../04_mobius_covering_minimal_surfaces.md) — *Minimal surfaces and holomorphic functions*; in the hypothesis, the minimal surface between the branes is real and holomorphic (the Seiberg–Witten curve).
-- [`../07_chiral_bobber_bloch_point_sheath.md`](../07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber and the skyrmion string (Zhao, Yan, Dong, arXiv:2607.04266), cited among the references of the hypothesis.
+- [`../chiral_bobber/04_mobius_covering_minimal_surfaces.md`](../chiral_bobber/04_mobius_covering_minimal_surfaces.md) — *Minimal surfaces and holomorphic functions*; in the hypothesis, the minimal surface between the branes is real and holomorphic (the Seiberg–Witten curve).
+- [`../chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](../chiral_bobber/07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber and the skyrmion string (Zhao, Yan, Dong, arXiv:2607.04266), cited among the references of the hypothesis.
 - [`../../quasi_modular_forms/pillowcases_and_quasi_modular_forms.md`](../../quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) — pillowcases and quasi-modular forms, from the diary entry of the same day, 29 October 2026, which records this hypothesis.
 - [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; the minimal surfaces between the D4-branes and NS5-branes in [`d4_ns5_brane_configuration.md`](./d4_ns5_brane_configuration.md) are described as virtual reflections.

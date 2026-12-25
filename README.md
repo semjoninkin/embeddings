@@ -98,6 +98,7 @@ embeddings/
             └── JXZ1_FAIL/
 └── research/
     ├── skyrmionic_string_theory/
+    │   ├── chiral_bobber/
     │   └── brane_structure/
     ├── kms_states/
     │   └── landau_levels/

@@ -33,7 +33,7 @@ Key points for the authors’ picture:
 
 ## Cross-References
 
-- [`../07_chiral_bobber_bloch_point_sheath.md`](../07_chiral_bobber_bloch_point_sheath.md) — chiral bobber as geometric prototype of the elbow, Bloch point, and distortion sheath.
+- [`./07_chiral_bobber_bloch_point_sheath.md`](./07_chiral_bobber_bloch_point_sheath.md) — chiral bobber as geometric prototype of the elbow, Bloch point, and distortion sheath.
 - [`../skyrmions_and_fractional_angles.md`](../skyrmions_and_fractional_angles.md) — $\phi_0$ phase control and the $180^\circ$ shift prediction.
 - [`../README.md`](../README.md) — `skyrmionic_string_theory/` overview.
 - [`../../../bridges/G/GG/README.md`](../../../bridges/G/GG/README.md) — 3D chiral bobber bridge experiments (`GG` / `GGX`).
