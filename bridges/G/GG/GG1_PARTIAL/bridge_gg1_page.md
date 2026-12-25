@@ -109,5 +109,5 @@ The constructed field is a bobber (`|Q_BP| = 1`, skyrmion jump), and its 2D proj
 - [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../G2/bridge_g2_page.md)
 - [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../F/F2/bridge_f2_page.md)
 - [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../../I/bridge_i_page.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS (Notion)](../../../root_for_bridges/root_for_bridges.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS (Notion)](../../../root/root_for_bridges.md)
 - [[044] Bridge GG1 (Notion, Russian)](https://app.notion.com/p/44090e851bce816ab2f0d2dbadcee19c)

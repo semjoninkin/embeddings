@@ -1,6 +1,6 @@
 **Status:** Completed — Clean Test Executed (Zero Free Parameters; `k3_bridge_g2_edge_theta3.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../roots/bridge_zero/fqh_modular_monodromy.md)
+**Parent / Reference:** [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md) · [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G1/bridge_g1_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md) · [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero/fqh_modular_monodromy.md)
 
 ---
 
@@ -76,6 +76,6 @@ Full source code: [`k3_bridge_g2_edge_theta3.py`](./k3_bridge_g2_edge_theta3.py)
 - [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../../F/F3/bridge_f3_page.md)
 - [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
 - [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../roots/bridge_zero/fqh_modular_monodromy.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root_for_bridges/root_for_bridges.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../roots/pre_root/pre_root_hofstadter_kms.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../zero/fqh_modular_monodromy.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root/root_for_bridges.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../root/pre_root_hofstadter_kms.md)
