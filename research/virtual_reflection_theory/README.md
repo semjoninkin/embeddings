@@ -18,6 +18,7 @@ The existing mentions of virtual reflections stay where they are; no files have 
 |---|---|---|
 | [`virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) | `[018] Virtual Reflection` (conspectus) + `[019] Virtual Reflection` (conspectus v2), `43990e85` | Combined technical English translation. Unverified working conspectus from Semjon Inkin’s own pre-AI whiteboards and notebooks (17 handwritten reMarkable sheets of 16 December 2026 and a board photograph of 17 December 2026). The main body follows v2; the appendix records the differences from v1. Awaiting verification; it does not formally define *virtual reflection*. |
 | [`empirical_benchmarks.md`](./empirical_benchmarks.md) | `[006] Experimental results` (`40290e85`) | External physical benchmarks and analogues: photonic quantum skyrmions (discord threshold `0.5`), electric 2D skyrmion ↔ 3D hopfion switching in lithium niobate, order-400 Laguerre–Gaussian skyrmions, 3D-sound twisted phase, and OGY controlled chaos |
+| [`negative_energy.md`](./negative_energy.md) | `[012] negative energy` (`40c90e85`) | Negative temperature (Munich 2013; Onsager vortex clusters, 2019), the Casimir effect and zeta regularization, the authors’ self-organized criticality hypothesis with recursive feedback, the conformal trace anomaly, Zorn’s lemma, alephs, the shape modality as a candidate for the gradient of negative energy, quasi-states as degrees of freedom, and the Casimir force as control of vortices |
 
 ## Subsections
 
