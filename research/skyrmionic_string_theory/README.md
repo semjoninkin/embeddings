@@ -2,7 +2,7 @@
 
 *Skyrmionic strings: elbow, windings and skyrmions.*
 
-This folder sits at the top level of [`research/`](../README.md), alongside [`../fully_faithful_embedding.md`](../fully_faithful_embedding.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
+This folder sits at the top level of [`research/`](../README.md), alongside [`../topos_theory/fully_faithful_embedding.md`](../topos_theory/fully_faithful_embedding.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string. The notes on the elbow are collected in [`chiral_bobber/`](./chiral_bobber/README.md).
 
