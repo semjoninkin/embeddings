@@ -1,6 +1,6 @@
 # [044] Bridge H: Jacobi Identities and Theta Functions
 
-Status: Reference page (Reference section — not a bridge).<br>Format: Clean Unicode math, no LaTeX.<br>Related: [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../pre_bridge_zero/fqh_modular_monodromy.md) · [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md) · [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+Status: Reference page (Reference section — not a bridge).<br>Format: Clean Unicode math, no LaTeX.<br>Related: [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../roots/bridge_zero/fqh_modular_monodromy.md) · [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md) · [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
 
 ---
 
@@ -22,7 +22,7 @@ The main structural difference:
 
 ## 2. Our vacuum series from <code>Pre-Bridge 0</code> — the even <code>ϑ₃</code>
 
-In [FQH Modular SL(2, Z) Representation and K3 Monodromy](../pre_bridge_zero/fqh_modular_monodromy.md), the orthogonal vector <code>v = P − S − 2F</code> in the Picard lattice of our K3 has norm <code>|v²| = 4</code>. The theta series of its even rank-1 sublattice <code>Λ = ⟨v⟩</code> is:
+In [FQH Modular SL(2, Z) Representation and K3 Monodromy](../roots/bridge_zero/fqh_modular_monodromy.md), the orthogonal vector <code>v = P − S − 2F</code> in the Picard lattice of our K3 has norm <code>|v²| = 4</code>. The theta series of its even rank-1 sublattice <code>Λ = ⟨v⟩</code> is:
 
 - <code>Θ_{⟨v⟩}(q) = ∑_{n ∈ ℤ} q^{2 n²} = 1 + 2 q² + 2 q⁸ + 2 q¹⁸ + … = ϑ₃(0 | 4τ)</code>
 
@@ -71,7 +71,7 @@ These identities directly express the decomposition of the lattice theta series 
 - [[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G/G1/bridge_g1_page.md)
 - [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md)
 - [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../pre_bridge_zero/fqh_modular_monodromy.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../roots/bridge_zero/fqh_modular_monodromy.md)
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
 - [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
 - [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
@@ -80,4 +80,4 @@ These identities directly express the decomposition of the lattice theta series 
 - [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E/E3/bridge_e3_page.md)
 - [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E/E3/bridge_e3_analysis_page.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../root_for_bridges/root_for_bridges.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../root_for_bridges/pre_root_hofstadter_kms.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../roots/pre_root/pre_root_hofstadter_kms.md)

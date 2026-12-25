@@ -60,8 +60,10 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 ```
 embeddings/
 └── bridges/
-    ├── root_for_bridges/                  Root for Bridges (`[043]`) and Pre-Root (`[042]`)
-    ├── pre_bridge_zero/              Pre-Bridge 0 (`[041]`)
+    ├── root_for_bridges/                  Root for Bridges (`[043]`)
+    ├── roots/                             Foundation pages of the bridge programme
+    │   ├── bridge_zero/                   Pre-Bridge 0 (`[041]`)
+    │   └── pre_root/                      Pre-Root (`[042]`)
     ├── A/                     Bridge A
     ├── B/                     Bridge B
     ├── C/                     Bridge C

@@ -22,9 +22,9 @@ The script `k3_hofstadter_flatbands_kms.py` computed the exact Hofstadter butter
 - **What works cleanly without fitting:** The exact Hofstadter butterfly emerges directly from the parameter-free magnetic Bloch Hamiltonian, and at `θ = 1/8` (`Δ₀/W₀ ≈ 759`) and `θ = 1/24` (`Δ₀/W₀ ≈ 1.13 × 10¹¹`) the lowest bands are genuinely ultra-flat topological Chern bands with exact quantized integer Chern number `C₀ = −1`.
 - **What differs honestly from K3 Hasse–Weil KMS:** Because the lattice Harper–Hofstadter Hamiltonian is **bounded** (`E ∈ [−4, 4]`), its KMS partition function `Z(β) = Tr(e^{−β H})` is **entire** for all finite `β` — it has **no finite-**`β` **pole**, only a smooth Schottky peak in the specific heat `C_V(β) = β² Var_β(H)` near `β ≈ 1.0` across the Chern gap (followed by smooth freezing into the lowest flat band as `β → ∞`). By contrast, the arithmetic K3 Hasse–Weil zeta `Z(K3, β)` (Experiment 3) has unbounded energies `log p`, which is what produces sharp KMS poles at `β_c = 1, 2, 3`.
 ### Script Source Code (`k3_hofstadter_flatbands_kms.py`)
-The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./pre_root_hofstadter_kms.md).
+The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../roots/pre_root/pre_root_hofstadter_kms.md).
 
-[k3_hofstadter_flatbands_kms.py](./k3_hofstadter_flatbands_kms.py)
+[k3_hofstadter_flatbands_kms.py](../roots/pre_root/k3_hofstadter_flatbands_kms.py)
 
 ---
 ## 3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)
@@ -32,8 +32,8 @@ The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and K
     - Build the exact 4-dimensional unitary modular representation `(S, T)` of `SL(2, ℤ)` for the even lattice `Λ = ⟨v⟩` with Gram matrix `(4)` (discriminant `4`, matching our Experiment 4 Picard orthogonal vector `v = P − S − 2F` and bosonic Laughlin `ν = 1/4` state).
     - Verify `(ST)³ = e^{2π i c / 8} S²`, `S² = C`, and test the exact image of our K3 monodromy generators `U = [[1,0],[1,1]]` and `T⁻¹ = [[1,-1],[0,1]]` and `(U T⁻¹)¹²`.
 ## 4. Related Pages
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../pre_bridge_zero/fqh_modular_monodromy.md) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./pre_root_hofstadter_kms.md) — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../roots/bridge_zero/fqh_modular_monodromy.md) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../roots/pre_root/pre_root_hofstadter_kms.md) — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code
 - [\[040\] Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
 - [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)
 - [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)

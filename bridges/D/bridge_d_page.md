@@ -56,9 +56,9 @@ Working Hypothesis (Unverified as a Whole; Testing in Three Steps):<br>The gaple
 - [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
 - [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../pre_bridge_zero/fqh_modular_monodromy.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../roots/bridge_zero/fqh_modular_monodromy.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../root_for_bridges/root_for_bridges.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../root_for_bridges/pre_root_hofstadter_kms.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../roots/pre_root/pre_root_hofstadter_kms.md)
 
 - [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](D1/bridge_d1_page.md)
 

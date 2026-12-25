@@ -1,6 +1,6 @@
 **Status:** Completed — Algebraic Part Executed (Zero Free Parameters; `k3_bridge_f3_shimura_b24.py`); Physical 2D-Material Transition to 24 Layers Explicitly Left as Unverified Hypothesis.  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F2/bridge_f2_page.md) · [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../pre_bridge_zero/fqh_modular_monodromy.md)
+**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F2/bridge_f2_page.md) · [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../roots/bridge_zero/fqh_modular_monodromy.md)
 
 ---
 
@@ -81,6 +81,6 @@ Full source code: [`k3_bridge_f3_shimura_b24.py`](./k3_bridge_f3_shimura_b24.py)
 - [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
 - [Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
 - [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../pre_bridge_zero/fqh_modular_monodromy.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../roots/bridge_zero/fqh_modular_monodromy.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root_for_bridges/root_for_bridges.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../root_for_bridges/pre_root_hofstadter_kms.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../roots/pre_root/pre_root_hofstadter_kms.md)
