@@ -1,6 +1,6 @@
 # Motivic Homotopy Theory
 
-Research notes on the **motive as a process**, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_strings/`](../skyrmionic_strings/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
+Research notes on the **motive as a process**, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
 
 The note treats a motive not as an object in a category but as a transfer between cohomologies, and connects this with a reference as the sediment of resonance (the Kuramoto model), the L-function as the speed of transfer between layers, the motive passing through exceptional points, consolidation instead of a repeated run, and the context window as a horizon of visibility. It ends with three open checks: the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle, the Darboux–Halphen test (numerical status: **MISMATCH**), and the remainder of convergence versus the window size.
 

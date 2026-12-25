@@ -19,11 +19,11 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 
 Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
-The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already translated in [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) and are not duplicated here.
+The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already translated in [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md) and are not duplicated here.
 
 ## Skyrmions
 
-“Skyrmions as a physical realization of the grammar of handles” has been moved to [`../skyrmionic_strings/skyrmions_grammar_of_handles.md`](../skyrmionic_strings/skyrmions_grammar_of_handles.md). It stays connected to the grammar of handles in [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) and [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md). See [`../skyrmionic_strings/`](../skyrmionic_strings/README.md).
+“Skyrmions as a physical realization of the grammar of handles” has been moved to [`../skyrmionic_string_theory/skyrmions_grammar_of_handles.md`](../skyrmionic_string_theory/skyrmions_grammar_of_handles.md). It stays connected to the grammar of handles in [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) and [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md). See [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md).
 
 ## Bubble counter and defect configurations
 
@@ -31,7 +31,7 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 
 ## Connection to the soliton and semantic tension
 
-**Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) (winding and viewpoint).
+**Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md) (winding and viewpoint).
 
 ## Related Notion pages (not transferred)
 

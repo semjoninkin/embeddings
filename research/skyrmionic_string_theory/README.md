@@ -1,4 +1,6 @@
-# Skyrmionic Strings (Elbow, Windings & Skyrmions)
+# Skyrmionic String Theory
+
+*Skyrmionic strings: elbow, windings and skyrmions.*
 
 > **Note:** the **elbow** corresponds to what Zhao calls a *chiral bobber*.
 
@@ -55,6 +57,10 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
 
 The notes on the sheath and on helicity and twisted Seifert surfaces have been moved to [`../minimal_surfaces/`](../minimal_surfaces/README.md).
+
+## Subsections
+
+- [`brane_structure/`](./brane_structure/README.md) — brane structure: how branes combine with one another. Currently holds [`brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md), the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory (minimal surfaces stretched between the branes, holonomy, Kan extensions and knot concordance, the testable step with the Jones polynomial of the figure-eight knot, Eskin–Okounkov and the pillowcase).
 
 ## Connection to Casson handles
 
