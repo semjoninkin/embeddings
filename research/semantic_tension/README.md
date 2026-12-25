@@ -17,4 +17,4 @@ Working research notes on **semantic tension** and the **Grothendieck threshold*
   - `[018] Virtual Reflection — конспект` (2 mentions)
   - `[019] Virtual Reflection — конспект v2` (2 mentions)
 - **Related subpage on the bubble counter:**
-  - `[002] research / Счётчик пузырьков` (`40090e85.md`)
+  - `[002] research / Счётчик пузырьков` (`40090e85.md`) — now translated in [`../topological_defect_configurations/bubble_counter.md`](../topological_defect_configurations/bubble_counter.md); see [`../topological_defect_configurations/`](../topological_defect_configurations/README.md).
