@@ -13,8 +13,8 @@ Results: α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ =
 Run from the repository root:
 
 ```bash
-python3 J/J1/k3_bridge_j_magic_angle.py
-python3 J/J1/k3_bridge_j_magic_angle.py --rainbow-only
+python3 bridges/J/J1/k3_bridge_j_magic_angle.py
+python3 bridges/J/J1/k3_bridge_j_magic_angle.py --rainbow-only
 ```
 
 Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) uses α₁ of this stage as the chiral-limit benchmark.

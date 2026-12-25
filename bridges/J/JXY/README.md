@@ -17,7 +17,7 @@ Caveat: the result holds strictly in a single valley K; with equal population of
 Run from the repository root:
 
 ```bash
-python3 J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py
+python3 bridges/J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py
 ```
 
 ## Addendum: Notion pages of the JXY branch

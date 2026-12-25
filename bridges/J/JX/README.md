@@ -15,8 +15,8 @@ Results: κ = 0.75 → θ₁ = 1.07647°, W₀ = 0.5856 meV, Δ₀ = 34.9179 meV
 Run from the repository root:
 
 ```bash
-python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py
-python3 J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
+python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py
+python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
 Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses a local copy of this module.

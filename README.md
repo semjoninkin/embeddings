@@ -6,8 +6,8 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 
 ## Structure rule
 
-- The repository root contains **only 10 single-letter top-level folders**: `A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`. Apart from the folders, the root contains only `README.md`, `requirements.txt` and `.gitignore`.
-- Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`D/D1/`, `I/I4/`, `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `J/`; `GG` — in `G/`, `II` — in `I/`.
+- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. Apart from `bridges/`, the root contains only `README.md`, `LICENSE`, `requirements.txt` and `.gitignore`.
+- Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `bridges/J/`; `GG` — in `bridges/G/`, `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
 - Output paths in the scripts of bridges A–I and JXZ still point to `/workspace/galois_k3`; the logs and PNG files in the folders are the results of runs already performed.
@@ -16,40 +16,40 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 
 | Folder | Bridges | Main result / status |
 | --- | --- | --- |
-| [A/](A/) | Bridge A (directions 1–3) | Weyl representation ρ_(T_M) = U(1)₄ (≤ 1.6 × 10⁻¹⁶); Borcherds / Kudla–Millson c_d(0) + a_d = 0; Frobenius traces over 45 primes; commutativity of the categorical diagram. Verified. |
-| [B/](B/) | Bridge B | A test over 𝔽_(p²) proved dim(V₁) = 3 (dim(V_odd) = 12) and the 22-dimensional decomposition of H²(K3); Kuga–Satake check at p = 17, 73. Verified. No PNG. |
-| [C/](C/) | Bridge C | SL(2, ℤ) KMS duality, γ = ln 2, Connes–Marcolli pole at β_c = 2; bulk Z_Hof(β) is entire. Verified. No PNG. |
-| [D/](D/) | Bridge D, D1 (+D1 Analysis), D2, D3 (+D3 Analysis) | D1: edge chirality ±1 = \|C₀\|; D2: γ_free ≈ 0 (U(1)₁, not ln 2); D3: Lee–Haldane counting 1, 1, 2, 3, 5, 7, 11. All three tests completed. |
-| [E/](E/) | Bridge E, E1, E2, E3 (+Analysis) | Majorana zero modes: Pfaffian ℤ₂ = −1; γ_R = γ_R⁺; exchange gives U² → −I (non-Abelian statistics). Completed. |
-| [F/](F/) | Bridge F, F1, F2, F3 | Jacobi identities (≤ 1.4 × 10⁻¹⁵), winding of θ₁ = +1; F3: 24 parabolic matrices and B₂₄ (algebraically). Completed. |
-| [G/](G/) | Bridge G, G1 (+G1 Analysis), G2, G3, GG | G1: α₁ = 0.58566356 (θ₁ = 1.06326°), flat band, winding +1; G2: edge KMS = even character; G3: honest negative result for a single layer; GG — hypothesis without scripts. |
-| [H/](H/) | Bridge H | Reference section (“not a bridge”) on Jacobi identities and theta functions. No scripts or PNG. |
-| [I/](I/) | Bridge I, I1, I2, I3, I4 (+I4 Analysis), II | Non-Abelian Berry braiding and level 4 U(1)₄ (d_gs = 4) for multi-defect 2D configurations; I4: a zero Landau level exists, but no full ladder; II — hypothesis without scripts. |
-| [J/](J/) | Bridge J, J1 | α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738, α₃ = 3.7514055591; C = +1, AB winding +1. Completed. |
-| [J/JX/](J/JX/) | Bridge JX, JX1 | Realistic TBG: κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with Jarillo-Herrero (2018). Completed. |
-| [J/JXY/](J/JXY/) | Bridge JXY, JXY1, JXY2 (stub) | One-sided hBN: E_gap = 4.2976 meV, C∓ = ∓1, Kubo σ_xy = −1 · e²/h — a Chern insulator in a single valley K. JXY2 has not been run. |
-| [J/JXZ/](J/JXZ/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Spectral zeta and the link to Connes–Marcolli — yes; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros — **[Failed]**. |
+| [A/](bridges/A/) | Bridge A (directions 1–3) | Weyl representation ρ_(T_M) = U(1)₄ (≤ 1.6 × 10⁻¹⁶); Borcherds / Kudla–Millson c_d(0) + a_d = 0; Frobenius traces over 45 primes; commutativity of the categorical diagram. Verified. |
+| [B/](bridges/B/) | Bridge B | A test over 𝔽_(p²) proved dim(V₁) = 3 (dim(V_odd) = 12) and the 22-dimensional decomposition of H²(K3); Kuga–Satake check at p = 17, 73. Verified. No PNG. |
+| [C/](bridges/C/) | Bridge C | SL(2, ℤ) KMS duality, γ = ln 2, Connes–Marcolli pole at β_c = 2; bulk Z_Hof(β) is entire. Verified. No PNG. |
+| [D/](bridges/D/) | Bridge D, D1 (+D1 Analysis), D2, D3 (+D3 Analysis) | D1: edge chirality ±1 = \|C₀\|; D2: γ_free ≈ 0 (U(1)₁, not ln 2); D3: Lee–Haldane counting 1, 1, 2, 3, 5, 7, 11. All three tests completed. |
+| [E/](bridges/E/) | Bridge E, E1, E2, E3 (+Analysis) | Majorana zero modes: Pfaffian ℤ₂ = −1; γ_R = γ_R⁺; exchange gives U² → −I (non-Abelian statistics). Completed. |
+| [F/](bridges/F/) | Bridge F, F1, F2, F3 | Jacobi identities (≤ 1.4 × 10⁻¹⁵), winding of θ₁ = +1; F3: 24 parabolic matrices and B₂₄ (algebraically). Completed. |
+| [G/](bridges/G/) | Bridge G, G1 (+G1 Analysis), G2, G3, GG | G1: α₁ = 0.58566356 (θ₁ = 1.06326°), flat band, winding +1; G2: edge KMS = even character; G3: honest negative result for a single layer; GG — hypothesis without scripts. |
+| [H/](bridges/H/) | Bridge H | Reference section (“not a bridge”) on Jacobi identities and theta functions. No scripts or PNG. |
+| [I/](bridges/I/) | Bridge I, I1, I2, I3, I4 (+I4 Analysis), II | Non-Abelian Berry braiding and level 4 U(1)₄ (d_gs = 4) for multi-defect 2D configurations; I4: a zero Landau level exists, but no full ladder; II — hypothesis without scripts. |
+| [J/](bridges/J/) | Bridge J, J1 | α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738, α₃ = 3.7514055591; C = +1, AB winding +1. Completed. |
+| [J/JX/](bridges/J/JX/) | Bridge JX, JX1 | Realistic TBG: κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with Jarillo-Herrero (2018). Completed. |
+| [J/JXY/](bridges/J/JXY/) | Bridge JXY, JXY1, JXY2 (stub) | One-sided hBN: E_gap = 4.2976 meV, C∓ = ∓1, Kubo σ_xy = −1 · e²/h — a Chern insulator in a single valley K. JXY2 has not been run. |
+| [J/JXZ/](bridges/J/JXZ/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Spectral zeta and the link to Connes–Marcolli — yes; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros — **[Failed]**. |
 
 ## Chain J → JX → JXY
 
-**J/J1/ (Bridge J1) → J/JX/JX1/ (Bridge JX1) → J/JXY/JXY1/ (Bridge JXY1)**
+**bridges/J/J1/ (Bridge J1) → bridges/J/JX/JX1/ (Bridge JX1) → bridges/J/JXY/JXY1/ (Bridge JXY1)**
 
-- Each of the folders `J/J1/`, `J/JX/JX1/`, `J/JXY/JXY1/` contains a local copy of `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
-- `J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
-- `J/JXY/JXY1/` (JXY1) imports the local copy of `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
-- `J/JXZ/JXZ1/` (JXZ1, [Failed]) uses the same JX1 and I1 from local copies inside `J/JXZ/JXZ1/`.
+- Each of the folders `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/` contains a local copy of `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
+- `bridges/J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
+- `bridges/J/JXY/JXY1/` (JXY1) imports the local copy of `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
+- `bridges/J/JXZ/JXZ1/` (JXZ1, [Failed]) uses the same JX1 and I1 from local copies inside `bridges/J/JXZ/JXZ1/`.
 
-### J/J1/ — Bridge J1
+### bridges/J/J1/ — Bridge J1
 - α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ = 0.28035°), α₃ = 3.7514055591 (θ₃ = 0.16599°)
 - \|α₁ − 0.58566356\| = 1.610 × 10⁻⁹; steps Δα₁₂ = 1.6355186154, Δα₂₃ = 1.5302233852
 - At all three magic angles: C(A) = +1, winding(ψ₂) = +1, Berry curvature strictly positive
 
-### J/JX/JX1/ — Bridge JX1
+### bridges/J/JX/JX1/ — Bridge JX1
 - κ = 0: θ₁ = 1.06326°; κ = 0.75: θ₁ = 1.07647°, W₀ = 0.5856 meV, Δ₀ = 34.9179 meV, n_s = 2.6940 × 10¹² cm⁻², C = +1.0000
 - κ = 0.80: θ₁ = 1.07836°; κ = 1.00: C = 0 (gap closed)
 - Jarillo-Herrero experiment 2018: θ₁ = 1.05–1.16°, n_s = 2.56–3.10 × 10¹² cm⁻²
 
-### J/JXY/JXY1/ — Bridge JXY1
+### bridges/J/JXY/JXY1/ — Bridge JXY1
 - E_gap = 4.2976 meV (symmetric hBN: 10.2771 meV), Δ₀ = 28.4410 meV
 - C₋ = −1.000000, C₊ = +1.000000; Kubo plateau σ_xy = −1.000000 · e²/h (max. deviation 1.83 × 10⁻¹³)
 - Wilson loop / WCC: ±1.000000; phase map (κ, Δ_hBN): 120 / 132 cells — Chern insulator
@@ -59,42 +59,43 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 
 ```
 embeddings/
-├── A/                     Bridge A
-├── B/                     Bridge B
-├── C/                     Bridge C
-├── D/                     Bridge D (хаб)
-│   ├── D1/
-│   ├── D2/
-│   └── D3/
-├── E/                     Bridge E (хаб)
-│   ├── E1/
-│   ├── E2/
-│   └── E3/
-├── F/                     Bridge F (хаб)
-│   ├── F1/
-│   ├── F2/
-│   └── F3/
-├── G/                     Bridge G (хаб)
-│   ├── G1/
-│   ├── G2/
-│   ├── G3/
-│   └── GG/
-├── H/                     Bridge H
-├── I/                     Bridge I (хаб)
-│   ├── I1/
-│   ├── I2/
-│   ├── I3/
-│   ├── I4/
-│   └── II/
-└── J/                     Bridge J (хаб)
-    ├── J1/
-    ├── JX/                Bridge JX
-    │   └── JX1/
-    ├── JXY/               Bridge JXY
-    │   ├── JXY1/
-    │   └── JXY2/
-    └── JXZ/               Bridge JXZ [Failed]
-        └── JXZ1/
+└── bridges/
+    ├── A/                     Bridge A
+    ├── B/                     Bridge B
+    ├── C/                     Bridge C
+    ├── D/                     Bridge D (хаб)
+    │   ├── D1/
+    │   ├── D2/
+    │   └── D3/
+    ├── E/                     Bridge E (хаб)
+    │   ├── E1/
+    │   ├── E2/
+    │   └── E3/
+    ├── F/                     Bridge F (хаб)
+    │   ├── F1/
+    │   ├── F2/
+    │   └── F3/
+    ├── G/                     Bridge G (хаб)
+    │   ├── G1/
+    │   ├── G2/
+    │   ├── G3/
+    │   └── GG/
+    ├── H/                     Bridge H
+    ├── I/                     Bridge I (хаб)
+    │   ├── I1/
+    │   ├── I2/
+    │   ├── I3/
+    │   ├── I4/
+    │   └── II/
+    └── J/                     Bridge J (хаб)
+        ├── J1/
+        ├── JX/                Bridge JX
+        │   └── JX1/
+        ├── JXY/               Bridge JXY
+        │   ├── JXY1/
+        │   └── JXY2/
+        └── JXZ/               Bridge JXZ [Failed]
+            └── JXZ1/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
@@ -105,6 +106,6 @@ Each folder contains a `README.md` and text copies of the corresponding Notion p
 pip install -r requirements.txt
 `
 
-Dependencies: numpy, scipy, matplotlib; for `J/JXZ/JXZ1/` additionally mpmath.
+Dependencies: numpy, scipy, matplotlib; for `bridges/J/JXZ/JXZ1/` additionally mpmath.
 
 During the transfer of all bridges, no calculation was rerun.

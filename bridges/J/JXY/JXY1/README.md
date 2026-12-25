@@ -2,7 +2,7 @@
 
 One-sided hBN: E_gap = 4.2976 meV, C∓ = ∓1, Kubo σ_xy = −1 · e²/h — a Chern insulator in a single valley K.
 
-Dependencies: imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_real_graphene`; both lie locally here, and `sys.path` points to this folder — JXY1 is fully self-contained. Run: `python3 J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py`.
+Dependencies: imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_real_graphene`; both lie locally here, and `sys.path` points to this folder — JXY1 is fully self-contained. Run: `python3 bridges/J/JXY/JXY1/k3_bridge_jxy1_topological_insulator.py`.
 
 Parent folder: [`../`](../).
 
