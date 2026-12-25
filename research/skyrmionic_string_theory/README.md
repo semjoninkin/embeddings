@@ -60,6 +60,7 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ## Subsections
 
+- [`chiral_bobber/`](./chiral_bobber/README.md) — chiral bobber (the physical counterpart of the **elbow**): holds [`chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md), a detailed analysis of Zhao–Yan–Dong (`arXiv:2607.04266`) on phase-factor-controlled ($\phi_0$) bobber–string interaction, bonding, hysteresis, and scope caveats.
 - [`brane_structure/`](./brane_structure/README.md) — brane structure: how branes combine with one another. Currently holds [`brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md), the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory (minimal surfaces stretched between the branes, holonomy, Kan extensions and knot concordance, the testable step with the Jones polynomial of the figure-eight knot, Eskin–Okounkov and the pillowcase).
 
 ## Connection to Casson handles
