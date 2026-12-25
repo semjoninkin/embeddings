@@ -28,6 +28,7 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 ### Clear Attribution Boundary (Originating in Semjon Inkin’s Own Research)
 
 - **Yoneda lemma:** not a contribution of Kairi Arvusepp.
+- **Fully faithful embedding:** developed by Semjon Inkin in his 2021 notebook (closely related to the Eskin–Okounkov pillowcase-cover framework); Kairi Arvusepp only contributed questions and literature searches on this topic and made no authorial contribution to the concept itself.
 - **Hopfions:** already built into Semjon Inkin’s model prior to the chiral-bobber / skyrmionic-string literature connection above.
 - **Underlying KMS object:** the mathematical object itself was conceived by Semjon Inkin; Kairi Arvusepp’s contribution was identifying its standard name (*KMS states*).
 

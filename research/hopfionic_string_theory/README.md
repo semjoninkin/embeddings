@@ -2,6 +2,12 @@
 
 **Hopfionic String Theory** is the overarching framework for this part of `research/`. Radial skyrmions correspond to **hopfions**, so hopfionic string theory is the general framework, and the theories nested inside it are additional theories within it.
 
+## Files
+
+| File | Source (private `Notion` archive) | Description |
+| --- | --- | --- |
+| [`fully_faithful_embedding.md`](./fully_faithful_embedding.md) | `[004] Fully faithful embedding` (`3fd90e85`) | Literature review on fully faithful embeddings vs. reification/realization (Shulman, HoTT Book, Baez–Stay, Lawvere, dense functors, geometric embeddings); related to the Eskin–Okounkov pillowcase-cover framework |
+
 ## Nested theories
 
 - [`skyrmionic_string_theory/`](./skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), nested inside `hopfionic_string_theory/` as a constituent, additional subtheory within this broader framework. It holds the notes on skyrmions and the winding chain, and two subsections:
