@@ -104,7 +104,8 @@ embeddings/
     ├── minimal_surfaces/
     ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/
-    └── kuramoto_oscillators/
+    ├── kuramoto_oscillators/
+    └── holographic_principle/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
