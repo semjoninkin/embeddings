@@ -132,3 +132,7 @@ pip install -r requirements.txt
 Dependencies: numpy, scipy, matplotlib; for `bridges/J/JXZ/JXZ1/` additionally mpmath.
 
 During the transfer of all bridges, no calculation was rerun.
+
+## Acknowledgements
+
+See [`ACKNOWLEDGEMENTS.md`](./ACKNOWLEDGEMENTS.md).
