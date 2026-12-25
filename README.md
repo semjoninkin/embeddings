@@ -99,7 +99,8 @@ embeddings/
 └── research/
     ├── skyrmionic_strings/
     ├── casson_handles/
-    └── kms_states/
+    ├── kms_states/
+    └── minimal_surfaces/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

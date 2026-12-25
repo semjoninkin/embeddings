@@ -44,17 +44,17 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 | [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
 | [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
 
-### Skyrmions, windings and sheaths
+### Skyrmions and windings
 
 | File | Source (private `Notion` archive, `[002] research`) | Description |
 | --- | --- | --- |
 | [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../casson_handles/`](../casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles (`40890e85`) | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
 | [winding_chain.md](winding_chain.md) | Winding chain (`40890e85`) | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
-| [sheath.md](sheath.md) | Sheath (`40090e85`) | Late-night session, October 21, 2026: a thick-walled dynamic sheath tiled with rhombs or hexagons, light, branched coverings, Kuramoto oscillators, a torus slice and Eskin–Okounkov, open questions, Kuramoto locking on a covering space. Distinct from the distortion sheath of the bobber in [`07_chiral_bobber_bloch_point_sheath.md`](07_chiral_bobber_bloch_point_sheath.md) |
-| [helicity_twisted_seifert_surfaces.md](helicity_twisted_seifert_surfaces.md) | Helicity and twisted Seifert surfaces (`40b90e85`) | References: twisted Seifert surfaces and helicity of vortices (Salman), vortex reconnection as a saddle on the worldsheet (Kauffman), irreversibility of vortex reconnection (Stasiak, Galantucci, Krstulovic), renders of a vortex tangle (Baggaley & Barenghi) |
 
 The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
+
+The notes on the sheath and on helicity and twisted Seifert surfaces have been moved to [`../minimal_surfaces/`](../minimal_surfaces/README.md).
 
 ## Connection to Casson handles
 

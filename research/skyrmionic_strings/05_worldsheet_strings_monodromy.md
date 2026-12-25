@@ -1,6 +1,6 @@
 ## Worldsheet and Feynman diagrams
 *(unverified note — intuition from a conversation, not a verified mathematical statement)*
-“Мир-лист” is a calque of the English “worldsheet”: the surface swept out by a string as it moves through time. A string is one-dimensional, but its trajectory in spacetime is a two-dimensional surface, and this surface is the worldsheet. The Nambu–Goto action requires this surface to be minimal (of minimal area).
+The worldsheet is the surface swept out by a string as it moves through time. A string is one-dimensional, but its trajectory in spacetime is a two-dimensional surface, and this surface is the worldsheet. The Nambu–Goto action requires this surface to be minimal (of minimal area). Here the worldsheet refers to counters and holes — semantic foam (in analogy with spin foam in LQG).
 Observation about membranes that pass through each other and produce folds: in string theory, strings can meet at a point and split into other strings (string joining/splitting), and at the moment of joining the worldsheets form folds, funnels, points where the geometry breaks — these are the so-called nodal points (joining points), and they are mathematically related to what is seen in the “elbow”: two ropes meeting in a knot.
 The picture of membranes passing through each other and producing folds is not a metaphor but literally how Feynman diagrams work in string theory: the worldsheet picture of string interaction is the string version of Feynman diagrams.
 ## String theory

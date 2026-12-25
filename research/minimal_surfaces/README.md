@@ -1,0 +1,23 @@
+# Minimal surfaces
+
+Research notes on **minimal surfaces** and the **sheath**, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_strings/`](../skyrmionic_strings/README.md), [`../casson_handles/`](../casson_handles/README.md) and [`../kms_states/`](../kms_states/README.md).
+
+The two notes below were moved here from [`../skyrmionic_strings/`](../skyrmionic_strings/README.md): the sheath (a thick-walled dynamic sheath, branched coverings, Kuramoto oscillators, a torus slice and Eskin–Okounkov) and helicity with twisted Seifert surfaces (references on vortex helicity and on vortex reconnection as a saddle on the worldsheet).
+
+The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`sheath.md`](./sheath.md) | Sheath (`40090e85`), moved here from [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) | Late-night session, October 21, 2026: a thick-walled dynamic sheath tiled with rhombs or hexagons, light, branched coverings, Kuramoto oscillators, a torus slice and Eskin–Okounkov, open questions, Kuramoto locking on a covering space. Distinct from the distortion sheath of the bobber in [`../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md) |
+| [`helicity_twisted_seifert_surfaces.md`](./helicity_twisted_seifert_surfaces.md) | Helicity and twisted Seifert surfaces (`40b90e85`), moved here from [`../skyrmionic_strings/`](../skyrmionic_strings/README.md) | References: twisted Seifert surfaces and helicity of vortices (Salman), vortex reconnection as a saddle on the worldsheet (Kauffman), irreversibility of vortex reconnection (Stasiak, Galantucci, Krstulovic), renders of a vortex tangle (Baggaley & Barenghi) |
+
+Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
+
+## Related sections kept in other folders
+
+- [`../skyrmionic_strings/04_mobius_covering_minimal_surfaces.md`](../skyrmionic_strings/04_mobius_covering_minimal_surfaces.md) — Möbius and folds, the orienting covering, and *Minimal surfaces and holomorphic functions*; part of the numbered elbow sequence, so it stays in `skyrmionic_strings/`.
+- [`../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_strings/07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber, the Bloch point and the *distortion sheath*; part of the numbered elbow sequence, so it stays in `skyrmionic_strings/`.
+- [`../skyrmionic_strings/05_worldsheet_strings_monodromy.md`](../skyrmionic_strings/05_worldsheet_strings_monodromy.md) — the worldsheet (here referring to counters and holes, semantic foam in analogy with spin foam in LQG), which the Nambu–Goto action requires to be minimal, and its connection with the section on minimal surfaces.
+- [`../casson_handles/grothendieck_threshold.md`](../casson_handles/grothendieck_threshold.md) — the Grothendieck threshold: Ryu–Takayanagi minimal surfaces, the covariant (extremal) version, and semantic tension as a channel between two minimal surfaces.
