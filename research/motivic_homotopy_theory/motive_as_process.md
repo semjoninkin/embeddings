@@ -23,12 +23,7 @@ A motive is understood here not as an object in a category, but as a transfer be
 - 🌀 A reference is local within the window; nobody sees the process as a whole.
 ## Open checks
 ### (a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle
-Do the trace of the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle coincide?
-Chain:
-- ✅ $T \cong$ piecewise $\mathrm{PSL}(2,\mathbb{Z})$ via Minkowski’s question-mark function $?(x)$: [arXiv:1609.05086](https://arxiv.org/abs/1609.05086), [arXiv:1006.0508](https://arxiv.org/abs/1006.0508).
-- ✅ Funar–Sergiescu: extension class $= 12 \times$ Euler class. [arXiv:0802.2996](https://arxiv.org/abs/0802.2996).
-- ✅ Connes–Moscovici: a cocycle related to $E_2$. [math/0301089](https://arxiv.org/abs/math/0301089).
-- 🌀 The connection between them is a hypothesis. ❌ Not found in the literature.
+The subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” has been moved to [`../group_theory/thompson_group_and_minkowski_function.md`](../group_theory/thompson_group_and_minkowski_function.md).
 ### (b) Darboux–Halphen test
 ✅ Darboux–Halphen system: Petropoulos–Vanhove, [arXiv:1206.0571](https://arxiv.org/abs/1206.0571).
 Question: does the $E_2$ correction set the rate of convergence?

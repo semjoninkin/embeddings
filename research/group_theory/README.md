@@ -1,0 +1,34 @@
+# Group Theory
+
+This folder collects research notes on **group theory**, starting with **Thompson’s groups** `T`, `V` and `F`. Thompson’s group `T` is the group of piecewise `PSL(2,ℤ)` homeomorphisms of the circle, conjugate to piecewise `PSL(2,ℤ)` via Minkowski’s question-mark function `?(x)`; Thompson’s group `V` acts on the Cantor set by cutting it into pieces and permuting them; `F` is the group of piecewise-linear homeomorphisms of the interval. The folder holds the open check on the trace of the Euler class of the central extension of Thompson’s group `T` and the `E₂` cocycle, with the link `T ≅` piecewise `PSL(2,ℤ)` via **Minkowski’s question-mark function** `?(x)`, extracted from the note “Motive as a process” in [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md), and the section “Connection to Thompson’s group V”, which relates `V` and its Cantor set to the fractal Hofstadter butterfly, extracted from the note on Hofstadter, Wannier and Landau levels in [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md). This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md), [`../quasi_modular_forms/`](../quasi_modular_forms/README.md), [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md), [`../kuramoto_oscillators/`](../kuramoto_oscillators/README.md), [`../holographic_principle/`](../holographic_principle/README.md), [`../exceptional_points/`](../exceptional_points/README.md), [`../semantic_spin_foam/`](../semantic_spin_foam/README.md), [`../relational_thermodynamics/`](../relational_thermodynamics/README.md), [`../galois_representations/`](../galois_representations/README.md) and [`../majorana_particles/`](../majorana_particles/README.md).
+
+Through group theory, this section is connected with **hexagonal numbers** and **Galois representations**: Thompson’s group works as a **generator** for the hexagonal numbers and their Galois representations. Thompson’s group `T` is in turn linked to the modular group `PSL(2,ℤ)` through **Minkowski’s question-mark function** `?(x)`, and the open check extracted here asks whether the trace of the Euler class of the central extension of `T` and the `E₂` cocycle coincide. The Galois representations themselves, with the exceptional Lie algebras and the theta correspondence, are collected in [`../galois_representations/`](../galois_representations/README.md), which records their connection with hexagonal numbers, Landau levels and KMS states.
+
+The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`thompson_group_and_minkowski_function.md`](./thompson_group_and_minkowski_function.md) | Motive as a process (`41490e85`), extracted from [`../motivic_homotopy_theory/motive_as_process.md`](../motivic_homotopy_theory/motive_as_process.md) | The subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” under “Open checks”: the question whether the trace of the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle coincide; the chain $T \cong$ piecewise $\mathrm{PSL}(2,\mathbb{Z})$ via Minkowski’s question-mark function $?(x)$, Funar–Sergiescu (extension class $= 12 \times$ Euler class) and Connes–Moscovici (a cocycle related to $E_2$); the connection between them is a hypothesis not found in the literature |
+| [`thompson_group_v_hofstadter_butterfly.md`](./thompson_group_v_hofstadter_butterfly.md) | Hofstadter, Wannier, Landau levels (`41490e85`), extracted from [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) | The section “Connection to Thompson’s group V”: the action of `V` on the Cantor set, the fractal self-similarity of the Hofstadter butterfly built from rational fluxes $p/q$, the working hypothesis that the butterfly and `V` are two languages of one self-similarity, and the open question of a “Thompson butterfly” |
+
+The extracted blocks are kept verbatim; no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+
+## Passing mentions kept in other sections
+
+No passing mentions of Thompson’s groups or of Minkowski’s question-mark function remain in the body text of other notes: both blocks in which they occurred were standalone sections and have been extracted here, and each source file keeps a cross-link in their place. The only remaining references are descriptive ones in section READMEs:
+
+- [`../motivic_homotopy_theory/README.md`](../motivic_homotopy_theory/README.md) — describes the open check on the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle, and links here.
+- [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — lists “connection to Thompson’s group V” among the topics of the Hofstadter note, and links here.
+
+## Related sections
+
+- [`../galois_representations/README.md`](../galois_representations/README.md) — Galois representations, the exceptional Lie algebras and the theta correspondence, connected with hexagonal numbers, Landau levels and KMS states; Thompson’s group works as a generator for the hexagonal numbers and their Galois representations.
+- [`../motivic_homotopy_theory/motive_as_process.md`](../motivic_homotopy_theory/motive_as_process.md) — the motive as a process, from which the open check on Thompson’s group $T$ and Minkowski’s question-mark function was extracted; it keeps a cross-link here.
+- [`../motivic_homotopy_theory/README.md`](../motivic_homotopy_theory/README.md) — motivic homotopy theory: the motive as a process and the K-theory and spectra route.
+- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, from which the section on Thompson’s group V was extracted; it keeps a cross-link here.
+- [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — Landau levels, the Hofstadter butterfly and Wannier centers.
+- [`../kms_states/README.md`](../kms_states/README.md) — KMS states, including the Bost–Connes system.
+- [`../casson_handles/README.md`](../casson_handles/README.md) — Casson handles, including the monodromy of Casson handles and Galois representations and the Grothendieck threshold with $E_2$.
+- [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — quasi-modular forms, including $E_2$, the cocycle of the open check on Thompson’s group $T$.
