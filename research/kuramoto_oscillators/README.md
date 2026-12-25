@@ -18,4 +18,4 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 - [`../minimal_surfaces/sheath.md`](../minimal_surfaces/sheath.md) — the sheath, which mentions Kuramoto synchronization and exceptional points.
 - [`../casson_handles/grothendieck_threshold.md`](../casson_handles/grothendieck_threshold.md) — the Grothendieck threshold, which touches the Kuramoto synchronization threshold.
 - [`../casson_handles/bubble_counter.md`](../casson_handles/bubble_counter.md) — the bubble counter and defect configurations, with references to Kuramoto synchronization.
-- [`../kms_states/hofstadter_wannier_landau_levels.md`](../kms_states/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, which discuss self-synchronization and exceptional points.
+- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, which discuss self-synchronization and exceptional points.

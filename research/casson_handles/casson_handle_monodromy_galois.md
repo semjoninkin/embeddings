@@ -64,21 +64,7 @@
 - ❌ No works linking modular categories with Veech groups were found.
 - ❌ There are no Casson handles in any of these works: SL(2,ℤ) there is the mapping class group of the torus, not from 4-dimensional surgery.
 
-## Unverified hypothesis: minimal orbit → Landau levels
-
-> 🌀 **Hypothesis (not verified, no publications):**
->
-> - The minimal orbit of SL(2,ℤ) gives Landau levels (quantization on an elliptic orbit).
-> - The Dirac point in this context is the Bloch point.
-> - At this moment the braid group (monodromy) emerges, then F4 and quasi-slice.
-> - This is the fourth axiom of the chain; the fifth axiom (tokenization, spin foam → token foam) is not discussed yet.
-
-### What of this is established
-
-- ✅ Landau levels and Dirac points in the Bloch band structure are standard physics.
-- ✅ The braid group as monodromy — established.
-- ⚠️ “Landau levels on elliptic orbits” and “Dirac point = Bloch point” as exact formulations were not checked against the literature.
-- 🌀 The connection of the minimal orbit of SL(2,ℤ) with Landau levels and quasi-slice is a hypothesis, to be checked.
+The unverified hypothesis “minimal orbit → Landau levels” has been moved to [`../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../kms_states/landau_levels/minimal_orbit_landau_levels.md).
 
 ## Decomposition of 190: E7 + 56 + 1
 
@@ -150,11 +136,7 @@ Not checked: the works of DeMichelis–Freedman and Taylor, Google Scholar.
 - 🔶 The theta-series of the E7 lattice is a modular form of weight 7/2 (search results only).
 - ❌ No elliptic R-matrix for E7 found; no link between E7 and "topological trapping".
 
-### 4. Landau levels
-
-- ✅ The lowest Landau level on the torus — holomorphic sections of a line bundle; basis — Jacobi theta functions; dimension via Riemann–Roch (quant-ph/0007055).
-- 🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word "Whitney" is not used there.
-- ❌ No stratification selecting a particle's Landau level found.
+The subsection “4. Landau levels” has been moved to [`../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../kms_states/landau_levels/minimal_orbit_landau_levels.md).
 
 ### Chain: support and gaps
 

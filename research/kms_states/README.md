@@ -1,6 +1,6 @@
 # KMS states
 
-Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), the literature check on the Hawking flux, KMS states and Landau levels, Schottky: two bridges (moved from `casson_handles/`), and Hofstadter, Wannier and Landau levels.
+Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), the literature check on the Hawking flux, KMS states and Landau levels, and Schottky: two bridges (moved from `casson_handles/`). The notes on Landau levels are kept in the subsection [`landau_levels/`](./landau_levels/README.md).
 
 The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
@@ -12,9 +12,12 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 | [`kms_energy_states.md`](./kms_energy_states.md) | KMS energy states (`40a90e85`) | Check of claims about KMS states and the energy of operations (31.10.2026): definition and formula of the KMS condition, generator of the dynamics, “cost of an operation”, negative energy and passivity, connection with Landau levels, sources; pairwise connections of the Hawking flux, KMS and Landau levels; surface gravity, minimal surfaces and dynamics; Wilson loops, Landau levels and thermal states |
 | [`hawking_flux_kms_landau_levels.md`](./hawking_flux_kms_landau_levels.md) | Hawking flux, KMS, Landau levels (`40a90e85`) | Literature check (31.10.2026): Hawking flux as a flux of negative energy, KMS states on the horizon, formalization of the flux (modular/KMS dynamics vs “parallel transport”), Landau levels near the horizon, Landau levels and KMS, all three together |
 | [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`), moved here from [`../casson_handles/`](../casson_handles/README.md) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
-| [`hofstadter_wannier_landau_levels.md`](./hofstadter_wannier_landau_levels.md) | Hofstadter, Wannier, Landau levels (`41490e85`) | Landau levels; the Hofstadter model and the Hofstadter butterfly; Wannier centers and Chern numbers (Huang–Arovas); connection to “Iterator”; connection to Thompson’s group V; quadratic modulation and self-synchronization; exceptional points and fractal awareness |
 
 Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+
+## Subsections
+
+- [`landau_levels/`](./landau_levels/README.md) — Landau levels. Holds [`landau_levels/hofstadter_wannier_landau_levels.md`](./landau_levels/hofstadter_wannier_landau_levels.md), Hofstadter, Wannier and Landau levels (moved here from this folder), and [`landau_levels/minimal_orbit_landau_levels.md`](./landau_levels/minimal_orbit_landau_levels.md), the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, extracted from [`../casson_handles/casson_handle_monodromy_galois.md`](../casson_handles/casson_handle_monodromy_galois.md).
 
 ## Connection to Casson handles
 
