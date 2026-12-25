@@ -11,7 +11,7 @@
 7. **Hartman.** Jump in mutual information upon a switch in minimal-surface configuration — a phase transition between surfaces (*“Entanglement Entropy at Large Central Charge”*, `1303.6955`, 2013; also Headrick `1006.0047`).
 8. **Faulkner, *“The Entanglement Renyi Entropies of Disjoint Intervals in AdS/CFT”*** (`1303.7221`, 2013). Holomorphic quadratic differentials via Schottky uniformization, playing the role of the stress-energy tensor. Masur–Veech strata do NOT enter here, but this is the closest door to quadratic differentials.
 9. **Main finding.** No existing work connects Ryu–Takayanagi surfaces with quasi-modular forms or with Masur–Veech strata of quadratic differentials. The three pieces exist separately; no bridge has been built.
-10. **Connection to our own framework.** Morphic tension as a commutative square; a channel between two minimal surfaces; non-commutativity of the square when the $D$-functor stops commuting with higher homotopy levels; the Kuramoto threshold; the non-modularity of $E_2$ as a “hole.” Idea: the Grothendieck threshold is the critical point where the commutative square breaks and the channel opens.
+10. **Connection to our own framework.** Semantic tension as a commutative square; a channel between two minimal surfaces; non-commutativity of the square when the $D$-functor stops commuting with higher homotopy levels; the Kuramoto threshold; the non-modularity of $E_2$ as a “hole.” Idea: the Grothendieck threshold is the critical point where the commutative square breaks and the channel opens.
 
 ## Riemann spectrum as phase oscillations *(unverified hypothesis)*
 

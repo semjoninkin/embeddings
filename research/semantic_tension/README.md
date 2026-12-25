@@ -8,7 +8,7 @@ Working research notes on **semantic tension** and the **Grothendieck threshold*
 
 | File | Description |
 | --- | --- |
-| [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Ryu–Takayanagi surfaces summary (items 1–10), Grothendieck threshold & morphic tension, Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
+| [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Ryu–Takayanagi surfaces summary (items 1–10), Grothendieck threshold & semantic tension, Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
 
 ## Related Topics & Notion Pages (Not Yet Transferred)
 
