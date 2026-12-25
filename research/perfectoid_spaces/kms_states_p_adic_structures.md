@@ -123,6 +123,6 @@
 - ✅ The reason is the failure of the Whitney trick in 4D: Freedman’s workaround is only topological. Example: the Whitehead double of the trefoil.
 - ✅ The same idea appears in the search for exotic 4-spheres (Manolescu–Piccirillo) and in the proof that the Conway knot is not slice (Piccirillo).
 - ❌ No p-adic or arithmetic connections were found.
-- More details — the separate page “Gompf, exotic R⁴, and concordance (October 30, 2026)” in the research section (see [`gompf_exotic_r4_concordance.md`](../casson_handles/gompf_exotic_r4_concordance.md)).
+- More details — the separate page “Gompf, exotic R⁴, and concordance (October 30, 2026)” in the research section (see [`gompf_exotic_r4_concordance.md`](./casson_handles/gompf_exotic_r4_concordance.md)).
 
 The mentions of the Galois action and Galois groups above are kept here as part of the KMS and p-adic sections. Notes on Galois representations are collected in [`../group_theory/galois_representations/`](../group_theory/galois_representations/README.md).

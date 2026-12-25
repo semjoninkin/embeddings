@@ -26,4 +26,4 @@ Handles resemble the horn sphere.
 - Anyons, fractional quantum Hall effect (ν = 5/2).
 - The Ryu–Takayanagi conjecture.
 
-The mention of anyons above is kept here as part of the context of the handle and angle. Notes on Majorana particles and anyons are collected in [`../majorana_particles/`](../majorana_particles/README.md).
+The mention of anyons above is kept here as part of the context of the handle and angle. Notes on Majorana particles and anyons are collected in [`../../majorana_particles/`](../../majorana_particles/README.md).

@@ -1,6 +1,6 @@
 # Exceptional Lie algebras and the theta correspondence
 
-*Extracted verbatim from [`casson_handle_monodromy_galois.md`](../../casson_handles/casson_handle_monodromy_galois.md), the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, of the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The source note keeps cross-links here: [`../../casson_handles/casson_handle_monodromy_galois.md`](../../casson_handles/casson_handle_monodromy_galois.md).*
+*Extracted verbatim from [`casson_handle_monodromy_galois.md`](../../perfectoid_spaces/casson_handles/casson_handle_monodromy_galois.md), the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, of the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The source note keeps cross-links here: [`../../perfectoid_spaces/casson_handles/casson_handle_monodromy_galois.md`](../../perfectoid_spaces/casson_handles/casson_handle_monodromy_galois.md).*
 
 ## Clarifications on E₇½ and the theta correspondence
 

@@ -1,6 +1,6 @@
 # Grothendieck threshold
 
-The summary on Ryu–Takayanagi surfaces (items 1–9) has been moved to [`../holographic_principle/ryu_takayanagi.md`](../holographic_principle/ryu_takayanagi.md).
+The summary on Ryu–Takayanagi surfaces (items 1–9) has been moved to [`../../holographic_principle/ryu_takayanagi.md`](../../holographic_principle/ryu_takayanagi.md).
 
 10. **Connection to our own framework.** Semantic tension as a commutative square; a channel between two minimal surfaces; non-commutativity of the square when the $D$-functor stops commuting with higher homotopy levels; the Kuramoto threshold; the non-modularity of $E_2$ as a “hole.” Idea: the Grothendieck threshold is the critical point where the commutative square breaks and the channel opens.
 

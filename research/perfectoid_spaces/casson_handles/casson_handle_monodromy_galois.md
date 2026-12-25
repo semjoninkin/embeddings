@@ -2,10 +2,10 @@
 
 *Marks: ✅ established; ❌ not found. October 31, 2026.*
 
-The section “Clarifications on E₇½ and the theta correspondence” has been moved to [`../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
+The section “Clarifications on E₇½ and the theta correspondence” has been moved to [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
 
 
-The section “Kitaev and the braid group” has been moved to [`../majorana_particles/kitaev_and_the_braid_group.md`](../majorana_particles/kitaev_and_the_braid_group.md).
+The section “Kitaev and the braid group” has been moved to [`../../majorana_particles/kitaev_and_the_braid_group.md`](../../majorana_particles/kitaev_and_the_braid_group.md).
 
 ## SL(2,ℤ), surgery, and finite fields
 
@@ -13,7 +13,7 @@ The section “Kitaev and the braid group” has been moved to [`../majorana_par
 - ✅ Closest to GL(2) over finite fields is not Kitaev, but Ng–Schauenburg (`arXiv:0806.2493`) and Dong–Lin–Ng (`arXiv:1201.6644`): the SL(2,ℤ) representation of a modular category factors through SL(2,ℤ/Nℤ) and has Galois symmetry.
 - 🌀 This is possibly a bridge between the braid group/monodromy and arithmetic.
 
-The section “The symplectic group PGSp₆” has been moved to [`../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
+The section “The symplectic group PGSp₆” has been moved to [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
 
 
 ## Eskin–Okounkov, origamis, and Teichmüller curves
@@ -40,9 +40,9 @@ The section “The symplectic group PGSp₆” has been moved to [`../group_theo
 - ❌ No works linking modular categories with Veech groups were found.
 - ❌ There are no Casson handles in any of these works: SL(2,ℤ) there is the mapping class group of the torus, not from 4-dimensional surgery.
 
-The unverified hypothesis “minimal orbit → Landau levels” has been moved to [`../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../kms_states/landau_levels/minimal_orbit_landau_levels.md).
+The unverified hypothesis “minimal orbit → Landau levels” has been moved to [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md).
 
-The section “Decomposition of 190: E7 + 56 + 1” has been moved to [`../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
+The section “Decomposition of 190: E7 + 56 + 1” has been moved to [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
 
 
 ## Search: topological trapping, SL(2,ℤ) surgery and exotic R⁴, FQHE (October 31, 2026)
@@ -85,10 +85,10 @@ Not checked: the works of DeMichelis–Freedman and Taylor, Google Scholar.
 - ✅ Felder's elliptic quantum groups (hep-th/9412207); Sklyanin algebras, Baxter's model.
 - ✅ Goldschmidt–Jones metaplectic invariants (1989) — braid group representations via Gauss sums.
 
-The subsection “3. E7” has been moved to [`../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
+The subsection “3. E7” has been moved to [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
 
 
-The subsection “4. Landau levels” has been moved to [`../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../kms_states/landau_levels/minimal_orbit_landau_levels.md).
+The subsection “4. Landau levels” has been moved to [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md).
 
 ### Chain: support and gaps
 

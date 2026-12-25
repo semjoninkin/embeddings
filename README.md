@@ -99,7 +99,6 @@ embeddings/
 └── research/
     ├── skyrmionic_string_theory/
     │   └── brane_structure/
-    ├── casson_handles/
     ├── kms_states/
     │   └── landau_levels/
     ├── minimal_surfaces/
@@ -115,6 +114,8 @@ embeddings/
     │   ├── galois_representations/
     │   └── thompson_group/
     ├── perfectoid_spaces/
+    │   ├── casson_handles/
+    │   └── kms_states_p_adic_structures.md
     └── virtual_reflection_theory/
 ```
 

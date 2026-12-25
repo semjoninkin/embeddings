@@ -50,7 +50,7 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 
 | File | Source (private `Notion` archive, `[002] research`) | Description |
 | --- | --- | --- |
-| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../casson_handles/`](../casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
+| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles (`40890e85`) | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
 | [winding_chain.md](winding_chain.md) | Winding chain (`40890e85`) | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
 
@@ -64,10 +64,10 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ## Connection to Casson handles
 
-- [`../casson_handles/handle_and_angle.md`](../casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding and the elbow.
-- [`../casson_handles/theta_function_and_grammar_of_handles.md`](../casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles, the grammar that [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) realizes physically through skyrmions.
-- [`../casson_handles/symbolic_dynamics_of_handles.md`](../casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
-- See [`../casson_handles/`](../casson_handles/README.md).
+- [`../perfectoid_spaces/casson_handles/handle_and_angle.md`](../perfectoid_spaces/casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding and the elbow.
+- [`../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md`](../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles, the grammar that [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) realizes physically through skyrmions.
+- [`../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md`](../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
+- See [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md).
 
 ## Related sections
 

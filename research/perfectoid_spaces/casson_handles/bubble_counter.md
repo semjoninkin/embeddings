@@ -9,12 +9,12 @@ This is the same as trying to reassemble entropy once it has already dissipated:
 
 ## Erdős–Rényi and transitivity of monodromy
 
-The section “Erdős–Rényi and transitivity of monodromy” has been moved to [`../semantic_spin_foam/percolation_and_transitivity.md`](../semantic_spin_foam/percolation_and_transitivity.md).
+The section “Erdős–Rényi and transitivity of monodromy” has been moved to [`../../semantic_spin_foam/percolation_and_transitivity.md`](../../semantic_spin_foam/percolation_and_transitivity.md).
 
 ## Percolation and transitivity
 
-The section “Percolation and transitivity” has been moved to [`../semantic_spin_foam/percolation_and_transitivity.md`](../semantic_spin_foam/percolation_and_transitivity.md).
+The section “Percolation and transitivity” has been moved to [`../../semantic_spin_foam/percolation_and_transitivity.md`](../../semantic_spin_foam/percolation_and_transitivity.md).
 
 ## Relational Thermodynamics
 
-The section “Relational Thermodynamics” has been moved to [`../relational_thermodynamics/relational_thermodynamics.md`](../relational_thermodynamics/relational_thermodynamics.md).
+The section “Relational Thermodynamics” has been moved to [`../../relational_thermodynamics/relational_thermodynamics.md`](../../relational_thermodynamics/relational_thermodynamics.md).

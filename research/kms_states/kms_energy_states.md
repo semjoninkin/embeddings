@@ -1,6 +1,6 @@
 # KMS energy states
 
-Check of claims about KMS states and the energy of operations (31.10.2026). Related page: “[KMS states and p-adic structures](./kms_states_p_adic_structures.md)”.
+Check of claims about KMS states and the energy of operations (31.10.2026). Related page: “[KMS states and p-adic structures](../perfectoid_spaces/kms_states_p_adic_structures.md)”.
 Legend: ✅ established in the literature · 🔶 published analogy · 🌀 the authors’ interpretation (not verified) · ❌ not found · ⚠️ in the authors’ formulation, but contradicts standard facts
 ## 1. Definition of a KMS state
 ✅ C\*-dynamical system $(\mathfrak{A},\alpha)$. A state $\varphi$ is $(\alpha,\beta)$-KMS if for any $A,B$ there exists a function $F_{A,B}(z)$, analytic in the strip $0<\operatorname{Im} z<\beta$, continuous and bounded on its closure, with boundary values $F_{A,B}(t)=\varphi(A\,\alpha_t(B))$ and $F_{A,B}(t+i\beta)=\varphi(\alpha_t(B)\,A)$. (Bratteli–Robinson vol. 2, §5.3; Haag–Hugenholtz–Winnink 1967.)
