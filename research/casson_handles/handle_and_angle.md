@@ -21,7 +21,7 @@ Handles resemble the horn sphere.
 
 ## 5. Context
 
-- Geometry of winding / wrapping, elbow.
+- Geometry of winding, elbow.
 - Kauffman virtual knots, braid group.
 - Anyons, fractional quantum Hall effect (ν = 5/2).
 - The Ryu–Takayanagi conjecture.

@@ -58,7 +58,7 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ## Connection to Casson handles
 
-- [`../casson_handles/handle_and_angle.md`](../casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding / wrapping and the elbow.
+- [`../casson_handles/handle_and_angle.md`](../casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding and the elbow.
 - [`../casson_handles/theta_function_and_grammar_of_handles.md`](../casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles, the grammar that [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) realizes physically through skyrmions.
 - [`../casson_handles/symbolic_dynamics_of_handles.md`](../casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
 - See [`../casson_handles/`](../casson_handles/README.md).
