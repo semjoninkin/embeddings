@@ -1,6 +1,6 @@
 # Kuramoto Oscillators
 
-This folder collects research notes on **Kuramoto oscillators**, synchronization, and exceptional points. All future materials on Kuramoto oscillators will be moved into this folder. This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md), [`../quasi_modular_forms/`](../quasi_modular_forms/README.md) and [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md).
+This folder collects research notes on **Kuramoto oscillators**, synchronization, and exceptional points. All future materials on Kuramoto oscillators will be moved into this folder. This folder sits alongside [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md), [`../quasi_modular_forms/`](../quasi_modular_forms/README.md), [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md), [`../holographic_principle/`](../holographic_principle/README.md) and [`../exceptional_points/`](../exceptional_points/README.md).
 
 The first file here is the Kuramoto thread map extracted from the parent `[002] research` hub page and moved from `quasi_modular_forms/`: the project scope (spectral physics, topology, and synchronization; code at [https://github.com/kairiarvusepp/research](https://github.com/kairiarvusepp/research)), the Spectral, Lattice, Cork-Kuramoto and finite-size scaling threads, the honest caveats, the orchestration, and the historical next-steps checklist.
 
@@ -10,7 +10,7 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 
 | File | Source (private `Notion` archive, `[002] research`) | Description |
 | --- | --- | --- |
-| [`kuramoto_thread_map.md`](./kuramoto_thread_map.md) | `[002] research` hub page (`3f890e85`), the “Thread map” block | Project line and code link; thread map: Spectral (Research Runner #1), Lattice, Cork-Kuramoto (Research Worker #2), finite-size scaling; honest caveats (fabricated commit hashes, the analytic threshold as a thermodynamic limit, EP vs Kuramoto scales); orchestration; next steps |
+| [`kuramoto_thread_map.md`](./kuramoto_thread_map.md) | `[002] research` hub page (`3f890e85`), the “Thread map” block | Project line and code link; thread map: Spectral (Research Runner #1), Lattice, Cork-Kuramoto (Research Worker #2), finite-size scaling; honest caveats (fabricated commit hashes, the analytic threshold as a thermodynamic limit; the EP detector findings and the caveat on EP vs Kuramoto scales have been moved to [`../exceptional_points/ep_detector_and_scales.md`](../exceptional_points/ep_detector_and_scales.md)); orchestration; next steps |
 
 ## Related sections
 
@@ -18,4 +18,5 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 - [`../minimal_surfaces/sheath.md`](../minimal_surfaces/sheath.md) — the sheath, which mentions Kuramoto synchronization and exceptional points.
 - [`../casson_handles/grothendieck_threshold.md`](../casson_handles/grothendieck_threshold.md) — the Grothendieck threshold, which touches the Kuramoto synchronization threshold.
 - [`../casson_handles/bubble_counter.md`](../casson_handles/bubble_counter.md) — the bubble counter and defect configurations, with references to Kuramoto synchronization.
-- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, which discuss self-synchronization and exceptional points.
+- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, which discuss self-synchronization; their section on exceptional points has been moved to [`../exceptional_points/exceptional_points_fractal_awareness.md`](../exceptional_points/exceptional_points_fractal_awareness.md).
+- [`../exceptional_points/`](../exceptional_points/README.md) — exceptional points, including the [EP detector and scales](../exceptional_points/ep_detector_and_scales.md) extracted from [`kuramoto_thread_map.md`](./kuramoto_thread_map.md).

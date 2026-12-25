@@ -106,7 +106,8 @@ embeddings/
     ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/
     ├── kuramoto_oscillators/
-    └── holographic_principle/
+    ├── holographic_principle/
+    └── exceptional_points/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
