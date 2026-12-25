@@ -18,4 +18,4 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 - [`../minimal_surfaces/README.md`](../minimal_surfaces/README.md) — minimal surfaces and the sheath.
 - [`../minimal_surfaces/hitchin_section_and_spectral_covers.md`](../minimal_surfaces/hitchin_section_and_spectral_covers.md) — the Hitchin section and spectral covers, including de Sitter vs anti-de Sitter and AdS/CFT with Ryu–Takayanagi.
 - [`../kms_states/hawking_flux_kms_landau_levels.md`](../kms_states/hawking_flux_kms_landau_levels.md) — the Hawking flux, KMS states and Landau levels.
-- [`../kms_states/schottky_two_bridges.md`](../kms_states/schottky_two_bridges.md) — Schottky: two bridges, whose second bridge is holography (Euclidean AdS₃ solutions with handles).
+- [`../group_theory/schottky_two_bridges.md`](../group_theory/schottky_two_bridges.md) — Schottky: two bridges, whose second bridge is holography (Euclidean AdS₃ solutions with handles).

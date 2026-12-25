@@ -6,6 +6,12 @@ Through group theory, this section is connected with **hexagonal numbers** and *
 
 The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`), moved here from [`../kms_states/`](../kms_states/README.md) (previously moved there from [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md)) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
+
 ## Subsections
 
 | Subsection | Contents |
@@ -30,6 +36,8 @@ No passing mentions of Thompson’s groups or of Minkowski’s question-mark fun
 - [`../motivic_homotopy_theory/README.md`](../motivic_homotopy_theory/README.md) — motivic homotopy theory: the motive as a process and the K-theory and spectra route.
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, from which the section on Thompson’s group V was extracted; it keeps a cross-link to [`thompson_group/`](./thompson_group/README.md).
 - [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — Landau levels, the Hofstadter butterfly and Wannier centers.
-- [`../kms_states/README.md`](../kms_states/README.md) — KMS states, including the Bost–Connes system.
+- [`../kms_states/README.md`](../kms_states/README.md) — KMS states, including the Bost–Connes system; [`schottky_two_bridges.md`](./schottky_two_bridges.md) was moved here from this folder.
+- [`../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md`](../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics of handles, including Schottky groups and the Farey diagram.
+- [`../holographic_principle/README.md`](../holographic_principle/README.md) — the holographic principle; the second bridge of [`schottky_two_bridges.md`](./schottky_two_bridges.md) is holography (Euclidean AdS₃ solutions with handles).
 - [`../perfectoid_spaces/casson_handles/README.md`](../perfectoid_spaces/casson_handles/README.md) — Casson handles, including the monodromy of Casson handles and Galois representations and the Grothendieck threshold with $E_2$.
 - [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — quasi-modular forms, including $E_2$, the cocycle of the open check on Thompson’s group $T$.
