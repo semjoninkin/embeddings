@@ -28,8 +28,8 @@
 - **Critical dimension 26.** The critical dimension 26 of bosonic string theory arises from the vanishing of the conformal anomaly: the central charge of the Virasoro algebra equals 26.
 - **Transition to 24.** To pass to 24, first remove 1 time dimension, which leaves 25 spatial dimensions. Then remove the longitudinal mode — a standing wave along the axis of the string that lengthens and shortens it. This mode is unphysical, because it can be eliminated by a reparametrization (a shift of the origin along the string). After this, 24 transverse modes remain.
 - **Cross-references to yesterday’s pages:**
-    - [\[028\] Second check: Euler versus Virasoro](https://app.notion.com/p/43b90e851bce818b96bfc8bdd7431ebf)
-    - [\[027\] KMS states: Landau levels and Virasoro](https://app.notion.com/p/43b90e851bce811e9bedc1006067473f)
+    - [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md)
+    - [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md)
 - **Open check.** It still remains to check whether yesterday’s computation to 30 decimal places was carried out in the transverse sector after gauge fixing.
 
 ### The star-shaped projection and its connection with this draft
@@ -177,7 +177,7 @@ A review of the sections of the page [\[033\] Skyrmionic M-theory — draft](#pa
 
 ### 1. Sections that rely on published sources
 - **Skyrme’s original idea.** Skyrme’s idea of obtaining baryons as solitons of a meson field.
-- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [\[028\] Second check: Euler versus Virasoro](https://app.notion.com/p/43b90e851bce818b96bfc8bdd7431ebf) and [\[027\] KMS states: Landau levels and Virasoro](https://app.notion.com/p/43b90e851bce811e9bedc1006067473f). An open check about the computation to 30 decimal places remains in the section.
+- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md) and [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md). An open check about the computation to 30 decimal places remains in the section.
 - **Connection of the skyrmionic string with the chiral bobber.** The description of the chiral bobber relies on the work of Zhao, Yan, Dong, arXiv:2607.04266. The matching of the phase factor φ₀ with the Kuramoto phase shift in this same section is recorded as a working connection.
 - **Self-duality in the context of the Plebański complex.** The Plebański complex according to the work of Krasnov–Shaw, arXiv:2502.19027, and the hyperkähler triple of self-dual 2-forms on K3.
 - **The star-shaped projection and its connection with this draft.** Partially: the description of K3 as a special case of Calabi–Yau and of the intersections of D4- and NS5-branes in the Hanany–Witten configuration. The source of the star-shaped picture itself is unknown, and the explanation of its shape has not been checked for this picture.
@@ -222,7 +222,7 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces; [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface (`[030]`), section 8 on the Plebański complex.
 - [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton (`[029]`).
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels.
-- [\[028\] Second check: Euler versus Virasoro](https://app.notion.com/p/43b90e851bce818b96bfc8bdd7431ebf) — not yet migrated.
-- [\[027\] KMS states: Landau levels and Virasoro](https://app.notion.com/p/43b90e851bce811e9bedc1006067473f) — not yet migrated.
+- [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md) — migrated to [`../algebras/`](../algebras/README.md).
+- [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83) — not yet migrated.
 - [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](https://app.notion.com/p/43a90e851bce81249a02ec0879f4a19f) — not yet migrated.

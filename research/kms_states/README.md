@@ -28,6 +28,10 @@ Each source page is kept as a single file. The text is a complete translation: n
 
 [`kms_states_p_adic_structures.md`](../perfectoid_spaces/kms_states_p_adic_structures.md) connects KMS states with [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md) through section 10, “Whitney trick, slice knots, and monodromy”: in dimension four the Whitney trick breaks down, and Freedman bypassed this topologically with **Casson handles**. Section 11 summarizes Gompf, exotic R⁴ and concordance, which is kept in [`../perfectoid_spaces/casson_handles/gompf_exotic_r4_concordance.md`](../perfectoid_spaces/casson_handles/gompf_exotic_r4_concordance.md). [`../group_theory/schottky_two_bridges.md`](../group_theory/schottky_two_bridges.md) (“Schottky: two bridges”, moved from this folder to [`../group_theory/`](../group_theory/README.md)) also connects to the Schottky-group sections of [`../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md`](../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md) and [`../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md`](../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md).
 
+## Virasoro and von Neumann algebras
+
+The notes on the Virasoro algebra and on KMS states of Landau levels and the Virasoro character are kept in [`../algebras/`](../algebras/README.md): [`virasoro_algebras.md`](../algebras/virasoro_algebras.md) (`[022]`), [`kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md) (`[027]`) and [`euler_vs_virasoro_check.md`](../algebras/euler_vs_virasoro_check.md) (`[028]`).
+
 ## Bridge experiments
 
 KMS states also appear in the bridge experiments; see the [bridges table of contents](../../bridges/TABLE_OF_CONTENTS.md).
@@ -36,7 +40,7 @@ KMS states also appear in the bridge experiments; see the [bridges table of cont
 
 Other Notion pages outside `[002] research` concern KMS states and have not yet been transferred:
 
-- `[027]` KMS states: Landau levels and Virasoro
+- `[027]` KMS states: Landau levels and Virasoro — migrated to [`../algebras/kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md)
 - `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
 - `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison
 - `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS

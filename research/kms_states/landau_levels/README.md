@@ -15,6 +15,8 @@ The extracted blocks are kept verbatim; no paragraph, list item, quotation, equa
 
 ## Related sections
 
+- [`../../algebras/`](../../algebras/README.md) — Virasoro and von Neumann algebras; [`kms_landau_levels_virasoro.md`](../../algebras/kms_landau_levels_virasoro.md) (`[027]`) and [`euler_vs_virasoro_check.md`](../../algebras/euler_vs_virasoro_check.md) (`[028]`) treat the KMS partition function of Landau levels as the Virasoro character at $c = 1/2$, and [`virasoro_algebras.md`](../../algebras/virasoro_algebras.md) (`[022]`) discusses Landau levels and the Hofstadter butterfly.
+
 - [`../README.md`](../README.md) — KMS states, the parent folder of this subsection.
 - [`../hawking_flux_kms_landau_levels.md`](../hawking_flux_kms_landau_levels.md) — the Hawking flux, KMS states and Landau levels.
 - [`../kms_energy_states.md`](../kms_energy_states.md) — KMS energy states, including the connection of KMS states with Landau levels and Wilson loops, Landau levels and thermal states.
