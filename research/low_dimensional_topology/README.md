@@ -1,6 +1,6 @@
 # Low-dimensional topology
 
-Low-dimensional topology: four-dimensional topology (exotic ℝ⁴, Casson handles, the Whitney trick) together with knot, link and braid theory (slice and ribbon knots, braid groups, the Jones polynomial, Chern–Simons theory).
+Low-dimensional topology: four-dimensional topology (exotic ℝ⁴, Casson handles, the Whitney trick) together with knot, link and braid theory (slice and ribbon knots, braid groups, the Jones polynomial, Chern–Simons theory), Penrose tessellations and Whitney stratification.
 
 The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
@@ -12,6 +12,7 @@ The original Notion pages remain archived in the private `semjoninkin/Notion` re
 | [`braid_tower_k_test.py`](./braid_tower_k_test.py) | embedded script of `[025]` | Script of step 2: derivation of the discreteness of k from the tower of braid groups (Burau representation from the Fox calculus, Squier Hermitian form, Jones index / Wenzl positivity) |
 | [`k3_co0_e8_arithmetic_test.py`](./k3_co0_e8_arithmetic_test.py) | embedded script of `[025]` | Internal arithmetic of the chain K3 / Co₀ / E₈: lattice discriminants, invariant sublattices Λ₂₄^G, factorization and divisibility of 196 560 |
 | [`jones_chern_simons_tl_test.py`](./jones_chern_simons_tl_test.py) | embedded script of `[025]` | Verification script: Jones polynomial via the Temperley–Lieb algebra TL₃ versus SU(2)ₖ Chern–Simons formulas |
+| [`penrose_tiling_whitney_stratification.md`](./penrose_tiling_whitney_stratification.md) | `[008] Penrose Tessellation and Whitney Stratification` (`40a90e85`) + `[009] Tiling` (`40c90e85`), combined into one file | Penrose tessellation lifted to a Whitney stratification: the continuous hull `Ω_T` as a bundle over a torus with Cantor fibre (Sadun & Williams), the hull as a projective limit of branched oriented flat compact manifolds, Penrose inflation and the open question of the Whitney frontier condition, Schlieren optics; instantons as fractons and trapping in FQHE; a non-periodic tiling inside the hopfion tubes and the fractional quantum Hall effect |
 
 The embedded Python scripts of the original page are kept as separate files (links, not copies); their comments and output strings were already in English, and the mathematical logic and constants are unchanged.
 
