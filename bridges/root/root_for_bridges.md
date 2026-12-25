@@ -32,7 +32,7 @@ The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and K
     - Build the exact 4-dimensional unitary modular representation `(S, T)` of `SL(2, ℤ)` for the even lattice `Λ = ⟨v⟩` with Gram matrix `(4)` (discriminant `4`, matching our Experiment 4 Picard orthogonal vector `v = P − S − 2F` and bosonic Laughlin `ν = 1/4` state).
     - Verify `(ST)³ = e^{2π i c / 8} S²`, `S² = C`, and test the exact image of our K3 monodromy generators `U = [[1,0],[1,1]]` and `T⁻¹ = [[1,-1],[0,1]]` and `(U T⁻¹)¹²`.
 ## 4. Related Pages
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_0/fqh_modular_monodromy.md) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_zero/fqh_modular_monodromy.md) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy)
 - [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./pre_root_hofstadter_kms.md) — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code
 - [\[040\] Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
 - [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)

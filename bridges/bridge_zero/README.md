@@ -1,4 +1,4 @@
-# bridge_0 — Pre-Bridge 0
+# bridge_zero — Pre-Bridge 0
 
 This folder holds the Pre-Bridge 0 page on the fractional quantum Hall modular representation and K3 monodromy, together with its script. The page was migrated from the Notion page `[041]`. It is in English, with clean Unicode math (no LaTeX).
 

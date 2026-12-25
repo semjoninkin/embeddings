@@ -13,5 +13,5 @@ This folder holds the root hub of the bridge programme and the Pre-Root results 
 
 ## Related
 
-- [`../bridge_0/fqh_modular_monodromy.md`](../bridge_0/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
+- [`../bridge_zero/fqh_modular_monodromy.md`](../bridge_zero/fqh_modular_monodromy.md) — `[041]` Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy (Experiment 6B).
 - [bridges/TABLE_OF_CONTENTS.md](../TABLE_OF_CONTENTS.md)

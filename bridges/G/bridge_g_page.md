@@ -1,6 +1,6 @@
 # [044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure
 
-Status: Thesis Hub (Bridge G — Active; G1, G1 Analysis, G2 & G3 completed; G4–G5 reserved for concrete 2D materials & experimental verification merged from former H).<br>Format: Clean Unicode math, no LaTeX.<br>Parent / Reference: [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md) · [[044] Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_0/fqh_modular_monodromy.md)
+Status: Thesis Hub (Bridge G — Active; G1, G1 Analysis, G2 & G3 completed; G4–G5 reserved for concrete 2D materials & experimental verification merged from former H).<br>Format: Clean Unicode math, no LaTeX.<br>Parent / Reference: [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md) · [[044] Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_zero/fqh_modular_monodromy.md)
 
 ---
 
@@ -11,7 +11,7 @@ Two twisted layers of the hexagonal lattice of a topological two-dimensional mat
 - In the two-dimensional flat band at the magic angle — the odd structure <code>ϑ₁(z | τ)</code> with a point vortex zero (phase winding <code>+1</code>) and the degenerate entropy <code>ln(2)</code>.
 - On the one-dimensional chiral boundary — the even modular series <code>ϑ₃</code> (vacuum character <code>Θ_{⟨v⟩} / η = (ϑ₃ + ϑ₄) / (2η)</code> from [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md)).
 
-> Unverified working hypothesis: the connection with the elliptic K3 surface (<code>y² = x³ + (t⁸ − 1)x + t¹²</code>, 24 singular fibers <code>I₁</code>) and the monodromy of the braid group <code>B₂₄</code> from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_0/fqh_modular_monodromy.md) remains an unverified hypothesis and has not yet been derived from the Hamiltonian of the material.
+> Unverified working hypothesis: the connection with the elliptic K3 surface (<code>y² = x³ + (t⁸ − 1)x + t¹²</code>, 24 singular fibers <code>I₁</code>) and the monodromy of the braid group <code>B₂₄</code> from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_zero/fqh_modular_monodromy.md) remains an unverified hypothesis and has not yet been derived from the Hamiltonian of the material.
 
 ---
 
@@ -58,7 +58,7 @@ Two twisted layers of the hexagonal lattice of a topological two-dimensional mat
 - [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
 - [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_0/fqh_modular_monodromy.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_zero/fqh_modular_monodromy.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../root/root_for_bridges.md)
 - [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../root/pre_root_hofstadter_kms.md)
 

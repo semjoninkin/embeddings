@@ -34,7 +34,7 @@ In the clean test [[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Z
 
 > Status: unverified working hypothesis (not proven and not derived from the material).
 
-- The monodromy of the braid group <code>B₂₄</code> from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_0/fqh_modular_monodromy.md) (acting in the 4-dimensional modular representation <code>U(1)₄</code> at <code>SL(2, ℤ)</code> level 4) may turn out to be the geometric action of the same braiding / vortex topology that, in the real space of the material, generates <code>ϑ₁</code>-type vortex zeros (and the non-Abelian braiding of Majoranas in [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../../E/E3/bridge_e3_analysis_page.md)).
+- The monodromy of the braid group <code>B₂₄</code> from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_zero/fqh_modular_monodromy.md) (acting in the 4-dimensional modular representation <code>U(1)₄</code> at <code>SL(2, ℤ)</code> level 4) may turn out to be the geometric action of the same braiding / vortex topology that, in the real space of the material, generates <code>ϑ₁</code>-type vortex zeros (and the non-Abelian braiding of Majoranas in [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../../E/E3/bridge_e3_analysis_page.md)).
 - A direct bridge from the 2D twisted bilayer to the 24 singular fibers <code>I₁</code> of the elliptic K3 and the Picard lattice is still absent and requires a separate numerical and algebraic test.
 
 ---
@@ -53,7 +53,7 @@ In the clean test [[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Z
 - [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
 - [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md)
 - [[044] Bridge H: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_0/fqh_modular_monodromy.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_zero/fqh_modular_monodromy.md)
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
 - [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
 - [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
