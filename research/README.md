@@ -1,7 +1,7 @@
 # research
 
-Research notes copied from Notion and split into thematic files. The original text is preserved verbatim.
+Research notes translated from Notion into technical English and split into thematic files.
 
 | Folder | Contents |
 | --- | --- |
-| [elbow/](elbow/README.md) | The Notion pages `elbow` and `Elbow — обмотка и ракурс`, split into 8 thematic files, with byte-exact copies of both sources in `elbow/sources/`. |
+| [elbow/](elbow/README.md) | The Notion pages `elbow` and `Elbow — обмотка и ракурс` (“Elbow — winding and viewpoint”), translated into technical English and split into 8 thematic files. The original Russian pages remain archived in the private `semjoninkin/Notion` repository. |

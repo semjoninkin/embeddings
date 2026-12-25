@@ -1,43 +1,45 @@
-# research/elbow — две страницы Notion про elbow
+# research/elbow — two Notion pages about the elbow
 
-Здесь собраны две страницы Notion из `[002] research`:
+> **Note:** the **elbow** corresponds to what Zhao calls a *chiral bobber*.
 
-- `elbow` — [sources/elbow 3fd90e85.md](<sources/elbow 3fd90e85.md>) (52 502 байта, 167 строк)
-- `Elbow — обмотка и ракурс` — [sources/Elbow — обмотка и ракурс 3fd90e85.md](<sources/Elbow — обмотка и ракурс 3fd90e85.md>) (49 055 байт, 156 строк)
+This folder collects two Notion pages from `[002] research`:
 
-Обе страницы скопированы в [sources/](sources/) побайтно, без изменений (SHA-256 совпадает с оригиналами). Оригиналы в Notion не тронуты.
+- `elbow` (52,502 bytes, 167 lines)
+- `Elbow — обмотка и ракурс` (“Elbow — winding and viewpoint”; 49,055 bytes, 156 lines)
 
-## Как связаны две страницы
+The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository.
 
-Страницы почти совпадают: общий текст одинаков дословно, различаются только три места.
+## How the two pages are related
 
-| Что | `elbow 3fd90e85.md` | `Elbow — обмотка и ракурс 3fd90e85.md` |
+The pages almost coincide: the shared text is identical word for word, and only three places differ.
+
+| What | Page `elbow` | Page `Elbow — winding and viewpoint` |
 | --- | --- | --- |
-| Строка 1, заголовок | `# elbow` | `# Elbow — обмотка и ракурс` |
-| Перед `## Квазидырки и пфаффиан Мура–Рида` | две пустые строки (строки 124–125) | пустых строк нет |
-| Конец страницы | есть ещё два раздела: `## Ripples` и `## Шлирен-оптика и ripples` (строки 159–167) | страница заканчивается разделом `## Оболочка искажений` |
+| Line 1, title | `# elbow` | `# Elbow — winding and viewpoint` |
+| Before `## Quasiholes and the Moore–Read Pfaffian` | two blank lines (lines 124–125) | no blank lines |
+| End of the page | two more sections: `## Ripples` and `## Schlieren optics and ripples` (lines 159–167) | the page ends with the section `## Distortion sheath` |
 
-Все остальные строки (2–123 и 126–158 в нумерации `elbow`) совпадают символ в символ. Разделов, которые есть только в `Elbow — обмотка и ракурс`, нет. Текстовых расхождений внутри общих разделов тоже нет.
+All other lines (2–123 and 126–158 in the numbering of `elbow`) match character for character. There are no sections that appear only in `Elbow — winding and viewpoint`. There are also no textual discrepancies within the shared sections.
 
-Поэтому тематические файлы `01`–`08` — это последовательные куски страницы `elbow` (более полной из двух). Если склеить их по порядку `01` → `08`, получится `elbow 3fd90e85.md` байт в байт. Страница `Elbow — обмотка и ракурс` восстанавливается из тех же кусков: взять заголовок из её копии в `sources/`, убрать две пустые строки перед `## Квазидырки и пфаффиан Мура–Рида` и не брать `08_ripples_shlieren.md`. Её точная копия лежит в `sources/`.
+The thematic files `01`–`08` are therefore consecutive pieces of the page `elbow` (the more complete of the two), translated into technical English. In the original Russian, concatenating them in the order `01` → `08` reproduced the page `elbow` byte for byte. The page `Elbow — winding and viewpoint` was reconstructed from the same pieces: take its title, drop the two blank lines before `## Quasiholes and the Moore–Read Pfaffian`, and leave out `08_ripples_schlieren.md`.
 
-## Тематические файлы
+## Thematic files
 
-Номера строк указаны по `elbow 3fd90e85.md`; для `Elbow — обмотка и ракурс` номера совпадают до строки 123, дальше сдвинуты на 2.
+Line numbers refer to the original Russian page `elbow`; for `Elbow — winding and viewpoint` the numbers coincide up to line 123 and are shifted by 2 after that.
 
-| Файл | Строки в `elbow` | Разделы | Источник |
+| File | Lines in `elbow` | Sections | Source |
 | --- | --- | --- | --- |
-| [01_osnovnaya_mysl_i_kontekst.md](01_osnovnaya_mysl_i_kontekst.md) | 1–12 | `# elbow`, `## Основная мысль`, `## Контекст (для себя)` и развёрнутая запись основной мысли | обе страницы (различается только заголовок строки 1) |
-| [02_kritika_i_literatura.md](02_kritika_i_literatura.md) | 13–37 | `## Критика`: что верно, что не установлено, главная числовая ошибка, реальные работы, строгая версия заметки | обе страницы |
-| [03_rogataya_sfera.md](03_rogataya_sfera.md) | 38–55 | `## Рогатая сфера`, `## Рогатая сфера (математический объект)` | обе страницы |
-| [04_mebius_nakrytie_minimalnye_poverhnosti.md](04_mebius_nakrytie_minimalnye_poverhnosti.md) | 56–72 | `## Мёбиус и складки`, `## Ориентирующее накрытие`, `## Минимальные поверхности и голоморфные функции` | обе страницы |
-| [05_mir_list_struny_monodromiya.md](05_mir_list_struny_monodromiya.md) | 73–89 | `## Мир-лист и диаграммы Фейнмана`, `## Теория струн`, `## Монодромия` | обе страницы |
-| [06_mayorana_uzel_kvazidyrki.md](06_mayorana_uzel_kvazidyrki.md) | 90–135 | `## Майорановские частицы`, `## Узел Майорана`, `## Квазидырки и пфаффиан Мура–Рида`, `## Фаза и амплитуда в точке elbow` | обе страницы (в `elbow` на две пустые строки больше перед `## Квазидырки…`) |
-| [07_kiralnyy_bobber_bloch_obolochka.md](07_kiralnyy_bobber_bloch_obolochka.md) | 136–158 | `## Киральный боббер`, `## Киральный боббер как геометрический прототип elbow`, `## Точка Блоха`, `## Оболочка искажений` | обе страницы |
-| [08_ripples_shlieren.md](08_ripples_shlieren.md) | 159–167 | `## Ripples`, `## Шлирен-оптика и ripples` | только `elbow` |
+| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for myself)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
+| [02_critique_and_literature.md](02_critique_and_literature.md) | 13–37 | `## Critique`: what is correct, what is not established, the main numerical error, real works, the rigorous version of the note | both pages |
+| [03_horn_sphere.md](03_horn_sphere.md) | 38–55 | `## Horn sphere`, `## Horn sphere (mathematical object)` | both pages |
+| [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orienting covering`, `## Minimal surfaces and holomorphic functions` | both pages |
+| [05_worldsheet_strings_monodromy.md](05_worldsheet_strings_monodromy.md) | 73–89 | `## Worldsheet and Feynman diagrams`, `## String theory`, `## Monodromy` | both pages |
+| [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | 90–135 | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point` | both pages (in `elbow` there are two extra blank lines before `## Quasiholes…`) |
+| [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
+| [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
 
-Текст внутри файлов перенесён дословно: ни один абзац, пункт списка, ссылка или пометка не изменены и не сокращены.
+The text inside the files is a complete translation: no paragraph, list item, link, or note has been omitted or shortened.
 
-## Имена
+## Names
 
-Проверены обе страницы. Личных или неакадемических имён нет. Встречаются только фамилии авторов научных работ (например, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov) и одно упоминание часового пояса: «15:26 по Таллину (UTC+3)» в разделе `## Киральный боббер`. Всё оставлено как в оригинале.
+Both pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov), plus one mention of a time zone: “15:26 Tallinn time (UTC+3)” in the section `## Chiral bobber`. Everything is kept as in the original.

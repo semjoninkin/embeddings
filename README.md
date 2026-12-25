@@ -63,31 +63,31 @@ embeddings/
     ├── A/                     Bridge A
     ├── B/                     Bridge B
     ├── C/                     Bridge C
-    ├── D/                     Bridge D (хаб)
+    ├── D/                     Bridge D (hub)
     │   ├── D1/
     │   ├── D2/
     │   └── D3/
-    ├── E/                     Bridge E (хаб)
+    ├── E/                     Bridge E (hub)
     │   ├── E1/
     │   ├── E2/
     │   └── E3/
-    ├── F/                     Bridge F (хаб)
+    ├── F/                     Bridge F (hub)
     │   ├── F1/
     │   ├── F2/
     │   └── F3/
-    ├── G/                     Bridge G (хаб)
+    ├── G/                     Bridge G (hub)
     │   ├── G1/
     │   ├── G2/
     │   ├── G3/
     │   └── GG/
     ├── H/                     Bridge H
-    ├── I/                     Bridge I (хаб)
+    ├── I/                     Bridge I (hub)
     │   ├── I1/
     │   ├── I2/
     │   ├── I3/
     │   ├── I4/
     │   └── II/
-    └── J/                     Bridge J (хаб)
+    └── J/                     Bridge J (hub)
         ├── J1/
         ├── JX/                Bridge JX
         │   └── JX1/
@@ -97,8 +97,7 @@ embeddings/
         └── JXZ/               Bridge JXZ [Failed]
             └── JXZ1/
 └── research/
-    └── elbow/                 Notion pages "elbow" and "Elbow — обмотка и ракурс"
-        └── sources/           byte-exact copies of both Notion pages
+    └── elbow/                 Notion pages "elbow" and "Elbow — winding and viewpoint"
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
