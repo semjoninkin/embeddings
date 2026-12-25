@@ -1,6 +1,6 @@
 # Quasi-modular forms
 
-Research notes on **quasi-modular forms**, pillowcases and automorphic forms, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_strings/`](../skyrmionic_strings/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md) and [`../motive/`](../motive/README.md).
+Research notes on **quasi-modular forms**, pillowcases and automorphic forms, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_strings/`](../skyrmionic_strings/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md) and [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md).
 
 The pillowcase note is the part of the diary entry of 29 October 2026 that concerns pillowcases and quasi-modular forms: the real as an invariant common to both sheets of a double covering, the pillowcase as a torus folded in half, and the monodromy of a branched covering of the torus generating quasi-modular forms. The note on automorphic forms checks the working formulation “automorphic forms live on stacks of cobordisms” against the Betti geometric Langlands program of Ben-Zvi–Nadler.
 

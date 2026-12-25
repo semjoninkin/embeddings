@@ -33,4 +33,4 @@ Other Notion pages outside `[002] research` concern KMS states and have not yet 
 - `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison
 - `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS
 
-Inside `[002] research`, “[Motive as a process](../motive/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../motive/`](../motive/README.md).
+Inside `[002] research`, “[Motive as a process](../motivic_homotopy_theory/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md).

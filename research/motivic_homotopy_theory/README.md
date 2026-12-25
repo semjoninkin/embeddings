@@ -1,4 +1,4 @@
-# Motive
+# Motivic Homotopy Theory
 
 Research notes on the **motive as a process**, from the Notion folder `[002] research`, translated into technical English. This folder sits alongside [`../skyrmionic_strings/`](../skyrmionic_strings/README.md), [`../casson_handles/`](../casson_handles/README.md), [`../kms_states/`](../kms_states/README.md), [`../minimal_surfaces/`](../minimal_surfaces/README.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
 

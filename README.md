@@ -102,7 +102,7 @@ embeddings/
     ├── kms_states/
     ├── minimal_surfaces/
     ├── quasi_modular_forms/
-    └── motive/
+    └── motivic_homotopy_theory/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
