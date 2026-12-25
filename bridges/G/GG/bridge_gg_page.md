@@ -36,7 +36,7 @@ Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Se
 - [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../G2/bridge_g2_page.md)
 - [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../F/F2/bridge_f2_page.md)
 - [[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../bridge_g_page.md)
-- [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root/root_for_bridges.md)
 
 ---
 

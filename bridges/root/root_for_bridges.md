@@ -22,54 +22,30 @@ The script `k3_hofstadter_flatbands_kms.py` computed the exact Hofstadter butter
 - **What works cleanly without fitting:** The exact Hofstadter butterfly emerges directly from the parameter-free magnetic Bloch Hamiltonian, and at `θ = 1/8` (`Δ₀/W₀ ≈ 759`) and `θ = 1/24` (`Δ₀/W₀ ≈ 1.13 × 10¹¹`) the lowest bands are genuinely ultra-flat topological Chern bands with exact quantized integer Chern number `C₀ = −1`.
 - **What differs honestly from K3 Hasse–Weil KMS:** Because the lattice Harper–Hofstadter Hamiltonian is **bounded** (`E ∈ [−4, 4]`), its KMS partition function `Z(β) = Tr(e^{−β H})` is **entire** for all finite `β` — it has **no finite-**`β` **pole**, only a smooth Schottky peak in the specific heat `C_V(β) = β² Var_β(H)` near `β ≈ 1.0` across the Chern gap (followed by smooth freezing into the lowest flat band as `β → ∞`). By contrast, the arithmetic K3 Hasse–Weil zeta `Z(K3, β)` (Experiment 3) has unbounded energies `log p`, which is what produces sharp KMS poles at `β_c = 1, 2, 3`.
 ### Script Source Code (`k3_hofstadter_flatbands_kms.py`)
-The excerpt below is the partial snippet embedded in the Notion page. The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201) (not yet migrated).
-```python
-"""
-Experiment 6A (Clean Test — Zero Parameter Fitting):
-Exact Harper-Hofstadter spectrum (Hofstadter butterfly), band flatness ratios,
-Fukui-Hatsugai-Suzuki discrete Chern numbers, and KMS thermodynamics
-at K3-motivated rational fluxes theta = 1/4, 1/8, 1/24 (t_x = t_y = 1).
-"""
+The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./pre_root_hofstadter_kms.md).
 
-import math
-import numpy as np
+[k3_hofstadter_flatbands_kms.py](./k3_hofstadter_flatbands_kms.py)
 
-
-def harper_bloch_matrix(kx, ky, p, q):
-    H = np.zeros((q, q), dtype=np.complex128)
-    for m in range(q):
-        H[m, m] = 2.0 * math.cos(ky + 2.0 * math.pi * m * p / q)
-    if q == 2:
-        H[0, 1] = 1.0 + np.exp(-1j * kx)
-        H[1, 0] = 1.0 + np.exp(1j * kx)
-    else:
-        for m in range(q - 1):
-            H[m, m + 1] = 1.0
-            H[m + 1, m] = 1.0
-        H[0, q - 1] = np.exp(-1j * kx)
-        H[q - 1, 0] = np.exp(1j * kx)
-    return H
-```
 ---
 ## 3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)
 - **Experiment 6B — FQH Torus Modular** `SL(2, ℤ)` **Representation (**`ν = 1/4`**,** `v² = −4`**) vs. K3 Monodromy:**
     - Build the exact 4-dimensional unitary modular representation `(S, T)` of `SL(2, ℤ)` for the even lattice `Λ = ⟨v⟩` with Gram matrix `(4)` (discriminant `4`, matching our Experiment 4 Picard orthogonal vector `v = P − S − 2F` and bosonic Laughlin `ν = 1/4` state).
     - Verify `(ST)³ = e^{2π i c / 8} S²`, `S² = C`, and test the exact image of our K3 monodromy generators `U = [[1,0],[1,1]]` and `T⁻¹ = [[1,-1],[0,1]]` and `(U T⁻¹)¹²`.
 ## 4. Related Pages
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy) — not yet migrated
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201) — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code — not yet migrated
-- [\[040\] Monstrous Moonshine to Galois Representations](../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
-- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../research/kms_states/shimura_braid_groups_kms_states.md)
-- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
-- [\[032\] K3 Surface Analysis](../research/minimal_surfaces/k3/k3_surface_analysis.md)
-- 📄 [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](./A/bridge_a_page.md)
-- 📄 [\[044\] Bridge B: V\_odd Galois Motive and Automorphic Form](./B/bridge_b_page.md)
-- 📄 [\[044\] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](./C/bridge_c_page.md)
-- 📄 [\[044\] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](./D/bridge_d_page.md)
-- 📄 [\[044\] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](./E/bridge_e_page.md)
-- 📄 [\[044\] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](./F/bridge_f_page.md)
-- 📄 [\[044\] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](./G/bridge_g_page.md)
-- 📄 [\[044\] Bridge H: Jacobi Identities and Theta Functions](./H/bridge_h_page.md)
-- 📄 [\[044\] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](./I/bridge_i_page.md)
-- 📄 [\[044\] Bridge J: Magic Angle — Hypothesis on Emergent α\_n Sequence](./J/bridge_j_page.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../bridge_0/fqh_modular_monodromy.md) — dedicated page for Experiment 6B (bosonic Laughlin ν = 1/4 / U(1)₄ modular S, T matrices vs. K3 24-fiber monodromy)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./pre_root_hofstadter_kms.md) — standalone results page with embedded Hofstadter butterfly diagram, exact band tables, and full script source code
+- [\[040\] Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
+- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)
+- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
+- [\[036\] Ashtekar Variables and Self-Dual Connections](../../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
+- [\[032\] K3 Surface Analysis](../../research/minimal_surfaces/k3/k3_surface_analysis.md)
+- 📄 [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
+- 📄 [\[044\] Bridge B: V\_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
+- 📄 [\[044\] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
+- 📄 [\[044\] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+- 📄 [\[044\] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
+- 📄 [\[044\] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- 📄 [\[044\] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../G/bridge_g_page.md)
+- 📄 [\[044\] Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md)
+- 📄 [\[044\] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../I/bridge_i_page.md)
+- 📄 [\[044\] Bridge J: Magic Angle — Hypothesis on Emergent α\_n Sequence](../J/bridge_j_page.md)

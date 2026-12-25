@@ -1,6 +1,6 @@
 **Status:** Completed — First Clean Test (Zero Free Parameters Except External Twist Angle `θ`; `k3_bridge_g_twisted_bilayer.py`).  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F](../../F/bridge_f_page.md) · [Bridge F1](../../F/F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+**Parent / Reference:** [Bridge F](../../F/bridge_f_page.md) · [Bridge F1](../../F/F1/bridge_f1_page.md) · [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_0/fqh_modular_monodromy.md)
 
 ---
 
@@ -56,7 +56,7 @@ A minimal chiral Hamiltonian of two twisted layers of a hexagonal lattice was co
 
 > **Status: unverified working hypothesis. The monodromy of the elliptic K3 and the braid group `B₂₄` are NOT derived from the Hamiltonian of the twisted bilayer in this experiment.**
 
-- In the current test, the twisted bilayer gave the hexagonal torus `τ = e^{2πi/3}`, a flat band `C = ±1` with a `ϑ₁`-type zero, and the entropy `ln(2)` — but by itself it does not yet generate the 24 singular fibers `I₁`, the braid group `B₂₄`, and the Picard lattice `H²(K3, ℤ)` from [Pre-Bridge 0](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768).
+- In the current test, the twisted bilayer gave the hexagonal torus `τ = e^{2πi/3}`, a flat band `C = ±1` with a `ϑ₁`-type zero, and the entropy `ln(2)` — but by itself it does not yet generate the 24 singular fibers `I₁`, the braid group `B₂₄`, and the Picard lattice `H²(K3, ℤ)` from [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_0/fqh_modular_monodromy.md).
 - The question of whether a multilayer / interacting (fractional-Chern) realization of level `m = 4` (`U(1)₄`) can be obtained and its modular structure connected with the `B₂₄` monodromy of the elliptic K3 remains an open, unverified hypothesis for the next tests.
 
 ---
@@ -72,7 +72,7 @@ Full source code: [`k3_bridge_g_twisted_bilayer.py`](./k3_bridge_g_twisted_bilay
 - [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
 - [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md)
 - [Reference: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md)
-- [Pre-Bridge 0: FQH Modular SL(2, Z) Representation and K3 Monodromy](https://app.notion.com/p/43e90e851bce81babc54d77c13df4768)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bridge_0/fqh_modular_monodromy.md)
 - [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
 - [Bridge B: V_odd Galois Motive and Automorphic Form](../../B/bridge_b_page.md)
 - [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
@@ -80,5 +80,5 @@ Full source code: [`k3_bridge_g_twisted_bilayer.py`](./k3_bridge_g_twisted_bilay
 - [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../../E/bridge_e_page.md)
 - [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../../E/E3/bridge_e3_page.md)
 - [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../../E/E3/bridge_e3_analysis_page.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
-- [Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](https://app.notion.com/p/43e90e851bce81a28fc8f0f0db1de201)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../root/root_for_bridges.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../root/pre_root_hofstadter_kms.md)

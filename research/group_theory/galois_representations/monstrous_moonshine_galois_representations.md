@@ -49,7 +49,7 @@ The script `k3_moonshine_galois_modularity.py` computed exact `Tr(σ^k ∘ Frob_
 ### Script Source Code (`k3_moonshine_galois_modularity.py`)
 [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py)
 ## 4. Related Pages
-- [Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187) — `[043]` Root for Bridges, not yet migrated — continuation page (careful working hypothesis: Harper–Hofstadter Chern flat bands, FQH $\nu = 1/4$ modular data, and KMS thermodynamics)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../bridges/root/root_for_bridges.md) — Root for Bridges, continuation page (careful working hypothesis: Harper–Hofstadter Chern flat bands, FQH $\nu = 1/4$ modular data, and KMS thermodynamics)
 - [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md)
 - [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
 - [\[032\] K3 Surface Analysis](../../minimal_surfaces/k3/k3_surface_analysis.md)

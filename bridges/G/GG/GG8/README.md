@@ -19,4 +19,4 @@
 - Rotating Kerr analogue: [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
 - Empirical EHT benchmark (M87* and Sgr A*): [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)
 - 3D defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)
-- Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+- Root: [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../root/root_for_bridges.md)

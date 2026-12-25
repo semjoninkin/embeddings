@@ -62,7 +62,7 @@ Status: Thesis Bridge — Unverified Working Hypotheses (2D Planar Multi-Defect 
 - [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../G/GG/bridge_gg_page.md)
 - [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
 - [[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../G/bridge_g_page.md)
-- [[043] Root for Bridges: Flat Bands and Fractional Hall States via KMS](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../root/root_for_bridges.md)
 
 - [[044] Bridge I1: 2D Multi-Defect Configuration — Berry Braiding and Direct Level-4 KMS Test](I1/bridge_i1_page.md)
 

@@ -2,7 +2,13 @@
 
 Index of all bridge folders `A`–`J` inside `bridges/`. Links are relative to this file. Descriptions are taken from the `README.md` heading of each folder; the `_PARTIAL` and `_FAIL` tags in folder names are preserved.
 
-- [root_for_bridges.md](./root_for_bridges.md) — Root for Bridges: Flat Bands and Fractional Hall States via KMS
+## Foundation
+
+- [root/](./root/README.md) — Root for Bridges and Pre-Root
+  - [root/root_for_bridges.md](./root/root_for_bridges.md) — Root for Bridges: Flat Bands and Fractional Hall States via KMS (`[043]`)
+  - [root/pre_root_hofstadter_kms.md](./root/pre_root_hofstadter_kms.md) — Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison (`[042]`)
+- [bridge_0/](./bridge_0/README.md) — Pre-Bridge 0
+  - [bridge_0/fqh_modular_monodromy.md](./bridge_0/fqh_modular_monodromy.md) — FQH Modular SL(2, Z) Representation and K3 Monodromy (`[041]`)
 
 ## A–C
 
