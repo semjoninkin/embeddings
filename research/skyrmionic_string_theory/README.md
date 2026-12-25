@@ -2,7 +2,7 @@
 
 *Skyrmionic strings: elbow, windings and skyrmions.*
 
-This folder is nested inside [`../`](../README.md) (`hopfionic_string_theory/`, Hopfionic String Theory), the overarching framework in which radial skyrmions correspond to hopfions; skyrmionic string theory is a constituent, additional subtheory within that framework.
+This folder sits at the top level of [`research/`](../README.md), alongside [`../fully_faithful_embedding.md`](../fully_faithful_embedding.md) and [`../quasi_modular_forms/`](../quasi_modular_forms/README.md).
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string. The notes on the elbow are collected in [`chiral_bobber/`](./chiral_bobber/README.md).
 
@@ -29,13 +29,13 @@ The two Notion pages on the elbow from `[002] research`, `elbow` and `Elbow — 
 
 | File | Source (private `Notion` archive, `[002] research`) | Description |
 | --- | --- | --- |
-| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../../perfectoid_spaces/casson_handles/`](../../perfectoid_spaces/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
+| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles (`40890e85`) | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
 | [winding_chain.md](winding_chain.md) | Winding chain (`40890e85`) | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
 
 The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
 
-The notes on the sheath and on helicity and twisted Seifert surfaces have been moved to [`../../minimal_surfaces/`](../../minimal_surfaces/README.md).
+The notes on the sheath and on helicity and twisted Seifert surfaces have been moved to [`../minimal_surfaces/`](../minimal_surfaces/README.md).
 
 ## Subsections
 
@@ -44,16 +44,16 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ## Connection to Casson handles
 
-- [`../../perfectoid_spaces/casson_handles/handle_and_angle.md`](../../perfectoid_spaces/casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding and the elbow.
-- [`../../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md`](../../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles, the grammar that [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) realizes physically through skyrmions.
-- [`../../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md`](../../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
-- See [`../../perfectoid_spaces/casson_handles/`](../../perfectoid_spaces/casson_handles/README.md).
+- [`../perfectoid_spaces/casson_handles/handle_and_angle.md`](../perfectoid_spaces/casson_handles/handle_and_angle.md) — the handle and angle, including *Virtual crossing as a defect trace*; its context mentions the geometry of winding and the elbow.
+- [`../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md`](../perfectoid_spaces/casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles, the grammar that [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) realizes physically through skyrmions.
+- [`../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md`](../perfectoid_spaces/casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics as the grammar of the elbow.
+- See [`../perfectoid_spaces/casson_handles/`](../perfectoid_spaces/casson_handles/README.md).
 
 ## Related sections
 
-- [`../../semantic_spin_foam/`](../../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy; [`chiral_bobber/05_worldsheet_strings_monodromy.md`](chiral_bobber/05_worldsheet_strings_monodromy.md) describes the worldsheet as referring to counters and holes, semantic foam in analogy with spin foam in LQG.
+- [`../semantic_spin_foam/`](../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy; [`chiral_bobber/05_worldsheet_strings_monodromy.md`](chiral_bobber/05_worldsheet_strings_monodromy.md) describes the worldsheet as referring to counters and holes, semantic foam in analogy with spin foam in LQG.
 
-- [`../../majorana_particles/`](../../majorana_particles/README.md) — Majorana particles and anyons; the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of [`chiral_bobber/06_majorana_knot_quasiholes.md`](chiral_bobber/06_majorana_knot_quasiholes.md) have been moved to [`../../majorana_particles/majorana_knot_quasiholes.md`](../../majorana_particles/majorana_knot_quasiholes.md). Passing mentions of Majorana, the Majorana sign, anyons and the Kitaev code in [`chiral_bobber/01_core_idea_and_context.md`](chiral_bobber/01_core_idea_and_context.md), [`chiral_bobber/02_critique_and_literature.md`](chiral_bobber/02_critique_and_literature.md), [`chiral_bobber/03_horn_sphere.md`](chiral_bobber/03_horn_sphere.md), [`chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](chiral_bobber/07_chiral_bobber_bloch_point_sheath.md), [`winding_chain.md`](winding_chain.md) and [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) are kept intact, with cross-links there.
+- [`../majorana_particles/`](../majorana_particles/README.md) — Majorana particles and anyons; the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of [`chiral_bobber/06_majorana_knot_quasiholes.md`](chiral_bobber/06_majorana_knot_quasiholes.md) have been moved to [`../majorana_particles/majorana_knot_quasiholes.md`](../majorana_particles/majorana_knot_quasiholes.md). Passing mentions of Majorana, the Majorana sign, anyons and the Kitaev code in [`chiral_bobber/01_core_idea_and_context.md`](chiral_bobber/01_core_idea_and_context.md), [`chiral_bobber/02_critique_and_literature.md`](chiral_bobber/02_critique_and_literature.md), [`chiral_bobber/03_horn_sphere.md`](chiral_bobber/03_horn_sphere.md), [`chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](chiral_bobber/07_chiral_bobber_bloch_point_sheath.md), [`winding_chain.md`](winding_chain.md) and [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) are kept intact, with cross-links there.
 
 ## Names
 

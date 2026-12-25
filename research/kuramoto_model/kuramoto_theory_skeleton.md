@@ -57,7 +57,7 @@ Fluctuations of order $1/\sqrt{N}$ smear the threshold. For $N = 100$ it is roug
 
 ## Cross-References
 
-- **Skyrmionic M-theory — draft** (`[033]` in the private `semjoninkin/Notion` archive, pending migration; see also [`../hopfionic_string_theory/skyrmionic_string_theory/README.md`](../hopfionic_string_theory/skyrmionic_string_theory/README.md)): notes that the way spaces twist is dictated by the phase shift from the Kuramoto model.
+- **Skyrmionic M-theory — draft** (`[033]` in the private `semjoninkin/Notion` archive, pending migration; see also [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md)): notes that the way spaces twist is dictated by the phase shift from the Kuramoto model.
 - Follow-up note to discuss: **chimera states** and their relation to the phase shift.
 - [`./kuramoto_compilation.md`](./kuramoto_compilation.md) — full Kuramoto compilation and route to K-theory (`[001]`).
 - [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (`[002] research`).

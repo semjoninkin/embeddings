@@ -25,4 +25,4 @@ A Bloch point is not a defect and not a hole, but the place where the tube flips
 In the work of Zhao–Yan–Dong (arXiv:2607.04266), the bobber and the skyrmion string are held at a fixed distance R, and around both objects there are non-axisymmetric outer distortion sheaths. Bonding occurs not when the cores themselves attract, but when these two sheaths join into a bridge.
 That is, one tube goes around another tube — this is additional geometry around the core, also tubular. This is exactly what is seen in the elbow picture: two ropes, one of which winds around the other.
 
-The mentions of Majoranas and non-Abelian statistics above are kept here as part of the notes on the chiral bobber. Notes on Majorana particles and anyons are collected in [`../../../majorana_particles/`](../../../majorana_particles/README.md).
+The mentions of Majoranas and non-Abelian statistics above are kept here as part of the notes on the chiral bobber. Notes on Majorana particles and anyons are collected in [`../../majorana_particles/`](../../majorana_particles/README.md).

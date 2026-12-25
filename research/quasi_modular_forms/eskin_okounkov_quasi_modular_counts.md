@@ -70,7 +70,7 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 
 The following three terms remain open working renderings and are not finalized:
 
-- **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
+- **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
 - **ladder of fractionings** *(open — not finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and how the cylinder is sliced into filling fractions. Candidate renderings to evaluate later include `fractional ladder` and `Farey dissection ladder`.
 - **tunneling** *(open — replaces `synthesis`)*: working rendering for the original Russian term denoting gluing; specifically refers to **tunneling** in the pillowcase-cover framework.
 
@@ -79,5 +79,5 @@ The following three terms remain open working renderings and are not finalized:
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./pillowcases_and_quasi_modular_forms.md`](./pillowcases_and_quasi_modular_forms.md) — pillowcases and quasi-modular forms, from the diary entry of 29 October 2026.
 - [`../fully_faithful_embedding.md`](../fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
-- [`../README.md`](../README.md) — `hopfionic_string_theory/` overview.
-- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).
+- [`../README.md`](../README.md) — top-level `research/` index.
+- [`../virtual_reflection_theory/README.md`](../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).

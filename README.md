@@ -6,7 +6,7 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 
 ## Structure rule
 
-- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes copied from Notion, starting with [research/hopfionic_string_theory/](research/hopfionic_string_theory/README.md). Apart from `bridges/` and `research/`, the root contains only `README.md`, `LICENSE`, `requirements.txt` and `.gitignore`.
+- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes copied from Notion, starting with [research/fully_faithful_embedding.md](research/fully_faithful_embedding.md). Apart from `bridges/` and `research/`, the root contains only `README.md`, `LICENSE`, `requirements.txt` and `.gitignore`.
 - Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `bridges/J/`; `GG` — in `bridges/G/`, `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
@@ -97,14 +97,14 @@ embeddings/
         └── JXZ_FAIL/               Bridge JXZ [Failed]
             └── JXZ1_FAIL/
 └── research/
-    ├── hopfionic_string_theory/
-    │   ├── skyrmionic_string_theory/
-    │   │   ├── chiral_bobber/
-    │   │   └── brane_structure/
-    │   └── quasi_modular_forms/
+    ├── fully_faithful_embedding.md
+    ├── skyrmionic_string_theory/
+    │   ├── chiral_bobber/
+    │   └── brane_structure/
     ├── kms_states/
     │   └── landau_levels/
     ├── minimal_surfaces/
+    ├── quasi_modular_forms/
     ├── motivic_homotopy_theory/
     ├── kuramoto_model/
     ├── holographic_principle/
@@ -124,7 +124,7 @@ embeddings/
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
 
-- [research/README.md](research/README.md) — index of research notes; [research/hopfionic_string_theory/README.md](research/hopfionic_string_theory/README.md) — hopfionic string theory, the overarching framework (radial skyrmions correspond to hopfions), containing [research/hopfionic_string_theory/skyrmionic_string_theory/README.md](research/hopfionic_string_theory/skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), with the subsection `brane_structure/` (the D4–NS5 brane configuration): the two Notion elbow pages, split into thematic files with no loss of text.
+- [research/README.md](research/README.md) — index of research notes; [research/fully_faithful_embedding.md](research/fully_faithful_embedding.md) — fully faithful embedding, at the root of `research/`; [research/skyrmionic_string_theory/README.md](research/skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), with the subsection `brane_structure/` (the D4–NS5 brane configuration): the two Notion elbow pages, split into thematic files with no loss of text.
 
 ## Installation and running
 
