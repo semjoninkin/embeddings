@@ -22,4 +22,7 @@ Majorana: Kitaev, Phys.-Usp. 44, 131 (2001) (m); Ivanov, PRL 86, 268 (2001) (m);
 **A rigorous version of your note, if you want to assemble it:** half-turn ↔ double covering (spinor/metaplectic/√z with angle 4π) ↔ Majorana sign under a 2π winding ↔ cone charge (θ−2π)/2π = order of the zero of ω ↔ quasimodular count of such surfaces (Eskin–Okounkov). Each link is real mathematics. Skyrmions and the “little packet” do not enter this chain.
 I only read both pages and changed nothing. And a correction to block 2 in the note itself: it says “a whole fermion acquires 2π upon exchange” — this is the main error in the numbers.
 
+
+The mentions of Majorana and the Majorana sign above are kept here as part of the critique of the elbow note. Notes on Majorana particles and anyons are collected in [`../majorana_particles/`](../majorana_particles/README.md).
+
 ==================

@@ -23,3 +23,5 @@
 ## Open question
 
 - Does the grammar predict which skyrmion configurations (bobbers, coupling to a string) are realizable experimentally?
+
+The mentions of Kitaev codes and anyons above are kept here as part of the notes on skyrmions and the grammar of handles. Notes on Majorana particles, anyons and the Kitaev code are collected in [`../majorana_particles/`](../majorana_particles/README.md).

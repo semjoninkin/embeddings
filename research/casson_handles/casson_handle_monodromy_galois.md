@@ -5,22 +5,7 @@
 The section “Clarifications on E₇½ and the theta correspondence” has been moved to [`../galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).
 
 
-## Kitaev and the braid group
-
-- ✅ Worldlines of anyons in the plane form a braid; the statistics is a representation of the braid group (one-dimensional — abelian, multidimensional — non-abelian). A qubit is stored in the fusion space; braiding = a unitary gate, depending only on the topology (Kitaev 2006).
-- ✅ The toric code is abelian; in the same 1997 paper — the non-abelian quantum double D(G); for S₅ universality is claimed (with measurements); the non-solvability of the group is important.
-- ✅ A modular tensor category is the “algebraic core of TQFT” (Kitaev 2006, App. E).
-- ✅ Universality of Fibonacci anyons — Freedman–Larsen–Wang, not Kitaev. Topological quantum computation = BQP, i.e. computable (FKW, FKLW).
-- ✅ Monodromy in Kitaev is only on the boundary: the monodromy of boundary correlators coincides with the braiding of anyons.
-- ✅ 4-manifolds: Freedman–Kitaev–Nayak–Slingerland–Walker–Wang (2005) — unitary TQFTs do not distinguish smoothly s-cobordant 4-manifolds; Casson techniques appear there only in the proof. TQFTs are “blind” to exoticness.
-- ✅ Closest to GL(2) over finite fields is not Kitaev, but Ng–Schauenburg and Dong–Lin–Ng: the SL(2,ℤ) representation of a modular category factors through SL(2,ℤ/Nℤ) and has Galois symmetry.
-
-### Comparison with my chain
-
-- In common: representations of braid groups and mapping class groups, monodromy, finite groups.
-- Differences: Kitaev has no arithmetic (the word “Galois” does not occur in the 2006 paper), no Casson handles as an object, no Donaldson/Seiberg–Witten gauge theories. Kitaev’s goal is computation in BQP; mine is the non-computable domain. FKW even deliberately exclude TQFTs with non-computable numbers.
-- ❌ The term “topological post-computation” is not found in mathematics; no works by Kitaev/Freedman on hypercomputation on TQFTs were found.
-- 🌀 A possible bridge to the literature: finite images of representations of SL(2,ℤ) and braid groups + the Galois action on modular data (not Kitaev).
+The section “Kitaev and the braid group” has been moved to [`../majorana_particles/kitaev_and_the_braid_group.md`](../majorana_particles/kitaev_and_the_braid_group.md).
 
 ## SL(2,ℤ), surgery, and finite fields
 

@@ -42,7 +42,7 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 | [03_horn_sphere.md](03_horn_sphere.md) | 38–55 | `## Horn sphere`, `## Horn sphere (mathematical object)` | both pages |
 | [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orienting covering`, `## Minimal surfaces and holomorphic functions` | both pages |
 | [05_worldsheet_strings_monodromy.md](05_worldsheet_strings_monodromy.md) | 73–89 | `## Worldsheet and Feynman diagrams`, `## String theory`, `## Monodromy` | both pages |
-| [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | 90–135 | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point` | both pages (in `elbow` there are two extra blank lines before `## Quasiholes…`) |
+| [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | 90–135 | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point` | both pages (in `elbow` there are two extra blank lines before `## Quasiholes…`); these sections have been moved to [`../majorana_particles/majorana_knot_quasiholes.md`](../majorana_particles/majorana_knot_quasiholes.md), and the file keeps a cross-link there |
 | [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
 | [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
 
@@ -72,6 +72,8 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 ## Related sections
 
 - [`../semantic_spin_foam/`](../semantic_spin_foam/README.md) — semantic spin foam, percolation and transitivity of monodromy; [`05_worldsheet_strings_monodromy.md`](05_worldsheet_strings_monodromy.md) describes the worldsheet as referring to counters and holes, semantic foam in analogy with spin foam in LQG.
+
+- [`../majorana_particles/`](../majorana_particles/README.md) — Majorana particles and anyons; the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of [`06_majorana_knot_quasiholes.md`](06_majorana_knot_quasiholes.md) have been moved to [`../majorana_particles/majorana_knot_quasiholes.md`](../majorana_particles/majorana_knot_quasiholes.md). Passing mentions of Majorana, the Majorana sign, anyons and the Kitaev code in [`01_core_idea_and_context.md`](01_core_idea_and_context.md), [`02_critique_and_literature.md`](02_critique_and_literature.md), [`03_horn_sphere.md`](03_horn_sphere.md), [`07_chiral_bobber_bloch_point_sheath.md`](07_chiral_bobber_bloch_point_sheath.md), [`winding_chain.md`](winding_chain.md) and [`skyrmions_grammar_of_handles.md`](skyrmions_grammar_of_handles.md) are kept intact, with cross-links there.
 
 ## Names
 

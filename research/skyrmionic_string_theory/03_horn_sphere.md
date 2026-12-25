@@ -16,3 +16,5 @@ Connection with knots: the horns on the sphere can be seen as knots, and these c
 - [Exotic sphere — Milnor’s exotic sphere](https://en.wikipedia.org/wiki/Exotic_sphere)
 - [Milnor, «On manifolds homeomorphic to the 7-sphere», Annals of Mathematics 64 (1956)](https://doi.org/10.2307/1969983)
 
+
+The mention of the Majorana sign above is kept here as part of the horn sphere chain. Notes on Majorana particles and anyons are collected in [`../majorana_particles/`](../majorana_particles/README.md).
