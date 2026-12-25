@@ -109,7 +109,9 @@ embeddings/
     ├── kuramoto_model/
     ├── holographic_principle/
     ├── exceptional_points/
-    ├── semantic_spin_foam/
+    ├── lqg/
+    │   ├── self_dual_gravity/
+    │   └── semantic_spin_foam/
     ├── majorana_particles/
     ├── group_theory/
     │   ├── galois_representations/

@@ -53,4 +53,4 @@ The script `k3_moonshine_galois_modularity.py` computed exact `Tr(σ^k ∘ Frob_
 - [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md)
 - [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
 - [\[032\] K3 Surface Analysis](../../minimal_surfaces/k3/k3_surface_analysis.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](https://app.notion.com/p/43c90e851bce81cd9dc9c261cdc3c079) — not yet migrated
+- [\[036\] Ashtekar Variables and Self-Dual Connections](../../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md)

@@ -84,4 +84,4 @@ The script `k3_thom_picard_gram.py` verified Working Hypothesis 4 using exact ra
 - [Monstrous Moonshine to Galois Representations](../group_theory/galois_representations/monstrous_moonshine_galois_representations.md) — continuation page (Working Hypothesis 5: Borcherds products, Kudla–Millson modular forms, and weight-3 modularity of $V_{\text{odd}}$) — `[040]`.
 - [\[038\] Frobenius Traces and Lefschetz Formula on K3](../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
 - [\[032\] K3 Surface Analysis](../minimal_surfaces/k3/k3_surface_analysis.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](https://app.notion.com/p/43c90e851bce81cd9dc9c261cdc3c079) — not yet migrated.
+- [\[036\] Ashtekar Variables and Self-Dual Connections](../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md)

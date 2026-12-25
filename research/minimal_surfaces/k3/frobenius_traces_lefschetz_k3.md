@@ -10,7 +10,7 @@ Here we compute the actual arithmetic Frobenius traces on the étale cohomology 
 ```
 y^2 = x^3 + (t^8 - 1) x + t^12
 ```
-over finite fields 𝔽\_p. These real Frobenius traces are the starting point for studying the Galois representation on H²\_ét, its local Euler factors, and the bridge to KMS states noted in section «4. Dark energy, KMS states and solitons» on [\[036\] Ashtekar Variables and Self-Dual Connections](https://app.notion.com/p/43c90e851bce81cd9dc9c261cdc3c079).
+over finite fields 𝔽\_p. These real Frobenius traces are the starting point for studying the Galois representation on H²\_ét, its local Euler factors, and the bridge to KMS states noted in section «4. Dark energy, KMS states and solitons» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../lqg/self_dual_gravity/ashtekar_variables_self_dual_connections.md).
 ## 2. Two Theorems of Lefschetz
 Two distinct theorems of Lefschetz enter this calculation:
 - **Grothendieck–Lefschetz Trace Formula** (the formula used directly in the script). For a smooth projective variety X over 𝔽\_p, the number of 𝔽\_p-points equals the alternating sum of Frobenius traces on étale cohomology. For a K3 surface, with Betti numbers \[1, 0, 22, 0, 1\], this gives:
