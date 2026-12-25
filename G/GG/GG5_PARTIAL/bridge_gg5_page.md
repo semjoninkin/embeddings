@@ -85,7 +85,7 @@ Run completed after the user's explicit green light (exit code 0, single run, sc
 
 ## 6. Results
 
-**Run:** `python3 G/GG/GG5/k3_bridge_gg5_kerr.py --run`, executed once after the user's explicit green light, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
+**Run:** `python3 G/GG/GG5_PARTIAL/k3_bridge_gg5_kerr.py --run`, executed once after the user's explicit green light, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
 
 **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); all 13 pre-registered checks are `True`.
 

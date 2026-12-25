@@ -37,7 +37,7 @@ Caveats: the Block 1 metric check fails only on the strict pre-registered tolera
 - Parent: [Bridge GG](../bridge_gg_page.md)
 - Earlier experiments: [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) · [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md)
 - Predecessor: [Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)
-- Rotating extension: [Bridge GG5](../GG5/bridge_gg5_page.md)
+- Rotating extension: [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
 - Defect lattice: [Bridge GG7](../GG7_FAIL/bridge_gg7_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - EHT comparison: [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)
