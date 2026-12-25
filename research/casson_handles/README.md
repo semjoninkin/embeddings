@@ -12,7 +12,6 @@ The original Russian Notion pages remain archived in the private `semjoninkin/No
 | [`handle_and_angle.md`](./handle_and_angle.md) | Handle and angle (`40890e85`) | Virtual crossing as a defect trace (section 1); the angle as a projection of what passed through the handle; the break of continuity as an artifact of the viewpoint; the horn sphere; context |
 | [`casson_tower_exotic_r4.md`](./casson_tower_exotic_r4.md) | Handles, the Casson tower, and exotic R⁴ — brief notes (`40990e85`) | Knot 9₄₆; Gompf’s construction; the Casson handle as an infinite tower; handles and smoothness; L-space conjecture; physical associations; open problems; uncertainty principle |
 | [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md) | Gompf, exotic R⁴, and concordance, October 30, 2026 (`40990e85`) | Gompf’s theorem, the failure of the Whitney trick in 4D and Freedman’s Casson-handle workaround, concordance, current research |
-| [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) | KMS states and p-adic structures (`40990e85`) | Bost–Connes KMS states, Bruhat–Tits tree, arithmetic topology, Witt vectors, Ricci flow on Coxeter complexes; section 10 (Whitney trick, slice knots, monodromy; Freedman’s Casson handles) and section 11 (Gompf summary) |
 | [`casson_handle_monodromy_galois.md`](./casson_handle_monodromy_galois.md) | Monodromy of Casson handles and Galois representations (`40a90e85`) | E₇½ and the theta correspondence, Kitaev and the braid group, SL(2,ℤ) and finite fields, PGSp₆, Eskin–Okounkov and Teichmüller curves, the minimal-orbit hypothesis, the decomposition of 190, searches on topological trapping, exotic R⁴, FQHE, Whitney stratification, YBE, and Landau levels |
 | [`symbolic_dynamics_of_handles.md`](./symbolic_dynamics_of_handles.md) | Symbolic dynamics of handles (`40890e85`) | Symbolic dynamics as the grammar of the elbow; Schottky groups and the Farey diagram; the cone field; open question |
 | [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) | Theta function and the grammar of handles (`40890e85`) | Theta function, lattice, and handles; transfer operator and Perron–Frobenius; symbolic dynamics as the language of handles; Schottky and the cone field |
@@ -37,3 +36,7 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 - Other Notion pages explicitly mentioning `Semantic Tension`:
   - `[018] Virtual Reflection` — conspectus (2 mentions)
   - `[019] Virtual Reflection` — conspectus v2 (2 mentions)
+
+## KMS states
+
+The page “KMS states and p-adic structures” has been moved to [`../kms_states/kms_states_p_adic_structures.md`](../kms_states/kms_states_p_adic_structures.md). It stays connected to Casson handles through section 10 (the Whitney trick fails in dimension four; Freedman’s workaround is the Casson handle) and section 11 (Gompf, exotic R⁴ and concordance; see [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md)). See [`../kms_states/`](../kms_states/README.md).

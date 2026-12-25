@@ -98,7 +98,8 @@ embeddings/
             └── JXZ1/
 └── research/
     ├── elbow/
-    └── casson_handles/
+    ├── casson_handles/
+    └── kms_states/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.

@@ -1,0 +1,34 @@
+# KMS states
+
+Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), and the literature check on the Hawking flux, KMS states and Landau levels.
+
+The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+
+## Files
+
+| File | Source (private `Notion` archive, `[002] research`) | Description |
+| --- | --- | --- |
+| [`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) | KMS states and p-adic structures (`40990e85`), moved here from [`../casson_handles/`](../casson_handles/README.md) | Bost–Connes KMS states, Bruhat–Tits tree, dihedral groups as kaleidoscopes, Bourdon’s formula, arithmetic topology, Witt vectors, own scheme, Ricci flow on Coxeter complexes; section 10 (Whitney trick, slice knots, monodromy; Freedman’s Casson handles) and section 11 (Gompf summary) |
+| [`kms_energy_states.md`](./kms_energy_states.md) | KMS energy states (`40a90e85`) | Check of claims about KMS states and the energy of operations (31.10.2026): definition and formula of the KMS condition, generator of the dynamics, “cost of an operation”, negative energy and passivity, connection with Landau levels, sources; pairwise connections of the Hawking flux, KMS and Landau levels; surface gravity, minimal surfaces and dynamics; Wilson loops, Landau levels and thermal states |
+| [`hawking_flux_kms_landau_levels.md`](./hawking_flux_kms_landau_levels.md) | Hawking flux, KMS, Landau levels (`40a90e85`) | Literature check (31.10.2026): Hawking flux as a flux of negative energy, KMS states on the horizon, formalization of the flux (modular/KMS dynamics vs “parallel transport”), Landau levels near the horizon, Landau levels and KMS, all three together |
+
+Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+
+## Connection to Casson handles
+
+[`kms_states_p_adic_structures.md`](./kms_states_p_adic_structures.md) connects KMS states with [`../casson_handles/`](../casson_handles/README.md) through section 10, “Whitney trick, slice knots, and monodromy”: in dimension four the Whitney trick breaks down, and Freedman bypassed this topologically with **Casson handles**. Section 11 summarizes Gompf, exotic R⁴ and concordance, which is kept in [`../casson_handles/gompf_exotic_r4_concordance.md`](../casson_handles/gompf_exotic_r4_concordance.md).
+
+## Bridge experiments
+
+KMS states also appear in the bridge experiments; see the [bridges table of contents](../../bridges/TABLE_OF_CONTENTS.md).
+
+## Related Notion pages (not transferred)
+
+Other Notion pages outside `[002] research` concern KMS states and have not yet been transferred:
+
+- `[027]` KMS states: Landau levels and Virasoro
+- `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
+- `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison
+- `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS
+
+Inside `[002] research`, “Motive as a process” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is not included here.
