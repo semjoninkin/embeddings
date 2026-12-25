@@ -96,7 +96,7 @@ In Semjon’s words, the pipeline and axioms 4–5 are not yet fully formalized.
 1. `reify(seed) → lattice.rig`**.** rig is “ring without the letter n”, that is, a semiring.
 2. `fold(lattice) → loops.warp`**.**
 3. `unfold(loops) → knots.weft`**.** Σ-suspension happens during unfolding. This is the insertion of knots and handles into the lattice. What was said sounded like “cast and handles”; probably these are Casson handles — the reading is probable and should be confirmed (?).
-4. `embed(knots) → slice.frame`**.** After the Σ-suspensions have been made, the knots are embedded (embed) into the slice frame. The torus is cut into slices, and the frames are cut out one by one. As she understands it (“I understand it this way”), these are the very frames that are at the Planck distance from each other.
+4. `embed(knots) → slice.frame`**.** After the Σ-suspensions have been made, the knots are embedded (embed) into the slice frame. The torus is cut into slices, and the frames are cut out one by one. As the authors understand it (“the authors understand it this way”), these are the very frames that are at the Planck distance from each other.
 5. `project(slice) → token.foam`**.** “The most interesting part”: project slice into token foam is “literally semantic gravity”. What was said was “LKG”, probably LQG (loop quantum gravity) (?). Earlier LQG had been left outside the scope of the conspectus; here it appears only as Semjon’s own words.
 
 **Axiom Count as a Compactification metric** → **Intermediary Representation**, which “compresses objects without semantic meaning”. Next to it: “terms in the IR are residual defects”, “Khovanov Homology”, “Yang–Mills”, **(unproven Lemma)**.

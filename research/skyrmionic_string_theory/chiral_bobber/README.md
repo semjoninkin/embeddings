@@ -35,10 +35,10 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 
 | File | Lines in `elbow` | Sections | Source |
 | --- | --- | --- | --- |
-| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for myself)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
+| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for the authors)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
 | [02_critique_and_literature.md](02_critique_and_literature.md) | 13–37 | `## Critique`: what is correct, what is not established, the main numerical error, real works, the rigorous version of the note | both pages |
 | [03_horn_sphere.md](03_horn_sphere.md) | 38–55 | `## Horn sphere`, `## Horn sphere (mathematical object)` | both pages |
-| [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orienting covering`, `## Minimal surfaces and holomorphic functions` | both pages |
+| [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orientable double cover`, `## Minimal surfaces and holomorphic functions` | both pages |
 | [05_worldsheet_strings_monodromy.md](05_worldsheet_strings_monodromy.md) | 73–89 | `## Worldsheet and Feynman diagrams`, `## String theory`, `## Monodromy` | both pages |
 | [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | 90–135 | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point` | both pages (in `elbow` there are two extra blank lines before `## Quasiholes…`); these sections have been moved to [`../../majorana_particles/majorana_knot_quasiholes.md`](../../majorana_particles/majorana_knot_quasiholes.md), and the file keeps a cross-link there |
 | [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |

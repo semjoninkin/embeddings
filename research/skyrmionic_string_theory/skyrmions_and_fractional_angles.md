@@ -1,7 +1,7 @@
 # Skyrmions and fractional angles
 
 (unverified note)
-**This is an unverified hypothesis of the author, not established mathematics.**
+**This is an unverified hypothesis of the authors, not established mathematics.**
 ## Bobbers (Zhao’s work)
 - The phase of the helix on the surface of the bobber controls everything: repulsion, a local minimum, or bonding with the string.
 - A testable prediction: a phase shift of 180° flips bonding into repulsion; this should be visible in Lorentz microscopy.

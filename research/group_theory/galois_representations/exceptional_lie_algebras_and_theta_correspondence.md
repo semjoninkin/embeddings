@@ -24,14 +24,14 @@
 > - 133 = E7 (Lie algebra), obtained from Deligne’s formula at λ = −1/3.
 > - 56 = the fundamental representation of E7.
 > - 1 = the trivial (scalar) representation.
-> - 133 + 56 + 1 = 190 = E7.5 (the intermediate structure of Landsberg–Manivel, not a simple Lie algebra).
+> - 133 + 56 + 1 = 190 = E₇½ (the intermediate structure of Landsberg–Manivel, not a simple Lie algebra).
 >
 > **Where 56 comes from (unverified):** E7 has 126 roots, divided into two halves of 63; the weights of the fundamental representation are these 63 plus the zero weight = 64. 56 = 64 − 8, where 8 is the dimension of the subgroup D7, subtracted as “extra” directions.
 
 ### Established
 
 - ✅ 133 = dim E7; at λ = −1/3 (h∨ = 18) Deligne’s formula gives 133.
-- ✅ 190 = dim E7.5 from Deligne’s formula at λ = −1/4; in Landsberg–Manivel, as an E7-module, E7.5 = 133 + 56 + 1 (consistent with standard facts).
+- ✅ 190 = dim E₇½ from Deligne’s formula at λ = −1/4; in Landsberg–Manivel, as an E7-module, E₇½ = 133 + 56 + 1 (consistent with standard facts).
 - ✅ Gross–Savin: the theta correspondence inside E7 as the dual pair G₂ × PGSp₆ (dim PGSp₆ = 21).
 
 ### ⚠️ Diverges from standard facts (to be checked)

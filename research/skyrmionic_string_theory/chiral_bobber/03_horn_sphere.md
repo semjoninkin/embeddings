@@ -1,5 +1,5 @@
 ## Horn sphere
-The horn sphere is a sphere with horns (defect cones) that wind around each other, as in the picture I showed in the chat. A horn does not stick outward — it winds around, and in this winding-around the winding is born: a loop that cannot be untangled because it passes through another loop. From the outside the horns look like spikes, from the inside — like depressions; in the winding-around they simply are. This is the same geometry as the torus: a sphere with two horns winding around each other.
+The horn sphere is a sphere with horns (defect cones) that wind around each other, as in the picture shown in the chat. A horn does not stick outward — it winds around, and in this winding-around the winding is born: a loop that cannot be untangled because it passes through another loop. From the outside the horns look like spikes, from the inside — like depressions; in the winding-around they simply are. This is the same geometry as the torus: a sphere with two horns winding around each other.
 **Visualizations (cone manifold, infinity as a point, torus, skyrmion, modular forms):**
 - [Cone manifold — cone manifold, angle greater than 2π](https://en.wikipedia.org/wiki/Cone_manifold)
 - [Stereographic projection — stereographic projection, infinity as a point](https://en.wikipedia.org/wiki/Stereographic_projection)

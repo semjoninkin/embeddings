@@ -12,7 +12,7 @@ A fundamental domain is a gluing of pieces. In the Farey diagram, neighboring fr
 
 ## 3. The cone field as a direction without a metric
 
-**Unverified hypothesis of the author.**
+**Unverified hypothesis of the authors.**
 
 Cones instead of spheres. Perron–Frobenius gives a dominant direction to which everything collapses. The elbow is a cone with an angle greater than 2π, and “summation to zero” is the collapse to the dominant direction.
 

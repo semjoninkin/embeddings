@@ -1,6 +1,6 @@
 # Bubble counter
 
-*(unverified note)* Working hypothesis: the bubble counter in my model and the counter of conformations of a polymer chain in Bianchi (“Black Hole Entropy, Loop Gravity, and Polymer Physics”, 2010, `arXiv:1011.5628`) are presumably representations of one and the same mathematical object: both count the shapes of the tessellation, not its contents. The isomorphism is not proved; this is an assumption.
+*(unverified note)* Working hypothesis: the bubble counter in the authors’ model and the counter of conformations of a polymer chain in Bianchi (“Black Hole Entropy, Loop Gravity, and Polymer Physics”, 2010, `arXiv:1011.5628`) are presumably representations of one and the same mathematical object: both count the shapes of the tessellation, not its contents. The isomorphism is not proved; this is an assumption.
 
 ## Tessellation on the other side of the fiber
 

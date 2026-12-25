@@ -2,7 +2,7 @@
 
 *(unverified note)*
 
-**Working note. This is an unverified hypothesis of the author, not proved mathematics.**
+**Working note. This is an unverified hypothesis of the authors, not proved mathematics.**
 
 ## 1. The skyrmion is a topological defect
 
