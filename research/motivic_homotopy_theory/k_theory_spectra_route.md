@@ -8,7 +8,7 @@ The KU spectrum is not an instrument but a sequence of spaces BU×Z with arrows 
 
 ## Four-step route
 
-1. **Winding numbers on cell complexes** (Bačić–Schaub–Kurths–Witthaut) — these are classes in K₁(Tⁿ) = H₁(S¹). Every locked cycle is an element of the group.
+1. **Winding numbers on cell complexes** (Bačić–Schaub–Kurths–Witthaut) — these are classes in K₁(Tⁿ) = H₁(S¹). Every trapped cycle is an element of the group.
 2. **Dirac operator on the phase configuration space** — index = sum of winding numbers; by Atiyah–Singer, the index = the Chern character in K-theory.
 3. **K-groups of bundles over the torus → Chern numbers** — exactly what Bastidas 2024 has in Floquet phases.
 4. **Bott periodicity**: K₁ → K₀, then spectra and motivic motives; a bridge to the cohesive HoTT of Schreiber–Shulman (already in Data References).
