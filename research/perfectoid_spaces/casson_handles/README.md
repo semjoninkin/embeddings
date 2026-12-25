@@ -47,3 +47,7 @@ The page “KMS states and p-adic structures” has been moved to [`../kms_state
 
 - [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Notion conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
 - [`../README.md`](../README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
+
+## Low-dimensional topology
+
+Exotic phenomena in dimension 4 (exotic ℝ⁴, slice and ribbon knots, braid groups, the Jones polynomial and Chern–Simons theory) are collected in [`../../low_dimensional_topology/`](../../low_dimensional_topology/README.md): see [exotic phenomena in dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) (`[025]`), connected with the Casson tower and exotic R⁴ in [`casson_tower_exotic_r4.md`](./casson_tower_exotic_r4.md).
