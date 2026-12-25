@@ -11,12 +11,13 @@ Hypothesis: In Type IIA string theory, a configuration of D4-branes and NS5-bran
 > 🧪 Testable step: take one simple knot (for example, the figure-eight knot). Compute its invariant directly. Compute the same invariant through a sequence of Kan extensions. Compare the numbers. If they coincide, the hypothesis that the invariant can be recovered through Kan extensions is confirmed on this example. If they do not coincide, the hypothesis is false. This is a concrete test, not a feeling.
 > Clarification a) The invariant is the Jones polynomial of the figure-eight knot: t^2 - t + 1 - t^(-1) + t^(-2).
 > Clarification b) Between which categories and along which functor the Kan extensions are taken is an open question, to be clarified.
+> Working hypothesis (25 December 2026): the Kan extensions for the figure-eight knot Jones-polynomial test are taken via the Yoneda lemma — right Kan extensions as ends (co-Yoneda), left Kan extensions as coends — with left and right adjunctions between categories of knots/tangles (building right adjoints via right Kan extensions), so that the testable step can be made concrete.
 The real is an invariant: what is common to both sheets of the double covering (Eskin–Okounkov) and survives the passage between them. Not one sheet and not the other, but their intersection. Consequence: a topological type signature is a way to see this common part.
 ## Eskin–Okounkov
 > 🛏️ Eskin–Okounkov, “Pillowcases and quasimodular forms” (arXiv:math/0505545) — the reference was added as the sixth item.
 > A pillowcase is literally a pillow: a torus folded in half. The double covering is obtained when one takes two copies and glues them along the cuts. In Eskin–Okounkov, the monodromy of a branched covering generates quasi-modular forms: the rotation on going around a defect becomes a number that can be computed.
 > Connection with the testable step: the invariant is what the monodromy leaves after all the traversals. This is exactly the testable step in their language.
-> Important note: “the intersection of the two sheets” is an interpretation from our conversation, not a statement of Eskin–Okounkov. Their work is about branched coverings and quasi-modular forms, not about D4–NS5 branes.
+> Important note: “the intersection of the two sheets” is an interpretation from the authors’ conversation, not a statement of Eskin–Okounkov. Their work is about branched coverings and quasi-modular forms, not about D4–NS5 branes.
 ## References
 1. Witten, Edward. “Fivebranes and Knots”. arXiv:1101.3216. (On a cobordism between knots as an argument for the physical meaning of Khovanov homology; D4-branes between NS5-branes become, upon lifting to M-theory, a single M5-brane on the holomorphic Seiberg–Witten curve.)
 2. Ooguri, Hirosi; Vafa, Cumrun. “Knot Invariants and Topological Strings”. arXiv:hep-th/9912123. (Knot invariants from topological strings.)
