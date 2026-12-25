@@ -48,7 +48,22 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 - Motivic homotopy theory — a speculative line via $\mathbb{F}_1$ and tropical geometry. Voevodsky built it for algebraic geometry; there is no direct bridge to synchronization.
 - Cohesive HoTT by Schreiber–Shulman (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) — already in `[000] Data References`. This is a hint toward a motive, not a theorem.
 
-## 6. Cross-References
+## 6. References
+
+*Additional Kuramoto review and synchronization-topology references consolidated from `[000] Data References` (`3f690e85`); papers already cited in Sections 2–5 are not duplicated here.*
+
+- [Synchronization of Heterogeneous Kuramoto Oscillators with Arbitrary Topology](https://arxiv.org/abs/1410.7448) — `arXiv:1410.7448`, Gushchin, Mallada, Tang. Positively invariant sets; computational-analytical bounds exploiting topology.
+- [Sufficiently dense Kuramoto networks are globally synchronizing](https://arxiv.org/abs/2105.11406) — `arXiv:2105.11406`, Kassabov, Strogatz, Townsend. Connectivity threshold $\mu_c \le 0.75$; global synchronization regardless of wiring.
+- [Synchronisation Properties of Trees in the Kuramoto Model](https://arxiv.org/abs/1210.1273) — `arXiv:1210.1273`, Dekker, Taylor. Closed-form critical coupling for trees.
+- [Synchronization of Kuramoto Oscillators via Cutset Projections](https://arxiv.org/abs/1711.03711) — `arXiv:1711.03711`. Kuramoto map; nodal/edge balance; cutset projection theorem.
+- [From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators](https://mit.edu/jadbabai/www/ESE680/Strogatz_Kuramoto.pdf) — Strogatz, *Physica D* 143 (2000). Review: 25 years from Kuramoto to Crawford; $K_c = 2/(\pi g(0))$.
+- [The Kuramoto model: A simple paradigm for synchronization phenomena](https://www.researchgate.net/publication/301232692_The_Kuramoto_model_A_simple_paradigm_for_synchronization_phenomena) — Acebrón et al., *Rev. Mod. Phys.* 77:137 (2005). Comprehensive review; Winfree reduction; order parameter; applications.
+- *Kuramoto model of synchronization: equilibrium and nonequilibrium aspects* — Gupta, *J. Stat. Mech.* (2014). Unified framework; inertial and noisy extensions; long-range interaction perspective.
+- *Synchronization in the complexified Kuramoto model* — *Nonlinearity* 39(1):015003 (2025). Complex-analytic approach; finite-time blow-up; homoclinic orbits at criticality; exact period for $N = 2$.
+- [Exponential synchronization for nonidentical high-dimensional Kuramoto model](https://www.researchgate.net/publication/371978189) — (2023). High-dimensional extensions.
+- [Inertia perturbation theory for the inertial Kuramoto model](https://www.researchgate.net/publication/394525064) — Dong (2025). Tikhonov theorem; small-inertia regime; phase velocity determinability.
+
+## 7. Cross-References
 
 - [`./kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) — standalone equations and numerical test checklist (`[029]`).
 - [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (`[002] research`).
