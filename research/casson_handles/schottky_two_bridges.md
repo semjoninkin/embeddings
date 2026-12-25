@@ -17,4 +17,4 @@ The OGY method (Ott, Grebogi, Yorke, 1990) stabilizes periodic orbits by a small
 
 ## 4. Context of the conversation
 
-The user sees a through-going topology at all scaling levels as an observation, not as a proved hypothesis. An angle greater than two pi does not fit into the Farey diagram (the non-crossing theorem: edges never intersect), so it lives outside Farey geometry — possibly in virtual knots. The cone field and the Perron–Frobenius theorem in controlled chaos are the user’s hypothesis, not verified.
+The authors see a through-going topology at all scaling levels as an observation, not as a proved hypothesis. An angle greater than two pi does not fit into the Farey diagram (the non-crossing theorem: edges never intersect), so it lives outside Farey geometry — possibly in virtual knots. The cone field and the Perron–Frobenius theorem in controlled chaos are the authors’ hypothesis, not verified.

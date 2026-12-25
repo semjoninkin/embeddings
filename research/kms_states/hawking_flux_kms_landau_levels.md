@@ -1,6 +1,6 @@
 # Hawking flux, KMS, Landau levels
 
-Literature check, 31.10.2026. Legend: ✅ established · 🔶 published analogy · 🌀 Kim’s interpretation · ❌ not found · ⚠️ conflict with standard facts. I did not open the classics that are not on arXiv myself; where this is the case, it is stated separately.
+Literature check, 31.10.2026. Legend: ✅ established · 🔶 published analogy · 🌀 the authors’ interpretation · ❌ not found · ⚠️ conflict with standard facts. I did not open the classics that are not on arXiv myself; where this is the case, it is stated separately.
 ## Summary
 - ✅ The pairwise connections (1)–(2) and (2)–(3) are well confirmed.
 - 🔶 The connection of Landau levels (LLL) with thermal Hawking/Unruh radiation is published, but only as an analogue model (quantum Hall).
@@ -18,7 +18,7 @@ Literature check, 31.10.2026. Legend: ✅ established · 🔶 published analogy 
 - ✅ Standard picture: for the vacuum on the Rindler wedge the Tomita–Takesaki modular group coincides with the boost (Bisognano–Wichmann), hence KMS with $T = \kappa/2\pi$ (surface gravity). This is standard AQFT; I did not open the primary text.
 - ✅ Other rigorous and semi-rigorous derivations: gravitational anomaly (Robinson–Wilczek, arXiv:gr-qc/0502074; Iso–Umetsu–Wilczek, arXiv:hep-th/0602146 and arXiv:hep-th/0606018), tunneling (Parikh–Wilczek, arXiv:hep-th/9907001), local thermality of correlators on a Killing horizon (Moretti–Pinamonti, arXiv:1011.2994).
 - 🔶 Geometric phase: the geometric phase of a detector senses the Hawking temperature (Hu–Yu, arXiv:1209.2496; for Unruh, arXiv:1203.5869). This is a probe observable, not a derivation of the flux.
-- ❌ No standard formalization of the Hawking flux via parallel transport or holonomy was found. 🌀 This is Kim’s interpretation. The closest rigorous analogue: the modular flow as “transport” along the Killing flow.
+- ❌ No standard formalization of the Hawking flux via parallel transport or holonomy was found. 🌀 This is the authors’ interpretation. The closest rigorous analogue: the modular flow as “transport” along the Killing flow.
 ## 4. Landau levels near the horizon
 - 🔶 Quantum Hall analogue: Stone, arXiv:1209.2317. The solution in the LLL gives a thermal spectrum from an analogue horizon at the $\nu=1$ edge. ⚠️ The arXiv number arXiv:1206.4893 from the query refers to a different paper (on wavelets); the correct number for Stone is arXiv:1209.2317.
 - 🔶 Andrade e Silva–Jacobson, arXiv:2609.00158: guiding-center quantization, the radiation is thermal with respect to the boost angle (essentially a Unruh analogue).

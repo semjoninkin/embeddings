@@ -1,15 +1,15 @@
 # KMS energy states
 
 Check of claims about KMS states and the energy of operations (31.10.2026). Related page: “[KMS states and p-adic structures](./kms_states_p_adic_structures.md)”.
-Legend: ✅ established in the literature · 🔶 published analogy · 🌀 Kim’s interpretation (not verified) · ❌ not found · ⚠️ in Kim’s formulation, but contradicts standard facts
+Legend: ✅ established in the literature · 🔶 published analogy · 🌀 the authors’ interpretation (not verified) · ❌ not found · ⚠️ in the authors’ formulation, but contradicts standard facts
 ## 1. Definition of a KMS state
 ✅ C\*-dynamical system $(\mathfrak{A},\alpha)$. A state $\varphi$ is $(\alpha,\beta)$-KMS if for any $A,B$ there exists a function $F_{A,B}(z)$, analytic in the strip $0<\operatorname{Im} z<\beta$, continuous and bounded on its closure, with boundary values $F_{A,B}(t)=\varphi(A\,\alpha_t(B))$ and $F_{A,B}(t+i\beta)=\varphi(\alpha_t(B)\,A)$. (Bratteli–Robinson vol. 2, §5.3; Haag–Hugenholtz–Winnink 1967.)
 ✅ Finite-dimensional example: the Gibbs state $\varphi(X)=\mathrm{Tr}(e^{-\beta H}X)/Z$ is the unique KMS state on $B(\mathcal H)$.
 ✅ KMS states = a generalization of Gibbs states to infinite systems (the thermodynamic limit).
 ## 2. The KMS condition (formula)
 ✅ Correct form (for analytic $B$): $\varphi(A\,\alpha_{i\beta}(B))=\varphi(BA)$, equivalently $\varphi(A\,\alpha_t(B))=\varphi(\alpha_{t-i\beta}(B)\,A)$ — with $\alpha_t(B)=e^{itH}Be^{-itH}$.
-⚠️ Kim’s version: $\varphi(A\,\alpha_t(B))=\varphi(\alpha_{t+i\beta}(B)\,A)$. Under the standard convention it is incorrect (sign). Numerical check of the Gibbs state ($4\times4$, random $H,A,B$): the version with $t-i\beta$ holds (error \~$10^{-15}$), the version with $t+i\beta$ does not.
-🔶 Kim’s version is correct under the reverse convention $\alpha_t(B)=e^{-itH}Be^{itH}$ (or with $\beta\to-\beta$). Kim also conflates the argument of the function $F$ with the argument of $\alpha$: in the standard notation the shift $t+i\beta$ is on $F$, not on $\alpha$.
+⚠️ The authors’ version: $\varphi(A\,\alpha_t(B))=\varphi(\alpha_{t+i\beta}(B)\,A)$. Under the standard convention it is incorrect (sign). Numerical check of the Gibbs state ($4\times4$, random $H,A,B$): the version with $t-i\beta$ holds (error \~$10^{-15}$), the version with $t+i\beta$ does not.
+🔶 The authors’ version is correct under the reverse convention $\alpha_t(B)=e^{-itH}Be^{itH}$ (or with $\beta\to-\beta$). The authors also conflate the argument of the function $F$ with the argument of $\alpha$: in the standard notation the shift $t+i\beta$ is on $F$, not on $\alpha$.
 ## 3. Generator of the dynamics $\alpha_t$
 ⚠️ “$\alpha_t=e^{itH}$” is imprecise: $\alpha_t$ is an automorphism of the algebra, not a unitary operator.
 ✅ Correctly: $\alpha_t(B)=e^{itH}Be^{-itH}$; the generator is the derivation $\delta(B)=i[H,B]$.
@@ -18,7 +18,7 @@ Legend: ✅ established in the literature · 🔶 published analogy · 🌀 Kim�
 ⚠️ $\varphi(A^*A)=\|\pi(A)\Omega\|^2$ (GNS) is a norm/probability weight; for a Kraus operator, the probability of the outcome. This is not an energy; calling it the “expected energy of the operator $A$” is incorrect.
 ⚠️ $\varphi(A^*HA)-\varphi(H)$ — without normalization it is not a change of energy. The state after the operation: $\varphi_A(X)=\varphi(A^*XA)/\varphi(A^*A)$, hence
 $\Delta E=\dfrac{\varphi(A^*HA)}{\varphi(A^*A)}-\varphi(H)$ (for a single outcome), or $\sum_i\varphi(K_i^*HK_i)-\varphi(H)$ for a channel $\{K_i\}$, $\sum K_i^*K_i=1$.
-✅ For unitary $A=U$ Kim’s formula coincides with the correct one ($\varphi(U^*U)=1$). This is the definition of work in Pusz–Woronowicz and for ergotropy.
+✅ For unitary $A=U$ the authors’ formula coincides with the correct one ($\varphi(U^*U)=1$). This is the definition of work in Pusz–Woronowicz and for ergotropy.
 ⚠️ Example (numerical): $A=|g\rangle\langle e|$ (downward transition). The unnormalized difference $>0$, the normalized one $<0$ — the sign can flip.
 ✅ In infinite systems $\varphi(H)$ is usually not defined; one uses the energy difference via the generator (energy relative to $\varphi$).
 ## 5. Negative energy and passivity
@@ -33,7 +33,7 @@ $\Delta E=\dfrac{\varphi(A^*HA)}{\varphi(A^*A)}-\varphi(H)$ (for a single outcom
 ✅ R. Correa da Silva, arXiv:2012.07643: KMS states for Landau levels; because of the infinite degeneracy $e^{-\beta H}$ is not trace class, there is no faithful normal KMS state (no cyclic and separating vector); the thermodynamic limit from a box (in the spirit of HHW) is not normal; an extension of KMS via singular (Dixmier) states is proposed.
 ✅ Quantum Hall effect: Kubo/Kubo–Středa formulas for magnetic Schrödinger operators via noncommutative integration (Bellissard; Dombrowski–Germinet, arXiv:1103.5498) — an equilibrium Fermi state, the connection with KMS is indirect.
 ❌ Works linking KMS + Landau levels + “negative energy / energy release” were not found.
-🌀 The link “Landau levels → negative energy → energy of an operation” is Kim’s interpretation.
+🌀 The link “Landau levels → negative energy → energy of an operation” is the authors’ interpretation.
 ## 7. Sources
 - O. Bratteli, D. W. Robinson, Operator Algebras and Quantum Statistical Mechanics 2, §5.3 (KMS-States), Def. 5.3.1.
 - R. Haag, N. M. Hugenholtz, M. Winnink, Commun. Math. Phys. 5, 215–236 (1967).
@@ -69,10 +69,10 @@ Verified search, 2026-10-31.
 - ✅ Hawking temperature $T = \hbar\kappa/(2\pi c k_B)$. The larger the mass, the smaller $\kappa$ and the colder the hole.
 ### 2. Horizon and minimal surfaces
 - ✅ In a spatial slice $t=\text{const}$ of Schwarzschild, the throat (the bifurcation sphere, the Einstein–Rosen bridge) is a minimal surface: the first variation of the area is zero.
-- ⚠️ In the user’s formulation: “the area does not decrease under any bulging”. Standardly: for a minimal surface the first variation of the area = 0; non-decrease under small deformations is stability (second variation ≥ 0), a separate condition. In spacetime the horizon is a marginally trapped surface, not a minimal one. Non-decrease of the horizon area in time is Hawking’s area theorem (classically; violated under Hawking radiation).
+- ⚠️ In the authors’ formulation: “the area does not decrease under any bulging”. Standardly: for a minimal surface the first variation of the area = 0; non-decrease under small deformations is stability (second variation ≥ 0), a separate condition. In spacetime the horizon is a marginally trapped surface, not a minimal one. Non-decrease of the horizon area in time is Hawking’s area theorem (classically; violated under Hawking radiation).
 - ⚠️ “The second variation of the area gives κ” — this is not how it is formulated in the standard literature. κ is defined via the Killing vector: $\xi^b\nabla_b\xi^a = \kappa\,\xi^a$ on the horizon. A connection of κ with the horizon geometry exists via the first law $dM = \frac{\kappa}{8\pi}dA + \dots$ (in units $G=c=1$).
-- 🌀 Kappa as the curvature of a minimal surface, written as a temperature — the user’s interpretation.
-### 3. Dynamics (the user’s caveat)
+- 🌀 Kappa as the curvature of a minimal surface, written as a temperature — the authors’ interpretation.
+### 3. Dynamics (the authors’ caveat)
 - ⚠️ Schwarzschild is static and does not provide enough dynamics.
 - ✅ Kerr ($G=c=1$): $\kappa = \sqrt{M^2-a^2}\,/\,\bigl(2M(M+\sqrt{M^2-a^2})\bigr)$; as $a\to M$ (the extremal case) $\kappa\to 0$.
 - 🔶 For dynamical horizons (e.g., Vaidya) there is no unique definition of κ: one uses instantaneous / trapped horizons (isolated horizons of Ashtekar–Krishnan, trapping horizons of Hayward); different definitions give different κ.
