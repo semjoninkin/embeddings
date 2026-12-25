@@ -88,7 +88,7 @@ English version of the original page: [K3 Surface — English version](https://a
 - [\[022\] Virasoro algebras](../../algebras/virasoro_algebras.md)
 - [\[026\] Internal arithmetic of the K3 / Co₀ / E₈ chain](./k3_co0_e8_internal_arithmetic.md)
 - [\[027\] KMS states: Landau levels and Virasoro](../../algebras/kms_landau_levels_virasoro.md)
-- [\[024\] Leech theta series: numerical check](https://app.notion.com/p/43b90e851bce819dbf0addef9f103692)
+- [\[024\] Leech theta series: numerical check](../../number_theory/leech_theta_series_numerical_check.md)
 - [\[025\] Exotic Phenomena dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md)
 - [\[028\] Second check: Euler versus Virasoro](../../algebras/euler_vs_virasoro_check.md)
 - [Elbow — winding and viewpoint](../../skyrmionic_string_theory/chiral_bobber/README.md)

@@ -125,7 +125,8 @@ embeddings/
     │   └── relational_thermodynamics/
     ├── cohesive_hott/
     ├── lossless_compression/
-    └── gradual_descent/
+    ├── gradual_descent/
+    └── number_theory/
 ```
 
 Each folder contains a `README.md` and text copies of the corresponding Notion pages.
