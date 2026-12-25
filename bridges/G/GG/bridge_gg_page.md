@@ -49,8 +49,8 @@ Status: Thesis Bridge — Unverified Working Hypotheses (3D Bulk Extension of Se
 5. [Bridge GG5](./GG5_PARTIAL/bridge_gg5_page.md) — rotating Kerr analogue (PARTIAL (formal 13/13 checks passed, tagged `PARTIAL` for inherited `GG3`/`GG4` UV bulk entanglement dominance and `GG6` bare `|beta_2| = 1.0` gap)).
 6. [Bridge GG6](./GG6_PARTIAL/bridge_gg6_page.md) — empirical benchmark against published EHT data (`M87*` and `Sgr A*`, PARTIAL: bare `|β_2| = 1.0` gap `4.2–14.3×`, shadow non-unique vs GR).
 7. [Bridge GGX](./GGX/bridge_ggx_page.md) — sub-branch for the 3D lattice of interacting chiral bobbers in `{7, 3, 3}`:
-   - [Bridge GGX1](./GGX/GGX1_FAIL/bridge_gg7_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (formerly `GG7`, commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; script, log, and figures preserved byte-identical).
-   - [Bridge GGX2](./GGX/GGX2/bridge_gg7_1_page.md) — formerly `GG7.1`, clean fix skeleton for `GGX1`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
+   - [Bridge GGX1](./GGX/GGX1_FAIL/bridge_ggx1_page.md) — 3D lattice of interacting chiral bobbers in `{7, 3, 3}` (formerly `GG7`, commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; script, log, and figures preserved byte-identical).
+   - [Bridge GGX2](./GGX/GGX2/bridge_ggx2_page.md) — formerly `GG7.1`, clean fix skeleton for `GGX1`: outer-shell induced edge closure, 5-mode factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends (**NOT run yet**).
 8. [Bridge GG8](./GG8/bridge_gg8_page.md) — synthesis stub revisiting `GG1` with `GG2–GG7` (preserved untouched).
 
 ---

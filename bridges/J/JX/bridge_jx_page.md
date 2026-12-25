@@ -29,4 +29,4 @@ What exactly is to be checked in the future experiment <code>Bridge JX1</code> (
 
 - [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](../JXY/JXY2/bridge_jxy2_page.md)
 
-- [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](../JXZ/bridge_jxz_page.md)
+- [[044] Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function — Hypothesis](../JXZ_FAIL/bridge_jxz_page.md)

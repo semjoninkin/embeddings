@@ -1,4 +1,4 @@
-# JXZ1/ — Bridge JXZ1 [Failed]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
+# JXZ1_FAIL/ — Bridge JXZ1 [Failed]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
 
 **Status: [Failed]** — the spectral zeta and the link to Connes–Marcolli are confirmed; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros.
 

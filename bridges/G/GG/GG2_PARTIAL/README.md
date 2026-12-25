@@ -31,6 +31,6 @@ Full numbers and interpretation: [Results in bridge_gg2_page.md](./bridge_gg2_pa
 - Predecessor: [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md)
 - Next: [Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)
 - Black-hole analogues: [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md) · [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)
-- Defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_gg7_page.md)
+- Defect lattice: [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)
 - Synthesis: [Bridge GG8](../GG8/bridge_gg8_page.md)
 - Root: [[043] Root for Bridges](https://app.notion.com/p/43e90e851bce81968e14f4faae634187)

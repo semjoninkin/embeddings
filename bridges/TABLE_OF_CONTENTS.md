@@ -69,7 +69,7 @@ Index of all bridge folders `A`–`J` inside `bridges/`. Links are relative to t
   - [J/JXY/](./J/JXY/) — Bridge JXY: topological / Chern insulator and integer QAHE
     - [J/JXY/JXY1/](./J/JXY/JXY1/) — Bridge JXY1: Topological Chern Insulator & Integer QAHE (B_ext = 0)
     - [J/JXY/JXY2/](./J/JXY/JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE
-  - [J/JXZ/](./J/JXZ/) — Bridge JXZ **[Failed]**: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
-    - [J/JXZ/JXZ1/](./J/JXZ/JXZ1/) — Bridge JXZ1 **[Failed]**: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
+  - [J/JXZ_FAIL/](./J/JXZ_FAIL/) — Bridge JXZ **[Failed]**: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
+    - [J/JXZ_FAIL/JXZ1_FAIL/](./J/JXZ_FAIL/JXZ1_FAIL/) — Bridge JXZ1 **[Failed]**: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
 
-Note on layout: `JXY` and `JXZ` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ/`), alongside `J/JX/`.
+Note on layout: `JXY` and `JXZ` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ_FAIL/`), alongside `J/JX/`.

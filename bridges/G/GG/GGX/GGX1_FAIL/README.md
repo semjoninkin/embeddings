@@ -8,7 +8,7 @@
 
 ## Files
 
-- [bridge_gg7_page.md](./bridge_gg7_page.md) — full English hypothesis page (links-not-copies, clean Unicode math, no LaTeX).
+- [bridge_ggx1_page.md](./bridge_ggx1_page.md) — full English hypothesis page (links-not-copies, clean Unicode math, no LaTeX).
 - Empirical input: [Bridge GG6 page](../../GG6_PARTIAL/bridge_gg6_page.md) and [Bridge GG6 run log](../../GG6_PARTIAL/bridge_gg6_run.txt).
 - [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) — autonomous, self-contained Python skeleton (stdlib + `numpy`, `scipy`, `matplotlib` only).
 - [bridge_gg7_run.txt](./bridge_gg7_run.txt) — run log.
@@ -39,4 +39,4 @@
 
 ![Bridge GG7 Block 4b: collective beta_2 amplitude and angle vs bobber count, depth dependence, and coherent vs incoherent averages against EHT bands](./bridge_gg7_eht_beta2.png)
 
-Full results: [bridge_gg7_page.md, Section 6](./bridge_gg7_page.md).
+Full results: [bridge_ggx1_page.md, Section 6](./bridge_ggx1_page.md).

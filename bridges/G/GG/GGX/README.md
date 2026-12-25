@@ -8,8 +8,8 @@ Sub-branch of [`Bridge GG`](../README.md) that groups the 3D bobber-lattice expe
 
 ## Subfolders
 
-- [`GGX1_FAIL/`](GGX1_FAIL/) — Bridge GGX1, formerly `G/GG/GG7_FAIL/`: the original `GG7` run (commit `9e81e09`). **FAIL** on the Block 1 geometry gate (`bfs_vs_dist_edge_mismatch = 6`). The `FAIL` flag is kept. The Python script, run log, and PNG figures were moved byte-identical; only relative Markdown links were adjusted for the new folder depth. Internal file names are unchanged.
-- [`GGX2/`](GGX2/) — Bridge GGX2, formerly `G/GG/GG7.1/`: clean fix skeleton for the `GGX1` failure (outer-shell induced edge closure, factorial link-vs-texture controls, non-overlapping Block 4b EHT legends). **NOT run yet**; `--run` awaits an explicit green light. Internal file names (`k3_bridge_gg7_1_bobber_lattice_3d.py`, `bridge_gg7_1_page.md`) are unchanged. Its default read-only `GG6` log path is now `../../GG6_PARTIAL/bridge_gg6_run.txt`.
+- [`GGX1_FAIL/`](GGX1_FAIL/) — Bridge GGX1, formerly `G/GG/GG7_FAIL/`: the original `GG7` run (commit `9e81e09`). **FAIL** on the Block 1 geometry gate (`bfs_vs_dist_edge_mismatch = 6`). The `FAIL` flag is kept. The Python script, run log, and PNG figures were moved byte-identical; only relative Markdown links were adjusted for the new folder depth. The Python script, run log, and PNG figures keep their internal file names; the page file is now `bridge_ggx1_page.md`.
+- [`GGX2/`](GGX2/) — Bridge GGX2, formerly `G/GG/GG7.1/`: clean fix skeleton for the `GGX1` failure (outer-shell induced edge closure, factorial link-vs-texture controls, non-overlapping Block 4b EHT legends). **NOT run yet**; `--run` awaits an explicit green light. The Python script keeps its internal file name (`k3_bridge_gg7_1_bobber_lattice_3d.py`); the page file is now `bridge_ggx2_page.md`. Its default read-only `GG6` log path is now `../../GG6_PARTIAL/bridge_gg6_run.txt`.
 
 Structure follows the hub convention of [`J/JX/`](../../../J/JX/README.md): each numbered sub-bridge lies in its own subfolder.
 

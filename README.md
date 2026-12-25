@@ -28,7 +28,7 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 | [J/](bridges/J/) | Bridge J, J1 | α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738, α₃ = 3.7514055591; C = +1, AB winding +1. Completed. |
 | [J/JX/](bridges/J/JX/) | Bridge JX, JX1 | Realistic TBG: κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with Jarillo-Herrero (2018). Completed. |
 | [J/JXY/](bridges/J/JXY/) | Bridge JXY, JXY1, JXY2 (stub) | One-sided hBN: E_gap = 4.2976 meV, C∓ = ∓1, Kubo σ_xy = −1 · e²/h — a Chern insulator in a single valley K. JXY2 has not been run. |
-| [J/JXZ/](bridges/J/JXZ/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Spectral zeta and the link to Connes–Marcolli — yes; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros — **[Failed]**. |
+| [J/JXZ_FAIL/](bridges/J/JXZ_FAIL/) | Bridge JXZ **[Failed]**, JXZ1 **[Failed]** (+JXZ1 Analysis) | Spectral zeta and the link to Connes–Marcolli — yes; the ⟨r⟩ statistics and the critical line do not track the Riemann zeros — **[Failed]**. |
 
 ## Chain J → JX → JXY
 
@@ -37,7 +37,7 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 - Each of the folders `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/` contains a local copy of `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
 - `bridges/J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
 - `bridges/J/JXY/JXY1/` (JXY1) imports the local copy of `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
-- `bridges/J/JXZ/JXZ1/` (JXZ1, [Failed]) uses the same JX1 and I1 from local copies inside `bridges/J/JXZ/JXZ1/`.
+- `bridges/J/JXZ_FAIL/JXZ1_FAIL/` (JXZ1, [Failed]) uses the same JX1 and I1 from local copies inside `bridges/J/JXZ_FAIL/JXZ1_FAIL/`.
 
 ### bridges/J/J1/ — Bridge J1
 - α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ = 0.28035°), α₃ = 3.7514055591 (θ₃ = 0.16599°)
@@ -94,8 +94,8 @@ embeddings/
         ├── JXY/               Bridge JXY
         │   ├── JXY1/
         │   └── JXY2/
-        └── JXZ/               Bridge JXZ [Failed]
-            └── JXZ1/
+        └── JXZ_FAIL/               Bridge JXZ [Failed]
+            └── JXZ1_FAIL/
 └── research/
     ├── skyrmionic_string_theory/
     │   └── brane_structure/
@@ -129,7 +129,7 @@ Each folder contains a `README.md` and text copies of the corresponding Notion p
 pip install -r requirements.txt
 `
 
-Dependencies: numpy, scipy, matplotlib; for `bridges/J/JXZ/JXZ1/` additionally mpmath.
+Dependencies: numpy, scipy, matplotlib; for `bridges/J/JXZ_FAIL/JXZ1_FAIL/` additionally mpmath.
 
 During the transfer of all bridges, no calculation was rerun.
 
