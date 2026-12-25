@@ -1,6 +1,6 @@
 # [039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
 
-*Translated from `[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis` (`43e90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified. The page is already in English; the docstrings of the embedded scripts `k3_twisted_frobenius_z8.py` and `k3_braid_monodromy_24.py` were in Russian and are translated into English, with the code logic unchanged. The four embedded scripts are kept as separate files in this folder.*
+*Translated from `[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis` (`43e90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified. The page is already in English; the docstrings of the embedded scripts `k3_twisted_frobenius_z8.py` and `k3_braid_monodromy_24.py` were in Russian and are translated into English, with the code logic unchanged. The four embedded scripts are kept as separate files in this folder. The four linked scripts are the full versions, replacing the truncated excerpts embedded in the Notion page; the Russian docstrings, comments, and `print(...)` strings of `k3_twisted_frobenius_z8.py` and `k3_braid_monodromy_24.py` are translated into English, with the code logic unchanged.*
 
 **Status: working hypothesis, awaiting verification.**
 ## 1. Core Working Hypothesis
