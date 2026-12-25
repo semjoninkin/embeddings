@@ -1,0 +1,51 @@
+=== 1. Elliptic K3 ===
+y^2 = x^3 + (t^8 - 1) x + t^12
+Degree of the discriminant: 24
+Number of roots of the discriminant: 24
+Betti numbers: [1, 0, 22, 0, 1]
+Euler characteristic: 24
+c1^2 = 0 , c2 = 24
+
+=== 2. Dirac index ===
+Formula from the request (c1^2 - 2 c2) / 12 = -4.0
+Dirac index by the index theorem, (2 c2 - c1^2) / 24 = 2.0
+Riemann-Roch: chi(O) = (c1^2 + c2) / 12 = 2.0
+The value of the formula from the request equals 2: False
+The Dirac index equals 2: True
+
+=== 3. Spinor bundle and zero modes ===
+S+ = K^{1/2} tensor (Lambda^{0,0} + Lambda^{0,2})
+S- = K^{1/2} tensor Lambda^{0,1}
+K is trivial on K3.
+Left zero modes  h^0(S+) = h^{0,0} + h^{0,2} = 2
+Right zero modes h^0(S-) = h^{0,1} = 0
+Difference of left and right: 2
+The difference equals the Dirac index: True
+Result: chiral from geometry
+
+=== 4. Nontrivial line bundle ===
+Intersection matrix of the classes F and S:
+[[ 0  1]
+ [ 1 -2]]
+
+bundle                       |  c1^2 |  index |  left | right | difference | result
+trivial bundle O     |     0 |       2 |      — |      — |        2 | chiral from geometry
+Kähler class 2F + S          |     2 |       3 |      — |      — |        3 | chiral from geometry
+fiber class F                 |     0 |       2 |      — |      — |        2 | chiral from geometry
+zero section S            |    -2 |       1 |      — |      — |        1 | chiral from geometry
+
+For a line bundle L the index equals chi(L) = 2 + c1(L)^2 / 2.
+The index gives the difference between the numbers of left and right zero modes,
+but not each of these numbers separately.
+
+Kähler class 2F + S: square = 2 , index = 3.0
+The index differs from 2: True
+
+=== Summary ===
+Dirac index on K3: 2.0
+The formula from the request (c1^2 - 2 c2) / 12 gives -4.0 , not 2.
+Left zero modes: 2
+Right zero modes: 0
+Difference: 2
+Result for the spinor bundle: chiral from geometry
+Index with the line bundle of the Kähler class 2F + S: 3.0 , difference 3.0 , chiral from geometry

@@ -1,0 +1,35 @@
+=== Elliptic K3: y^2 = x^3 + (t^8 - 1)x + t^12 ===
+Checked primes p from 5 to 97: 23 in total
+Primes of bad reduction (p=31 or multiple roots of D(t)): [31]
+Primes of good reduction (smooth Weierstrass model): 22
+
+  p |  #K3(F_p) |   Tr(H^2) |  Tr(H^2)/p |  Tr(T_20) | Tr(T_20)/p | |Tr(T)|<=20p
+--------------------------------------------------------------------------------
+  5 |        41 |        15 |     3.0000 |         5 |     1.0000 |         True
+  7 |        71 |        21 |     3.0000 |         7 |     1.0000 |         True
+ 11 |       166 |        44 |     4.0000 |        22 |     2.0000 |         True
+ 13 |       170 |         0 |     0.0000 |       -26 |    -2.0000 |         True
+ 17 |       370 |        80 |     4.7059 |        46 |     2.7059 |         True
+ 19 |       419 |        57 |     3.0000 |        19 |     1.0000 |         True
+ 23 |       576 |        46 |     2.0000 |         0 |     0.0000 |         True
+ 29 |       900 |        58 |     2.0000 |         0 |     0.0000 |         True
+ 37 |      1592 |       222 |     6.0000 |       148 |     4.0000 |         True
+ 41 |      1723 |        41 |     1.0000 |       -41 |    -1.0000 |         True
+ 43 |      1936 |        86 |     2.0000 |         0 |     0.0000 |         True
+ 47 |      2304 |        94 |     2.0000 |         0 |     0.0000 |         True
+ 53 |      3022 |       212 |     4.0000 |       106 |     2.0000 |         True
+ 59 |      3659 |       177 |     3.0000 |        59 |     1.0000 |         True
+ 61 |      3722 |         0 |     0.0000 |      -122 |    -2.0000 |         True
+ 67 |      4892 |       402 |     6.0000 |       268 |     4.0000 |         True
+ 71 |      5255 |       213 |     3.0000 |        71 |     1.0000 |         True
+ 73 |      5832 |       502 |     6.8767 |       356 |     4.8767 |         True
+ 79 |      6400 |       158 |     2.0000 |         0 |     0.0000 |         True
+ 83 |      7222 |       332 |     4.0000 |       166 |     2.0000 |         True
+ 89 |      8212 |       290 |     3.2584 |       112 |     1.2584 |         True
+ 97 |      9497 |        87 |     0.8969 |      -107 |    -1.1031 |         True
+
+=== Summary of the normalized trace Tr(Frob_p | T_20) / p ===
+Min: -2.0000, Max: 4.8767, Mean: 0.9881
+Note: if the K3 has additional algebraic cycles over F_p (Picard rank > 2),
+then some of the eigenvalues on T_20 are also equal to ±p.
+Local Euler factor (linear term): 1 - Tr(Frob_p | H^2) * p^(-s) + ...

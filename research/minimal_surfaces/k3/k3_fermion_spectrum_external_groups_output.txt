@@ -1,0 +1,44 @@
+=== 1. Elliptic K3 and zero modes ===
+y^2 = x^3 + (t^8 - 1) x + t^12
+Dirac index: 2.0
+Left zero modes h^0(S+): 2
+Right zero modes h^0(S-): 0
+Difference: 2
+
+=== 2. Tensor product of zero modes with representations ===
+group   | representation           | dim R |  left | right | difference | generations | complex | result
+-------------------------------------------------------------------------------------------------------------
+u(1)    | charge +1                 |     1 |      2 |      0 |        2 |         2 |          yes | chiral
+u(1)    | charge 0                  |     1 |      2 |      0 |        2 |         2 |         no | chiral
+u(1)    | charge -1                 |     1 |      2 |      0 |        2 |         2 |          yes | chiral
+su(2)   | singlet 1                |     1 |      2 |      0 |        2 |         2 |         no | chiral
+su(2)   | fundamental 2        |     2 |      4 |      0 |        4 |         2 |         no | chiral
+su(2)   | adjoint 3         |     3 |      6 |      0 |        6 |         2 |         no | chiral
+su(3)   | singlet 1                |     1 |      2 |      0 |        2 |         2 |         no | chiral
+su(3)   | fundamental 3        |     3 |      6 |      0 |        6 |         2 |          yes | chiral
+su(3)   | antifundamental 3*   |     3 |      6 |      0 |        6 |         2 |          yes | chiral
+su(3)   | adjoint 8         |     8 |     16 |      0 |       16 |         2 |         no | chiral
+
+=== 3. Summary by group ===
+u(1): representations 3; result in the full spectrum: chiral; number of generations: 2
+su(2): representations 3; result in the full spectrum: chiral; number of generations: 2
+su(3): representations 4; result in the full spectrum: chiral; number of generations: 2
+
+=== 4. Matrix check ===
+u(1), charge +1: dimension 2, left 2, right 0, trace of the chirality operator 2
+u(1), charge 0: dimension 2, left 2, right 0, trace of the chirality operator 2
+u(1), charge -1: dimension 2, left 2, right 0, trace of the chirality operator 2
+su(2), singlet 1: dimension 2, left 2, right 0, trace of the chirality operator 2
+su(2), fundamental 2: dimension 4, left 4, right 0, trace of the chirality operator 4
+su(2), adjoint 3: dimension 6, left 6, right 0, trace of the chirality operator 6
+su(3), singlet 1: dimension 2, left 2, right 0, trace of the chirality operator 2
+su(3), fundamental 3: dimension 6, left 6, right 0, trace of the chirality operator 6
+su(3), antifundamental 3*: dimension 6, left 6, right 0, trace of the chirality operator 6
+su(3), adjoint 8: dimension 16, left 16, right 0, trace of the chirality operator 16
+
+=== Summary ===
+The asymmetry is preserved in all checked representations: True
+The difference equals 2 * dim R and is not cancelled in any case.
+The number of generations by the formula from the request equals 2 for each representation.
+This number equals the Dirac index and does not depend on the group.
+Three generations were not obtained.

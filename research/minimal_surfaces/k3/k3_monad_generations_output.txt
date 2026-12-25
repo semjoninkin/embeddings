@@ -1,0 +1,70 @@
+=== 1. Elliptic K3 and the Picard lattice ===
+y^2 = x^3 + (t^8 - 1) x + t^12
+Intersection matrix of F and S for S^2 = -2:
+[[ 0.  1.]
+ [ 1. -2.]]
+The request states S^2 = 2. The standard value for the zero section is -2.
+
+=== 2. Examples of monads from the request ===
+
+Reading of the integers: n -> n F
+(a,b,c,d)      | rank | c1 (F,S)   |   c1^2 |      c2 | (c1^2-2c2)/12 | chi by RR |   h^0 |   h^1 | number of generations
+(2, 3, 1, 4)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+(1, 1, 2, 0)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+(3, 2, 4, 1)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+
+Reading of the integers: n -> n S
+(a,b,c,d)      | rank | c1 (F,S)   |   c1^2 |      c2 | (c1^2-2c2)/12 | chi by RR |   h^0 |   h^1 | number of generations
+(2, 3, 1, 4)   |    0 | (0, 0)     |      0 |      -4 |        0.6667 |         4 |     ? |     ? | not determined by the Chern classes
+(1, 1, 2, 0)   |    0 | (0, 0)     |      0 |      -2 |        0.3333 |         2 |     ? |     ? | not determined by the Chern classes
+(3, 2, 4, 1)   |    0 | (0, 0)     |      0 |      -4 |        0.6667 |         4 |     ? |     ? | not determined by the Chern classes
+
+Reading of the integers: n -> n (F + S)
+(a,b,c,d)      | rank | c1 (F,S)   |   c1^2 |      c2 | (c1^2-2c2)/12 | chi by RR |   h^0 |   h^1 | number of generations
+(2, 3, 1, 4)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+(1, 1, 2, 0)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+(3, 2, 4, 1)   |    0 | (0, 0)     |      0 |       0 |        0.0000 |         0 |     ? |     ? | not determined by the Chern classes
+
+h^0 and h^1 are marked with ?: the Chern classes determine only
+chi(E) = h^0 - h^1 + h^2, and the separate values do not follow from them.
+
+=== 3. Rank of the kernel ===
+O(a) + O(b) has rank 2, O(c) + O(d) has rank 2.
+The kernel of a surjective map between them has rank 0.
+An object of rank 0 is not a vector bundle of positive rank.
+
+=== 4. Enumeration of the parameters a, b, c, d from -6 to 6 ===
+n -> n F: sets with (c1^2 - 2 c2)/12 = 3: 0; sets with chi by Riemann-Roch = 3: 0
+   values of chi by Riemann-Roch: from 0 to 0, distinct 1
+   values of (c1^2 - 2 c2)/12: from 0 to 0, distinct 1
+n -> n S: sets with (c1^2 - 2 c2)/12 = 3: 196; sets with chi by Riemann-Roch = 3: 464
+   values of chi by Riemann-Roch: from -72 to 72, distinct 137
+   values of (c1^2 - 2 c2)/12: from -12 to 12, distinct 137
+n -> n (F + S): sets with (c1^2 - 2 c2)/12 = 3: 0; sets with chi by Riemann-Roch = 3: 0
+   values of chi by Riemann-Roch: from 0 to 0, distinct 1
+   values of (c1^2 - 2 c2)/12: from 0 to 0, distinct 1
+
+=== 5. Enumeration of classes of general form m F + n S, coefficients from -4 to 4 ===
+Sets checked: 43046721
+Sets with (c1^2 - 2 c2)/12 = 3: 572120
+Sets with chi by Riemann-Roch = 3: 1003136
+Sets with |chi| by Riemann-Roch = 3: 2006272
+Example with chi = 3: a = (-4, -4) b = (-4, -4) c = (-4, -4) d = (-2, -3) , c1 = (-2, -1) , c2 = -2 , kernel rank = 0
+
+=== 6. Comparison with S^2 = +2 from the request ===
+Sets with (c1^2 - 2 c2)/12 = 3: 572120
+Sets with chi by Riemann-Roch = 3: 1003136
+
+=== 7. Monad of nonzero rank: 0 -> A -> B -> C -> 0, cohomology in the middle ===
+For comparison, B = O(a) + O(b) + O(c), A = O(p), C = O(q) is taken: rank 3 - 1 - 1 = 1.
+The coefficients of the classes at F and S are enumerated from -2 to 2.
+Sets with chi by Riemann-Roch = 3: 593666
+Sets with (c1^2 - 2 c2)/12 = 3: 432
+Example: B from (-2, -2) (-2, -2) (-2, -2) ; A = (-2, -2) ; C = (0, -1) ; c1 = (-4, -3) ; c2 = 2 ; chi = 3
+
+=== Summary ===
+The kernel of the map O(a) + O(b) -> O(c) + O(d) has rank 0.
+Among the three examples from the request, index 3 by the formula (c1^2 - 2 c2)/12: no
+Among the three examples from the request, chi = 3 by Riemann-Roch: no
+In the enumeration of classes of general form, sets with chi = 3 by Riemann-Roch exist: 1003136 , but all of them have kernel rank 0.
+The number of generations as h^0 or h^1 is not determined by the Chern classes.

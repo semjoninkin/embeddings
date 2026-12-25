@@ -1,0 +1,73 @@
+Extended Golay code: dimension 12 , words 4096
+Weight distribution: {0: 1, 8: 759, 12: 2576, 16: 759, 24: 1}
+
+=== Vectors of the Leech lattice with squared length at most 4 ===
+squared length 4: 196560 vectors
+
+Number of roots of the Leech lattice (squared length 2): 0
+Number of minimal vectors of the Leech lattice (squared length 4): 196560
+Matches the known number 196560: True
+
+=== For comparison: the lattice E8 + E8 ===
+Roots of one E8: 240
+Roots of E8 + E8: 480
+Dimension of the algebra E8 + E8: 2 * (240 + 8) = 496
+
+=== Splitting of the roots of the Leech lattice into two E8 ===
+The Leech lattice has no roots, so there is no splitting of its roots into two E8.
+
+=== Mass operator, left bosonic sector: L0_L = N_L + p^2/2 - 1 ===
+ N_L |   p^2 |    L0_L |  multiplicity | on shell
+   0 |     0 |      -1 |          1 | no
+   0 |     4 |       1 |     196560 | no
+   1 |     0 |       0 |         24 | yes
+   1 |     4 |       2 |    4717440 | no
+
+=== Mass operator, right supersymmetric NS sector: L0_R = N_R + p^2/2 - 1/2 ===
+N_R is counted with half-integer modes; GSO keeps an odd number of fermionic modes.
+  N_R |   p^2 |    L0_R |   GSO |  multiplicity | on shell
+    0 |     0 |    -0.5 |   no |          1 | no
+    0 |     4 |     1.5 |   no |     196560 | no
+  0.5 |     0 |       0 |    yes |          8 | yes
+  0.5 |     4 |       2 |    yes |    1572480 | no
+    1 |     0 |     0.5 |   no |          0 | no
+    1 |     4 |     2.5 |   no |          0 | no
+
+=== Right R sector: L0_R = N_R + p^2/2 ===
+  N_R |   p^2 |    L0_R |  multiplicity | on shell
+    0 |     0 |       0 |          8 | yes
+    0 |     4 |       2 |    1572480 | no
+    1 |     0 |       1 |          0 | no
+    1 |     4 |       3 |          0 | no
+
+=== States on the mass shell L0 = 0 ===
+Left sector:
+  N_L = 1, p^2 = 0, multiplicity 24
+Right sector:
+  NS: N_R = 0.5, p^2 = 0, multiplicity 8, psi^mu_{-1/2}, 8 transverse directions
+  R: N_R = 0, p^2 = 0, multiplicity 8, R ground-state spinor
+
+=== Tensor product and massless states ===
+  right NS, psi^mu_{-1/2}, 8 transverse directions: 8 x left 24 = 192
+  right R, R ground-state spinor: 8 x left 24 = 192
+
+=== Massless vector bosons ===
+Oscillator states alpha^i_{-1}|0>, i = 1..24: 24
+States from the roots of the Leech lattice: 0
+Total massless vector bosons of the internal sector: 24
+For E8 x E8 there would be 16 oscillator states + 240 root states = 496.
+E8 x E8 obtained: False
+
+=== Levels with nonzero multiplicity ===
+Leech lattice, number of vectors by squared length:
+  squared length 0: 1
+  squared length 4: 196560
+Left states on the shell: [(1, 0.0, 24)]
+Right states on the shell: [('NS', 0.5, 0.0, 8), ('R', 0, 0.0, 8)]
+
+=== Summary ===
+Roots of the Leech lattice: 0.
+Splitting into two E8: absent, since there are no roots.
+Massless vector bosons of the internal sector: 24, that is, the 24 generators of u(1)^24.
+E8 x E8 is not obtained from the roots of the Leech lattice.
+Compactification on K3 is not included in the calculation.

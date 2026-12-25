@@ -26,5 +26,5 @@ Each source page is kept as a single file. The text is a complete translation: n
 
 ## Subsections
 
-- [`k3/`](./k3/README.md) — K3 surfaces, including the [internal arithmetic of the chain K3 / Co₀ / E₈](./k3/k3_co0_e8_internal_arithmetic.md).
+- [`k3/`](./k3/README.md) — K3 surfaces: the [K3 surface](./k3/k3_surface.md) (`[030]`), the [K3 surface analysis](./k3/k3_surface_analysis.md) (`[032]`), [Frobenius traces and the Lefschetz formula on K3](./k3/frobenius_traces_lefschetz_k3.md) (`[038]`), and the [internal arithmetic of the chain K3 / Co₀ / E₈](./k3/k3_co0_e8_internal_arithmetic.md) (`[026]`).
 - [`../quasi_modular_forms/minimal_surfaces_double_coverings_hopfions.md`](../quasi_modular_forms/minimal_surfaces_double_coverings_hopfions.md) — minimal surfaces as vortex matrices (Seifert surfaces), double branched coverings turning minimal surfaces into twisted hopfion tubes, and helicity.

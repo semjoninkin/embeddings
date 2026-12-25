@@ -1,0 +1,109 @@
+=== 1. Elliptic K3 and the period matrix ===
+y^2 = x^3 + (t^8 - 1) x + t^12
+Number of roots of the discriminant: 24
+Period matrix of the holomorphic 2-form, shape (3, 2)
+[[ 9.358993+0.j        0.      -7.132258j]
+ [ 2.622607-0.j        0.      -2.032661j]
+ [-0.      -2.622607j -2.16403 -0.j      ]]
+Absolute values of the entries of the period matrix:
+[[9.358993 7.132258]
+ [2.622607 2.032661]
+ [2.622607 2.16403 ]]
+
+=== 2. Leech lattice ===
+Golay code: dimension 12 , words 4096
+  squared length 0: 1 vectors
+  squared length 4: 196560 vectors
+Roots of the Leech lattice: 0
+
+=== 3. For comparison: E8 x E8 ===
+Roots of one E8: 240
+Roots of E8 x E8: 480
+
+=== 4. Quantities built from the period matrix ===
+Singular values of the period matrix: [12.689148  0.127478]
+  |P[1,0]| / |P[0,0]|: 0.280223
+  |P[1,1]| / |P[0,1]|: 0.284996
+  |P[2,0]| / |P[0,0]|: 0.280223
+  |P[2,1]| / |P[0,1]|: 0.303414
+  second singular value / first: 0.010046
+
+Shift needed for the state with N_L = 0 and p^2 = 4
+to land on the shell L0_L = 0: -1.0
+
+=== 5. Left sector with the K3 contribution: L0_L = N_L + p^2/2 - 1 + delta_K3 ===
+variant                                          |     delta |  L0 at N=0, p^2=4 |  L0 at N=1, p^2=0 | massless vectors
+no shift                                       |  0.000000 |           1.000000 |           0.000000 |                24
+delta = -(|P[1,0]| / |P[0,0]|)                   | -0.280223 |           0.719777 |          -0.280223 |                 0
+delta = +(|P[1,0]| / |P[0,0]|)                   |  0.280223 |           1.280223 |           0.280223 |                 0
+delta = -(|P[1,1]| / |P[0,1]|)                   | -0.284996 |           0.715004 |          -0.284996 |                 0
+delta = +(|P[1,1]| / |P[0,1]|)                   |  0.284996 |           1.284996 |           0.284996 |                 0
+delta = -(|P[2,0]| / |P[0,0]|)                   | -0.280223 |           0.719777 |          -0.280223 |                 0
+delta = +(|P[2,0]| / |P[0,0]|)                   |  0.280223 |           1.280223 |           0.280223 |                 0
+delta = -(|P[2,1]| / |P[0,1]|)                   | -0.303414 |           0.696586 |          -0.303414 |                 0
+delta = +(|P[2,1]| / |P[0,1]|)                   |  0.303414 |           1.303414 |           0.303414 |                 0
+delta = -(second singular value / first)     | -0.010046 |           0.989954 |          -0.010046 |                 0
+delta = +(second singular value / first)     |  0.010046 |           1.010046 |           0.010046 |                 0
+fit: delta = -1                             | -1.000000 |           0.000000 |          -1.000000 |            196560
+
+=== 6. Right supersymmetric sector, no shift ===
+NS: N_R = 1/2, p^2 = 0: L0_R = 0.0 , multiplicity 8
+R:  N_R = 0,   p^2 = 0: L0_R = 0.0 , multiplicity 8
+NS: N_R = 1/2, p^2 = 4: L0_R = 2, multiplicity 1572480
+R:  N_R = 0,   p^2 = 4: L0_R = 2, multiplicity 1572480
+
+=== 7. States with nonzero multiplicity on the shell L0_L = 0 ===
+no shift, delta = 0.000000: total 24
+    oscillators alpha^i_{-1}|0>: 24
+delta = -(|P[1,0]| / |P[0,0]|), delta = -0.280223: total 0
+    no massless states
+delta = +(|P[1,0]| / |P[0,0]|), delta = 0.280223: total 0
+    no massless states
+delta = -(|P[1,1]| / |P[0,1]|), delta = -0.284996: total 0
+    no massless states
+delta = +(|P[1,1]| / |P[0,1]|), delta = 0.284996: total 0
+    no massless states
+delta = -(|P[2,0]| / |P[0,0]|), delta = -0.280223: total 0
+    no massless states
+delta = +(|P[2,0]| / |P[0,0]|), delta = 0.280223: total 0
+    no massless states
+delta = -(|P[2,1]| / |P[0,1]|), delta = -0.303414: total 0
+    no massless states
+delta = +(|P[2,1]| / |P[0,1]|), delta = 0.303414: total 0
+    no massless states
+delta = -(second singular value / first), delta = -0.010046: total 0
+    no massless states
+delta = +(second singular value / first), delta = 0.010046: total 0
+    no massless states
+fit: delta = -1, delta = -1.000000: total 196560
+    lattice states with p^2 = 4: 196560
+
+=== 8. Attempt to obtain the roots of E8 x E8 by compensating the weight with the periods ===
+With the fitted shift delta = -1, the minimal vectors
+of the Leech lattice with p^2 = 4 land on the shell. Their number: 196560
+This is neither 240 nor 480.
+Number of shifts from the periods for which the lattice states with p^2 = 4
+land on the shell: 0
+
+=== 9. Agreement with E8 x E8 ===
+no shift                                      : lattice states       0, total      24, agreement with E8 x E8: no
+delta = -(|P[1,0]| / |P[0,0]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = +(|P[1,0]| / |P[0,0]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = -(|P[1,1]| / |P[0,1]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = +(|P[1,1]| / |P[0,1]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = -(|P[2,0]| / |P[0,0]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = +(|P[2,0]| / |P[0,0]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = -(|P[2,1]| / |P[0,1]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = +(|P[2,1]| / |P[0,1]|)                  : lattice states       0, total       0, agreement with E8 x E8: no
+delta = -(second singular value / first)    : lattice states       0, total       0, agreement with E8 x E8: no
+delta = +(second singular value / first)    : lattice states       0, total       0, agreement with E8 x E8: no
+fit: delta = -1                            : lattice states  196560, total  196560, agreement with E8 x E8: no
+
+=== Summary ===
+Roots in the Leech lattice itself: 0
+Minimal vectors with squared length 4: 196560
+Massless vector bosons without the K3 contribution: 24
+Massless lattice states with the fitted shift -1: 196560
+Agreement with E8 x E8 in at least one variant: no
+No shift built from ratios of the periods equals the required shift -1.
+There is no splitting into E8 x E8 among the states obtained.
