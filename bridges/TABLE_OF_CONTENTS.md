@@ -2,6 +2,8 @@
 
 Index of all bridge folders `A`–`J` inside `bridges/`. Links are relative to this file. Descriptions are taken from the `README.md` heading of each folder; the `_PARTIAL` and `_FAIL` tags in folder names are preserved.
 
+- [root_for_bridges.md](./root_for_bridges.md) — Root for Bridges: Flat Bands and Fractional Hall States via KMS
+
 ## A–C
 
 - [A/](./A/) — Bridge A: Borcherds Products and Kudla-Millson Theta on K3
