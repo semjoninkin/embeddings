@@ -84,7 +84,7 @@ English version of the original page: [K3 Surface — English version](https://a
 - S. A. Marvel, R. E. Mirollo, S. H. Strogatz, *Identical phase oscillators with global sinusoidal coupling evolve by Möbius group action*, Chaos 19 (2009) 043104 — [arXiv:0904.1680](https://arxiv.org/abs/0904.1680)
 ### Cross-links to related pages in Notion
 - [\[029\] Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_skeleton.md)
-- [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83)
+- [\[023\] Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)
 - [\[022\] Virasoro algebras](../../algebras/virasoro_algebras.md)
 - [\[026\] Internal arithmetic of the K3 / Co₀ / E₈ chain](./k3_co0_e8_internal_arithmetic.md)
 - [\[027\] KMS states: Landau levels and Virasoro](../../algebras/kms_landau_levels_virasoro.md)

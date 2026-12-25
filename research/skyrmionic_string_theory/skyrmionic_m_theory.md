@@ -159,7 +159,7 @@
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag is a unit with a unique identifier that marks a descent path under the action of a potential difference.
 - Connection with the section “Working hypothesis: the sequence of flags and the winding of chiral bobbers onto skyrmionic strings” on this page: the hypothesis is recorded there that the phase of each flag from the Kuramoto model sets the increment of the winding.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- The Hofstadter butterfly had not been mentioned on this page before this. Cross-reference to a separate page: [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83).
+- The Hofstadter butterfly had not been mentioned on this page before this. Cross-reference to a separate page: [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
 
 ### Working hypothesis: semantic flags and the Harper operator
 **Status: a working hypothesis that is still awaiting verification. This is not an established result.**
@@ -168,7 +168,7 @@
 - Semantic flags are connected with Harper operators. The Harper operator describes hopping between neighbouring lattice nodes with a phase accumulated from the flux. If the flags sit on the nodes and carry phases, then the Harper operator formally becomes the matrix of transitions between semantic flags.
 - There is no direct connection between semantic flags and the Harper operator in the literature.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag is a unit with a unique identifier that marks a descent path under the action of a potential difference.
-- Connection with the section “Working hypothesis: flags and the Hofstadter butterfly in reciprocal space” on this page: the hypothesis is recorded there that the phase increments of the flags would work as flux quanta, and rational ratios between the phases of neighbouring flags would give gaps and the butterfly by analogy with the Harper–Hofstadter model. Cross-reference: [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83).
+- Connection with the section “Working hypothesis: flags and the Hofstadter butterfly in reciprocal space” on this page: the hypothesis is recorded there that the phase increments of the flags would work as flux quanta, and rational ratios between the phases of neighbouring flags would give gaps and the butterfly by analogy with the Harper–Hofstadter model. Cross-reference: [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
 
 ## Part II — Analysis ([034])
@@ -224,5 +224,5 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels.
 - [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md) — migrated to [`../algebras/`](../algebras/README.md).
-- [\[023\] Hofstadter butterfly](https://app.notion.com/p/43b90e851bce81a5975fd01298378a83) — not yet migrated.
+- [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
 - [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../perfectoid_spaces/`](../perfectoid_spaces/README.md).
