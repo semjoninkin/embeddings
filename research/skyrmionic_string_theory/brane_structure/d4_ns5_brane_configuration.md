@@ -11,7 +11,7 @@ Hypothesis: In Type IIA string theory, a configuration of D4-branes and NS5-bran
 > 🧪 Testable step: take one simple knot (for example, the figure-eight knot). Compute its invariant directly. Compute the same invariant through a sequence of Kan extensions. Compare the numbers. If they coincide, the hypothesis that the invariant can be recovered through Kan extensions is confirmed on this example. If they do not coincide, the hypothesis is false. This is a concrete test, not a feeling.
 > Clarification a) The invariant is the Jones polynomial of the figure-eight knot: t^2 - t + 1 - t^(-1) + t^(-2).
 > Clarification b) Between which categories and along which functor the Kan extensions are taken is an open question, to be clarified.
-The real is an invariant: what is common to both sheets of the double covering (Eskin–Okounkov) and survives the passage between them. Not one sheet and not the other, but their intersection. Consequence: a topological signature is a way to see this common part.
+The real is an invariant: what is common to both sheets of the double covering (Eskin–Okounkov) and survives the passage between them. Not one sheet and not the other, but their intersection. Consequence: a topological type signature is a way to see this common part.
 ## Eskin–Okounkov
 > 🛏️ Eskin–Okounkov, “Pillowcases and quasimodular forms” (arXiv:math/0505545) — the reference was added as the sixth item.
 > A pillowcase is literally a pillow: a torus folded in half. The double covering is obtained when one takes two copies and glues them along the cuts. In Eskin–Okounkov, the monodromy of a branched covering generates quasi-modular forms: the rotation on going around a defect becomes a number that can be computed.
