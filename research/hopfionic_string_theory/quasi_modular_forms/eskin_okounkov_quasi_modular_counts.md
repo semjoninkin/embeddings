@@ -66,9 +66,18 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 
 **What matched from the literature on the fractional quantum Hall effect** — moved to a separate page, [Fractional quantum Hall effect and monodromy](https://app.notion.com/p/3fe90e851bce811b862cd12ccbb13643).
 
+## Open Terminology Notes
+
+The following three terms remain open working renderings and are not finalized:
+
+- **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
+- **ladder of fractionings** *(open — not finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and how the cylinder is sliced into filling fractions. Candidate renderings to evaluate later include `fractional ladder` and `Farey dissection ladder`.
+- **synthesis** *(provisionally accepted, kept open)*: working rendering for the original Russian term denoting gluing/combining independent links into one chain.
+
 ## Cross-References
 
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./pillowcases_and_quasi_modular_forms.md`](./pillowcases_and_quasi_modular_forms.md) — pillowcases and quasi-modular forms, from the diary entry of 29 October 2026.
 - [`../fully_faithful_embedding.md`](../fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
 - [`../README.md`](../README.md) — `hopfionic_string_theory/` overview.
+- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).
