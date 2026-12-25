@@ -27,6 +27,6 @@ The subsection “(a) Trace of the Euler class of the extension of $T$ and the $
 ### (b) Darboux–Halphen test
 ✅ Darboux–Halphen system: Petropoulos–Vanhove, [arXiv:1206.0571](https://arxiv.org/abs/1206.0571).
 Question: does the $E_2$ correction set the rate of convergence?
-Status: a numerical check has already been performed (the script on the page [\[016\] Iterator](https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c)): **MISMATCH**. The anomaly $3/(\pi\,\mathrm{Im}\,\tau)$ already gives the leading term $1/T$ ($A=1$ for any solutions), while the coefficient $B$ depends on the initial data — the test in this formulation is ill-posed. A meaningful version is to check $A=1$.
+Status: a numerical check has already been performed (the [script](../virtual_reflection_theory/iterator_darboux_halphen_test.py) on the page [\[016\] Iterator](../virtual_reflection_theory/iterator.md)): **MISMATCH**. The anomaly $3/(\pi\,\mathrm{Im}\,\tau)$ already gives the leading term $1/T$ ($A=1$ for any solutions), while the coefficient $B$ depends on the initial data — the test in this formulation is ill-posed. A meaningful version is to check $A=1$.
 ### (c) Remainder of convergence and window size
 - 🌀 Dependence of the remainder of convergence on the window size vs almost-KMS — not checked.

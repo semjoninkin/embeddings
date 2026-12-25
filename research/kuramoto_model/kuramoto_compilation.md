@@ -68,4 +68,4 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 - [`./kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) — standalone equations and numerical test checklist (`[029]`).
 - [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (`[002] research`).
 - [`../motivic_homotopy_theory/k_theory_spectra_route.md`](../motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route from `[002] research`.
-- `[000] Data References` (`3f690e85`) — in the private `semjoninkin/Notion` archive (pending migration).
+- [`[000] Data References`](../cohesive_hott/cohesive_hott.md) (`3f690e85`) — consolidated in `../cohesive_hott/cohesive_hott.md`.

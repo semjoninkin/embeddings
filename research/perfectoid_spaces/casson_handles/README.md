@@ -33,9 +33,9 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 
 **Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) (winding and viewpoint).
 
-## Related Notion pages (not transferred)
+## Related Notion pages (migrated)
 
-- Other Notion pages explicitly mentioning `Semantic Tension`:
+- Other Notion pages explicitly mentioning `Semantic Tension`, now transferred together as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
   - `[018] Virtual Reflection` — conspectus (2 mentions)
   - `[019] Virtual Reflection` — conspectus v2 (2 mentions)
 
@@ -45,5 +45,5 @@ The page “KMS states and p-adic structures” has been moved to [`../kms_state
 
 ## Virtual reflections and perfectoid spaces
 
-- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Notion conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there.
+- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Notion conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
 - [`../README.md`](../README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.

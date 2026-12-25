@@ -10,7 +10,7 @@ In the Hofstadter model this is related to the shift of the Wannier centers. Acc
 ## Connection to “Iterator”
 🌀 Working hypothesis, not verified.
 Landau levels, the Hofstadter butterfly, Wannier and Chern are one object in three languages: spectrum, lattice, topology. Compactification: extra dimensions curl up into defects; at saturation above the threshold the patterns merge into a single level.
-Open question: the connection of Landau levels with saturation and destructive interference. This is the same narrow gap as on the page [\[016\] Iterator](https://app.notion.com/p/41090e851bce81dabb0edf8bba993f1c): “saturation sets the Chern number of the saturated system”.
+Open question: the connection of Landau levels with saturation and destructive interference. This is the same narrow gap as on the page [\[016\] Iterator](../../virtual_reflection_theory/iterator.md): “saturation sets the Chern number of the saturated system”.
 ## Connection to Thompson’s group V
 The section “Connection to Thompson’s group V” has been moved to [`../../group_theory/thompson_group/thompson_group_v_hofstadter_butterfly.md`](../../group_theory/thompson_group/thompson_group_v_hofstadter_butterfly.md).
 ## Quadratic modulation and self-synchronization
