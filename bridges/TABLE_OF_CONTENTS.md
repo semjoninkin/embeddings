@@ -82,9 +82,9 @@ Chain: **root_to_zero → zero_to_A → bridges (A–J)**.
   - [J/JXZ_FAIL/](./J/JXZ_FAIL/) — Bridge JXZ **[Failed]**: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
     - [J/JXZ_FAIL/JXZ1_FAIL/](./J/JXZ_FAIL/JXZ1_FAIL/) — Bridge JXZ1 **[Failed]**: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
   - [J/JXP/](./J/JXP/) — Bridge JXP (hypothesis): Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds
-    - [J/JXP/JXP001_FAIL/](./J/JXP/JXP001_FAIL/) — Bridge JXP001 [FAIL]: 2D Pillowcase T²/ℤ₂ (C₂ orbifold, 4 TRIM conical points)
-    - [J/JXP/JXP002/](./J/JXP/JXP002/) — Bridge JXP002 (stub, not yet run): Kummer Surface T⁴/ℤ₂ (16 conical nodes, JXY2 ν = +3 vs ν = +1)
-    - [J/JXP/JXP003/](./J/JXP/JXP003/) — Bridge JXP003 (stub, not yet run): Kummer Orbifold → K3 Elliptic Genus → 5D Black-Hole Entropy
-    - [J/JXP/JXP004/](./J/JXP/JXP004/) — Bridge JXP004 (stub): Phase-Space Kummer Orbifold (T²_real × T²_BZ) / ℤ₂ (16 Conical Nodes)
+    - [J/JXP/JXP_v0.0.1_FAIL/](./J/JXP/JXP_v0.0.1_FAIL/) — Bridge JXP_v0.0.1 [FAIL]: 2D Pillowcase T²/ℤ₂ (C₂ orbifold, 4 TRIM conical points)
+    - [J/JXP/JXP_v0.0.2/](./J/JXP/JXP_v0.0.2/) — Bridge JXP_v0.0.2 (stub, not yet run): Kummer Surface T⁴/ℤ₂ (16 conical nodes, JXY2 ν = +3 vs ν = +1)
+    - [J/JXP/JXP_v0.0.3/](./J/JXP/JXP_v0.0.3/) — Bridge JXP_v0.0.3 (stub, not yet run): Kummer Orbifold → K3 Elliptic Genus → 5D Black-Hole Entropy
+    - [J/JXP/JXP_v0.0.4/](./J/JXP/JXP_v0.0.4/) — Bridge JXP_v0.0.4 (stub): Phase-Space Kummer Orbifold (T²_real × T²_BZ) / ℤ₂ (16 Conical Nodes)
 
 Note on layout: `JXY`, `JXZ`, and `JXP` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ_FAIL/`, `J/JXP/`), alongside `J/JX/`.

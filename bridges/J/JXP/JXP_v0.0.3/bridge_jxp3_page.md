@@ -1,12 +1,12 @@
-# [044] Bridge JXP003: Kummer Orbifold T⁴/ℤ₂ → K3 Elliptic Genus → 5D Black-Hole Entropy (Γ₀(2) Pillowcase-Product Link) — Experiment Specification
+# [044] Bridge JXP_v0.0.3: Kummer Orbifold T⁴/ℤ₂ → K3 Elliptic Genus → 5D Black-Hole Entropy (Γ₀(2) Pillowcase-Product Link) — Experiment Specification
 
-**Status:** Stub / Not yet run (zero fitting parameters; no series expansion or numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP001 (stub)](../JXP001_FAIL/bridge_jxp1_page.md) · [[044] Bridge JXP002 (stub)](../JXP002/bridge_jxp2_page.md) · [K3 Surface (Kummer limit, Yau–Zaslow, elliptic genus)](../../../../research/minimal_surfaces/k3/k3_surface.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Eskin–Okounkov Quasi-Modular Counts](../../../../research/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md)
+**Status:** Stub / Not yet run (zero fitting parameters; no series expansion or numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP_v0.0.1 (stub)](../JXP_v0.0.1_FAIL/bridge_jxp1_page.md) · [[044] Bridge JXP_v0.0.2 (stub)](../JXP_v0.0.2/bridge_jxp2_page.md) · [K3 Surface (Kummer limit, Yau–Zaslow, elliptic genus)](../../../../research/minimal_surfaces/k3/k3_surface.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Eskin–Okounkov Quasi-Modular Counts](../../../../research/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md)
 
 ---
 
 ## 1. Purpose
 
-`Bridge JXP003` is the further horizon of the `Bridge JXP` ladder. In the Kummer orbifold limit `T⁴/ℤ₂`, the `K3` elliptic genus and the microscopic entropy of 5D black holes are expected to decompose into an untwisted `T⁴` sector plus 16 twisted sectors, one per Kummer node. The test checks this decomposition exactly and examines its link to the product of two pillowcases and to the Eskin–Okounkov `Γ₀(2)` quasi-modular forms. It is a mathematical check on modular and Jacobi forms; it uses no graphene parameters.
+`Bridge JXP_v0.0.3` is the further horizon of the `Bridge JXP` ladder. In the Kummer orbifold limit `T⁴/ℤ₂`, the `K3` elliptic genus and the microscopic entropy of 5D black holes are expected to decompose into an untwisted `T⁴` sector plus 16 twisted sectors, one per Kummer node. The test checks this decomposition exactly and examines its link to the product of two pillowcases and to the Eskin–Okounkov `Γ₀(2)` quasi-modular forms. It is a mathematical check on modular and Jacobi forms; it uses no graphene parameters.
 
 ## 2. Fixed target objects (no free parameters)
 
