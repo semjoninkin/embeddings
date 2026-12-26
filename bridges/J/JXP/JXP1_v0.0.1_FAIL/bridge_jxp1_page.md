@@ -1,12 +1,12 @@
-# [044] Bridge JXP_v0.0.1: 2D Pillowcase T²/ℤ₂ (C₂ Orbifold, 4 TRIM Conical Points) on J1 / JX1 / JXY1 — Experiment Specification
+# [044] Bridge JXP1 (v0.0.1): 2D Pillowcase T²/ℤ₂ (C₂ Orbifold, 4 TRIM Conical Points) on J1 / JX1 / JXY1 — Experiment Specification
 
-**Status:** FAIL (`B_ext = 0`, zero fitting parameters). Full `--run` executed. Folder tagged `JXP_v0.0.1_FAIL`.<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP_v0.0.2 (stub)](../JXP_v0.0.2/bridge_jxp2_page.md) · [[044] Bridge JXP_v0.0.3 (stub)](../JXP_v0.0.3/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Majorana Knot & Quasiholes (Arf Invariant)](../../../../research/majorana_particles/majorana_knot_quasiholes.md)
+**Status:** FAIL (`B_ext = 0`, zero fitting parameters). Full `--run` executed. Folder tagged `JXP1_v0.0.1_FAIL`.<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP2 (v0.0.1) (stub)](../JXP2_v0.0.1/bridge_jxp2_page.md) · [[044] Bridge JXP3 (v0.0.1) (stub)](../JXP3_v0.0.1/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Majorana Knot & Quasiholes (Arf Invariant)](../../../../research/majorana_particles/majorana_knot_quasiholes.md)
 
 ---
 
 ## 1. Purpose
 
-`Bridge JXP_v0.0.1` is the pure 2D foundation of the `Bridge JXP` ladder (Pillowcase `T²/ℤ₂` → Kummer `T⁴/ℤ₂` → smooth `K3`). It tests whether the moiré Brillouin zone `T²` of the already verified `J1`, `JX1` and `JXY1` models, quotiented by `C₂` inversion, behaves as a flat **pillowcase orbifold `T²/ℤ₂`** whose geometry is controlled by its **4 conical fixed points**.
+`Bridge JXP1 (v0.0.1)` is the pure 2D foundation of the `Bridge JXP` ladder (Pillowcase `T²/ℤ₂` → Kummer `T⁴/ℤ₂` → smooth `K3`). It tests whether the moiré Brillouin zone `T²` of the already verified `J1`, `JX1` and `JXY1` models, quotiented by `C₂` inversion, behaves as a flat **pillowcase orbifold `T²/ℤ₂`** whose geometry is controlled by its **4 conical fixed points**.
 
 ## 2. Fixed inputs (no new free parameters)
 
@@ -162,9 +162,9 @@ Run settings: `N_shell = 6`, BZ grids `24×24` and `36×36`, `B_ext = 0`, zero f
 
 The FHS curvature `Ω[i, j]` is the plaquette whose lower-left corner is `(i, j)`. Inversion about `Γ_m` sends that plaquette to the plaquette with lower-left corner `(-i-1, -j-1)`. The evenness residual below uses that plaquette map.
 
-![Bridge JXP_v0.0.1 main diagnostics](./bridge_jxp1_pillowcase.png)
+![Bridge JXP1 (v0.0.1) main diagnostics](./bridge_jxp1_pillowcase.png)
 
-![Bridge JXP_v0.0.1 2D rainbow diagnostics](./bridge_jxp1_rainbow.png)
+![Bridge JXP1 (v0.0.1) 2D rainbow diagnostics](./bridge_jxp1_rainbow.png)
 
 ### Criteria
 

@@ -1,12 +1,12 @@
-# [044] Bridge JXP_v0.0.4: Phase-Space Kummer Orbifold (T²_real × T²_BZ) / ℤ₂ (16 Conical Nodes on Moiré Real Space × Brillouin Zone) — Experiment Specification
+# [044] Bridge JXP4 (v0.0.1): Phase-Space Kummer Orbifold (T²_real × T²_BZ) / ℤ₂ (16 Conical Nodes on Moiré Real Space × Brillouin Zone) — Experiment Specification
 
-**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP_v0.0.1 (stub)](../JXP_v0.0.1_FAIL/bridge_jxp1_page.md) · [[044] Bridge JXP_v0.0.2 (stub)](../JXP_v0.0.2/bridge_jxp2_page.md) · [[044] Bridge JXP_v0.0.3 (stub)](../JXP_v0.0.3/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
+**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP1 (v0.0.1) (stub)](../JXP1_v0.0.1_FAIL/bridge_jxp1_page.md) · [[044] Bridge JXP2 (v0.0.1) (stub)](../JXP2_v0.0.1/bridge_jxp2_page.md) · [[044] Bridge JXP3 (v0.0.1) (stub)](../JXP3_v0.0.1/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
 
 ---
 
 ## 1. Purpose
 
-`Bridge JXP_v0.0.4` tests the **phase-space** realization of the Kummer orbifold `T⁴/ℤ₂` (complementary to the two-valley realization `T²_K × T²_K'` in `Bridge JXP_v0.0.2`). Pairing the 2D moiré real-space unit cell `T²_real` with the 2D moiré Brillouin zone `T²_BZ` under simultaneous `C₂` inversion `(r, k) ↦ (−r, −k)` defines the singular **phase-space Kummer surface `(T²_real × T²_BZ) / ℤ₂`** with **16 conical nodes** (`4 × 4 = 16`). The test asks whether the real-space/momentum-space joint density (e.g., Wigner / Husimi phase-space density and mixed real–momentum curvature of the `J1`/`JX1`/`JXY1` flat-band Bloch states) localizes at these 16 phase-space Kummer nodes at the magic angles `α₁, α₂, α₃`.
+`Bridge JXP4 (v0.0.1)` tests the **phase-space** realization of the Kummer orbifold `T⁴/ℤ₂` (complementary to the two-valley realization `T²_K × T²_K'` in `Bridge JXP2 (v0.0.1)`). Pairing the 2D moiré real-space unit cell `T²_real` with the 2D moiré Brillouin zone `T²_BZ` under simultaneous `C₂` inversion `(r, k) ↦ (−r, −k)` defines the singular **phase-space Kummer surface `(T²_real × T²_BZ) / ℤ₂`** with **16 conical nodes** (`4 × 4 = 16`). The test asks whether the real-space/momentum-space joint density (e.g., Wigner / Husimi phase-space density and mixed real–momentum curvature of the `J1`/`JX1`/`JXY1` flat-band Bloch states) localizes at these 16 phase-space Kummer nodes at the magic angles `α₁, α₂, α₃`.
 
 ## 2. Fixed inputs (no new free parameters)
 
@@ -34,13 +34,13 @@ Under `C₂` inversion `k ↦ −k (mod G)` about `Γ_m` on `T²_BZ`, the 4 fixe
 
 Under simultaneous `C₃` rotation on `(T²_real, T²_BZ)` (diagonal `C₃`) or `C₃ × C₃`, the 16 nodes decompose into orbits of sizes `1 + 3 + 3 + 3 + 6 = 16`.
 
-**Coordinate caveat:** as in `JXP_v0.0.1` and `JXP_v0.0.2`, momentum inversion is taken about `Γ_m` (`k → 2·Γ_m − k`), not about the helper-module origin `K_m`.
+**Coordinate caveat:** as in `JXP1 (v0.0.1)` and `JXP2 (v0.0.1)`, momentum inversion is taken about `Γ_m` (`k → 2·Γ_m − k`), not about the helper-module origin `K_m`.
 
 ## 4. Planned observables
 
 1. **Joint phase-space weight `|ψ_k(r)|²`** of the flat-band Bloch states on `T²_real × T²_BZ` at `α₁, α₂, α₃` (`J1`) and `κ = 0.75` (`JX1`), measuring the concentration fraction around the 16 Kummer nodes (and specifically the `AA` vs `SP_i` slices).
 2. **Mixed real–momentum curvature / phase-space symplectic-Berry density** on `T²_real × T²_BZ` (exact gauge-invariant definition to be frozen before `--run`).
-3. **Comparison between `Δ_hBN = 0` (`C₂`-symmetric) and `Δ_hBN = 15 meV` (`C₂`-broken)**, and comparison with the two-valley Kummer orbit weights of `JXP_v0.0.2`.
+3. **Comparison between `Δ_hBN = 0` (`C₂`-symmetric) and `Δ_hBN = 15 meV` (`C₂`-broken)**, and comparison with the two-valley Kummer orbit weights of `JXP2 (v0.0.1)`.
 
 ## 5. Pass / fail criteria (declared in advance)
 

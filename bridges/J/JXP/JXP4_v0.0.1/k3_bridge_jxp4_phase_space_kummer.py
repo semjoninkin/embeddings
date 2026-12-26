@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bridge JXP_v0.0.4 (stub): Phase-Space Kummer Orbifold (T^2_real x T^2_BZ) / Z_2.
+Bridge JXP4 (v0.0.1) (stub): Phase-Space Kummer Orbifold (T^2_real x T^2_BZ) / Z_2.
 
 Zero fitting parameters, B_ext = 0.
 Status: Stub / Not yet run. `--run` is locked until an explicit user green light.
@@ -42,7 +42,7 @@ def build_kummer_phase_space_nodes():
 
 def dry_check() -> int:
     nodes = build_kummer_phase_space_nodes()
-    print("Bridge JXP_v0.0.4 — Phase-Space Kummer Orbifold (T^2_real x T^2_BZ) / Z_2 [DRY-CHECK]")
+    print("Bridge JXP4 (v0.0.1) — Phase-Space Kummer Orbifold (T^2_real x T^2_BZ) / Z_2 [DRY-CHECK]")
     print("Status: Stub / Not yet run (no numerical calculation executed).")
     print("Fixed inputs (zero fitting, B_ext = 0):")
     for k, v in FIXED_INPUTS.items():
@@ -55,14 +55,14 @@ def dry_check() -> int:
     print("Planned observables:")
     print("  1. Joint phase-space flat-band weight |psi_k(r)|^2 at the 16 Kummer nodes.")
     print("  2. Mixed real-momentum curvature / phase-space Berry density (frozen before --run).")
-    print("  3. Comparison of Delta_hBN = 0 vs 15 meV and cross-check with JXP_v0.0.2 (two-valley Kummer).")
+    print("  3. Comparison of Delta_hBN = 0 vs 15 meV and cross-check with JXP2 (v0.0.1) (two-valley Kummer).")
     print("DRY-CHECK OK (no calculations run).")
     return 0
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Bridge JXP_v0.0.4 stub: Phase-space Kummer orbifold (T^2_real x T^2_BZ) / Z_2."
+        description="Bridge JXP4 (v0.0.1) stub: Phase-space Kummer orbifold (T^2_real x T^2_BZ) / Z_2."
     )
     parser.add_argument(
         "--dry-check",
@@ -77,7 +77,7 @@ def main() -> int:
     args = parser.parse_args()
     if args.run:
         raise NotImplementedError(
-            "Bridge JXP_v0.0.4 numerical run is locked until explicit user green light."
+            "Bridge JXP4 (v0.0.1) numerical run is locked until explicit user green light."
         )
     return dry_check()
 
