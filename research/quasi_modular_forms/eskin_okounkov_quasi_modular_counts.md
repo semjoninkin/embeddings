@@ -60,7 +60,7 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 - **Non-periodicity.** The deviation is not necessarily periodic: after each unfolding of the cone, the vector can be shifted without returning to the same position, as in a Galois action.
 - **Connection with Eskin–Okounkov.** The commutative monodromy $\pi_1(T \setminus Z) \to S(d)$ is responsible for modular forms; the generating function of the volumes is quasi-modular.
 - **Property of the deviation vector: “controlled dissymmetry”.** Dissymmetry means that the symmetry is not broken completely; a directionality remains (a vector that remembers in which direction it deviated). “Controlled”, because the phase factor $\theta_0$ specifies how much and in which direction the deviation goes, rather than the deviation being random. Each monodromy step shifts the vector, and it does not return — like a Galois action, not a periodic rotation.
-- **Connection with the fractional quantum Hall effect.** The controlled dissymmetry of the deviation vector is analogous to the fractional Hall effect: there, too, there is an infinite ladder of fractionings (filling fractions), and the state vector does not return to its initial position after each cycle, but shifts — like a Galois action.
+- **Connection with the fractional quantum Hall effect.** The controlled dissymmetry of the deviation vector is analogous to the fractional Hall effect: there, too, there is an infinite Farey hierarchy (filling fractions), and the state vector does not return to its initial position after each cycle, but shifts — like a Galois action.
 - **Letter correction.** The phase factor in the Zhao–Yan–Dong paper is denoted $\varphi_0$ (phi zero), not $\theta_0$; $\theta_0$ is the wrong letter.
 - **Caveat on the Eskin–Okounkov text.** In their work, the count of all coverings with a given monodromy is quasi-modular; they do not single out commutative monodromy separately, and for a typical covering in their count the monodromy group is large and non-abelian. Thus the term singles out a special case within their count, rather than a formulation from the paper.
 
@@ -71,7 +71,7 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 The following three terms remain open working renderings and are not finalized:
 
 - **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
-- **ladder of fractionings** *(open — not finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and how the cylinder is sliced into filling fractions. Candidate renderings to evaluate later include `fractional ladder` and `Farey dissection ladder`.
+- **Farey hierarchy** *(finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and the Farey-sequence / $\operatorname{SL}(2,\mathbb{Z})$ hierarchy of filling fractions.
 - **tunneling** *(open — replaces `synthesis`)*: working rendering for the original Russian term denoting gluing; specifically refers to **tunneling** in the pillowcase-cover framework.
 
 ## Cross-References
