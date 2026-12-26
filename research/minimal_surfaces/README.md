@@ -22,7 +22,7 @@ Each source page is kept as a single file. The text is a complete translation: n
 - [`../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber, the Bloch point and the *distortion sheath*; part of the numbered elbow sequence, so it is kept in `skyrmionic_string_theory/chiral_bobber/`.
 - [`../skyrmionic_string_theory/chiral_bobber/05_worldsheet_strings_monodromy.md`](../skyrmionic_string_theory/chiral_bobber/05_worldsheet_strings_monodromy.md) — the worldsheet (here referring to counters and holes, semantic foam in analogy with spin foam in LQG), which the Nambu–Goto action requires to be minimal, and its connection with the section on minimal surfaces.
 - [`../holographic_principle/ryu_takayanagi.md`](../holographic_principle/ryu_takayanagi.md) — the summary on Ryu–Takayanagi minimal surfaces and the covariant (extremal) version, extracted from the Grothendieck threshold.
-- [`../perfectoid_spaces/casson_handles/grothendieck_threshold.md`](../perfectoid_spaces/casson_handles/grothendieck_threshold.md) — the Grothendieck threshold: semantic tension as a channel between two minimal surfaces.
+- [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) — the Grothendieck threshold: semantic tension as a channel between two minimal surfaces.
 
 ## Subsections
 

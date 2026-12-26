@@ -1,6 +1,6 @@
 # Ryu–Takayanagi
 
-*Extracted verbatim from [`grothendieck_threshold.md`](../perfectoid_spaces/casson_handles/grothendieck_threshold.md) (items 1–9), the Notion `[002] research` page `Grothendieck threshold (40090e85)`.*
+*Extracted verbatim from [`grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) (items 1–9), the Notion `[002] research` page `Grothendieck threshold (40090e85)`.*
 
 *(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026.
 

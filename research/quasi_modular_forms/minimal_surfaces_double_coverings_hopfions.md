@@ -44,4 +44,4 @@
 - [`../minimal_surfaces/README.md`](../minimal_surfaces/README.md) — minimal surfaces (K3, sheath, and related notes).
 - [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
 - [`../kms_states/README.md`](../kms_states/README.md) — KMS states.
-- [`../perfectoid_spaces/casson_handles/README.md`](../perfectoid_spaces/casson_handles/README.md) — Casson handles.
+- [`../low_dimensional_topology/casson_handles/README.md`](../low_dimensional_topology/casson_handles/README.md) — Casson handles.

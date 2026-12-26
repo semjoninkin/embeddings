@@ -1,6 +1,6 @@
 # Minimal orbit and Landau levels
 
-*Extracted verbatim from [`casson_handle_monodromy.md`](../../perfectoid_spaces/casson_handles/casson_handle_monodromy.md), the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The original note stays in [`../../perfectoid_spaces/casson_handles/casson_handle_monodromy.md`](../../perfectoid_spaces/casson_handles/casson_handle_monodromy.md).*
+*Extracted verbatim from [`casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md), the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The original note stays in [`../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
 
 ## Unverified hypothesis: minimal orbit → Landau levels
 

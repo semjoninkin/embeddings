@@ -1,6 +1,6 @@
 # Kitaev and the braid group
 
-*Extracted verbatim from [`casson_handle_monodromy.md`](../perfectoid_spaces/casson_handles/casson_handle_monodromy.md), the section “Kitaev and the braid group” with its subsection “Comparison with the authors’ chain”, of the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The source note keeps a cross-link here: [`../perfectoid_spaces/casson_handles/casson_handle_monodromy.md`](../perfectoid_spaces/casson_handles/casson_handle_monodromy.md).*
+*Extracted verbatim from [`casson_handle_monodromy.md`](../low_dimensional_topology/casson_handles/casson_handle_monodromy.md), the section “Kitaev and the braid group” with its subsection “Comparison with the authors’ chain”, of the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The source note keeps a cross-link here: [`../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
 
 ## Kitaev and the braid group
 
