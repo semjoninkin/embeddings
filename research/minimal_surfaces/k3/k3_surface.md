@@ -162,7 +162,7 @@ English version of the original page: [K3 Surface — English version](https://a
 - [`./README.md`](./README.md) — K3 surfaces.
 - [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4 (`[025]`).
 - [`../../kuramoto_model/kuramoto_theory_skeleton.md`](../../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton (`[029]`).
-- [`../../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces (`[005]`).
-- [`../../perfectoid_spaces/kms_states_p_adic_structures.md`](../../perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system and the Bruhat–Tits tree.
+- [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces (`[005]`).
+- [`../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system and the Bruhat–Tits tree.
 - [`../../group_theory/schottky_two_bridges.md`](../../group_theory/schottky_two_bridges.md) — Schottky groups and Mumford-type quotients.
 - [`../../skyrmionic_string_theory/winding_chain.md`](../../skyrmionic_string_theory/winding_chain.md) — winding chain.

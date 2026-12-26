@@ -2,7 +2,7 @@
 
 *Translated from `[010]` Minimal surfaces, double coverings, and hopfions (`40b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
 
-*Related Notion pages noted in source: [Helicity and twisted Seifert surfaces](../minimal_surfaces/helicity_twisted_seifert_surfaces.md) · [KMS energy states](../kms_states/kms_energy_states.md)*
+*Related Notion pages noted in source: [Helicity and twisted Seifert surfaces](../../minimal_surfaces/helicity_twisted_seifert_surfaces.md) · [KMS energy states](../../kms_states/kms_energy_states.md)*
 
 ## 1. Hopfion as a Tube
 
@@ -41,7 +41,7 @@
 
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./eskin_okounkov_quasi_modular_counts.md`](./eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts on flat surfaces.
-- [`../minimal_surfaces/README.md`](../minimal_surfaces/README.md) — minimal surfaces (K3, sheath, and related notes).
-- [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
-- [`../kms_states/README.md`](../kms_states/README.md) — KMS states.
-- [`../low_dimensional_topology/casson_handles/README.md`](../low_dimensional_topology/casson_handles/README.md) — Casson handles.
+- [`../minimal_surfaces/README.md`](../../minimal_surfaces/README.md) — minimal surfaces (K3, sheath, and related notes).
+- [`../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
+- [`../kms_states/README.md`](../../kms_states/README.md) — KMS states.
+- [`../low_dimensional_topology/casson_handles/README.md`](../../low_dimensional_topology/casson_handles/README.md) — Casson handles.

@@ -45,6 +45,6 @@ Long arXiv pages did not load completely during the review. Schreiber’s *Diffe
 ## Cross-References
 
 - [`../README.md`](../../README.md) — top-level `research/` index.
-- [`../quasi_modular_forms/README.md`](../../quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
+- [`../number_theory/quasi_modular_forms/README.md`](../../number_theory/quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
 - [`../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), at the top level of `research/`.
 - [`../cohesive_homotopy_type_theory/cohesive_hott.md`](../cohesive_homotopy_type_theory/cohesive_hott.md) — Schreiber & Shulman references on cohesive HoTT cited in this literature review.

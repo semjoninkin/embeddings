@@ -175,4 +175,4 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 - [`../kms_states/hawking_flux_kms_landau_levels.md`](../kms_states/hawking_flux_kms_landau_levels.md) — Hawking flux as a flux of negative energy, and the trace anomaly.
 - [`../homotopy_theory/cohesive_homotopy_type_theory/README.md`](../homotopy_theory/cohesive_homotopy_type_theory/README.md) — cohesive HoTT and the shape, flat and sharp modalities.
 - [`../minimal_surfaces/hitchin_section_and_spectral_covers.md`](../minimal_surfaces/hitchin_section_and_spectral_covers.md) — notes on cohesive toposes and the shape modality, and on reverse energy flow and negative energy flux.
-- [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — quasi-modular forms, double and branched coverings, and monodromy.
+- [`../number_theory/quasi_modular_forms/README.md`](../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, double and branched coverings, and monodromy.

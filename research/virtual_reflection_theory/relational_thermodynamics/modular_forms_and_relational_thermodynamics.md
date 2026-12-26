@@ -16,5 +16,5 @@ And here is the bridge to the authors’ framework: the authors’ $\theta$ — 
 
 - [`./README.md`](./README.md) — `relational_thermodynamics/` overview.
 - [`./relational_thermodynamics.md`](./relational_thermodynamics.md) — core Relational Thermodynamics note (E7 → SL(2,ℤ)).
-- [`../../quasi_modular_forms/README.md`](../../quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.
+- [`../../number_theory/quasi_modular_forms/README.md`](../../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.
 - [`../README.md`](../README.md) — `virtual_reflection_theory/` overview.

@@ -137,5 +137,5 @@ Consequently, the whole text of v1 is contained in the main body above, and v1 h
 
 - [`./README.md`](./README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/` (see section 2 above).
-- [`../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces (branched coverings, pillowcases, quasi-holes).
+- [`../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces (branched coverings, pillowcases, quasi-holes).
 - [`../README.md`](../README.md) — index of research notes.

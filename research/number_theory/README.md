@@ -19,4 +19,4 @@ The text is a complete translation: no section, list item, table row, number, eq
 - [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — `[030]` K3 Surface, which lists `[024]` among its cross-links to related pages.
 - [`../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md`](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md) — `[026]` Internal arithmetic of the K3 / Co₀ / E₈ chain, with the factorization of $N_4 = 196\,560$.
 - [`../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../low_dimensional_topology/exotic_phenomena_dimension_4.md) — `[025]` Exotic Phenomena dimension 4, related to the unverified hypothesis on $N_4$ and exotic spheres.
-- [`../quasi_modular_forms/`](../quasi_modular_forms/README.md) — quasi-modular forms.
+- [`./quasi_modular_forms/`](quasi_modular_forms/README.md) — quasi-modular forms.

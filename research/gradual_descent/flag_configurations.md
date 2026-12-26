@@ -41,7 +41,7 @@ Related page: [Modular forms and Relational Thermodynamics](../virtual_reflectio
 If dark energy exists and makes up most of the observable universe, the question arises of how much information is actually obtained, if all measurable KMS states are dictated only by the energy that can be measured, and not by what is called dark energy.
 A KMS state is defined relative to a specific Hamiltonian — it is thermal equilibrium only for the energy that this Hamiltonian sees. In the standard picture, dark energy does not enter this Hamiltonian; it is not thermal, and it has no temperature in the usual sense.
 Hence all measurable KMS states are the equilibrium of the mask, not of the universe.
-Related pages: [KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md), [KMS states and p-adic structures](../perfectoid_spaces/kms_states_p_adic_structures.md)
+Related pages: [KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md), [KMS states and p-adic structures](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md)
 ## Landau levels, negative temperature and the saddle point of the configuration
 **Status: working hypothesis, awaiting verification.**
 Landau levels are the discrete energy levels of a charged particle in a magnetic field.
@@ -50,7 +50,7 @@ Such a state is stable because of the discrete spectrum: the system cannot cool 
 Absolute zero is not a floor, but a point at which the description changes.
 Connection with the saddle point: a local minimum would be an equilibrium, but each term of the mask creates a gradient. A saddle point lies at the bottom in some axes and on a slope in other axes. K3 provides many axes.
 **Caveat.** In standard physics, negative absolute temperature arises in systems whose energy is bounded from above, for example in spin systems with population inversion. The spectrum of Landau levels is not bounded from above, so the claim that in the fractional quantum Hall effect the occupation of the upper Landau levels is higher than that of the lower ones is not confirmed here and remains part of the hypothesis.
-Related pages: [KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md), [KMS states and p-adic structures](../perfectoid_spaces/kms_states_p_adic_structures.md), [Hofstadter, Wannier, Landau levels](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), [Fractional Quantum Hall Effect and Monodromy](../kms_states/fractional_quantum_hall/fractional_quantum_hall_monodromy.md)
+Related pages: [KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md), [KMS states and p-adic structures](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md), [Hofstadter, Wannier, Landau levels](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), [Fractional Quantum Hall Effect and Monodromy](../kms_states/fractional_quantum_hall/fractional_quantum_hall_monodromy.md)
 ## Grothendieck motives and the substitution of the configuration
 **Status: working hypothesis, awaiting verification.**
 1. A Grothendieck motive (Alexander Grothendieck) is a universal object prior to the choice of a realization: neither Betti cohomology, nor de Rham cohomology, nor étale cohomology has yet been chosen, but the framework is already there.

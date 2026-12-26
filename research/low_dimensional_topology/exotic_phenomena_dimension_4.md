@@ -84,4 +84,4 @@
 - [`../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md`](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈ (`[026]`): the detailed numerical check summarized in the section “Result: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k” above.
 - [`../low_dimensional_topology/casson_handles/README.md`](casson_handles/README.md) — Casson handles and everything about handles.
 - [`../low_dimensional_topology/casson_handles/casson_tower_exotic_r4.md`](casson_handles/casson_tower_exotic_r4.md) — the Casson tower and exotic R⁴.
-- [`../perfectoid_spaces/kms_states_p_adic_structures.md`](../perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures; sections 10–11 cover the Whitney trick, slice knots and monodromy, and Gompf, exotic R⁴ and concordance.
+- [`../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures; sections 10–11 cover the Whitney trick, slice knots and monodromy, and Gompf, exotic R⁴ and concordance.

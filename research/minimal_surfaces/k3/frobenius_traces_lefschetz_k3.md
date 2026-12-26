@@ -84,5 +84,5 @@ Console output `k3_frobenius_traces_output.txt`:
 - [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈ (`[026]`).
 - [`./README.md`](./README.md) — K3 surfaces.
 - [`../../group_theory/galois_representations/README.md`](../../group_theory/galois_representations/README.md) — Galois representations.
-- [`../../perfectoid_spaces/kms_states_p_adic_structures.md`](../../perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system.
+- [`../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system.
 - [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4 (`[025]`), including the braid tower.

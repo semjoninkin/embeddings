@@ -88,4 +88,4 @@ The authors did not open the full texts of the works of Kaneko–Zagier, Dijkgra
 - [`./negative_energy.md`](./negative_energy.md) — negative energy, the Casimir effect, and the working hypothesis that the Casimir force can be used to control vortices.
 - [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined translation of the Virtual Reflection conspectus pages `[018]` and `[019]`.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`, including modular forms and Relational Thermodynamics.
-- [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.
+- [`../number_theory/quasi_modular_forms/README.md`](../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.

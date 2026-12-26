@@ -89,4 +89,4 @@
 - [`../group_theory/thompson_group/README.md`](../group_theory/thompson_group/README.md) — Thompson’s group, including Thompson’s group V and the Hofstadter butterfly, and the Minkowski question-mark function.
 - [`../skyrmionic_string_theory/chiral_bobber/README.md`](../skyrmionic_string_theory/chiral_bobber/README.md) — the chiral bobber.
 - [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — Landau levels and KMS states, including the connection of Landau levels with saturation and the narrow gap “saturation sets the Chern number of the saturated system”.
-- [`../quasi_modular_forms/README.md`](../quasi_modular_forms/README.md) — quasi-modular forms, including the Darboux–Halphen system and the E2 correction.
+- [`../number_theory/quasi_modular_forms/README.md`](../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, including the Darboux–Halphen system and the E2 correction.

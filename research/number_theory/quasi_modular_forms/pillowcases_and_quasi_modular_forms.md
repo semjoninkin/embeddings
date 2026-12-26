@@ -6,4 +6,4 @@ Thought: the real is an invariant, what is common to both sheets of the double c
 
 References cited in the same entry: Alex Eskin and Andrei Okounkov, “Pillowcases and quasimodular forms” ([arXiv:math/0505545](https://arxiv.org/abs/math/0505545)).
 
-Related: [Unverified hypothesis: configuration of D4–NS5 branes](../skyrmionic_string_theory/brane_structure/d4_ns5_brane_configuration.md).
+Related: [Unverified hypothesis: configuration of D4–NS5 branes](../../skyrmionic_string_theory/brane_structure/d4_ns5_brane_configuration.md).

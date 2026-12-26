@@ -225,4 +225,4 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [\[028\] Second check: Euler versus Virasoro](../algebras/euler_vs_virasoro_check.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[027\] KMS states: Landau levels and Virasoro](../algebras/kms_landau_levels_virasoro.md) — migrated to [`../algebras/`](../algebras/README.md).
 - [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
-- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../perfectoid_spaces/`](../perfectoid_spaces/README.md).
+- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).

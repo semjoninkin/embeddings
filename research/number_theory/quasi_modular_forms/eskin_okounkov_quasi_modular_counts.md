@@ -64,13 +64,13 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 - **Letter correction.** The phase factor in the Zhao–Yan–Dong paper is denoted $\varphi_0$ (phi zero), not $\theta_0$; $\theta_0$ is the wrong letter.
 - **Caveat on the Eskin–Okounkov text.** In their work, the count of all coverings with a given monodromy is quasi-modular; they do not single out commutative monodromy separately, and for a typical covering in their count the monodromy group is large and non-abelian. Thus the term singles out a special case within their count, rather than a formulation from the paper.
 
-**What matched from the literature on the fractional quantum Hall effect** — moved to a separate page, [Fractional quantum Hall effect and monodromy](../kms_states/fractional_quantum_hall/fractional_quantum_hall_monodromy.md).
+**What matched from the literature on the fractional quantum Hall effect** — moved to a separate page, [Fractional quantum Hall effect and monodromy](../../kms_states/fractional_quantum_hall/fractional_quantum_hall_monodromy.md).
 
 ## Open Terminology Notes
 
 Terminology status for the three key terms in this note:
 
-- **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
+- **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
 - **Farey hierarchy** *(finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and the Farey-sequence / $\operatorname{SL}(2,\mathbb{Z})$ hierarchy of filling fractions.
 - **tunneling** *(finalized — replaces `synthesis`)*: refers to **tunneling** in the pillowcase-cover framework (the tunneling transition that achieves gluing / synthesis).
 
@@ -78,6 +78,6 @@ Terminology status for the three key terms in this note:
 
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./pillowcases_and_quasi_modular_forms.md`](./pillowcases_and_quasi_modular_forms.md) — pillowcases and quasi-modular forms, from the diary entry of 29 October 2026.
-- [`../homotopy_theory/topos_theory/fully_faithful_embedding.md`](../homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
-- [`../README.md`](../README.md) — top-level `research/` index.
-- [`../virtual_reflection_theory/README.md`](../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).
+- [`../homotopy_theory/topos_theory/fully_faithful_embedding.md`](../../homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
+- [`../README.md`](../../README.md) — top-level `research/` index.
+- [`../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).
