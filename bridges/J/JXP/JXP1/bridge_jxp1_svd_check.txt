@@ -1,0 +1,78 @@
+Bridge JXP1: symmetry check (--svd-check)
+Full numerical run (--run): NOT executed; it remains a locked stub.
+Benchmark: kappa = 0.75, theta_1 = 1.07647 deg, B_ext = 0.0 T, hBN mode = top
+Coordinate caveat: helper modules use the origin K_m (layer-1 Dirac point), Gamma_m = -(B1 + B2)/3; C_2 inversion is about Gamma_m: k -> 2*Gamma_m - k
+Intertwiner map: L(U) = [U A_j - sign * B_j U]_(j=1..3); A_j = H(k_j) or H(k_j)* (conj), B_j = H(map(k_j))
+  inv = inversion about Gamma_m (k -> 2*Gamma_m - k); id = k -> k; minus = inversion about K_m (k -> -k, diagnostic)
+Two-valley model: H_2v(k) = H_K(k) (+) H_K'(k), H_K'(k) = [H_K(-k)]* (JXY2 time-reversal convention)
+Momenta k_j: (0.31, -0.62), (-0.23, 0.41), (0.57, -1.27)
+Nullity: number of the 5 smallest singular values <= 1e-06 * ||H(k_1)||_2
+
+[1] Permutation-with-phase operators (no dense symmetry matrix assembled)
+  C_2T (single valley): sublattice swap A <-> B, phase +1, complex conjugation, k -> k
+  C_2  (two valley):    valley swap K <-> K', sublattice swap A <-> B, phase +1
+  residuals are relative Frobenius norms ||U A - sign B U||_F / ||H||_F
+  N_shell |  d  | Delta_hBN | ||C2T H (C2T)^-1 - H|| | ||C2 H_2v(k) - H_2v(-k) C2|| | ||C2 H_2v(k) - H_2v(2Gamma_m-k) C2|| | single-valley ||S H_K(k) - H_K(2Gamma_m-k) S|| | time (s)
+        1 |  28 |       0.0 | 0.000000e+00 | 0.000000e+00 | 9.252551e-01 | 1.775017e+00 | 0.001
+        1 |  28 |      15.0 | 4.847842e-02 | 5.159267e-02 | 9.263850e-01 | 1.775158e+00 | 0.001
+        2 |  76 |       0.0 | 0.000000e+00 | 0.000000e+00 | 6.371603e-01 | 1.606290e+00 | 0.005
+        2 |  76 |      15.0 | 3.446702e-02 | 3.553458e-02 | 6.380500e-01 | 1.606421e+00 | 0.004
+        6 | 508 |       0.0 | 0.000000e+00 | 0.000000e+00 | 2.696193e-01 | 1.452223e+00 | 0.402
+        6 | 508 |      15.0 | 1.495467e-02 | 1.503868e-02 | 2.700308e-01 | 1.452259e+00 | 0.322
+
+[2] N_shell = 1: matrix-free Lanczos vs exact dense Kronecker SVD
+  single-valley d = 28, two-valley d = 56
+  model | Delta_hBN | target | map | sign | conj | dense sigma_min (5 smallest) | Lanczos sigma_min (5 smallest) | max |diff| | nullity dense/Lanczos | dense M shape | dense M MB
+  H_K   |       0.0 | C2     | inv   | +1 | 0 | 1.572694e+02 1.619539e+02 1.660546e+02 1.701925e+02 1.783070e+02 | 1.572694e+02 1.619539e+02 1.660546e+02 1.701925e+02 1.783070e+02 | 1.148e-11 | 0/0 | 2352 x 784 | 29.50 | dense 0.51 s | lanczos 0.37 s | eig-res 1.4e-13 | conv True
+  H_K   |       0.0 | C2T    | id    | +1 | 1 | 3.402741e-13 6.427300e+01 7.133520e+01 8.840394e+01 9.399805e+01 | 2.533141e-05 6.427300e+01 7.133520e+01 8.840394e+01 9.399805e+01 | 2.533e-05 | 1/1 | 2352 x 784 | 29.50 | dense 0.51 s | lanczos 0.28 s | eig-res 9.5e-15 | conv True
+  H_K   |       0.0 | P      | inv   | -1 | 0 | 1.608319e+02 1.717137e+02 1.775051e+02 1.792830e+02 1.851125e+02 | 1.608319e+02 1.717137e+02 1.775051e+02 1.792830e+02 1.851125e+02 | 6.935e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.51 s | lanczos 0.17 s | eig-res 1.8e-14 | conv True
+  H_K   |       0.0 | PT     | inv   | -1 | 1 | 1.608319e+02 1.717137e+02 1.775051e+02 1.792830e+02 1.851125e+02 | 1.608319e+02 1.717137e+02 1.775051e+02 1.792830e+02 1.851125e+02 | 1.262e-11 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.17 s | eig-res 2.4e-14 | conv True
+  H_K   |       0.0 | C2     | minus | +1 | 0 | 1.294585e+02 1.386365e+02 1.410094e+02 1.463835e+02 1.508668e+02 | 1.294585e+02 1.386365e+02 1.410094e+02 1.463835e+02 1.508668e+02 | 9.521e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.51 s | lanczos 0.20 s | eig-res 1.5e-13 | conv True
+  H_K   |       0.0 | P      | minus | -1 | 0 | 1.083308e+02 1.366739e+02 1.411217e+02 1.495557e+02 1.534590e+02 | 1.083308e+02 1.366739e+02 1.411217e+02 1.495557e+02 1.534590e+02 | 5.571e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.51 s | lanczos 0.17 s | eig-res 8.5e-13 | conv True
+  H_K   |       0.0 | PT     | minus | -1 | 1 | 1.083308e+02 1.366739e+02 1.411217e+02 1.495557e+02 1.534590e+02 | 1.083308e+02 1.366739e+02 1.411217e+02 1.495557e+02 1.534590e+02 | 9.493e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.19 s | eig-res 7.0e-14 | conv True
+  H_K   |      15.0 | C2     | inv   | +1 | 0 | 1.575333e+02 1.620873e+02 1.663436e+02 1.703573e+02 1.783634e+02 | 1.575333e+02 1.620873e+02 1.663436e+02 1.703573e+02 1.783634e+02 | 1.245e-11 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.17 s | eig-res 1.2e-13 | conv True
+  H_K   |      15.0 | C2T    | id    | +1 | 1 | 1.229733e+01 6.451717e+01 7.159679e+01 8.840941e+01 9.407849e+01 | 1.229733e+01 6.451717e+01 7.159679e+01 8.840941e+01 9.407849e+01 | 1.590e-11 | 0/0 | 2352 x 784 | 29.50 | dense 0.53 s | lanczos 0.17 s | eig-res 2.9e-09 | conv True
+  H_K   |      15.0 | P      | inv   | -1 | 0 | 1.610828e+02 1.719913e+02 1.775588e+02 1.792918e+02 1.855775e+02 | 1.610828e+02 1.719913e+02 1.775588e+02 1.792918e+02 1.855775e+02 | 1.762e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.15 s | eig-res 1.5e-12 | conv True
+  H_K   |      15.0 | PT     | inv   | -1 | 1 | 1.611598e+02 1.719700e+02 1.773957e+02 1.795660e+02 1.856006e+02 | 1.611598e+02 1.719700e+02 1.773957e+02 1.795660e+02 1.856006e+02 | 9.749e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.17 s | eig-res 1.1e-13 | conv True
+  H_K   |      15.0 | C2     | minus | +1 | 0 | 1.294138e+02 1.389701e+02 1.411766e+02 1.465752e+02 1.510431e+02 | 1.294138e+02 1.389701e+02 1.411766e+02 1.465752e+02 1.510431e+02 | 1.125e-11 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.20 s | eig-res 1.3e-13 | conv True
+  H_K   |      15.0 | P      | minus | -1 | 0 | 1.084077e+02 1.366653e+02 1.415161e+02 1.496423e+02 1.537718e+02 | 1.084077e+02 1.366653e+02 1.415161e+02 1.496423e+02 1.537718e+02 | 4.093e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.17 s | eig-res 1.1e-12 | conv True
+  H_K   |      15.0 | PT     | minus | -1 | 1 | 1.090333e+02 1.366478e+02 1.414140e+02 1.498124e+02 1.535222e+02 | 1.090333e+02 1.366478e+02 1.414140e+02 1.498124e+02 1.535222e+02 | 4.377e-12 | 0/0 | 2352 x 784 | 29.50 | dense 0.52 s | lanczos 0.19 s | eig-res 3.9e-14 | conv True
+  H_2v  |       0.0 | C2     | inv   | +1 | 0 | (dense SVD skipped) | 1.155453e+02 1.192702e+02 1.221145e+02 1.301840e+02 1.365467e+02 | - | -/0 | - | - | dense - s | lanczos 0.88 s | eig-res 7.3e-13 | conv True
+  H_2v  |       0.0 | C2T    | id    | +1 | 1 | (dense SVD skipped) | 0.000000e+00 6.341067e-06 6.427300e+01 7.133520e+01 7.658662e+01 | - | -/2 | - | - | dense - s | lanczos 1.21 s | eig-res 8.0e-15 | conv True
+  H_2v  |       0.0 | P      | inv   | -1 | 0 | (dense SVD skipped) | 1.135550e+02 1.283758e+02 1.395014e+02 1.396783e+02 1.403733e+02 | - | -/0 | - | - | dense - s | lanczos 1.13 s | eig-res 4.6e-14 | conv True
+  H_2v  |       0.0 | PT     | inv   | -1 | 1 | (dense SVD skipped) | 1.135550e+02 1.283758e+02 1.395014e+02 1.396783e+02 1.403733e+02 | - | -/0 | - | - | dense - s | lanczos 1.10 s | eig-res 6.6e-14 | conv True
+  H_2v  |       0.0 | C2     | minus | +1 | 0 | (dense SVD skipped) | 0.000000e+00 0.000000e+00 6.427300e+01 7.133520e+01 7.658662e+01 | - | -/2 | - | - | dense - s | lanczos 1.44 s | eig-res 7.4e-15 | conv True
+  H_2v  |       0.0 | P      | minus | -1 | 0 | (dense SVD skipped) | 9.747358e+01 1.052363e+02 1.083308e+02 1.083308e+02 1.150910e+02 | - | -/0 | - | - | dense - s | lanczos 1.03 s | eig-res 1.0e-12 | conv True
+  H_2v  |       0.0 | PT     | minus | -1 | 1 | (dense SVD skipped) | 9.747358e+01 1.052363e+02 1.083308e+02 1.083308e+02 1.150910e+02 | - | -/0 | - | - | dense - s | lanczos 1.10 s | eig-res 4.7e-14 | conv True
+  H_2v  |      15.0 | C2     | inv   | +1 | 0 | (dense SVD skipped) | 1.155545e+02 1.202393e+02 1.222779e+02 1.301839e+02 1.367908e+02 | - | -/0 | - | - | dense - s | lanczos 0.90 s | eig-res 5.2e-13 | conv True
+  H_2v  |      15.0 | C2T    | id    | +1 | 1 | (dense SVD skipped) | 1.225057e+01 1.229733e+01 6.451717e+01 7.159679e+01 7.685851e+01 | - | -/0 | - | - | dense - s | lanczos 0.71 s | eig-res 5.7e-13 | conv True
+  H_2v  |      15.0 | P      | inv   | -1 | 0 | (dense SVD skipped) | 1.137104e+02 1.286729e+02 1.395552e+02 1.399930e+02 1.405228e+02 | - | -/0 | - | - | dense - s | lanczos 1.06 s | eig-res 3.4e-13 | conv True
+  H_2v  |      15.0 | PT     | inv   | -1 | 1 | (dense SVD skipped) | 1.137355e+02 1.286774e+02 1.396664e+02 1.400947e+02 1.405349e+02 | - | -/0 | - | - | dense - s | lanczos 1.05 s | eig-res 1.6e-13 | conv True
+  H_2v  |      15.0 | C2     | minus | +1 | 0 | (dense SVD skipped) | 1.225057e+01 1.229733e+01 6.451717e+01 7.159679e+01 7.685851e+01 | - | -/0 | - | - | dense - s | lanczos 0.71 s | eig-res 3.6e-13 | conv True
+  H_2v  |      15.0 | P      | minus | -1 | 0 | (dense SVD skipped) | 9.755361e+01 1.053787e+02 1.084077e+02 1.084077e+02 1.152028e+02 | - | -/0 | - | - | dense - s | lanczos 1.08 s | eig-res 8.0e-13 | conv True
+  H_2v  |      15.0 | PT     | minus | -1 | 1 | (dense SVD skipped) | 9.759354e+01 1.053133e+02 1.090333e+02 1.090333e+02 1.152493e+02 | - | -/0 | - | - | dense - s | lanczos 1.09 s | eig-res 3.0e-14 | conv True
+  maximum |dense - Lanczos| over all N_shell = 1 comparisons: 2.533e-05
+  Lanczos method: eigsh(L^H L, which=SM), normalized H
+
+[3] N_shell = 2: matrix-free Lanczos SVD (dense Kronecker SVD not formed)
+  single-valley d = 76, two-valley d = 152
+  model | Delta_hBN | target | map | sign | conj | Lanczos sigma_min (5 smallest) | sigma_min / ||H||_2 | nullity | wall time (s) | peak RSS (MB) | eig-residual
+  two-valley N_shell = 2 (d = 152, n = d^2 = 23104) is not sent through eigsh(which='SM');
+  two-valley Lanczos is reported at N_shell = 1 (d_2v = 56, n = 3136); the dense Kronecker SVD is the single-valley N_shell = 1 benchmark.
+  H_K   |       0.0 | C2     | inv   | +1 | 0 | 1.054183e+02 1.133973e+02 1.214759e+02 1.240132e+02 1.251709e+02 | 1.001e-01 | 0 | 1.24 | 200.1 | 9.4e-10
+  H_K   |       0.0 | C2T    | id    | +1 | 1 | 0.000000e+00 4.055682e+01 4.720083e+01 5.428197e+01 6.092207e+01 | 0.000e+00 | 1 | 2.52 | 200.1 | 1.5e-13
+  H_K   |       0.0 | P      | inv   | -1 | 0 | 9.583192e+01 1.061620e+02 1.148353e+02 1.197635e+02 1.255325e+02 | 9.104e-02 | 0 | 1.28 | 200.1 | 4.0e-09
+  H_K   |       0.0 | PT     | inv   | -1 | 1 | 9.583192e+01 1.061620e+02 1.148353e+02 1.197635e+02 1.255325e+02 | 9.104e-02 | 0 | 1.28 | 200.1 | 5.1e-09
+  H_K   |       0.0 | C2     | minus | +1 | 0 | 8.504851e+01 8.825401e+01 1.006165e+02 1.115754e+02 1.136689e+02 | 8.080e-02 | 0 | 1.46 | 200.1 | 3.4e-09
+  H_K   |       0.0 | P      | minus | -1 | 0 | 7.383105e+01 8.398632e+01 9.286148e+01 1.001200e+02 1.009123e+02 | 7.014e-02 | 0 | 1.24 | 200.1 | 4.3e-09
+  H_K   |       0.0 | PT     | minus | -1 | 1 | 7.383105e+01 8.398632e+01 9.286148e+01 1.001200e+02 1.009123e+02 | 7.014e-02 | 0 | 1.28 | 200.1 | 3.2e-09
+  H_K   |      15.0 | C2     | inv   | +1 | 0 | 1.055584e+02 1.134655e+02 1.217056e+02 1.241519e+02 1.254055e+02 | 1.003e-01 | 0 | 1.25 | 200.1 | 2.5e-09
+  H_K   |      15.0 | C2T    | id    | +1 | 1 | 8.542321e+00 4.074783e+01 4.737031e+01 5.443525e+01 6.094207e+01 | 8.115e-03 | 0 | 2.03 | 200.1 | 5.5e-10
+  H_K   |      15.0 | P      | inv   | -1 | 0 | 9.608231e+01 1.063093e+02 1.151281e+02 1.199555e+02 1.256455e+02 | 9.127e-02 | 0 | 1.33 | 200.1 | 4.9e-09
+  H_K   |      15.0 | PT     | inv   | -1 | 1 | 9.612133e+01 1.063102e+02 1.151308e+02 1.199667e+02 1.256290e+02 | 9.131e-02 | 0 | 1.33 | 200.1 | 3.8e-09
+  H_K   |      15.0 | C2     | minus | +1 | 0 | 8.512318e+01 8.850740e+01 1.007060e+02 1.117264e+02 1.137657e+02 | 8.086e-02 | 0 | 1.52 | 200.1 | 4.0e-09
+  H_K   |      15.0 | P      | minus | -1 | 0 | 7.385281e+01 8.399379e+01 9.308739e+01 1.001509e+02 1.010012e+02 | 7.016e-02 | 0 | 1.24 | 200.1 | 5.9e-09
+  H_K   |      15.0 | PT     | minus | -1 | 1 | 7.443628e+01 8.400197e+01 9.311632e+01 1.001708e+02 1.010558e+02 | 7.071e-02 | 0 | 1.31 | 200.1 | 2.1e-09
+
+Total wall time of --svd-check: 45.89 s; peak RSS 200.1 MB
+Full numerical run (--run) was NOT executed.
