@@ -1,15 +1,15 @@
-# JXP1_v0.0.1_FAIL/ — Bridge JXP1 (v0.0.1): 2D Pillowcase T²/ℤ₂ (C₂ Orbifold, 4 TRIM Conical Points)
+# JXP_E1_v0.0.1_FAIL/ — Bridge JXP_E1 (v0.0.1): 2D Pillowcase T²/ℤ₂ (C₂ Orbifold, 4 TRIM Conical Points)
 
 Pure 2D foundation of the [`Bridge JXP`](../bridge_jxp_page.md) ladder, on the verified flat bands of `J1` / `JX1` / `JXY1`. Zero fitting parameters, `B_ext = 0`.
 
-- **Status:** FAIL. Full `--run` executed. Folder tagged `JXP1_v0.0.1_FAIL`.
+- **Status:** FAIL. Full `--run` executed. Folder tagged `JXP_E1_v0.0.1_FAIL`.
 
-Dependencies: the helper modules `k3_bridge_i1_defect_configuration`, `k3_bridge_jx1_real_graphene` and `k3_bridge_jxy1_topological_insulator` are copied locally from [`../../JXY/JXY1/`](../../JXY/JXY1/), so JXP1 (v0.0.1) is self-contained. The stub does not import them during `--dry-check`.
+Dependencies: the helper modules `k3_bridge_i1_defect_configuration`, `k3_bridge_jx1_real_graphene` and `k3_bridge_jxy1_topological_insulator` are copied locally from [`../../JXY/JXY1/`](../../JXY/JXY1/), so JXP_E1 (v0.0.1) is self-contained. The stub does not import them during `--dry-check`.
 
 Dry check from the repository root:
 
 ```bash
-python3 bridges/J/JXP/JXP1_v0.0.1_FAIL/k3_bridge_jxp1_pillowcase.py --dry-check
+python3 bridges/J/JXP/JXP_E1_v0.0.1_FAIL/k3_bridge_jxp1_pillowcase.py --dry-check
 ```
 
 Parent folder: [`../`](../).
@@ -29,7 +29,7 @@ The dense Kronecker SVD of the intertwiner map grows as `O(d⁴)` memory and `O(
 `--svd-check` replaces that matrix by a matrix-free Lanczos iteration on `Lᴴ L`, with each Hamiltonian pair normalized by `max(||A||₂, ||B||₂)` and the singular values rescaled afterwards. At `N_shell = 1` the largest dense-versus-Lanczos discrepancy of the five smallest singular values is `2.533e−05`, on the exact `C₂T` zero (dense `3.402741e−13`); non-zero singular values agree to about `1e−11`. `C₂` and `C₂T` act as permutation-with-phase operators. At `Δ_hBN = 0` the relative residuals are `0` for `C₂T` and for two-valley `C₂` with `k → −k`, at `N_shell = 1, 2, 6`. Details and the numerical tables are in [`bridge_jxp1_page.md`](./bridge_jxp1_page.md) and [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt).
 
 ```bash
-python3 bridges/J/JXP/JXP1_v0.0.1_FAIL/k3_bridge_jxp1_pillowcase.py --svd-check
+python3 bridges/J/JXP/JXP_E1_v0.0.1_FAIL/k3_bridge_jxp1_pillowcase.py --svd-check
 ```
 - [`bridge_jxp1_run.txt`](./bridge_jxp1_run.txt) — full stdout of `--run`
 - [`bridge_jxp1_pillowcase.png`](./bridge_jxp1_pillowcase.png) — main numerical summary plot
