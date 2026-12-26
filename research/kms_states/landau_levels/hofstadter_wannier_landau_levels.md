@@ -19,4 +19,4 @@ But quadratic modulation is not enough: the Hofstadter butterfly is a fractal pa
 🌀 Working hypothesis, not verified. The butterfly as a recognized pattern, not a constructed object. A system with self-similarity as an axiom at some point sees: “this is the same structure at another scale” — and the butterfly arises as recognition.
 Open question: how to build a mechanism in which quadratic modulation generates the fractal spectrum of the butterfly, and not only new harmonics.
 ## Exceptional points and fractal awareness
-The section “Exceptional points and fractal awareness” has been moved to [`../../exceptional_points/exceptional_points_fractal_awareness.md`](../../exceptional_points/exceptional_points_fractal_awareness.md).
+The section “Exceptional points and fractal awareness” has been moved to [`../../knot_theory/topological_braiding/exceptional_points_fractal_awareness.md`](../../knot_theory/topological_braiding/exceptional_points_fractal_awareness.md).

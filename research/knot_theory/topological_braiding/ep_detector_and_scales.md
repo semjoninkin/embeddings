@@ -1,6 +1,6 @@
 # EP detector and scales
 
-*Extracted verbatim from [`kuramoto_thread_map.md`](../kuramoto_model/kuramoto_thread_map.md), the EP detector findings under “Spectral (Research Runner #1)” and the honest caveat on the EP and synchronization scales, from the Notion `[002] research` hub page (`3f890e85`). The source note keeps cross-links here.*
+*Extracted verbatim from [`kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md), the EP detector findings under “Spectral (Research Runner #1)” and the honest caveat on the EP and synchronization scales, from the Notion `[002] research` hub page (`3f890e85`). The source note keeps cross-links here.*
 
 ### Spectral (Research Runner #1)
 

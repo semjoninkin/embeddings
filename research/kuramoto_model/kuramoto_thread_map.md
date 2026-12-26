@@ -9,7 +9,7 @@ Project: spectral physics, topology, and synchronization. Code link: [https://gi
 ### Spectral (Research Runner #1)
 
 - Zeta zeros, Kuramoto
-- The EP detector findings (including `g\* = 0.350`, minimum score `0.2`) have been moved to [`../exceptional_points/ep_detector_and_scales.md`](../exceptional_points/ep_detector_and_scales.md).
+- The EP detector findings (including `g\* = 0.350`, minimum score `0.2`) have been moved to [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
 - Kuramoto threshold K\_c = 11.89
 - Script: `zeta_runner.py`
 
@@ -35,7 +35,7 @@ Project: spectral physics, topology, and synchronization. Code link: [https://gi
 
 - Commits 06650ef, c6e4f31, 9c2e62c, 7e0d56c did not exist — they were fabricated. The real push: 90bfe93.
 - The analytic Kuramoto threshold is a thermodynamic limit; on finite lattices it is not an exact predictor.
-- The caveat on the EP and the synchronization threshold living on different scales has been moved to [`../exceptional_points/ep_detector_and_scales.md`](../exceptional_points/ep_detector_and_scales.md).
+- The caveat on the EP and the synchronization threshold living on different scales has been moved to [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
 
 ## Orchestration
 

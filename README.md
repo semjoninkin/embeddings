@@ -114,7 +114,9 @@ embeddings/
     ├── quasi_modular_forms/
     ├── kuramoto_model/
     ├── holographic_principle/
-    ├── exceptional_points/
+    ├── knot_theory/
+    │   ├── topological_braiding/
+    │   └── virtual_knot_theory/
     ├── loop_quantum_gravity/
     │   └── self_dual_gravity/
     ├── majorana_particles/
