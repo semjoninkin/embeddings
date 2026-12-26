@@ -1,6 +1,6 @@
 # Thompson’s group $T$ and Minkowski’s question-mark function
 
-*Extracted verbatim from [`motive_as_process.md`](../../motivic_homotopy_theory/motive_as_process.md), the subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” under “Open checks”, of the Notion `[002] research` page “Motive as a process” (`41490e85`). The source note keeps a cross-link here: [`../../motivic_homotopy_theory/motive_as_process.md`](../../motivic_homotopy_theory/motive_as_process.md).*
+*Extracted verbatim from [`motive_as_process.md`](../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md), the subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” under “Open checks”, of the Notion `[002] research` page “Motive as a process” (`41490e85`). The source note keeps a cross-link here: [`../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md).*
 
 ### (a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle
 Do the trace of the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle coincide?

@@ -15,6 +15,6 @@
 
 ## Cross-References
 
-- [`../kuramoto_model/kuramoto_compilation.md`](../kuramoto_model/kuramoto_compilation.md) — Section 5 lists Schreiber–Shulman cohesive HoTT (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) as an open hint toward a motive.
+- [`../kuramoto_model/kuramoto_compilation.md`](../../kuramoto_model/kuramoto_compilation.md) — Section 5 lists Schreiber–Shulman cohesive HoTT (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) as an open hint toward a motive.
 - [`../motivic_homotopy_theory/k_theory_spectra_route.md`](../motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route.
 - [`../motivic_homotopy_theory/motive_as_process.md`](../motivic_homotopy_theory/motive_as_process.md) — motive as a process.

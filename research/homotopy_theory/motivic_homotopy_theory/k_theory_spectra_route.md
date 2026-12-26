@@ -20,4 +20,4 @@ There are no direct works “Kuramoto → K-groups” in the literature. The bri
 ## References
 
 - Data References: [\[000\] Data References](../cohesive_hott/cohesive_hott.md)
-- Related: the Kuramoto thread map, [../kuramoto_model/kuramoto_thread_map.md](../kuramoto_model/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)
+- Related: the Kuramoto thread map, [../kuramoto_model/kuramoto_thread_map.md](../../kuramoto_model/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)

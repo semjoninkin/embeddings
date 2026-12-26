@@ -57,7 +57,7 @@ Related pages: [KMS states: Landau levels and Virasoro](../algebras/kms_landau_l
 2. The substitution of the configuration does the opposite: it takes a concrete realization and hides another framework behind it, preserving the nodes.
 3. Gradual descent is the descent from the motive to a concrete realization. At each step of the descent, terms are added that are indifferent to the motive but needed by the realization.
 4. The motive is what the mask tries to imitate without knowing of its existence.
-Related page: [Motive as a process](../motivic_homotopy_theory/motive_as_process.md)
+Related page: [Motive as a process](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md)
 ## Plebański, gauge sections and gradual descent
 **Status: working hypothesis, awaiting verification.**
 1. Plebański gives gravity as a gauge theory on SL(2), where the metric is encoded through a conformal factor and a connection.

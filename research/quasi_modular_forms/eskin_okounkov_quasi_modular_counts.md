@@ -78,6 +78,6 @@ Terminology status for the three key terms in this note:
 
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./pillowcases_and_quasi_modular_forms.md`](./pillowcases_and_quasi_modular_forms.md) — pillowcases and quasi-modular forms, from the diary entry of 29 October 2026.
-- [`../topos_theory/fully_faithful_embedding.md`](../topos_theory/fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
+- [`../homotopy_theory/topos_theory/fully_faithful_embedding.md`](../homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, closely related to the Eskin–Okounkov pillowcase-cover framework.
 - [`../README.md`](../README.md) — top-level `research/` index.
 - [`../virtual_reflection_theory/README.md`](../virtual_reflection_theory/README.md) — virtual reflection theory (context for dissymmetry, quasi-modular tunnels, overshoot, and configuration differences).

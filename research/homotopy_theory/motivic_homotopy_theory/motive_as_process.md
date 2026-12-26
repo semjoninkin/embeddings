@@ -23,10 +23,10 @@ A motive is understood here not as an object in a category, but as a transfer be
 - 🌀 A reference is local within the window; nobody sees the process as a whole.
 ## Open checks
 ### (a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle
-The subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” has been moved to [`../group_theory/thompson_group/thompson_group_and_minkowski_function.md`](../group_theory/thompson_group/thompson_group_and_minkowski_function.md).
+The subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” has been moved to [`../group_theory/thompson_group/thompson_group_and_minkowski_function.md`](../../group_theory/thompson_group/thompson_group_and_minkowski_function.md).
 ### (b) Darboux–Halphen test
 ✅ Darboux–Halphen system: Petropoulos–Vanhove, [arXiv:1206.0571](https://arxiv.org/abs/1206.0571).
 Question: does the $E_2$ correction set the rate of convergence?
-Status: a numerical check has already been performed (the [script](../virtual_reflection_theory/iterator_darboux_halphen_test.py) on the page [\[016\] Iterator](../virtual_reflection_theory/iterator.md)): **MISMATCH**. The anomaly $3/(\pi\,\mathrm{Im}\,\tau)$ already gives the leading term $1/T$ ($A=1$ for any solutions), while the coefficient $B$ depends on the initial data — the test in this formulation is ill-posed. A meaningful version is to check $A=1$.
+Status: a numerical check has already been performed (the [script](../../virtual_reflection_theory/iterator_darboux_halphen_test.py) on the page [\[016\] Iterator](../virtual_reflection_theory/iterator.md)): **MISMATCH**. The anomaly $3/(\pi\,\mathrm{Im}\,\tau)$ already gives the leading term $1/T$ ($A=1$ for any solutions), while the coefficient $B$ depends on the initial data — the test in this formulation is ill-posed. A meaningful version is to check $A=1$.
 ### (c) Remainder of convergence and window size
 - 🌀 Dependence of the remainder of convergence on the window size vs almost-KMS — not checked.

@@ -18,4 +18,4 @@ The text is a complete translation: no section, statement, list item, caveat or 
 - [`../skyrmionic_string_theory/skyrmionic_m_theory.md`](../skyrmionic_string_theory/skyrmionic_m_theory.md) — `[033]` and `[034]` Skyrmionic M-theory, with the sections on the sequence of flags and gradual descent.
 - [`../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md`](../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md) — `[036]` Ashtekar variables and self-dual connections, which describes the monodromy check and links to `[035]`.
 - [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — `[029]` Kuramoto: theory skeleton.
-- [`../motivic_homotopy_theory/motive_as_process.md`](../motivic_homotopy_theory/motive_as_process.md) — motive as a process.
+- [`../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md) — motive as a process.
