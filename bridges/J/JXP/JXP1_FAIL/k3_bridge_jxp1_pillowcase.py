@@ -141,11 +141,12 @@ def dry_check():
 
 
 def run_experiment():
-    """Numerical entry point. Intentionally not implemented: awaiting explicit user green light."""
-    raise NotImplementedError(
-        "Bridge JXP1 numerical run is a stub and awaits an explicit user green light. "
-        "No calculation has been performed."
-    )
+    """Full numerical run, authorized by explicit user green light.
+
+    Uses permutation-with-phase C_2 / C_2T operators only. No dense Kronecker SVD.
+    """
+    from k3_bridge_jxp1_run import run_full
+    return run_full()
 
 
 # --------------------------------------------------------------------------------------

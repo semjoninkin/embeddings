@@ -1,6 +1,6 @@
 # [044] Bridge JXP1: 2D Pillowcase T²/ℤ₂ (C₂ Orbifold, 4 TRIM Conical Points) on J1 / JX1 / JXY1 — Experiment Specification
 
-**Status:** Stub / SVD symmetry check passed; full `--run` awaiting user green light (`B_ext = 0`, zero fitting parameters).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP2 (stub)](../JXP2/bridge_jxp2_page.md) · [[044] Bridge JXP3 (stub)](../JXP3/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Majorana Knot & Quasiholes (Arf Invariant)](../../../../research/majorana_particles/majorana_knot_quasiholes.md)
+**Status:** FAIL (`B_ext = 0`, zero fitting parameters). Full `--run` executed. Folder tagged `JXP1_FAIL`.<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP2 (stub)](../JXP2/bridge_jxp2_page.md) · [[044] Bridge JXP3 (stub)](../JXP3/bridge_jxp3_page.md) · [[044] Bridge J1](../../J1/bridge_j1_page.md) · [[044] Bridge JX1](../../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [Pillowcases and Quasi-Modular Forms](../../../../research/quasi_modular_forms/pillowcases_and_quasi_modular_forms.md) · [Majorana Knot & Quasiholes (Arf Invariant)](../../../../research/majorana_particles/majorana_knot_quasiholes.md)
 
 ---
 
@@ -56,7 +56,7 @@ The fixed points of `C₂` inversion on the moiré torus `T²` are the four time
 
 ## 6. Files
 
-- [`k3_bridge_jxp1_pillowcase.py`](./k3_bridge_jxp1_pillowcase.py) — stub script. Default / `--dry-check` prints the fixed inputs, the 4 TRIM points and the planned observables and exits 0; `--svd-check` runs only the matrix-free Lanczos symmetry check; `--run` is a locked stub (`NotImplementedError`) awaiting an explicit user green light.
+- [`k3_bridge_jxp1_pillowcase.py`](./k3_bridge_jxp1_pillowcase.py) — stub script. Default / `--dry-check` prints the fixed inputs, the 4 TRIM points and the planned observables and exits 0; `--svd-check` runs only the matrix-free Lanczos symmetry check; `--run` executes the full pillowcase calculation.
 - [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt) — full stdout of `--svd-check`.
 - `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper copies from [`../../JXY/JXY1/`](../../JXY/JXY1/) (stand-alone folder).
 
@@ -152,4 +152,55 @@ Nullity counts singular values `≤ 1e−6 · ||H(k_1)||₂`.
 
 Full log: [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt).
 
-**Status of this check:** SVD symmetry check passed. Full `--run` was not executed and remains locked pending the user green light.
+**Status of this check:** SVD symmetry check passed. The full `--run` is reported in section 8.
+
+## 8. Full run and verdict
+
+**Verdict: FAIL.** `C1` passes. `C2`, `C3` and `C4` fail. `C5` is not satisfied: the inversion parities at the four pillowcase TRIM points are undefined, so the parity product and the Arf invariant are not assigned.
+
+Run settings: `N_shell = 6`, BZ grids `24×24` and `36×36`, `B_ext = 0`, zero fitting parameters. Symmetry checks use the permutation-with-phase `C₂` / `C₂T` operators only. No dense Kronecker SVD is used in `--run`. Wall time of the recorded `--run`: `978.66 s` (the machine was heavily loaded during part of the run).
+
+The FHS curvature `Ω[i, j]` is the plaquette whose lower-left corner is `(i, j)`. Inversion about `Γ_m` sends that plaquette to the plaquette with lower-left corner `(-i-1, -j-1)`. The evenness residual below uses that plaquette map.
+
+![Bridge JXP1 main diagnostics](./bridge_jxp1_pillowcase.png)
+
+![Bridge JXP1 2D rainbow diagnostics](./bridge_jxp1_rainbow.png)
+
+### Criteria
+
+| Criterion | Result |
+|---|---|
+| C1 geometry | PASS: fixed points of inversion about `Γ_m` are exactly `Γ, M₁, M₂, M₃`; `K_m` and `K_m'` are not fixed |
+| C2 descent, `Δ_hBN = 0` | FAIL: `Ω₋(k)` is not `C₂`-even about `Γ_m` |
+| C3 `C₃` consistency | FAIL: only chiral `α₁` exceeds the `1e−6` spread; the other three cases agree at the three `M` points |
+| C4 localization | FAIL: grid maxima of `|Ω₋|` are not all at the 4 TRIM points |
+| C5 parities and Arf | not satisfied: `ξ_i` undefined at `Δ_hBN = 0`; at `15 meV` reported as not applicable |
+
+### Berry curvature, Chern numbers and tests
+
+| Case | `Δ_hBN` | grid | flat direct gap (meV) | remote gap (meV) | `C₋` | `C₊` | evenness rel. `Ω₋` | C3 spread | maxima of `|Ω₋|` |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| chiral `α₁` | 0 | 24 | 8.584626e−14 | 1.027651e+02 | +0.000000 | −0.000000 | 1.997745e+00 | 9.079074e−06 | (8,7) |
+| chiral `α₁` | 0 | 36 | 8.584626e−14 | 1.027651e+02 | +0.000000 | +0.000000 | 1.996734e+00 | 6.989840e−06 | (11,12) |
+| chiral `α₁` | 15 | 36 | 1.408635e+01 | 9.519327e+01 | −1.000000 | +1.000000 | 8.470296e−04 | 2.518983e−05 | (0,35), (35,0) |
+| chiral `α₂` | 0 | 24 | 2.581709e−08 | 1.204475e+01 | −1.000000 | +1.000000 | 3.339323e−06 | 2.419566e−08 | (0,23), (23,0) |
+| chiral `α₂` | 0 | 36 | 1.567670e−08 | 1.204475e+01 | −1.000000 | +1.000000 | 2.000000e+00 | 8.507570e−09 | (0,35), (35,0) |
+| chiral `α₂` | 15 | 36 | 1.344265e+01 | 5.641329e+00 | −1.000000 | +1.000000 | 2.013673e−01 | 1.834819e−04 | (0,35), (35,0) |
+| chiral `α₃` | 0 | 24 | 9.679559e−05 | 1.526673e+00 | −0.000000 | +0.000000 | 1.000000e+00 | 6.217739e−12 | several, not all TRIM |
+| chiral `α₃` | 0 | 36 | 2.553657e−05 | 1.526673e+00 | +0.000000 | −0.000000 | 2.000000e+00 | 2.513497e−12 | several, not all TRIM |
+| chiral `α₃` | 15 | 36 | 1.149262e+01 | 1.943430e−02 | −0.999313 | +0.999313 | 9.772089e−01 | 3.375199e−04 | (26,26) |
+| JX1 benchmark | 0 | 24 | 1.017283e−13 | 3.343768e+01 | +1.000021 | −1.000020 | 2.000000e+00 | 2.580166e−16 | not TRIM |
+| JX1 benchmark | 0 | 36 | 1.017283e−13 | 3.352129e+01 | +0.999987 | −1.000011 | 2.000000e+00 | 2.452222e−16 | not TRIM |
+| JX1 benchmark | 15 | 36 | 4.297606e+00 | 2.855584e+01 | −1.000000 | +1.000000 | 6.347902e−03 | 1.587109e−06 | (0,35), (35,0) |
+
+A relative evenness residual near `2` means the mapped curvature is odd rather than even. Chiral `α₂` at `Δ_hBN = 0` is even on `24×24` (`3.339323e−06`) but not on `36×36` (`2.000000e+00`).
+
+### Parities and Arf
+
+At every pillowcase TRIM point, the two-valley permutation `C₂` does not intertwine the Hamiltonian under inversion about `Γ_m` (relative residual about `0.21`–`0.27`). At `Δ_hBN = 0` the same operator does intertwine under `k → −k` about `K_m` (residual `0`), but those TRIM points are not fixed by `k → −k` (`dist(−k, k) = 1`). Therefore `ξ_i` is undefined, the parity product is undefined, and `Arf(q)` is not assigned.
+
+At `Δ_hBN = 15 meV`, parity and Arf are not applicable because the one-sided hBN mass breaks `C_2z`.
+
+Arf rule fixed before the run: bits `b_i = 0` if `ξ_i = +1` and `1` if `ξ_i = −1`; `a = b_M1 + b_Gamma mod 2`, `b = b_M2 + b_Gamma mod 2`; `Arf = a·b`, only if `b_M3 = b_Gamma + b_M1 + b_M2 mod 2` and every `ξ_i = ±1`.
+
+Full log: [`bridge_jxp1_run.txt`](./bridge_jxp1_run.txt).

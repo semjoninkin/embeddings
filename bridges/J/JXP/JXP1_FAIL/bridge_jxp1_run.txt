@@ -1,0 +1,126 @@
+Bridge JXP1: full numerical run
+N_shell = 6, grids = (24, 36), B_ext = 0, zero fitting parameters
+Symmetry operators: permutation-with-phase only; no dense Kronecker SVD
+Arf rule fixed before evaluation: bits b_i = 0 if xi_i = +1 and 1 if xi_i = -1; a = b_M1 + b_Gamma mod 2, b = b_M2 + b_Gamma mod 2; Arf = a*b, only if b_M3 = b_Gamma + b_M1 + b_M2 mod 2 and every xi_i = +/-1
+
+[C1] Fixed points of inversion about Gamma_m
+  fixed-point fractional coordinates from Gamma_m: [(0.0, 0.0), (-0.0, 0.5), (0.5, -0.0), (0.5, 0.5)]
+  TRIM fractional coordinates: [(0.0, 0.0), (-0.0, 0.5), (0.5, -0.0), (0.5, 0.5)]
+  K_m fractional: (0.33333333, 0.33333333)  is fixed: False
+  K_m' fractional: (0.66666667, 0.66666667)  is fixed: False
+  C1: PASS
+
+  grid done: chiral alpha_1, theta=1.06326 deg, kappa=0.0, Delta=0.0 meV, 24x24, 88.0 s
+  grid done: chiral alpha_1, theta=1.06326 deg, kappa=0.0, Delta=0.0 meV, 36x36, 189.2 s
+  grid done: chiral alpha_1, theta=1.06326 deg, kappa=0.0, Delta=15.0 meV, 24x24, 80.0 s
+  grid done: chiral alpha_1, theta=1.06326 deg, kappa=0.0, Delta=15.0 meV, 36x36, 172.7 s
+  grid done: chiral alpha_2, theta=0.28035 deg, kappa=0.0, Delta=0.0 meV, 24x24, 77.2 s
+  grid done: chiral alpha_2, theta=0.28035 deg, kappa=0.0, Delta=0.0 meV, 36x36, 171.3 s
+  grid done: chiral alpha_2, theta=0.28035 deg, kappa=0.0, Delta=15.0 meV, 24x24, 40.8 s
+  grid done: chiral alpha_2, theta=0.28035 deg, kappa=0.0, Delta=15.0 meV, 36x36, 21.6 s
+  grid done: chiral alpha_3, theta=0.16599 deg, kappa=0.0, Delta=0.0 meV, 24x24, 9.3 s
+  grid done: chiral alpha_3, theta=0.16599 deg, kappa=0.0, Delta=0.0 meV, 36x36, 21.0 s
+  grid done: chiral alpha_3, theta=0.16599 deg, kappa=0.0, Delta=15.0 meV, 24x24, 9.4 s
+  grid done: chiral alpha_3, theta=0.16599 deg, kappa=0.0, Delta=15.0 meV, 36x36, 21.5 s
+  grid done: JX1 benchmark, theta=1.07647 deg, kappa=0.75, Delta=0.0 meV, 24x24, 9.4 s
+  grid done: JX1 benchmark, theta=1.07647 deg, kappa=0.75, Delta=0.0 meV, 36x36, 20.9 s
+  grid done: JX1 benchmark, theta=1.07647 deg, kappa=0.75, Delta=15.0 meV, 24x24, 9.5 s
+  grid done: JX1 benchmark, theta=1.07647 deg, kappa=0.75, Delta=15.0 meV, 36x36, 21.5 s
+
+[Berry] Flat-band gaps, Chern numbers, C2-evenness, C3, localization
+  case | Delta | grid | flat direct gap | remote gap | C_- | C_+ | C_sub | evenness rel (Omega_-) | even abs | C3 spread Omega_- at M | max |Omega_-| at | C4 | time s
+  chiral alpha_1   |   0.0 | 24 | 8.584626e-14 | 1.027651e+02 | +0.000000 | -0.000000 | -0.000000 | 1.997745e+00 | 2.095435e+00 | 9.079074e-06 | (8,7) | no | 88.0
+      Omega_+ evenness rel 1.997745e+00; subspace Omega evenness rel 1.117647e+00; M values -3.477122e-06, +5.601952e-06, +4.644924e-06; Voronoi |Omega_-| fractions Gamma=0.0002, M_1=0.0007, M_2=0.0008, M_3=0.9983; Omega_+ maxima at (8,7)
+  chiral alpha_1   |   0.0 | 36 | 8.584626e-14 | 1.027651e+02 | +0.000000 | +0.000000 | -0.000000 | 1.996734e+00 | 2.095479e+00 | 6.989840e-06 | (11,12) | no | 189.2
+      Omega_+ evenness rel 1.996734e+00; subspace Omega evenness rel 1.333333e+00; M values -4.992711e-06, +1.055854e-06, +1.997129e-06; Voronoi |Omega_-| fractions Gamma=0.0002, M_1=0.0009, M_2=0.0008, M_3=0.9980; Omega_+ maxima at (11,12)
+  chiral alpha_1   |  15.0 | 24 | 1.408635e+01 | 9.519327e+01 | -1.000000 | +1.000000 | -0.000000 | 8.378728e-04 | 1.942537e-05 | 1.259058e-04 | (0,23),(23,0) | no | 80.0
+      Omega_+ evenness rel 8.378728e-04; subspace Omega evenness rel 1.466667e+00; M values -8.051608e-03, -8.051608e-03, -7.925702e-03; Voronoi |Omega_-| fractions Gamma=0.4261, M_1=0.2087, M_2=0.2087, M_3=0.1565; Omega_+ maxima at (0,23),(23,0)
+  chiral alpha_1   |  15.0 | 36 | 1.408635e+01 | 9.519327e+01 | -1.000000 | +1.000000 | +0.000000 | 8.470296e-04 | 8.752163e-06 | 2.518983e-05 | (0,35),(35,0) | no | 172.7
+      Omega_+ evenness rel 8.470296e-04; subspace Omega evenness rel 9.621711e-01; M values -3.560799e-03, -3.560799e-03, -3.535609e-03; Voronoi |Omega_-| fractions Gamma=0.4108, M_1=0.2111, M_2=0.2111, M_3=0.1669; Omega_+ maxima at (0,35),(35,0)
+  chiral alpha_2   |   0.0 | 24 | 2.581709e-08 | 1.204475e+01 | -1.000000 | +1.000000 | +0.000000 | 3.339323e-06 | 1.049079e-05 | 2.419566e-08 | (0,23),(23,0) | no | 77.2
+      Omega_+ evenness rel 3.339323e-06; subspace Omega evenness rel 1.216216e+00; M values +2.115895e-09, -1.498192e-09, -2.207976e-08; Voronoi |Omega_-| fractions Gamma=0.3333, M_1=0.0000, M_2=0.0000, M_3=0.6667; Omega_+ maxima at (0,23),(23,0)
+  chiral alpha_2   |   0.0 | 36 | 1.567670e-08 | 1.204475e+01 | -1.000000 | +1.000000 | +0.000000 | 2.000000e+00 | 6.283185e+00 | 8.507570e-09 | (0,35),(35,0) | no | 171.3
+      Omega_+ evenness rel 2.000000e+00; subspace Omega evenness rel 1.216216e+00; M values -7.856121e-10, -3.098382e-10, -8.817408e-09; Voronoi |Omega_-| fractions Gamma=0.3333, M_1=0.0000, M_2=0.0000, M_3=0.6667; Omega_+ maxima at (0,35),(35,0)
+  chiral alpha_2   |  15.0 | 24 | 1.344265e+01 | 5.642179e+00 | -1.000000 | +1.000000 | -0.000000 | 2.012510e-01 | 3.384809e-03 | 5.809410e-04 | (0,23),(23,0) | no | 40.8
+      Omega_+ evenness rel 2.012510e-01; subspace Omega evenness rel 9.041096e-01; M values -8.991095e-03, -8.991095e-03, -9.572036e-03; Voronoi |Omega_-| fractions Gamma=0.3667, M_1=0.2254, M_2=0.2254, M_3=0.1825; Omega_+ maxima at (0,23),(23,0)
+  chiral alpha_2   |  15.0 | 36 | 1.344265e+01 | 5.641329e+00 | -1.000000 | +1.000000 | +0.000000 | 2.013673e-01 | 1.507374e-03 | 1.834819e-04 | (0,35),(35,0) | no | 21.6
+      Omega_+ evenness rel 2.013673e-01; subspace Omega evenness rel 1.177215e+00; M values -4.014320e-03, -4.014320e-03, -4.197802e-03; Voronoi |Omega_-| fractions Gamma=0.3518, M_1=0.2278, M_2=0.2278, M_3=0.1926; Omega_+ maxima at (0,35),(35,0)
+  chiral alpha_3   |   0.0 | 24 | 9.679559e-05 | 1.526673e+00 | -0.000000 | +0.000000 | +0.000000 | 1.000000e+00 | 3.141593e+00 | 6.217739e-12 | (1,23),(4,23),(5,5),(7,7),(16,16),(18,18),(18,23),(23,1),(23,4),(23,18) | no | 9.3
+      Omega_+ evenness rel 1.000000e+00; subspace Omega evenness rel 1.315160e+00; M values +6.169756e-12, +5.463069e-12, -4.798277e-14; Voronoi |Omega_-| fractions Gamma=0.8000, M_1=0.0000, M_2=0.0000, M_3=0.2000; Omega_+ maxima at (1,23),(4,23),(5,5),(7,7),(16,16),(18,18),(18,23),(23,1),(23,4),(23,18)
+  chiral alpha_3   |   0.0 | 36 | 2.553657e-05 | 1.526673e+00 | +0.000000 | -0.000000 | +0.000000 | 2.000000e+00 | 6.283185e+00 | 2.513497e-12 | (1,35),(7,35),(8,8),(10,10),(25,25),(27,27),(28,35),(35,1),(35,7),(35,28) | no | 21.0
+      Omega_+ evenness rel 2.000000e+00; subspace Omega evenness rel 1.319343e+00; M values -2.593576e-12, -1.329022e-12, -8.007843e-14; Voronoi |Omega_-| fractions Gamma=0.8000, M_1=0.0000, M_2=0.0000, M_3=0.2000; Omega_+ maxima at (1,35),(7,35),(8,8),(10,10),(25,25),(27,27),(28,35),(35,1),(35,7),(35,28)
+  chiral alpha_3   |  15.0 | 24 | 1.149262e+01 | 1.943430e-02 | -0.999311 | +0.999311 | +0.000000 | 9.769196e-01 | 1.123919e-01 | 1.064344e-03 | (17,17) | no | 9.4
+      Omega_+ evenness rel 9.769196e-01; subspace Omega evenness rel 1.002346e+00; M values -2.459429e-03, -2.459429e-03, -3.523772e-03; Voronoi |Omega_-| fractions Gamma=0.1278, M_1=0.2410, M_2=0.2410, M_3=0.3902; Omega_+ maxima at (17,17)
+  chiral alpha_3   |  15.0 | 36 | 1.149262e+01 | 1.943430e-02 | -0.999313 | +0.999313 | -0.000000 | 9.772089e-01 | 5.012182e-02 | 3.375199e-04 | (26,26) | no | 21.5
+      Omega_+ evenness rel 9.772089e-01; subspace Omega evenness rel 1.000549e+00; M values -1.096793e-03, -1.096793e-03, -1.434313e-03; Voronoi |Omega_-| fractions Gamma=0.1218, M_1=0.2424, M_2=0.2424, M_3=0.3933; Omega_+ maxima at (26,26)
+  JX1 benchmark    |   0.0 | 24 | 1.017283e-13 | 3.343768e+01 | +1.000021 | -1.000020 | +0.000000 | 2.000000e+00 | 6.283185e+00 | 2.580166e-16 | (3,3),(3,17),(4,19),(6,20),(17,3),(19,4),(20,6),(20,20) | no | 9.4
+      Omega_+ evenness rel 2.000000e+00; subspace Omega evenness rel 1.423295e+00; M values +2.720093e-16, +4.801713e-17, +1.399278e-17; Voronoi |Omega_-| fractions Gamma=0.7143, M_1=0.0714, M_2=0.0714, M_3=0.1429; Omega_+ maxima at (3,3),(3,17),(4,19),(6,20),(17,3),(19,4),(20,6),(20,20)
+  JX1 benchmark    |   0.0 | 36 | 1.017283e-13 | 3.352129e+01 | +0.999987 | -1.000011 | -0.000000 | 2.000000e+00 | 6.283185e+00 | 2.452222e-16 | (4,4),(4,26),(7,28),(9,31),(26,4),(28,7),(31,9),(31,31) | no | 20.9
+      Omega_+ evenness rel 2.000000e+00; subspace Omega evenness rel 1.172222e+00; M values -2.051772e-16, -6.871013e-17, +4.004501e-17; Voronoi |Omega_-| fractions Gamma=0.7143, M_1=0.0714, M_2=0.0714, M_3=0.1429; Omega_+ maxima at (4,4),(4,26),(7,28),(9,31),(26,4),(28,7),(31,9),(31,31)
+  JX1 benchmark    |  15.0 | 24 | 4.297606e+00 | 2.844156e+01 | -1.000000 | +1.000000 | +0.000000 | 6.493603e-03 | 9.451400e-04 | 3.661202e-05 | (0,23),(23,0) | no | 9.5
+      Omega_+ evenness rel 6.493603e-03; subspace Omega evenness rel 2.000000e+00; M values -1.088598e-03, -1.092550e-03, -1.055938e-03; Voronoi |Omega_-| fractions Gamma=0.8696, M_1=0.0542, M_2=0.0542, M_3=0.0221; Omega_+ maxima at (0,23),(23,0)
+  JX1 benchmark    |  15.0 | 36 | 4.297606e+00 | 2.855584e+01 | -1.000000 | +1.000000 | +0.000000 | 6.347902e-03 | 4.169223e-04 | 1.587109e-06 | (0,35),(35,0) | no | 21.5
+      Omega_+ evenness rel 6.347902e-03; subspace Omega evenness rel 2.000000e+00; M values -4.740592e-04, -4.748463e-04, -4.756463e-04; Voronoi |Omega_-| fractions Gamma=0.8626, M_1=0.0565, M_2=0.0565, M_3=0.0243; Omega_+ maxima at (0,35),(35,0)
+
+[C5] Inversion parities at the 4 pillowcase TRIM points (N_shell = 6)
+  chiral alpha_1, Delta_hBN = 0.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.695784e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=5.097547e-09 remote=1.027651e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.714340e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=2.076502e-09 remote=1.349320e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.714340e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=2.076511e-09 remote=1.349320e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.714340e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=2.076633e-09 remote=1.349320e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not assigned: parities are not all well-defined +/-1)
+  chiral alpha_1, Delta_hBN = 15.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.700000e-01 C2 residual minus-map=1.522314e-02 C2T residual=1.508672e-02 flat split=1.499109e+01 remote=9.563033e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.718585e-01 C2 residual minus-map=1.532792e-02 C2T residual=1.529275e-02 flat split=1.497660e+01 remote=1.276964e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.718585e-01 C2 residual minus-map=1.532792e-02 C2T residual=1.529275e-02 flat split=1.497660e+01 remote=1.276964e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.718585e-01 C2 residual minus-map=1.532792e-02 C2T residual=1.539899e-02 flat split=1.497660e+01 remote=1.276964e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not applicable: Delta_hBN = 15 meV breaks C_2z)
+  chiral alpha_2, Delta_hBN = 0.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.427614e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=9.473181e-05 remote=1.204475e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.441138e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=1.181378e-05 remote=1.224320e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.441138e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=1.181378e-05 remote=1.224320e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.441138e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=3.311588e-07 remote=1.224320e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not assigned: parities are not all well-defined +/-1)
+  chiral alpha_2, Delta_hBN = 15.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.481829e-01 C2 residual minus-map=5.197573e-02 C2T residual=5.159728e-02 flat split=1.479820e+01 remote=6.273792e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.495646e-01 C2 residual minus-map=5.226510e-02 C2T residual=5.216811e-02 flat split=1.466667e+01 remote=6.804395e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.495646e-01 C2 residual minus-map=5.226510e-02 C2T residual=5.216811e-02 flat split=1.466667e+01 remote=6.804395e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.495646e-01 C2 residual minus-map=5.226510e-02 C2T residual=5.246072e-02 flat split=1.466667e+01 remote=6.804397e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not applicable: Delta_hBN = 15 meV breaks C_2z)
+  chiral alpha_3, Delta_hBN = 0.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.069228e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=2.256894e-02 remote=1.611017e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.077585e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=3.636973e-03 remote=1.539577e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.077585e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=3.636973e-03 remote=1.539577e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.077585e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=2.159666e-03 remote=1.536877e+00 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not assigned: parities are not all well-defined +/-1)
+  chiral alpha_3, Delta_hBN = 15.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.198902e-01 C2 residual minus-map=7.479664e-02 C2T residual=7.440005e-02 flat split=1.189670e+01 remote=1.547317e-01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.207770e-01 C2 residual minus-map=7.509827e-02 C2T residual=7.499732e-02 flat split=1.177335e+01 remote=1.750937e-01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.207770e-01 C2 residual minus-map=7.509827e-02 C2T residual=7.499732e-02 flat split=1.177335e+01 remote=1.750937e-01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.207770e-01 C2 residual minus-map=7.509827e-02 C2T residual=7.530140e-02 flat split=1.175130e+01 remote=1.840174e-01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not applicable: Delta_hBN = 15 meV breaks C_2z)
+  JX1 benchmark, Delta_hBN = 0.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.683555e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=5.857848e-01 remote=3.555210e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.701858e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=5.840246e-01 remote=1.010507e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.701858e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=5.840246e-01 remote=1.010507e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.701858e-01 C2 residual minus-map=0.000000e+00 C2T residual=0.000000e+00 flat split=5.840246e-01 remote=1.010507e+02 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not assigned: parities are not all well-defined +/-1)
+  JX1 benchmark, Delta_hBN = 15.0 meV
+    Gamma  dist_to_fixed_Gamma=0.000e+00 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.687651e-01 C2 residual minus-map=1.496819e-02 C2T residual=1.483525e-02 flat split=1.152802e+01 remote=2.940318e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_1    dist_to_fixed_Gamma=2.326e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.705981e-01 C2 residual minus-map=1.507028e-02 C2T residual=1.503602e-02 flat split=5.147421e+00 remote=9.899426e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_2    dist_to_fixed_Gamma=2.585e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.705981e-01 C2 residual minus-map=1.507028e-02 C2T residual=1.503602e-02 flat split=5.147421e+00 remote=9.899426e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    M_3    dist_to_fixed_Gamma=3.846e-16 dist(-k,k)=1.000e+00 C2 residual Gamma-map=2.705981e-01 C2 residual minus-map=1.507028e-02 C2T residual=1.513951e-02 flat split=5.147421e+00 remote=9.899426e+01 xi=undefined (two-valley C_2 does not preserve H at inversion about Gamma_m)
+    parity product: undefined; Arf: not assigned (not applicable: Delta_hBN = 15 meV breaks C_2z)
+
+[Verdict]
+  C1 geometry: PASS
+  C2 Omega C2-even at Delta=0: FAIL  failures=[('chiral alpha_1', 24, 1.9977454923493636), ('chiral alpha_1', 36, 1.9967339538982047), ('chiral alpha_2', 24, 3.3393231193162106e-06), ('chiral alpha_2', 36, 1.9999999937910438), ('chiral alpha_3', 24, 0.9999999999995146), ('chiral alpha_3', 36, 1.99999999922966), ('JX1 benchmark', 24, 1.9999999999983649), ('JX1 benchmark', 36, 1.999999999991898)]
+  C3 Omega(M1)=Omega(M2)=Omega(M3): FAIL  failures=[('chiral alpha_1', 24, 9.079074269874997e-06), ('chiral alpha_1', 36, 6.989839840976189e-06)]
+  C4 |Omega| maxima at TRIM: FAIL  failures=[('chiral alpha_1', 24, ['(8,7)']), ('chiral alpha_1', 36, ['(11,12)']), ('chiral alpha_2', 24, ['(0,23)', '(23,0)']), ('chiral alpha_2', 36, ['(0,35)', '(35,0)']), ('chiral alpha_3', 24, ['(1,23)', '(4,23)', '(5,5)', '(7,7)', '(16,16)', '(18,18)', '(18,23)', '(23,1)', '(23,4)', '(23,18)']), ('chiral alpha_3', 36, ['(1,35)', '(7,35)', '(8,8)', '(10,10)', '(25,25)', '(27,27)', '(28,35)', '(35,1)', '(35,7)', '(35,28)']), ('JX1 benchmark', 24, ['(3,3)', '(3,17)', '(4,19)', '(6,20)', '(17,3)', '(19,4)', '(20,6)', '(20,20)']), ('JX1 benchmark', 36, ['(4,4)', '(4,26)', '(7,28)', '(9,31)', '(26,4)', '(28,7)', '(31,9)', '(31,31)'])]
+  C5 parities and Arf: NOT SATISFIED
+  remote isolation issues: []
+  VERDICT: FAIL
+Wrote /workspace/MassGap/bridges/J/JXP/JXP1/bridge_jxp1_pillowcase.png
+Wrote /workspace/MassGap/bridges/J/JXP/JXP1/bridge_jxp1_rainbow.png
+Total wall time of --run: 978.66 s
+VERDICT: FAIL
