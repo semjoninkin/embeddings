@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bridge JXP_E2 (v0.0.1): Kummer surface T^4/Z_2 (16 conical nodes on coupled 2D x 2D tori).
+"""Bridge jxp_e2 (v0.0.1): Kummer surface T^4/Z_2 (16 conical nodes on coupled 2D x 2D tori).
 
 Targets the JXY2 asymmetry between the gapped nu = +1 state and the ungapped nu = +3 state.
 
@@ -9,9 +9,9 @@ or executed. The numerical entry point (--run) is locked until an explicit user 
 Specification: bridge_jxp2_page.md (same folder).
 
 Usage (from the repository root):
-    python3 bridges/J/JXP/JXP_E2_v0.0.1/k3_bridge_jxp2_kummer.py              # dry check (default)
-    python3 bridges/J/JXP/JXP_E2_v0.0.1/k3_bridge_jxp2_kummer.py --dry-check  # dry check
-    python3 bridges/J/JXP/JXP_E2_v0.0.1/k3_bridge_jxp2_kummer.py --run        # locked stub
+    python3 bridges/J/JXP/jxp_e2_v0.0.1/k3_bridge_jxp2_kummer.py              # dry check (default)
+    python3 bridges/J/JXP/jxp_e2_v0.0.1/k3_bridge_jxp2_kummer.py --dry-check  # dry check
+    python3 bridges/J/JXP/jxp_e2_v0.0.1/k3_bridge_jxp2_kummer.py --run        # locked stub
 """
 
 import argparse
@@ -86,7 +86,7 @@ def orbit_decomposition():
 
 def dry_check():
     """Print fixed inputs, the 16 Kummer nodes, the orbit decomposition and planned observables."""
-    print("Bridge JXP_E2 (v0.0.1): Kummer surface T^4/Z_2 = (T^2 x T^2)/Z_2, 16 conical nodes")
+    print("Bridge jxp_e2 (v0.0.1): Kummer surface T^4/Z_2 = (T^2 x T^2)/Z_2, 16 conical nodes")
     print("Status: STUB / NOT YET RUN. Dry check only; no numerical calculation is performed.")
     print()
     print("Fixed inputs (zero fitting parameters):")
@@ -127,7 +127,7 @@ def dry_check():
 def run_experiment():
     """Numerical entry point. Intentionally not implemented: awaiting explicit user green light."""
     raise NotImplementedError(
-        "Bridge JXP_E2 (v0.0.1) numerical run is a stub and awaits an explicit user green light. "
+        "Bridge jxp_e2 (v0.0.1) numerical run is a stub and awaits an explicit user green light. "
         "No calculation has been performed."
     )
 
@@ -135,7 +135,7 @@ def run_experiment():
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description=(
-            "Bridge JXP_E2 (v0.0.1, stub): Kummer surface T^4/Z_2 test on JXY1 / JXY2. "
+            "Bridge jxp_e2 (v0.0.1, stub): Kummer surface T^4/Z_2 test on JXY1 / JXY2. "
             "Default action is --dry-check, which prints the specification and exits 0."
         )
     )

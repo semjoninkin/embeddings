@@ -1,12 +1,12 @@
-# [044] Bridge JXP_E2 (v0.0.1): Kummer Surface T⁴/ℤ₂ (16 Conical Nodes on Coupled 2D × 2D Tori) and the JXY2 ν = +3 vs ν = +1 Gap Asymmetry — Experiment Specification
+# [044] Bridge jxp_e2 (v0.0.1): Kummer Surface T⁴/ℤ₂ (16 Conical Nodes on Coupled 2D × 2D Tori) and the JXY2 ν = +3 vs ν = +1 Gap Asymmetry — Experiment Specification
 
-**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP_E1 (v0.0.1, stub)](../JXP_E1_v0.0.1_FAIL/bridge_jxp1_page.md) · [[044] Bridge JXP_E3 (v0.0.1, stub)](../JXP_E3_v0.0.1/bridge_jxp3_page.md) · [[044] Bridge JXP_E4 (v0.0.1, stub)](../JXP_E4_v0.0.1/bridge_jxp4_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [[044] Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
+**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge jxp_e1 (v0.0.1, stub)](../jxp_e1_v0.0.1_FAIL/bridge_jxp1_page.md) · [[044] Bridge jxp_e3 (v0.0.1, stub)](../jxp_e3_v0.0.1/bridge_jxp3_page.md) · [[044] Bridge jxp_e4 (v0.0.1, stub)](../jxp_e4_v0.0.1/bridge_jxp4_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [[044] Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
 
 ---
 
 ## 1. Purpose
 
-`Bridge JXP_E2 (v0.0.1)` is the second step of the `Bridge JXP` ladder. Two coupled 2D tori (the two valleys `T²_K × T²_K'` of `JXY2`), quotiented by simultaneous inversion `ℤ₂`, form the singular **Kummer surface `T⁴/ℤ₂`** with **16 conical nodes** (`4 × 4 = 16`), the flat orbifold limit of smooth `K3`. The test asks whether the 4D topological curvature localizes at these 16 nodes and whether symmetry breaking among their orbits tracks the `JXY2` asymmetry: a gapped spin–valley-polarized insulator at `ν = +1`, no uniform-filling gapped state at `ν = +3`.
+`Bridge jxp_e2 (v0.0.1)` is the second step of the `Bridge JXP` ladder. Two coupled 2D tori (the two valleys `T²_K × T²_K'` of `JXY2`), quotiented by simultaneous inversion `ℤ₂`, form the singular **Kummer surface `T⁴/ℤ₂`** with **16 conical nodes** (`4 × 4 = 16`), the flat orbifold limit of smooth `K3`. The test asks whether the 4D topological curvature localizes at these 16 nodes and whether symmetry breaking among their orbits tracks the `JXY2` asymmetry: a gapped spin–valley-polarized insulator at `ν = +1`, no uniform-filling gapped state at `ν = +3`.
 
 ## 2. Fixed inputs (no new free parameters)
 
@@ -45,7 +45,7 @@ Orbit decomposition under `C₃ × C₃` (each `C₃` fixes `Γ` and cycles `M�
 | (`M_i`, `M_j`), `i ≠ j` | 6 |
 | total | 16 |
 
-The same coordinate caveat as in `JXP_E1 (v0.0.1)` applies: inversion in each factor is about `Γ_m`, not about the helper-module origin `K_m`.
+The same coordinate caveat as in `jxp_e1 (v0.0.1)` applies: inversion in each factor is about `Γ_m`, not about the helper-module origin `K_m`.
 
 ## 4. Planned observables
 
