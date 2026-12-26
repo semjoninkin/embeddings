@@ -2,15 +2,15 @@
 
 Parallel geometric branch on top of [`JX/JX1/`](../JX/JX1/) (alongside [`JXY/`](../JXY/) and [`JXZ_FAIL/`](../JXZ_FAIL/)), testing the flat-torus orbifold ladder **Pillowcase `T²/ℤ₂` → Kummer surface `T⁴/ℤ₂` → `K3`** at `B_ext = 0` with zero fitting parameters.
 
-- **Status:** Unverified working hypothesis (`bridge_jxp_page.md`). The experiment folder `JXP1_FAIL/` has been run and has verdict FAIL. `JXP2/` and `JXP3/` remain stubs.
+- **Status:** Unverified working hypothesis (`bridge_jxp_page.md`). The experiment folder `JXP001_FAIL/` has been run and has verdict FAIL. `JXP002/` and `JXP003/` remain stubs.
 
 ## Files
 
-- [`bridge_jxp_page.md`](./bridge_jxp_page.md) — Hypothesis page for `Bridge JXP` (`JXP1` Pillowcase 2D, `JXP2` Kummer 16-node 2D×2D, and horizon `JXP3` K3 / black holes).
+- [`bridge_jxp_page.md`](./bridge_jxp_page.md) — Hypothesis page for `Bridge JXP` (`JXP001` Pillowcase 2D, `JXP002` Kummer 16-node 2D×2D, and horizon `JXP003` K3 / black holes).
 
 ## Subfolders (stubs, not yet run)
 
-- [`JXP1_FAIL/`](JXP1_FAIL/) — 2D Pillowcase `T²/ℤ₂` (`C₂`-orbifold, 4 TRIM conical points on `J1`/`JX1`/`JXY1`). Verdict: FAIL. Specification and results: [`JXP1_FAIL/bridge_jxp1_page.md`](JXP1_FAIL/bridge_jxp1_page.md).
-- [`JXP2/`](JXP2/) — Kummer surface `T⁴/ℤ₂` (16 conical nodes on coupled 2D×2D tori, targeting the `JXY2` `ν = +3` vs `ν = +1` gap asymmetry). Specification: [`JXP2/bridge_jxp2_page.md`](JXP2/bridge_jxp2_page.md).
-- [`JXP3/`](JXP3/) — Kummer orbifold `T⁴/ℤ₂` → `K3` elliptic genus → 5D black-hole entropy (`Γ₀(2)` pillowcase-product link). Specification: [`JXP3/bridge_jxp3_page.md`](JXP3/bridge_jxp3_page.md).
-- [`JXP4/`](./JXP4/) — Phase-space Kummer orbifold `(T²_real × T²_BZ) / ℤ₂` (16 phase-space conical nodes on `J1`/`JX1`/`JXY1`; stub, not yet run).
+- [`JXP001_FAIL/`](JXP001_FAIL/) — 2D Pillowcase `T²/ℤ₂` (`C₂`-orbifold, 4 TRIM conical points on `J1`/`JX1`/`JXY1`). Verdict: FAIL. Specification and results: [`JXP001_FAIL/bridge_jxp1_page.md`](JXP001_FAIL/bridge_jxp1_page.md).
+- [`JXP002/`](JXP002/) — Kummer surface `T⁴/ℤ₂` (16 conical nodes on coupled 2D×2D tori, targeting the `JXY2` `ν = +3` vs `ν = +1` gap asymmetry). Specification: [`JXP002/bridge_jxp2_page.md`](JXP002/bridge_jxp2_page.md).
+- [`JXP003/`](JXP003/) — Kummer orbifold `T⁴/ℤ₂` → `K3` elliptic genus → 5D black-hole entropy (`Γ₀(2)` pillowcase-product link). Specification: [`JXP003/bridge_jxp3_page.md`](JXP003/bridge_jxp3_page.md).
+- [`JXP004/`](./JXP004/) — Phase-space Kummer orbifold `(T²_real × T²_BZ) / ℤ₂` (16 phase-space conical nodes on `J1`/`JX1`/`JXY1`; stub, not yet run).
