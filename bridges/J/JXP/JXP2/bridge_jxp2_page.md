@@ -1,6 +1,6 @@
 # [044] Bridge JXP2: Kummer Surface T⁴/ℤ₂ (16 Conical Nodes on Coupled 2D × 2D Tori) and the JXY2 ν = +3 vs ν = +1 Gap Asymmetry — Experiment Specification
 
-**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP1 (stub)](../JXP1/bridge_jxp1_page.md) · [[044] Bridge JXP3 (stub)](../JXP3/bridge_jxp3_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [[044] Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
+**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge JXP1 (stub)](../JXP1/bridge_jxp1_page.md) · [[044] Bridge JXP3 (stub)](../JXP3/bridge_jxp3_page.md) · [[044] Bridge JXP4 (stub)](../JXP4/bridge_jxp4_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [[044] Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
 
 ---
 

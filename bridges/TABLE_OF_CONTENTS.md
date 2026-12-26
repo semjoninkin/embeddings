@@ -85,5 +85,6 @@ Chain: **root_to_zero → zero_to_A → bridges (A–J)**.
     - [J/JXP/JXP1/](./J/JXP/JXP1/) — Bridge JXP1 (stub, not yet run): 2D Pillowcase T²/ℤ₂ (C₂ orbifold, 4 TRIM conical points)
     - [J/JXP/JXP2/](./J/JXP/JXP2/) — Bridge JXP2 (stub, not yet run): Kummer Surface T⁴/ℤ₂ (16 conical nodes, JXY2 ν = +3 vs ν = +1)
     - [J/JXP/JXP3/](./J/JXP/JXP3/) — Bridge JXP3 (stub, not yet run): Kummer Orbifold → K3 Elliptic Genus → 5D Black-Hole Entropy
+    - [J/JXP/JXP4/](./J/JXP/JXP4/) — Bridge JXP4 (stub): Phase-Space Kummer Orbifold (T²_real × T²_BZ) / ℤ₂ (16 Conical Nodes)
 
 Note on layout: `JXY`, `JXZ`, and `JXP` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ_FAIL/`, `J/JXP/`), alongside `J/JX/`.
