@@ -68,11 +68,11 @@ It appears that “fully faithful embedding of an algorithm into a surface”, �
 
 ## Open Terminology Notes
 
-The following three terms remain open working renderings and are not finalized:
+Terminology status for the three key terms in this note:
 
 - **dissymmetry** *(open — kept as `dissymmetry`; requires separate formalization)*: not merely a translation choice, but a substantive concept belonging to [`virtual_reflection_theory/`](../virtual_reflection_theory/README.md). It arises from inexact / quasi-modular tunnels, **overshoot**, and how many configurations can fit inside an overshoot before a configuration difference emerges.
 - **Farey hierarchy** *(finalized)*: tied to the **fractional quantum Hall effect (FQHE)** and the Farey-sequence / $\operatorname{SL}(2,\mathbb{Z})$ hierarchy of filling fractions.
-- **tunneling** *(open — replaces `synthesis`)*: working rendering for the original Russian term denoting gluing; specifically refers to **tunneling** in the pillowcase-cover framework.
+- **tunneling** *(finalized — replaces `synthesis`)*: refers to **tunneling** in the pillowcase-cover framework (the tunneling transition that achieves gluing / synthesis).
 
 ## Cross-References
 
