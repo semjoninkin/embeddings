@@ -32,5 +32,6 @@ The previously verified files of this folder were not modified; only these two p
 - [`JX/`](JX/) — Bridge JX (with the subfolder [`JX1/`](JX/JX1/)): Realistic Twisted Bilayer Graphene (Jarillo-Herrero 2018).
 - [`JXY/`](JXY/) — Bridge JXY (with the subfolders [`JXY1/`](JXY/JXY1/) and [`JXY2/`](JXY/JXY2/)): Topological Chern Insulator & Integer QAHE.
 - [`JXZ_FAIL/`](JXZ_FAIL/) — Bridge JXZ [Failed] (with the subfolder [`JXZ1_FAIL/`](JXZ_FAIL/JXZ1_FAIL/)): Spectral Zeta & Riemann-Zero Tests.
+- [`JXP/`](JXP/) — Bridge JXP (hypothesis): Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds.
 
 Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).

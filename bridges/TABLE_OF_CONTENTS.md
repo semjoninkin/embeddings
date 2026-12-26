@@ -81,5 +81,6 @@ Chain: **root_to_zero → zero_to_A → bridges (A–J)**.
     - [J/JXY/JXY2/](./J/JXY/JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE
   - [J/JXZ_FAIL/](./J/JXZ_FAIL/) — Bridge JXZ **[Failed]**: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
     - [J/JXZ_FAIL/JXZ1_FAIL/](./J/JXZ_FAIL/JXZ1_FAIL/) — Bridge JXZ1 **[Failed]**: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests
+  - [J/JXP/](./J/JXP/) — Bridge JXP (hypothesis): Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds
 
-Note on layout: `JXY` and `JXZ` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ_FAIL/`), alongside `J/JX/`.
+Note on layout: `JXY`, `JXZ`, and `JXP` are direct subfolders of `J/` (`J/JXY/`, `J/JXZ_FAIL/`, `J/JXP/`), alongside `J/JX/`.
