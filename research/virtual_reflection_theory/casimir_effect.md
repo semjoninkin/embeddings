@@ -60,7 +60,7 @@ Two caveats. For the works of 1969–1989 the authors checked only the bibliogra
 - [Douglas 1993, arXiv:hep-th/9311130](https://arxiv.org/abs/hep-th/9311130): “H = C₂(R)”, “E₂ is not a form”. The pillowcase paper of Eskin–Okounkov cites this work.
 - [Rudd 1994, arXiv:hep-th/9407176](https://arxiv.org/abs/hep-th/9407176): the partition function counts coverings, and the basis consists of E₂, E₄, E₆.
 🔶 In the works of Eskin–Okounkov themselves, the word “Casimir” does not occur even once. The central elements of Sₙ are analogous in meaning to the Casimir, but the authors do not call them that.
-🌀 No one has carried out the transfer of the chain “Casimir → quasi-modular forms → coverings” to the double coverings of Eskin–Okounkov and to quasi-modularity for Γ(2). This is a gap (search in arXiv, zbMATH and Crossref as of 02.11.2026; MathSciNet is closed by subscription).
+🌀 No one has carried out the transfer of the chain “Casimir → quasi-modular forms → coverings” to the double (pillowcase) coverings of Eskin–Okounkov and to quasi-modularity for Γ₀(2) (math/0505545). This is a gap (search in arXiv, zbMATH and Crossref as of 02.11.2026; MathSciNet is closed by subscription).
 Related: the monodromy of the Knizhnik–Zamolodchikov connection, built from the Casimir tensor, coincides with the R-matrix of a quantum group ([Kohno 1987](https://doi.org/10.5802/aif.1114); Drinfeld 1990). The elliptic Casimir connection with an SL(2,ℤ) action ([Toledano Laredo, Yang 2018, arXiv:1805.12261](https://arxiv.org/abs/1805.12261)) is closest to the topic of SL(2,ℤ) and monodromy, but it contains neither quasi-modularity nor coverings.
 
 In the works of Eskin–Okounkov the word “Casimir” does not occur even once. The authors did not find a connection of the Casimir operator with their double (pillowcase) coverings; this is a gap. But there is an explicit bridge from physics: in 2D Yang–Mills theory on the torus, the Hamiltonian equals the quadratic Casimir C₂. From this one obtains the counting of branched coverings of the torus, and the generating functions are expressed through E₂, E₄ and E₆. Eskin and Okounkov cite one of these works.
@@ -79,7 +79,7 @@ In the works of Eskin–Okounkov the word “Casimir” does not occur even once
 - [Zhu 1996](https://doi.org/10.1090/S0894-0347-96-00182-8). E₂ appears in the recursion.
 - The Sugawara construction relates L₀ to C₂/(2(k+h∨)).
 **Foundations of Lie theory**: Casimir 1931, Racah 1950, Gelfand 1950 and Humphreys’ textbook. There C₂ is a label of a representation: j(j+1) for spin, C₂ for colour.
-It turns out that the chain “Casimir → quasi-modular forms → coverings of the torus” exists in the literature, but only for ordinary coverings and in physical language. No one has carried out the transfer to the double coverings of Eskin–Okounkov and to quasi-modularity for Γ(2), so this is a possible place for the authors 🌀.
+It turns out that the chain “Casimir → quasi-modular forms → coverings of the torus” exists in the literature, but only for ordinary coverings and in physical language. No one has carried out the transfer to the double (pillowcase) coverings of Eskin–Okounkov and to quasi-modularity for Γ₀(2), so this is a possible place for the authors 🌀.
 The authors did not open the full texts of the works of Kaneko–Zagier, Dijkgraaf 1995, Zhu and Goulden–Jackson, and checked only their bibliographic data. MathSciNet is closed by subscription, so zbMATH was used instead.
 
 ## Cross-References

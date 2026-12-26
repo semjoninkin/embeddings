@@ -13,7 +13,7 @@ Moved from the section “Term: “A commutative covering specifies the deviatio
 
 1. **Laughlin, the Abelian case** (Wen–Niu, PRB 41, 9377, 1990): the braiding phase θ = π·p̃/q̃, the degeneracy on the torus q̃^g, the monodromy is Abelian and of finite order.
 2. **Moore–Read** (Nayak–Wilczek, cond-mat/9605145): the branch cut √(η₁−η₃) upon going around the quasiholes — a direct appearance of a branched covering, the image of the braid group is finite.
-3. **The Jain hierarchy** (Georgelin–Wallet, cond-mat/9605030): ν⟺ν/(2ν+1) generates Γ₀(2) ⊂ SL(2,Z), the orbits are connected with Farey sequences.
+3. **The Jain hierarchy** (Georgelin–Wallet, cond-mat/9605030): ν⟺ν+1 and ν⟺ν/(2ν+1) generate Γ₀(2) ⊂ SL(2,ℤ), and Georgelin–Wallet classify the FQHE hierarchy via the principal congruence subgroup Γ(2) ⊂ (Γ₀(2), Γ_θ) ⊂ SL(2,ℤ), whose cusp orbits connect to Farey sequences.
 4. **Galois** (Freedman et al., arXiv:1106.3267): the Lee–Yang theory — “Galois conjugate to the Fibonacci CFT”; the Gaffnian cannot be the ground state of a gapped FQHE. Dong–Lin–Ng (arXiv:1201.6644): G\_σ = σ(s)s⁻¹ — a signed permutation, the Galois group is finite.
 5. **Burgess–Dolan** (cond-mat/0701535): “approximate emergent discrete symmetry, Γ₀(2) ⊂ SL(2,Z)”.
 6. **Fibonacci anyons:** the image of the braid group is dense (Kuperberg, arXiv:0909.1881), an individual braid may have infinite order.

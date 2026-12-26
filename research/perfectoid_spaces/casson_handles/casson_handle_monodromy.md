@@ -49,7 +49,7 @@
 
 ### 3. FQHE, quasi-modular forms, the pillowcase, and Casson handles
 
-- ✅ FQHE and the modular group: Dolan (cond-mat/9805171, cond-mat/9809294), Georgelin–Wallet for Γ(2) (cond-mat/9605030), Burgess–Lütken (cond-mat/9611118, cond-mat/9812396), Lütken–Ross (1008.5128). Modular properties of wave functions on the torus: 1312.6038.
+- ✅ FQHE and the modular group: Dolan (cond-mat/9805171, cond-mat/9809294), Georgelin–Wallet for Γ(2) ⊂ Γ₀(2) (cond-mat/9605030), Burgess–Lütken (cond-mat/9611118, cond-mat/9812396), Lütken–Ross (1008.5128). Modular properties of wave functions on the torus: 1312.6038.
 - ✅ The pillowcase and quasi-modular forms of level 2: Eskin–Okounkov (math/0505545).
 - 🔶 FQHE and quasi-modular forms: no direct connection; the closest is “quasi-holomorphic” in Burgess–Lütken.
 - ❌ FQHE and the pillowcase — not found.
