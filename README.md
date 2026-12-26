@@ -128,7 +128,6 @@ embeddings/
     │   ├── virtual_reflection_conspectus.md
     │   └── relational_thermodynamics/
     ├── lossless_compression/
-    ├── gradual_descent/
     └── number_theory/
 ```
 
