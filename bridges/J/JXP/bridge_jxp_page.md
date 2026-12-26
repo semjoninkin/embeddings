@@ -20,7 +20,7 @@ Hypothesis of `Bridge JXP`: the geometric bridge from 2D magic-angle graphene to
 
 - **Status:** unverified working hypothesis (not yet executed; zero free parameters, `B_ext = 0`).
 - **Experiment stubs (specifications and locked script skeletons only; not run, awaiting an explicit green light):**
-  - [`Bridge jxp_e1 (v0.0.1, s0.0.1)`](jxp_e1_v0.0.1_s0.0.1_FAIL/bridge_jxp1_page.md) — clean 2D pillowcase `T²/ℤ₂` test on `J1`/`JX1`/`JXY1` (folder [`jxp_e1_v0.0.1_s0.0.1_FAIL/`](jxp_e1_v0.0.1_s0.0.1_FAIL/), verdict FAIL).
+  - [`Bridge jxp_e1 (v0.0.1, s0.0.1)`](jxp_e1_r1_v0.0.1_s0.0.1/bridge_jxp1_page.md) — clean 2D pillowcase `T²/ℤ₂` test on `J1`/`JX1`/`JXY1` (folder [`jxp_e1_r1_v0.0.1_s0.0.1/`](jxp_e1_r1_v0.0.1_s0.0.1/), verdict FAIL).
   - [`Bridge jxp_e2 (v0.0.1, s0.0.1)`](jxp_e2_v0.0.1_s0.0.1/bridge_jxp2_page.md) — 16-node Kummer orbifold `T⁴/ℤ₂` test on `JXY1`/`JXY2` (folder [`jxp_e2_v0.0.1_s0.0.1/`](jxp_e2_v0.0.1_s0.0.1/)).
   - [`Bridge jxp_e3 (v0.0.1, s0.0.1)`](jxp_e3_v0.0.1_s0.0.1/bridge_jxp3_page.md) — Kummer orbifold → `K3` elliptic genus → 5D black-hole entropy, `Γ₀(2)` pillowcase-product link (folder [`jxp_e3_v0.0.1_s0.0.1/`](jxp_e3_v0.0.1_s0.0.1/)).
 - **Planned fourth experiment (stub, not yet run):** [`Bridge jxp_e4 (v0.0.1, s0.0.1)`](jxp_e4_v0.0.1_s0.0.1/bridge_jxp4_page.md) — phase-space Kummer orbifold `(T²_real × T²_BZ) / ℤ₂` (16 conical nodes on moiré real space × Brillouin zone).
