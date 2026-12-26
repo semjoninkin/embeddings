@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bridge jxp_e3 (v0.0.1): Kummer orbifold T^4/Z_2 -> K3 elliptic genus -> 5D black-hole entropy.
+"""Bridge jxp_e3 (v0.0.1, s0.0.1): Kummer orbifold T^4/Z_2 -> K3 elliptic genus -> 5D black-hole entropy.
 
 Planned: decompose chi(K3) = 24, the Yau-Zaslow series 1/eta(tau)^24 and the K3 elliptic
 genus phi_(0,1)(tau, z) into the untwisted T^4 sector plus 16 twisted Kummer sectors; check
@@ -12,9 +12,9 @@ is implemented or executed. The entry point (--run) is locked until an explicit 
 Specification: bridge_jxp3_page.md (same folder).
 
 Usage (from the repository root):
-    python3 bridges/J/JXP/jxp_e3_v0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py              # dry check (default)
-    python3 bridges/J/JXP/jxp_e3_v0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py --dry-check  # dry check
-    python3 bridges/J/JXP/jxp_e3_v0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py --run        # locked stub
+    python3 bridges/J/JXP/jxp_e3_v0.0.1_s0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py              # dry check (default)
+    python3 bridges/J/JXP/jxp_e3_v0.0.1_s0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py --dry-check  # dry check
+    python3 bridges/J/JXP/jxp_e3_v0.0.1_s0.0.1/k3_bridge_jxp3_k3_elliptic_genus.py --run        # locked stub
 """
 
 import argparse
@@ -49,7 +49,7 @@ PLANNED_CHECKS = (
 
 def dry_check():
     """Print the planned q-series, orbifold sector decomposition and Gamma_0(2) checks."""
-    print("Bridge jxp_e3 (v0.0.1): Kummer orbifold T^4/Z_2 -> K3 elliptic genus -> 5D black-hole entropy")
+    print("Bridge jxp_e3 (v0.0.1, s0.0.1): Kummer orbifold T^4/Z_2 -> K3 elliptic genus -> 5D black-hole entropy")
     print("Status: STUB / NOT YET RUN. Dry check only; no series expansion or calculation is performed.")
     print()
     print(f"Fixed integers: chi(K3) = {CHI_K3}, Kummer nodes = {N_KUMMER_NODES}, pillowcase conical points = {N_PILLOWCASE_CONES}")
@@ -73,7 +73,7 @@ def dry_check():
 def run_experiment():
     """Entry point. Intentionally not implemented: awaiting explicit user green light."""
     raise NotImplementedError(
-        "Bridge jxp_e3 (v0.0.1) run is a stub and awaits an explicit user green light. "
+        "Bridge jxp_e3 (v0.0.1, s0.0.1) run is a stub and awaits an explicit user green light. "
         "No calculation has been performed."
     )
 
@@ -81,7 +81,7 @@ def run_experiment():
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description=(
-            "Bridge jxp_e3 (v0.0.1, stub): Kummer orbifold decomposition of the K3 elliptic genus and the "
+            "Bridge jxp_e3 (v0.0.1, s0.0.1, stub): Kummer orbifold decomposition of the K3 elliptic genus and the "
             "Gamma_0(2) pillowcase-product link. Default action is --dry-check (prints the plan, exits 0)."
         )
     )
