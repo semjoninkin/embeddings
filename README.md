@@ -100,7 +100,7 @@ embeddings/
             └── JXZ1_FAIL/
 └── research/
     ├── homotopy_theory/
-    │   ├── cohesive_hott/
+    │   ├── cohesive_homotopy_type_theory/
     │   ├── motivic_homotopy_theory/
     │   └── topos_theory/
     │   └── fully_faithful_embedding.md
