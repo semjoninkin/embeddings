@@ -129,7 +129,9 @@ embeddings/
     ├── virtual_reflection_theory/
     │   ├── virtual_reflection_conspectus.md
     │   └── relational_thermodynamics/
-    ├── lossless_compression/
+    ├── algorithmic_information_theory/
+    │   ├── aixi/
+    │   └── lossless_compression/
     └── number_theory/
 ```
 

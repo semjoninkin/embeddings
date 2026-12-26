@@ -1,6 +1,6 @@
 # Lossless compression
 
-This folder collects research notes on **lossless compression**, including asymmetric numeral systems (ANS). It sits at the top level of [`research/`](../README.md), alongside [`../loop_quantum_gravity/`](../loop_quantum_gravity/README.md), [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md) and the other thematic folders.
+This folder collects research notes on **lossless compression**, including asymmetric numeral systems (ANS). It sits at the top level of [`research/`](../../README.md), alongside [`../../loop_quantum_gravity/`](../../loop_quantum_gravity/README.md), [`../../number_theory/perfectoid_spaces/`](../../number_theory/perfectoid_spaces/README.md) and the other thematic folders.
 
 The original Russian Notion page remains archived in the private `semjoninkin/Notion` repository and was not modified.
 

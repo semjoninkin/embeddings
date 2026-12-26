@@ -1,6 +1,6 @@
 # Number theory
 
-This folder collects research notes on **number theory**, including the theta series of the Leech lattice and its $L$-functions. It sits at the top level of [`research/`](../README.md), alongside [`../loop_quantum_gravity/self_dual_gravity/gradual_descent_flag_configurations.md`](../loop_quantum_gravity/self_dual_gravity/gradual_descent_flag_configurations.md), [`../lossless_compression/`](../lossless_compression/README.md) and the other thematic folders.
+This folder collects research notes on **number theory**, including the theta series of the Leech lattice and its $L$-functions. It sits at the top level of [`research/`](../README.md), alongside [`../loop_quantum_gravity/self_dual_gravity/gradual_descent_flag_configurations.md`](../loop_quantum_gravity/self_dual_gravity/gradual_descent_flag_configurations.md), [`../algorithmic_information_theory/lossless_compression/`](../algorithmic_information_theory/lossless_compression/README.md) and the other thematic folders.
 
 The original Russian Notion page remains archived in the private `semjoninkin/Notion` repository and was not modified.
 
