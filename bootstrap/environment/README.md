@@ -97,11 +97,10 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 
 ### Not installed locally (verified absent)
 
-Absent from both the host OS and Miniforge3:
-
-- **Computer algebra & ML frameworks:** `sage` (SageMath), `torch`, `jax`
+- **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
 - **Containers:** `docker`
-- **Native build tools (beyond `gcc`):** `g++`, `gfortran`, `cmake`, `make`, `pkg-config`
+- **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
+- **Host OS note:** `conda` and `mamba` are provisioned via Miniforge3 (`/workspace/miniforge3`), not as host OS packages
 
 ## CI validation environment (GitHub Actions)
 
