@@ -51,7 +51,7 @@ Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) d
 
 ## 5. Related Pages
 
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../index.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../seed.md)
 - [\[040\] Monstrous Moonshine to Galois Representations](../../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
 - [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md)
 - [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)

@@ -1,6 +1,6 @@
 # embeddings
 
-Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat Bands and Fractional Hall States via KMS](./bootstrap/seed/index.md)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
+Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat Bands and Fractional Hall States via KMS](./bootstrap/seed/seed.md)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
 
 Division of roles: **GitHub** stores everything — code, run logs, diagrams, and page texts; **Notion** is the showcase with hypotheses and results.
 

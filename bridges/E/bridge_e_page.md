@@ -57,9 +57,9 @@
 - [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
 - [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/seed_2/fqh_modular_monodromy.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../bootstrap/seed/index.md)
-- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../bootstrap/seed/seed_1/pre_root_hofstadter_kms.md)
+- [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/fqh_modular_monodromy.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../bootstrap/seed/seed.md)
+- [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../bootstrap/seed/hofstadter/pre_root_hofstadter_kms.md)
 
 - [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](E1/bridge_e1_page.md)
 
