@@ -23,8 +23,8 @@ Verified runtime, hardware, and toolchain specification for the bootstrap pipeli
 | `pip3` | `/usr/bin/pip3` | `25.1.1` | System |
 | `conda` | `/workspace/miniforge3/bin/conda` | `26.11.0` | Miniforge3 (`conda-forge` default) |
 | `mamba` | `/workspace/miniforge3/bin/mamba` | `2.10.0` | Miniforge3 (`conda-forge` default) |
-| `node` | `/usr/local/bin/node` | `v24.22.3` | System |
-| `npm` | `/usr/local/bin/npm` | `11.21.1` | System |
+| `node` | `/usr/local/bin/node` | `v24.22.3` | System (not Conda) |
+| `npm` | `/usr/local/bin/npm` | `11.21.1` | System (not Conda) |
 | `git` | `/usr/bin/git` | `2.47.3` | System |
 | `gh` | `/usr/local/bin/gh` | `2.103.0` (`2026-10-21`) | System |
 | `gcc` | `/usr/bin/gcc` | `14.2.0` (`Debian 14.2.0-19`) | System |
@@ -100,7 +100,6 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 - **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
 - **Containers:** `docker`
 - **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
-- **Host OS note:** `conda` and `mamba` are provisioned via Miniforge3 (`/workspace/miniforge3`), not as host OS packages
 
 ## CI validation environment (GitHub Actions)
 
