@@ -176,6 +176,11 @@ Follow these steps when setting up or updating a local Debian host before activa
 4. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
 5. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
 
+Execution rules for scripts and local commands:
+
+- **Explicit Python interpreter:** any Python script or command must explicitly invoke the interpreter from the Conda `environment-default` environment (via `conda run -n environment-default python ...` or the direct path `/workspace/miniforge3/envs/environment-default/bin/python`), never relying on the default `python3` in `PATH`, because the host has multiple Python installations (system Python, Conda `base`, and project environments).
+- **Fail-fast command chains:** all command chains in scripts and local shell invocations must use `set -e` (or `set -euo pipefail`) or `&&` so execution stops immediately on the first error without continuing after a failure.
+
 ### System toolchain
 
 [`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh) verifies that the host OS is Debian (`/etc/os-release`), installs the native build packages (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja-build`) via `sudo apt-get install -y`, and finishes with a `--version` smoke test for every utility (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja`).
