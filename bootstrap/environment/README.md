@@ -44,7 +44,7 @@ Verified runtime, hardware, and toolchain scan for the bootstrap pipeline (`boot
 ### Not installed locally (explicitly verified absent)
 
 - **Computer algebra & symbolic / JIT / acceleration:** `sage` (SageMath), `sympy`, `gmpy2`, `numba`, `cython`, `networkx`, `torch`, `jax`
-- **Environment managers & containers:** `conda`, `mamba`, `docker`
+- **Environment managers & containers:** `docker` (note: `conda` and `mamba` were absent at scan time and have since been provisioned locally via Miniforge3; see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026))
 - **Native build tools (beyond `gcc`):** `g++`, `gfortran`, `cmake`, `make`, `pkg-config`
 
 ## CI validation environment (GitHub Actions)
@@ -67,11 +67,72 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 - **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is intentionally kept as a `SKIPPED` test with reason `pending Sage`. It appears explicitly in `pytest -rs` output and in the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
 - **Planned next step:** Provision a reproducible SageMath setup here in `bootstrap/environment/` (for local runs and CI) and replace the `pending Sage` stub with live symbolic checks (Dedekind eta quotient, exact `q`-expansion, and `SL(2, ℤ)` modular transformations).
 
+## Conda baseline environment (provisioned December 27, 2026)
+
+A baseline Conda Python environment was provisioned locally to mirror the current `requirements.txt` dependency set. `gmpy2` and SageMath were intentionally **not** added at this stage.
+
+### Miniforge3 installation
+
+| Component | Value |
+| --- | --- |
+| Distribution | Miniforge3 (Linux-x86_64, latest release from `conda-forge/miniforge`) |
+| Install path | `/workspace/miniforge3` |
+| `conda` | `26.11.0` (`/workspace/miniforge3/bin/conda`) |
+| `mamba` | `2.10.0` (`/workspace/miniforge3/bin/mamba`) |
+| Default channel | `conda-forge` |
+
+The installer script was removed after installation. Miniforge3 lives outside the repository and is not tracked by Git.
+
+### Environment specification
+
+The environment is declared in [`environment.yml`](./environment.yml):
+
+```yaml
+name: embeddings
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - mpmath
+  - pytest
+```
+
+It was created with:
+
+```bash
+/workspace/miniforge3/bin/mamba env create -f bootstrap/environment/environment.yml
+```
+
+### Created `embeddings` environment
+
+Location: `/workspace/miniforge3/envs/embeddings`. Verified by a lightweight import and version check only (no test suite or calculation scripts were run):
+
+| Component | Installed version | Channel / build |
+| --- | --- | --- |
+| Python | `3.12.16` (`[GCC 15.3.0]`) | `conda-forge` |
+| `pip` | `26.3.1` | `conda-forge` |
+| `numpy` | `2.5.5` | `conda-forge` |
+| `scipy` | `1.18.1` | `conda-forge` |
+| `matplotlib` | `3.11.2` | `conda-forge` |
+| `mpmath` | `1.4.1` | `conda-forge` |
+| `pytest` | `9.2.0` | `conda-forge` |
+| `mpmath` arithmetic backend | `python` (pure Python) | `gmpy2` not installed, as planned for this baseline |
+| BLAS / LAPACK | OpenBLAS `0.3.34` (`libopenblas`, pthreads) | `conda-forge` |
+
+The Python version (`3.12.16`) matches the GitHub Actions CI runner, and all five `requirements.txt` packages match the versions recorded in the local scan and in CI above.
+
 ## Planned additions
 
-The following components are **not installed yet** and are planned to be provisioned here in `bootstrap/environment/` (documented only; no installation performed yet):
+`conda` has now been **provisioned locally** via Miniforge3 (`conda 26.11.0`, `mamba 2.10.0`, `/workspace/miniforge3`), and the baseline `embeddings` environment has been created from [`environment.yml`](./environment.yml) (see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026)). The following components remain **planned next additions** and are **not installed yet**:
 
 | Component | Source | Purpose |
 | --- | --- | --- |
-| `conda` | `conda-forge` | Environment manager for installing `gmpy2` and native system/mathematical libraries (GMP, MPFR, MPC, and future symbolic stacks) as prebuilt binaries without manual source compilation |
 | `gmpy2` | `conda-forge` | Native GMP/MPFR/MPC bignum accelerator for `mpmath`, replacing the current pure-Python backend (`mpmath.libmp.BACKEND == "python"`) with compiled bignum operations for high-precision (50+ digit) computations |
+| SageMath (`sage`) | `conda-forge` | Symbolic computer-algebra system planned for `bootstrap/environment/`; remains `pending Sage` (see [SageMath status](#sagemath-status-pending-sage)) |
+
+`conda` (Miniforge3) remains the environment manager used to install these planned additions as prebuilt `conda-forge` binaries without manual source compilation.
