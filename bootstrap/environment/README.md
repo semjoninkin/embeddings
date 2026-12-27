@@ -310,19 +310,6 @@ Execution rules for scripts and local commands:
   ```
 - **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
 
-## SageMath status
-
-- **Current state:** SageMath `10.10` (`sage=10.10` from `conda-forge`) is **installed and verified** in both the local Conda `environment` environment and GitHub Actions CI (`sage --version` and `import sage.all` pass alongside `Python 3.12.16`, `mpmath 1.4.1` with `gmpy` backend, and `pillow 12.3.0`).
-- **SageMath tests:** the former `pending Sage` stub was replaced by the 3 SageMath validation tests in [`bootstrap/environment/environment/tests/test_sage_validation.py`](./environment/tests/test_sage_validation.py) (runtime smoke, SL(2, Z) and the theta subgroup, eta quotient and theta series up to q^20).
-
-## Not installed in environment
-
-Components intentionally absent from the CPU Conda `environment` environment and this CPU-only host; the separate GPU-only [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) environment is documented above.
-
-- **`torch`, `jax`:** ML frameworks not installed in the CPU Conda `environment` environment or in the host OS Python (`/usr/bin/python3`); both are installed in [`environment-cuda`](#conda-environment-environment-cuda-gpu-only).
-- **`nvidia-smi` / CUDA:** CPU-only host with no NVIDIA GPU; on Debian hosts with an NVIDIA GPU, `nvidia-smi` can be installed optionally via [`bootstrap/environment/environment-cuda/install-gpu-tools.sh`](./environment-cuda/install-gpu-tools.sh) (supports `--dry-run`, exits `0` on CPU-only hosts).
-
-
 ## Deployment strategy (planned)
 
 - **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
