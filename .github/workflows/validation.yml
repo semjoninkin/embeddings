@@ -38,6 +38,9 @@ jobs:
             echo "[OK]   ${tool}: ${ver}"
           done
 
+      - name: Verify optional GPU tools
+        run: bash bootstrap/environment/install-gpu-tools.sh
+
       - name: Verify Python version and mpmath gmpy backend
         run: |
           python - <<'PY'

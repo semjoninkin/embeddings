@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Optional manual installer for NVIDIA GPU utilities (nvidia-smi) on Debian hosts.
-# Not called automatically by install-toolchain.sh, sync-conda-environments.sh, or CI.
+# Not called by install-toolchain.sh or sync-conda-environments.sh; exits 0 on CPU-only hosts (safe in CI).
 #
 # Usage:
 #   ./bootstrap/environment/install-gpu-tools.sh --dry-run   # Preview only
