@@ -1,19 +1,19 @@
-# Separate GPU-only Conda environment (cuda-embeddings).
+# Separate GPU-only Conda environment (environment-cuda).
 # Not used by GitHub Actions CI; CI uses bootstrap/environment/environment-default.yml (CPU, conda-forge).
 #
 # Sources actually used to build this environment on the CPU-only host
 # (Debian 13 trixie, x86_64, no GPU / CUDA driver):
-#   1. mamba create -n cuda-embeddings --override-channels -c conda-forge python=3.12.16 pip
-#   2. CONDA_OVERRIDE_CUDA="12.4" mamba install -n cuda-embeddings -c pytorch -c nvidia -c conda-forge pytorch pytorch-cuda=12.4
+#   1. mamba create -n environment-cuda --override-channels -c conda-forge python=3.12.16 pip
+#   2. CONDA_OVERRIDE_CUDA="12.4" mamba install -n environment-cuda -c pytorch -c nvidia -c conda-forge pytorch pytorch-cuda=12.4
 #      -> pytorch 2.5.1 (py3.12_cuda12.4_cudnn9.1.0_0) from the pytorch conda channel
 #         (latest pytorch build on that channel for Python 3.12).
-#   3. CONDA_OVERRIDE_CUDA="12.4" mamba install -n cuda-embeddings --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
+#   3. CONDA_OVERRIDE_CUDA="12.4" mamba install -n environment-cuda --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
 #      -> jax 0.4.35 + jaxlib 0.4.34 (cuda120py312h9b6c45b_200) from conda-forge.
 # No pip packages were installed; everything comes from Conda channels.
 #
 # jaxlib is pinned with its build string so the CUDA 12 build is selected
 # (without it the solver may pick the CPU-only jaxlib build).
-name: cuda-embeddings
+name: environment-cuda
 channels:
   - pytorch
   - nvidia
