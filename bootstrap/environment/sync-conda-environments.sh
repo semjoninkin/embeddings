@@ -171,9 +171,6 @@ legacy_candidates_for() {
   local target="$1"
   case "${target}" in
     environment)
-      printf '%s\n' "environment-default" "embeddings-default" "embeddings"
-      ;;
-    environment-default)
       printf '%s\n' "embeddings-default" "embeddings"
       ;;
     environment-cuda)

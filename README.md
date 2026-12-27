@@ -147,7 +147,35 @@ mamba env create -f bootstrap/environment/environment/environment.yml
 # or: conda env create -f bootstrap/environment/environment/environment.yml
 ```
 
-See [`bootstrap/environment/README.md`](./bootstrap/environment/README.md) for the full pinned dependency list and CI setup.
+`bootstrap/environment/environment/` is the CPU base environment and is always used. Choose the variant by hardware:
+
+| Target hardware | Folders to use |
+| --- | --- |
+| CPU only | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) |
+| NVIDIA CUDA GPU (Linux) | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) plus [`bootstrap/environment/environment-cuda/`](./bootstrap/environment/environment-cuda/) |
+| Apple Silicon / Metal GPU (macOS) | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) plus [`bootstrap/environment/environment-metal/`](./bootstrap/environment/environment-metal/) |
+
+Set up and verify the CPU environment in one command:
+
+```bash
+bash bootstrap/environment/environment/setup-environment.sh --recreate
+```
+
+Build and run the CPU Docker image (its default command runs the 20-test bootstrap suite: 14 tests in `bootstrap/environment/environment/tests` and 6 tests in `bootstrap/validation/tests`):
+
+```bash
+docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env .
+docker run --rm embeddings-env
+```
+
+Build and run the CUDA Docker image on an NVIDIA GPU host with the NVIDIA Container Toolkit:
+
+```bash
+docker build -f bootstrap/environment/environment-cuda/Dockerfile -t embeddings-env-cuda .
+docker run --rm --gpus all embeddings-env-cuda
+```
+
+See [`bootstrap/environment/README.md`](./bootstrap/environment/README.md) for the full pinned dependency list, setup commands, Docker images, and CI setup.
 
 During the transfer of all bridges, no calculation was rerun.
 

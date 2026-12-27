@@ -13,7 +13,8 @@ bootstrap/environment/
 │   ├── install-toolchain.sh
 │   └── tests/                                 # package and SageMath tests (14 tests)
 ├── environment-cuda/
-│   ├── environment.yml                        # name: environment-cuda (GPU-only, not used in CI)
+│   ├── environment.yml                        # name: environment-cuda (NVIDIA CUDA, not used in CI)
+│   ├── Dockerfile                             # nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04 + micromamba 2.10.0
 │   ├── install-gpu-tools.sh
 │   └── tests/                                 # placeholder for CUDA-specific tests
 └── environment-metal/
@@ -22,7 +23,23 @@ bootstrap/environment/
     └── tests/                                 # placeholder for Metal-specific tests
 ```
 
-The CPU-only default environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is used in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not used in CI. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
+## Which environment to use
+
+`bootstrap/environment/environment/` is the base CPU environment and is always used. GPU variants are added **on top of** it; they never replace it.
+
+| Target hardware | Folders to use | Conda environments | Container |
+| --- | --- | --- | --- |
+| CPU only | [`environment/`](./environment/) | `environment` | [`environment/Dockerfile`](./environment/Dockerfile) |
+| NVIDIA CUDA GPU (Linux) | [`environment/`](./environment/) **plus** [`environment-cuda/`](./environment-cuda/) | `environment` and `environment-cuda` | [`environment/Dockerfile`](./environment/Dockerfile) for CPU work, [`environment-cuda/Dockerfile`](./environment-cuda/Dockerfile) for GPU work |
+| Apple Silicon / Metal GPU (macOS) | [`environment/`](./environment/) **plus** [`environment-metal/`](./environment-metal/) | `environment` and `environment-metal` | None: Linux Docker containers cannot access the Apple Metal GPU, so Metal uses native macOS Conda |
+
+- **CPU only:** take everything from `bootstrap/environment/environment/`: [`environment.yml`](./environment/environment.yml) (`name: environment`), [`Dockerfile`](./environment/Dockerfile), [`setup-environment.sh`](./environment/setup-environment.sh), [`install-toolchain.sh`](./environment/install-toolchain.sh), and the 14 tests in [`tests/`](./environment/tests/).
+- **NVIDIA CUDA:** set up the CPU base from `bootstrap/environment/environment/` first, then add `bootstrap/environment/environment-cuda/`: [`environment.yml`](./environment-cuda/environment.yml) (`name: environment-cuda`, CUDA builds of PyTorch and JAX), [`Dockerfile`](./environment-cuda/Dockerfile), [`install-gpu-tools.sh`](./environment-cuda/install-gpu-tools.sh) (optional `nvidia-smi`), and [`tests/`](./environment-cuda/tests/) (placeholder for CUDA-specific tests).
+- **Apple Silicon / Metal:** set up the CPU base from `bootstrap/environment/environment/` first, then add `bootstrap/environment/environment-metal/`: [`environment.yml`](./environment-metal/environment.yml) (`name: environment-metal`, scaffold), [`README.md`](./environment-metal/README.md), and [`tests/`](./environment-metal/tests/) (placeholder for Metal-specific tests).
+
+Shared by all variants: [`sync-conda-environments.sh`](./sync-conda-environments.sh) (checks local Conda environment names against every `*/environment.yml`) and the mathematical validation tests in [`bootstrap/validation/tests/`](../validation/tests/) (6 tests). The 20-test bootstrap suite is the 14 tests in `bootstrap/environment/environment/tests` plus the 6 tests in `bootstrap/validation/tests`.
+
+The CPU base environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is used in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not used in CI. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
 
 ## Local working environment
 
@@ -128,9 +145,9 @@ Verified package versions inside `/workspace/miniforge3/envs/environment` (recre
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 
-### Conda environment: `environment-cuda` (GPU-only)
+### Conda environment: `environment-cuda` (NVIDIA CUDA, added on top of `environment`)
 
-Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
+Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for NVIDIA GPU machines**, used **in addition to** the CPU base `environment`. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
 
 Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `environment` environment, so the bootstrap validation environment stays small and unchanged.
 
@@ -177,9 +194,48 @@ Verified versions inside `/workspace/miniforge3/envs/environment-cuda` (lightwei
 
 All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were used. The CPU `environment` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
 
+#### CUDA Docker image
+
+[`environment-cuda/Dockerfile`](./environment-cuda/Dockerfile) builds a GPU container image:
+
+- **Base image:** `nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04` (official NVIDIA CUDA 12.4.1 runtime with cuDNN, matching `pytorch-cuda=12.4` and the cuDNN 9.1 PyTorch build).
+- **Package manager:** `micromamba` 2.10.0, copied from `mambaorg/micromamba:2.10.0-debian13-slim` (same version as the CPU image), running as the non-root user `mambauser`.
+- **Environment:** created strictly from `bootstrap/environment/environment-cuda/environment.yml` with `CONDA_OVERRIDE_CUDA="12.4"`, so the CUDA builds are selected even when the build host has no GPU.
+- **Build-time check:** asserts Python `3.12.16`, PyTorch `2.5.1`, `torch.version.cuda == "12.4"`, and JAX `0.4.35`; no GPU is required to build.
+- **Healthcheck:** checks Python `3.12.16` and imports `torch` and `jax` (does not require a GPU).
+- **Default command:** prints Python, PyTorch, and JAX versions, the PyTorch CUDA build, `torch.cuda.is_available()`, the JAX default backend, and the JAX devices.
+
+Build from the repository root and run on an NVIDIA GPU host with the NVIDIA Container Toolkit installed:
+
+```bash
+docker build -f bootstrap/environment/environment-cuda/Dockerfile -t embeddings-env-cuda .
+docker run --rm --gpus all embeddings-env-cuda
+# Interactive shell inside the CUDA environment:
+docker run --rm -it --gpus all embeddings-env-cuda micromamba run -n environment-cuda bash
+```
+
+Without `--gpus all` the same image still starts, but PyTorch and JAX run on CPU. The CUDA image is not built or run by GitHub Actions CI, because the GitHub-hosted runners are CPU-only.
+
+### CPU Docker image
+
+[`environment/Dockerfile`](./environment/Dockerfile) builds the CPU container image from `mambaorg/micromamba:2.10.0-debian13-slim` and [`environment/environment.yml`](./environment/environment.yml). It installs the same native build toolchain as `install-toolchain.sh`, verifies Python `3.12.16`, the `gmpy` mpmath backend, Pillow `12.3.0`, and SageMath `10.10`, and defines a healthcheck. Its default command runs the full 20-test bootstrap suite:
+
+```bash
+docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env .
+docker run --rm embeddings-env
+# Override the default command, for example to open a shell:
+docker run --rm -it embeddings-env micromamba run -n environment bash
+```
+
+GitHub Actions CI builds this image as `embeddings-env:ci` and runs the same default command inside the container.
+
+### Apple Silicon / Metal (macOS)
+
+[`environment-metal/`](./environment-metal/) is a placeholder for Apple Silicon Macs using the Metal / MPS GPU backends. It is used **in addition to** the CPU base `environment`. Linux Docker containers cannot access the Apple Metal GPU, so this variant targets native macOS Conda and has no Dockerfile. [`environment-metal/environment.yml`](./environment-metal/environment.yml) (`name: environment-metal`) currently declares only `conda-forge` and `nodefaults` with no dependencies; see [`environment-metal/README.md`](./environment-metal/README.md).
+
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52116004858` on `environment`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`) in two jobs: `Bootstrap Tests (50-digit mpmath)` (Conda) and `Docker Image Build & Test (environment)` (CPU Docker image). Both jobs use only the CPU base `bootstrap/environment/environment/`; the CUDA and Metal variants are not built or tested in CI. Values below were verified against green run `#52116004858` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
@@ -195,6 +251,8 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Runtime check | `Verify Python, mpmath, Pillow, and SageMath` | Asserts `Python 3.12.16`, `mpmath.libmp.BACKEND == "gmpy"`, `Pillow 12.3.0`, and `SageMath 10.10` (`sage --version` and `import sage.all`) before running tests |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/environment/environment/tests bootstrap/validation/tests` | Runs the 14 tests in `environment/tests` and the 6 tests in `bootstrap/validation/tests` (CUDA and Metal test folders are excluded); publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
+
+The second job, `Docker Image Build & Test (environment)`, checks out the repository, builds the CPU image with `docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env:ci .`, prints the image size with `docker images embeddings-env:ci`, and runs `docker run --rm embeddings-env:ci`, which executes `pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests` inside the container (20 tests).
 
 ## Local deployment steps
 
@@ -255,7 +313,7 @@ Execution rules for scripts and local commands:
 ## SageMath status
 
 - **Current state:** SageMath `10.10` (`sage=10.10` from `conda-forge`) is **installed and verified** in both the local Conda `environment` environment and GitHub Actions CI (`sage --version` and `import sage.all` pass alongside `Python 3.12.16`, `mpmath 1.4.1` with `gmpy` backend, and `pillow 12.3.0`).
-- **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) remains `SKIPPED` (`pending Sage`) while environment setup is finalized; full symbolic and modular-form tests will replace it in a later step.
+- **SageMath tests:** the former `pending Sage` stub was replaced by the 3 SageMath validation tests in [`bootstrap/environment/environment/tests/test_sage_validation.py`](./environment/tests/test_sage_validation.py) (runtime smoke, SL(2, Z) and the theta subgroup, eta quotient and theta series up to q^20).
 
 ## Not installed in environment
 
@@ -264,11 +322,6 @@ Components intentionally absent from the CPU Conda `environment` environment and
 - **`torch`, `jax`:** ML frameworks not installed in the CPU Conda `environment` environment or in the host OS Python (`/usr/bin/python3`); both are installed in [`environment-cuda`](#conda-environment-environment-cuda-gpu-only).
 - **`nvidia-smi` / CUDA:** CPU-only host with no NVIDIA GPU; on Debian hosts with an NVIDIA GPU, `nvidia-smi` can be installed optionally via [`bootstrap/environment/environment-cuda/install-gpu-tools.sh`](./environment-cuda/install-gpu-tools.sh) (supports `--dry-run`, exits `0` on CPU-only hosts).
 
-## Not started
-
-Separate environment and infrastructure items whose setup has not started yet:
-
-- **`docker`:** container infrastructure tool (not a Python package), not installed on this host (not started yet).
 
 ## Deployment strategy (planned)
 
