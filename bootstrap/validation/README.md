@@ -14,7 +14,7 @@ The original Notion pages remain archived in the private `semjoninkin/Notion` re
 
 - `*.md` — research notes and recorded verification results (kept as reported).
 - `artifacts/` — reference Python verification scripts (`kms_landau_check.py`, `euler_vs_virasoro_check.py`) and any generated outputs.
-- `tests/` — reserved for automated validation tests to be added during the verification pass.
+- [`tests/`](./tests/README.md) — automated 50-digit `mpmath` validation suite plus a `pending Sage` skipped stub.
 
 ## Running the checks
 
