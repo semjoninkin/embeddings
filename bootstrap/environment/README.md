@@ -227,14 +227,19 @@ Execution rules for scripts and local commands:
 | --- | --- | --- |
 | SageMath (`sage`) | `conda-forge` | Symbolic verification (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)` modular transformations) to replace `test_sage_pending.py` |
 
-## Not installed locally (verified absent)
+## Not installed in environment-default
 
-This list applies to the host OS and the CPU Conda `environment-default` environment; the separate GPU-only [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) environment is documented above.
+Components intentionally absent from the CPU Conda `environment-default` environment and this CPU-only host; the separate GPU-only [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) environment is documented above.
 
-- **`sage` (SageMath):** standalone distribution with its own dependencies, managed as a separate environment (remains `pending Sage`).
-- **`docker`:** container infrastructure tool (not a Python package), not installed on this host.
 - **`torch`, `jax`:** ML frameworks not installed in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); both are installed in [`environment-cuda`](#conda-environment-environment-cuda-gpu-only).
 - **`nvidia-smi` / CUDA:** CPU-only host with no NVIDIA GPU; on Debian hosts with an NVIDIA GPU, `nvidia-smi` can be installed optionally via [`bootstrap/environment/install-gpu-tools.sh`](./install-gpu-tools.sh) (supports `--dry-run`, exits `0` on CPU-only hosts).
+
+## Not started
+
+Separate environment and infrastructure items whose setup has not started yet:
+
+- **`sage` (SageMath):** standalone distribution with its own dependencies, planned as a separate environment (not started yet; remains `pending Sage`).
+- **`docker`:** container infrastructure tool (not a Python package), not installed on this host (not started yet).
 
 ## Deployment strategy (planned)
 
