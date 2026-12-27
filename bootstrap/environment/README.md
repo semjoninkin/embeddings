@@ -178,7 +178,7 @@ Follow these steps when setting up or updating a local Debian host before activa
 
 ### System toolchain
 
-[`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh) verifies that the host OS is Debian (`/etc/os-release`), installs the native build packages (`gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja-build`) via `sudo apt-get install -y`, and finishes with a `--version` smoke test for every utility (`gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja`).
+[`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh) verifies that the host OS is Debian (`/etc/os-release`), installs the native build packages (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja-build`) via `sudo apt-get install -y`, and finishes with a `--version` smoke test for every utility (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja`).
 
 - **Preview (dry-run, no system changes):**
   ```bash

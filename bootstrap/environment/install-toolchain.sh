@@ -14,7 +14,7 @@ usage() {
 Usage: bootstrap/environment/install-toolchain.sh [--dry-run] [-h|--help]
 
 Install the native system build toolchain via apt on Debian:
-  gcc, g++, gfortran, cmake, make, pkg-config, ninja-build
+  gcc, g++, clang, gfortran, cmake, make, pkg-config, ninja-build
 
 Options:
   --dry-run   Show which packages would be installed without modifying the system.
@@ -58,6 +58,7 @@ fi
 PACKAGES=(
   gcc
   g++
+  clang
   gfortran
   cmake
   make
@@ -68,6 +69,7 @@ PACKAGES=(
 TOOLS=(
   gcc
   g++
+  clang
   gfortran
   cmake
   make
