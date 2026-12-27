@@ -43,7 +43,7 @@ Verified runtime, hardware, and toolchain scan for the bootstrap pipeline (`boot
 
 ### Not installed locally (explicitly verified absent)
 
-- **Computer algebra & symbolic / JIT / acceleration:** `sage` (SageMath), `sympy`, `gmpy2`, `numba`, `cython`, `networkx`, `torch`, `jax`
+- **Computer algebra & symbolic / JIT / acceleration (system Python):** `sage` (SageMath), `sympy`, `gmpy2` (now provisioned inside the Conda `embeddings` environment; see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026)), `numba`, `cython`, `networkx`, `torch`, `jax`
 - **Environment managers & containers:** `docker` (note: `conda` and `mamba` were absent at scan time and have since been provisioned locally via Miniforge3; see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026))
 - **Native build tools (beyond `gcc`):** `g++`, `gfortran`, `cmake`, `make`, `pkg-config`
 
@@ -69,7 +69,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 
 ## Conda baseline environment (provisioned December 27, 2026)
 
-A baseline Conda Python environment was provisioned locally to mirror the current `requirements.txt` dependency set. `gmpy2` and SageMath were intentionally **not** added at this stage.
+A Conda Python environment was provisioned locally to mirror the `requirements.txt` dependency set and enable native GMP/MPFR/MPC bignum acceleration for `mpmath` via `gmpy2`. SageMath remains pending.
 
 ### Miniforge3 installation
 
@@ -99,6 +99,7 @@ dependencies:
   - scipy
   - matplotlib
   - mpmath
+  - gmpy2
   - pytest
 ```
 
@@ -120,19 +121,19 @@ Location: `/workspace/miniforge3/envs/embeddings`. Verified by a lightweight imp
 | `scipy` | `1.18.1` | `conda-forge` |
 | `matplotlib` | `3.11.2` | `conda-forge` |
 | `mpmath` | `1.4.1` | `conda-forge` |
+| `gmpy2` | `2.3.2` (`GMP 6.3.0`, `MPFR 4.2.2`, `MPC 1.4.1`) | `conda-forge` |
 | `pytest` | `9.2.0` | `conda-forge` |
-| `mpmath` arithmetic backend | `python` (pure Python) | `gmpy2` not installed, as planned for this baseline |
+| `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 | BLAS / LAPACK | OpenBLAS `0.3.34` (`libopenblas`, pthreads) | `conda-forge` |
 
 The Python version (`3.12.16`) matches the GitHub Actions CI runner, and all five `requirements.txt` packages match the versions recorded in the local scan and in CI above.
 
 ## Planned additions
 
-`conda` has now been **provisioned locally** via Miniforge3 (`conda 26.11.0`, `mamba 2.10.0`, `/workspace/miniforge3`), and the baseline `embeddings` environment has been created from [`environment.yml`](./environment.yml) (see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026)). The following components remain **planned next additions** and are **not installed yet**:
+`conda` (Miniforge3: `conda 26.11.0`, `mamba 2.10.0`, `/workspace/miniforge3`) and `gmpy2` (`2.3.2` with `GMP 6.3.0`, `MPFR 4.2.2`, `MPC 1.4.1`, switching `mpmath.libmp.BACKEND` to `gmpy`) have now been **provisioned locally** in the `embeddings` environment via [`environment.yml`](./environment.yml) (see [Conda baseline environment](#conda-baseline-environment-provisioned-december-27-2026)). The following component remains a **planned next addition** and is **not installed yet**:
 
 | Component | Source | Purpose |
 | --- | --- | --- |
-| `gmpy2` | `conda-forge` | Native GMP/MPFR/MPC bignum accelerator for `mpmath`, replacing the current pure-Python backend (`mpmath.libmp.BACKEND == "python"`) with compiled bignum operations for high-precision (50+ digit) computations |
 | SageMath (`sage`) | `conda-forge` | Symbolic computer-algebra system planned for `bootstrap/environment/`; remains `pending Sage` (see [SageMath status](#sagemath-status-pending-sage)) |
 
 `conda` (Miniforge3) remains the environment manager used to install these planned additions as prebuilt `conda-forge` binaries without manual source compilation.
