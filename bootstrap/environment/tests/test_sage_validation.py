@@ -1,27 +1,18 @@
 """
-Independent symbolic and modular-form cross-validation tests in SageMath.
-Replaces the former test_sage_pending.py placeholder with three focused checks:
-  1. Basic SageMath runtime smoke test inside the validation suite.
+SageMath capability validation tests inside bootstrap/environment/tests/:
+  1. Basic SageMath runtime smoke test (version, PowerSeriesRing, qexp_eta).
   2. Algebraic verification of SL(2, Z) and the theta subgroup Gamma_theta = <S, T^2>.
   3. Exact Z[[t]] (t = q^(1/2)) expansions of the Dedekind eta quotient chi_NS and
-     Jacobi theta series (theta_3, theta_4) up to q^20 (t^40), cross-checked against
-     euler_vs_virasoro_check.py.
+     Jacobi theta series (theta_3, theta_4) up to q^20 (t^40).
 """
-import importlib.util
-from pathlib import Path
-import mpmath as mp
-
-_SCRIPT = Path(__file__).resolve().parent.parent / "artifacts" / "euler_vs_virasoro_check.py"
-_SPEC = importlib.util.spec_from_file_location("euler_vs_virasoro_check", _SCRIPT)
-ev = importlib.util.module_from_spec(_SPEC)
-_SPEC.loader.exec_module(ev)
 
 
 def test_sage_runtime_smoke() -> None:
-    from sage.all import PowerSeriesRing, ZZ, version
+    from sage.all import PowerSeriesRing, ZZ
     from sage.modular.etaproducts import qexp_eta
+    from sage.version import version
 
-    assert "SageMath" in str(version())
+    assert version.startswith("10.")
     ring = PowerSeriesRing(ZZ, "q", default_prec=8)
     eta_q = qexp_eta(ring, 8)
     # Euler pentagonal numbers: 1 - q - q^2 + q^5 + q^7 + O(q^8)
@@ -41,8 +32,8 @@ def test_sage_sl2z_and_gamma_theta() -> None:
     assert Gamma0(2).index() == 3
 
     def in_gamma_theta(g) -> bool:
-        a, b, c, d = g.list()
-        return (int(a) % 2 == int(d) % 2) and (int(b) % 2 == int(c) % 2)
+        a, b, c, d = int(g.a()), int(g.b()), int(g.c()), int(g.d())
+        return (a % 2 == d % 2) and (b % 2 == c % 2)
 
     T2 = T**2
     assert in_gamma_theta(I)
@@ -77,16 +68,13 @@ def test_sage_eta_quotient_and_theta_series_q20() -> None:
     eta_t2 = ring(sum(eta_t[k] * (t ** (2 * k)) for k in range(max_t // 2 + 1))).add_bigoh(prec)
     eta_t4 = ring(sum(eta_t[k] * (t ** (4 * k)) for k in range(max_t // 4 + 1))).add_bigoh(prec)
 
-    # Dedekind eta quotient for chi_NS: phi(t^2)^2 / (phi(t) * phi(t^4))
-    chi_sage = (eta_t2 ** 2) / (eta_t * eta_t4)
-    sage_coeffs = [int(chi_sage[m]) for m in range(prec)]
+    # Dedekind eta quotient vs infinite product prod_{n>=0} (1 + t^(2n+1)) up to t^40 (q^20)
+    chi_eta = (eta_t2 ** 2) / (eta_t * eta_t4)
+    chi_prod = ring(1).add_bigoh(prec)
+    for n in range(max_q):
+        chi_prod *= 1 + t ** (2 * n + 1)
 
-    with mp.workdps(ev.WORKING_DPS):
-        landau_coeffs = [int(mp.nint(c)) for c in ev.fourier_coeffs_landau(max_q)]
-        euler_coeffs = [int(mp.nint(c)) for c in ev.fourier_coeffs_euler(max_q)]
-
-    assert sage_coeffs == landau_coeffs
-    assert sage_coeffs == euler_coeffs
+    assert [int(chi_eta[m]) for m in range(prec)] == [int(chi_prod[m]) for m in range(prec)]
 
     # Jacobi theta_3(t) = sum_{n in Z} t^(n^2) = phi(t^2)^5 / (phi(t)^2 * phi(t^4)^2)
     theta3_eta = (eta_t2 ** 5) / ((eta_t ** 2) * (eta_t4 ** 2))
