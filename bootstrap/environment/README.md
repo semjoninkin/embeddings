@@ -1,6 +1,6 @@
 # Environment
 
-Verified runtime, hardware, and toolchain specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda `embeddings` environment, and the GitHub-hosted CI runner used by [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml).
+Verified runtime, hardware, and toolchain specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda `embeddings-default` environment, and the GitHub-hosted CI runner used by [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml).
 
 ## Local working environment
 
@@ -42,15 +42,15 @@ Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
 | `matplotlib` | `3.11.2` | Diagnostic 2D plots and rainbow diagrams |
 | `mpmath` | `1.4.1` | `mpmath.libmp.BACKEND == "python"` (pure Python) |
 | `pytest` | `9.2.0` | Automated test runner |
-| `pandas` | `3.0.6` | Host OS Python only (managed explicitly as `3.1.2` in Conda `embeddings`) |
-| `pillow` | `13.0.0` | Host OS Python (`matplotlib` dependency; also explicit in Conda `embeddings`) |
+| `pandas` | `3.0.6` | Host OS Python only (managed explicitly as `3.1.2` in Conda `embeddings-default`) |
+| `pillow` | `13.0.0` | Host OS Python (`matplotlib` dependency; also explicit in Conda `embeddings-default`) |
 
-### Conda environment: `embeddings` (`/workspace/miniforge3/envs/embeddings`)
+### Conda environment: `embeddings-default` (`/workspace/miniforge3/envs/embeddings-default`)
 
 Managed via Miniforge3 and declared in [`environment.yml`](./environment.yml):
 
 ```yaml
-name: embeddings
+name: embeddings-default
 channels:
   - conda-forge
   - nodefaults
@@ -76,10 +76,10 @@ Create or update locally with:
 ```bash
 /workspace/miniforge3/bin/mamba env create -f bootstrap/environment/environment.yml
 # or, to update an existing environment:
-/workspace/miniforge3/bin/mamba env update -n embeddings -f bootstrap/environment/environment.yml
+/workspace/miniforge3/bin/mamba env update -n embeddings-default -f bootstrap/environment/environment.yml
 ```
 
-Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checked via lightweight import and version inspection only; no test suite or calculation scripts run):
+Verified package versions inside `/workspace/miniforge3/envs/embeddings-default` (checked via lightweight import and version inspection only; no test suite or calculation scripts run):
 
 | Component | Installed version | Channel / notes |
 | --- | --- | --- |
@@ -99,12 +99,12 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 
-*Note:* The local `embeddings` Conda environment was initially created before versions were pinned in `environment.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment.yml` exactly.
+*Note:* The local `embeddings-default` Conda environment was initially created before versions were pinned in `environment.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment.yml` exactly.
 
 ### Not installed locally (verified absent)
 
 - **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
-- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `embeddings` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`cuda-embeddings`](#conda-environment-cuda-embeddings-gpu-only) described below
+- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `embeddings-default` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`cuda-embeddings`](#conda-environment-cuda-embeddings-gpu-only) described below
 - **Containers:** `docker`
 - **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
 
@@ -112,7 +112,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 
 Declared in [`environment-cuda.yml`](./environment-cuda.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment.yml`](./environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
 
-Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `embeddings` environment, so the bootstrap validation environment stays small and unchanged.
+Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `embeddings-default` environment, so the bootstrap validation environment stays small and unchanged.
 
 Created locally with Miniforge3 `mamba` (verified on December 27, 2026):
 
@@ -155,7 +155,7 @@ Verified versions inside `/workspace/miniforge3/envs/cuda-embeddings` (lightweig
 | `jax` | `0.4.35` | `conda-forge` |
 | `jaxlib` | `0.4.34` | `conda-forge`, CUDA 12 build `cuda120py312h9b6c45b_200`; `jax.default_backend()` is `cpu` on this host |
 
-All packages in `cuda-embeddings` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were used. The CPU `embeddings` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
+All packages in `cuda-embeddings` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were used. The CPU `embeddings-default` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
 
 ## CI validation environment (GitHub Actions)
 
@@ -168,7 +168,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Environment setup | `mamba-org/setup-micromamba@v3` | Installs from [`environment.yml`](./environment.yml) (`conda-forge`, `nodefaults`) with `cache-environment: true` |
 | Python | `3.12.16` | Pinned in [`environment.yml`](./environment.yml) and verified explicitly in CI |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
-| Dependencies | [`environment.yml`](./environment.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `embeddings` |
+| Dependencies | [`environment.yml`](./environment.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `embeddings-default` |
 | Backend check | `Python 3.12.16` & `mpmath.libmp.BACKEND == "gmpy"` | Asserted explicitly before running standalone scripts and `pytest` |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
@@ -179,7 +179,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 
 ## SageMath status (`pending Sage`) & planned additions
 
-- **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `embeddings` environment, or on the GitHub-hosted `ubuntu-latest` runner.
+- **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `embeddings-default` environment, or on the GitHub-hosted `ubuntu-latest` runner.
 - **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is kept as a `SKIPPED` test with reason `pending Sage`, visible in `pytest -rs` and the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
 - **Remaining planned addition:**
 

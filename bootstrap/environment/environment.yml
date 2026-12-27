@@ -1,4 +1,4 @@
-name: embeddings
+name: embeddings-default
 channels:
   - conda-forge
   - nodefaults
