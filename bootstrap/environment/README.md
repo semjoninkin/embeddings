@@ -28,6 +28,13 @@ Verified runtime, hardware, and toolchain specification for the bootstrap pipeli
 | `git` | `/usr/bin/git` | `2.47.3` | System |
 | `gh` | `/usr/local/bin/gh` | `2.103.0` (`2026-10-21`) | System |
 | `gcc` | `/usr/bin/gcc` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `g++` | `/usr/bin/g++` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `clang` | `/usr/bin/clang` | `19.1.7` (`Debian 19.1.7-3+b1`) | System |
+| `gfortran` | `/usr/bin/gfortran` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `cmake` | `/usr/bin/cmake` | `3.31.6` | System |
+| `make` | `/usr/bin/make` | `4.4.1` (`GNU Make`) | System |
+| `pkg-config` | `/usr/bin/pkg-config` | `1.8.1` | System |
+| `ninja` (`ninja-build`) | `/usr/bin/ninja` | `1.12.1` | System |
 
 Miniforge3 is installed outside the repository at `/workspace/miniforge3` and is not tracked by Git.
 
@@ -152,7 +159,7 @@ All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pyt
 
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52100395654` on `environment`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52110780865` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
@@ -162,6 +169,8 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Python | `3.12.16` | Pinned in [`environment-default.yml`](./environment-default.yml) and verified explicitly in CI |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
 | Dependencies | [`environment-default.yml`](./environment-default.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `environment-default` |
+| System toolchain check | `Verify system build toolchain` | Verifies `--version` and exit code for `gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja` (fails CI if missing) |
+| Optional GPU tools check | `Verify optional GPU tools` | Runs `bash bootstrap/environment/install-gpu-tools.sh` (exits `0` cleanly on CPU-only runners) |
 | Backend check | `Python 3.12.16` & `mpmath.libmp.BACKEND == "gmpy"` | Asserted explicitly before running standalone scripts and `pytest` |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
@@ -196,7 +205,7 @@ Execution rules for scripts and local commands:
 
 ### Synchronizing local Conda environment names
 
-[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`. After the sync check, the script runs a built-in smoke test confirming that every declared environment exists in `conda env list` and responds to `conda run -n <name> python --version` (exiting `0` on success and non-zero on failure).
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`. After the sync check, the script runs a strict built-in smoke test confirming that every declared environment exists in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch).
 
 - **Dry-run (default, no changes made):**
   ```bash
