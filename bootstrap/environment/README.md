@@ -55,20 +55,20 @@ channels:
   - conda-forge
   - nodefaults
 dependencies:
-  - python=3.12
-  - pip
-  - numpy
-  - scipy
-  - matplotlib
-  - pandas
-  - pillow
-  - mpmath
-  - gmpy2
-  - sympy
-  - numba
-  - cython
-  - networkx
-  - pytest
+  - python=3.12.16
+  - pip=26.3.1
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - matplotlib=3.11.2
+  - pandas=3.1.2
+  - pillow=13.0.0
+  - mpmath=1.4.1
+  - gmpy2=2.3.2
+  - sympy=1.14.0
+  - numba=0.68.1
+  - cython=3.3.2
+  - networkx=3.7
+  - pytest=9.2.0
 ```
 
 Create or update locally with:
@@ -116,7 +116,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Concurrency | `bootstrap-validation-${{ github.ref }}` | Cancels superseded in-progress runs on the same branch |
 | Python | `3.12.16` (`/opt/hostedtoolcache/Python/3.12.16/x64/bin/python`) | Requested as `3.12` via `actions/setup-python@v7` with `cache: "pip"` |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `actions/setup-python@v7`, `actions/upload-artifact@v7` (zero warnings) |
-| Dependencies | [`requirements.txt`](../../requirements.txt) | Installed: `numpy 2.5.5`, `scipy 1.18.1`, `matplotlib 3.11.2`, `mpmath 1.4.1`, `pytest 9.2.0` |
+| Dependencies | [`requirements.txt`](../../requirements.txt) | Pinned (12 packages, aligned with Conda `embeddings`): `numpy==2.5.5`, `scipy==1.18.1`, `matplotlib==3.11.2`, `pandas==3.1.2`, `pillow==13.0.0`, `mpmath==1.4.1`, `gmpy2==2.3.2`, `sympy==1.14.0`, `numba==0.68.1`, `cython==3.3.2`, `networkx==3.7`, `pytest==9.2.0` |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
