@@ -6,11 +6,11 @@ Index of all bridge folders `A`–`J` inside `bridges/`. Links are relative to t
 
 Chain: **root_to_zero → zero_to_A → bridges (A–J)**.
 
-- [root_to_zero/](./root_to_zero/README.md) — Root for Bridges and Pre-Root
-  - [root_to_zero/root_for_bridges.md](./root_to_zero/root_for_bridges.md) — Root for Bridges: Flat Bands and Fractional Hall States via KMS (`[043]`)
-  - [root_to_zero/pre_root_hofstadter_kms.md](./root_to_zero/pre_root_hofstadter_kms.md) — Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison (`[042]`)
-- [zero_to_A/](./zero_to_A/README.md) — Pre-Bridge 0, transition to Bridge A
-  - [zero_to_A/fqh_modular_monodromy.md](./zero_to_A/fqh_modular_monodromy.md) — FQH Modular SL(2, Z) Representation and K3 Monodromy (`[041]`)
+- [root_to_zero/](../bootstrap/seed/README.md) — Root for Bridges and Pre-Root
+  - [bootstrap/seed/index.md](../bootstrap/seed/index.md) — Root for Bridges: Flat Bands and Fractional Hall States via KMS (`[043]`)
+  - [root_to_zero/pre_root_hofstadter_kms.md](../bootstrap/seed/seed_1/pre_root_hofstadter_kms.md) — Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison (`[042]`)
+- [zero_to_A/](../bootstrap/seed/seed_2/fqh_modular_monodromy.md) — Pre-Bridge 0, transition to Bridge A
+  - [zero_to_A/fqh_modular_monodromy.md](../bootstrap/seed/seed_2/fqh_modular_monodromy.md) — FQH Modular SL(2, Z) Representation and K3 Monodromy (`[041]`)
 
 ## A–C
 
