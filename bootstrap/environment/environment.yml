@@ -10,4 +10,8 @@ dependencies:
   - matplotlib
   - mpmath
   - gmpy2
+  - sympy
+  - numba
+  - cython
+  - networkx
   - pytest

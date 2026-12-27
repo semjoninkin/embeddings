@@ -62,6 +62,10 @@ dependencies:
   - matplotlib
   - mpmath
   - gmpy2
+  - sympy
+  - numba
+  - cython
+  - networkx
   - pytest
 ```
 
@@ -84,6 +88,10 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 | `matplotlib` | `3.11.2` | `conda-forge` |
 | `mpmath` | `1.4.1` | `conda-forge` |
 | `gmpy2` | `2.3.2` (`GMP 6.3.0`, `MPFR 4.2.2`, `MPC 1.4.1`) | `conda-forge` |
+| `sympy` | `1.14.0` | `conda-forge` (symbolic mathematics) |
+| `numba` | `0.68.1` (`llvmlite 0.50.0`) | `conda-forge` (JIT compilation) |
+| `cython` | `3.3.2` | `conda-forge` (C extensions) |
+| `networkx` | `3.7` | `conda-forge` (graph algorithms) |
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 
@@ -91,7 +99,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 
 Absent from both the host OS and Miniforge3:
 
-- **Computer algebra, symbolic, JIT & ML:** `sage` (SageMath), `sympy`, `numba`, `cython`, `networkx`, `torch`, `jax`
+- **Computer algebra & ML frameworks:** `sage` (SageMath), `torch`, `jax`
 - **Containers:** `docker`
 - **Native build tools (beyond `gcc`):** `g++`, `gfortran`, `cmake`, `make`, `pkg-config`
 
