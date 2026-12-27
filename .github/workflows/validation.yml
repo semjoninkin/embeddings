@@ -26,6 +26,18 @@ jobs:
           environment-file: bootstrap/environment/environment-default.yml
           cache-environment: true
 
+      - name: Verify system build toolchain
+        run: |
+          set -euo pipefail
+          for tool in gcc g++ gfortran cmake make pkg-config ninja; do
+            if ! command -v "${tool}" >/dev/null 2>&1; then
+              echo "[FAIL] ${tool}: not found in PATH" >&2
+              exit 1
+            fi
+            ver="$("${tool}" --version 2>&1 | head -n 1)"
+            echo "[OK]   ${tool}: ${ver}"
+          done
+
       - name: Verify Python version and mpmath gmpy backend
         run: |
           python - <<'PY'

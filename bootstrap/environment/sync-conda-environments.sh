@@ -270,12 +270,14 @@ for yml in "${YAML_FILES[@]}"; do
   [ -z "${target_name}" ] && continue
 
   if [ "${#CURRENT_ENVS[@]}" -gt 0 ] && in_list "${target_name}" "${CURRENT_ENVS[@]}"; then
-    if py_ver="$("${CONDA_CMD}" run -n "${target_name}" python --version 2>&1 | head -n 1)"; then
-      printf '[OK]   %-22s %s\n' "${target_name}" "${py_ver}"
+    if smoke_out="$("${CONDA_CMD}" run -n "${target_name}" python -c 'import sys, mpmath; py=sys.version.split()[0]; be=mpmath.libmp.BACKEND; assert py == "3.12.16", f"expected Python 3.12.16, got {py}"; assert be == "gmpy", f"expected mpmath backend gmpy, got {be}"; print(f"Python {py} (mpmath backend={be})")' 2>&1)"; then
+      smoke_line="$(printf '%s\n' "${smoke_out}" | tail -n 1)"
+      printf '[OK]   %-22s %s\n' "${target_name}" "${smoke_line}"
       SMOKE_OK=$((SMOKE_OK + 1))
     else
       rc=$?
-      printf '[FAIL] %-22s `conda run -n %s python --version` exited with code %d\n'         "${target_name}" "${target_name}" "${rc}"
+      smoke_err="$(printf '%s\n' "${smoke_out}" | tail -n 1)"
+      printf '[FAIL] %-22s %s (exit %d)\n' "${target_name}" "${smoke_err}" "${rc}"
       SMOKE_FAIL=$((SMOKE_FAIL + 1))
     fi
   elif [ "${APPLY}" -eq 0 ] && [ "${#PENDING_RENAME_TARGETS[@]}" -gt 0 ] && in_list "${target_name}" "${PENDING_RENAME_TARGETS[@]}"; then
