@@ -173,6 +173,15 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
+### Local deployment steps
+
+Run [`bootstrap/sync-conda-envs.sh`](../sync-conda-envs.sh) as an explicit deployment step after installing Miniforge3 and before activating an environment:
+
+1. Install Miniforge3 (`conda` / `mamba`).
+2. Run `./bootstrap/sync-conda-envs.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
+3. If legacy names are reported, run `./bootstrap/sync-conda-envs.sh --apply` to rename them via `conda rename`.
+4. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
+
 ### Deployment strategy (planned)
 
 - **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
