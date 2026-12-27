@@ -108,15 +108,17 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52091710379` on `bootstrap`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52099373185` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
-| Runner | `ubuntu-latest` (GitHub-hosted, `x86_64`) | Runner Image `20261214.36.1`; triggers on `push`, `pull_request`, `workflow_dispatch` |
+| Runner | `ubuntu-latest` (GitHub-hosted, `x86_64`) | Triggers on `push`, `pull_request`, `workflow_dispatch`; `defaults.run.shell: bash -el {0}` |
 | Concurrency | `bootstrap-validation-${{ github.ref }}` | Cancels superseded in-progress runs on the same branch |
-| Python | `3.12.16` (`/opt/hostedtoolcache/Python/3.12.16/x64/bin/python`) | Requested as `3.12` via `actions/setup-python@v7` with `cache: "pip"` |
-| Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `actions/setup-python@v7`, `actions/upload-artifact@v7` (zero warnings) |
-| Dependencies | [`requirements.txt`](../../requirements.txt) | Pinned (12 packages, aligned with Conda `embeddings`): `numpy==2.5.5`, `scipy==1.18.1`, `matplotlib==3.11.2`, `pandas==3.1.2`, `pillow==13.0.0`, `mpmath==1.4.1`, `gmpy2==2.3.2`, `sympy==1.14.0`, `numba==0.68.1`, `cython==3.3.2`, `networkx==3.7`, `pytest==9.2.0` |
+| Environment setup | `mamba-org/setup-micromamba@v3` | Installs from [`environment.yml`](./environment.yml) (`conda-forge`, `nodefaults`) with `cache-environment: true` |
+| Python | `3.12.16` | Pinned in [`environment.yml`](./environment.yml) and verified explicitly in CI |
+| Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
+| Dependencies | [`environment.yml`](./environment.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `embeddings` |
+| Backend check | `Python 3.12.16` & `mpmath.libmp.BACKEND == "gmpy"` | Asserted explicitly before running standalone scripts and `pytest` |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
