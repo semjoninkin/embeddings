@@ -1,8 +1,8 @@
-# CPU computational environment built strictly from bootstrap/environment/environment-default/environment.yml
+# CPU computational environment built strictly from bootstrap/environment/environment/environment.yml
 # Base OS matches the local Debian 13 (trixie) host and mamba 2.10.0 toolchain.
 FROM mambaorg/micromamba:2.10.0-debian13-slim
 
-LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment-default)" \
+LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment)" \
       org.opencontainers.image.description="Reproducible CPU scientific environment (Python 3.12.16, mpmath/gmpy2, SageMath 10.10)" \
       org.opencontainers.image.licenses="MIT"
 
@@ -26,9 +26,9 @@ RUN apt-get update && \
       ca-certificates && \
     rm -rf /var/lib/apt/lists/*
 
-# 2. Create Conda environment strictly from environment-default/environment.yml (cached layer)
+# 2. Create Conda environment strictly from environment/environment.yml (cached layer)
 USER $MAMBA_USER
-COPY --chown=$MAMBA_USER:$MAMBA_USER bootstrap/environment/environment-default/environment.yml /tmp/environment.yml
+COPY --chown=$MAMBA_USER:$MAMBA_USER bootstrap/environment/environment/environment.yml /tmp/environment.yml
 RUN micromamba create -y -f /tmp/environment.yml && \
     micromamba clean --all --yes && \
     rm -f /tmp/environment.yml
@@ -51,4 +51,4 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \
     CMD micromamba run -n environment python -c "import mpmath, sage.version; assert mpmath.libmp.BACKEND == 'gmpy'; assert sage.version.version.startswith('10.')"
 
 # Default command runs the full 20-test bootstrap suite
-CMD ["pytest", "-v", "-rs", "bootstrap/environment/environment-default/tests", "bootstrap/validation/tests"]
+CMD ["pytest", "-v", "-rs", "bootstrap/environment/environment/tests", "bootstrap/validation/tests"]

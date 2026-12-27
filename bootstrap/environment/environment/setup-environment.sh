@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Single-command local setup and verification for a Conda environment declared
 # under bootstrap/environment/<folder>/environment.yml (default: the Conda
-# environment `environment`, declared in bootstrap/environment/environment-default/environment.yml).
+# environment `environment`, declared in bootstrap/environment/environment/environment.yml).
 #
 # Usage:
-#   bash bootstrap/environment/environment-default/setup-environment.sh [options]
+#   bash bootstrap/environment/environment/setup-environment.sh [options]
 #
 # Options:
 #   --env <name>   Conda environment name to create or update from the
@@ -24,10 +24,10 @@ DRY_RUN=0
 
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/environment/environment-default/setup-environment.sh [options]
+Usage: bootstrap/environment/environment/setup-environment.sh [options]
 
 Single-command local setup and verification for a Conda environment declared
-in bootstrap/environment/environment-default/environment.yml.
+in bootstrap/environment/environment/environment.yml.
 
 Options:
   --env <name>   Environment name (default: environment)
@@ -193,7 +193,7 @@ if [ "${DRY_RUN}" -eq 1 ]; then
   fi
   if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment" ]; then
     step=$((step + 1))
-    printf '[PLAN] %d. Run standalone validation scripts and pytest -v -rs bootstrap/environment/environment-default/tests bootstrap/validation/tests\n' "${step}"
+    printf '[PLAN] %d. Run standalone validation scripts and pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests\n' "${step}"
   fi
   step=$((step + 1))
   printf '[PLAN] %d. Report environment disk footprint (du -sh)\n' "${step}"
@@ -267,7 +267,7 @@ if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment" ]; then
     cd "${REPO_ROOT}"
     "${CONDA_CMD}" run -n "${ENV_NAME}" python bootstrap/validation/artifacts/kms_landau_check.py > /dev/null
     "${CONDA_CMD}" run -n "${ENV_NAME}" python bootstrap/validation/artifacts/euler_vs_virasoro_check.py > /dev/null
-    "${CONDA_CMD}" run -n "${ENV_NAME}" pytest -v -rs bootstrap/environment/environment-default/tests bootstrap/validation/tests
+    "${CONDA_CMD}" run -n "${ENV_NAME}" pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests
   )
 fi
 

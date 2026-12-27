@@ -1,4 +1,4 @@
-"""Lightweight smoke tests verifying all pinned scientific packages in environment-default."""
+"""Lightweight smoke tests verifying all pinned scientific packages in environment."""
 
 from __future__ import annotations
 
