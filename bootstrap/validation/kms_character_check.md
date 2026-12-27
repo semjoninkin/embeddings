@@ -69,6 +69,6 @@
 
 ## Script: KMS partition function of Landau levels and $S$-invariance
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`kms_landau_check.py`](./kms_landau_check.py). It computes, with `mpmath` (30 digits), the Fermi–Dirac occupation numbers of the Landau levels $E_n = n + 1/2$ for $n = 0 \dots 9$ at $\beta = 1, 2, 4$, checks the CAR relations and the KMS condition on the CAR algebra, prints the diagonal of the Tomita–Takesaki modular operator $\Delta_0$ for $n = 0$, $\beta = 1$, and checks the $S$-invariance $\chi_{\mathrm{NS}}(\tau) = \chi_{\mathrm{NS}}(-1/\tau)$ and the $T^2$ relation for $\tau = i\beta/(2\pi)$ at $\beta = 1, 2, 4, 2\pi$. The numerical results recorded on the original page are kept above as reported there.
+**Script.** The embedded Python script of the original page is kept as a separate file: [`kms_landau_check.py`](./artifacts/kms_landau_check.py). It computes, with `mpmath` (30 digits), the Fermi–Dirac occupation numbers of the Landau levels $E_n = n + 1/2$ for $n = 0 \dots 9$ at $\beta = 1, 2, 4$, checks the CAR relations and the KMS condition on the CAR algebra, prints the diagonal of the Tomita–Takesaki modular operator $\Delta_0$ for $n = 0$, $\beta = 1$, and checks the $S$-invariance $\chi_{\mathrm{NS}}(\tau) = \chi_{\mathrm{NS}}(-1/\tau)$ and the $T^2$ relation for $\tau = i\beta/(2\pi)$ at $\beta = 1, 2, 4, 2\pi$. The numerical results recorded on the original page are kept above as reported there.
 
-[`kms_landau_check.py`](./kms_landau_check.py)
+[`kms_landau_check.py`](./artifacts/kms_landau_check.py)

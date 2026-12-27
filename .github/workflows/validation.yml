@@ -1,0 +1,95 @@
+name: Bootstrap Validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: bootstrap-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bootstrap-tests:
+    name: Bootstrap Tests (50-digit mpmath)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies from requirements.txt
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+
+      - name: Verify standalone validation scripts
+        run: |
+          python bootstrap/validation/artifacts/kms_landau_check.py > /dev/null
+          python bootstrap/validation/artifacts/euler_vs_virasoro_check.py > /dev/null
+
+      - name: Run bootstrap pytest suite
+        id: pytest
+        run: |
+          set +e
+          pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/ | tee pytest-output.txt
+          status=${PIPESTATUS[0]}
+          echo "exit_code=$status" >> "$GITHUB_OUTPUT"
+          exit $status
+
+      - name: Publish test summary
+        if: always()
+        run: |
+          python - <<'PY'
+          import os
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          summary_path = Path(os.environ["GITHUB_STEP_SUMMARY"])
+          lines = ["## Bootstrap Validation Summary", ""]
+
+          junit = Path("bootstrap-junit.xml")
+          if junit.exists():
+              root = ET.parse(junit).getroot()
+              suite = root.find("testsuite") if root.tag == "testsuites" else root
+              total = int(suite.attrib.get("tests", 0))
+              failures = int(suite.attrib.get("failures", 0))
+              errors = int(suite.attrib.get("errors", 0))
+              skipped = int(suite.attrib.get("skipped", 0))
+              passed = total - failures - errors - skipped
+              lines.append(f"- **Passed:** {passed}")
+              lines.append(f"- **Failed / Errors:** {failures + errors}")
+              lines.append(f"- **Skipped:** {skipped}")
+              lines.append("")
+              lines.append("| Test | Status | Note |")
+              lines.append("| --- | --- | --- |")
+              for tc in suite.findall("testcase"):
+                  name = tc.attrib.get("name", "")
+                  skip_el = tc.find("skipped")
+                  fail_el = tc.find("failure")
+                  err_el = tc.find("error")
+                  if fail_el is not None:
+                      status, note = "FAILED", (fail_el.attrib.get("message", "") or "").splitlines()[0]
+                  elif err_el is not None:
+                      status, note = "ERROR", (err_el.attrib.get("message", "") or "").splitlines()[0]
+                  elif skip_el is not None:
+                      status, note = "SKIPPED", skip_el.attrib.get("message", "")
+                  else:
+                      status, note = "PASSED", "50-digit check (< 1e-50)"
+                  lines.append(f"| `{name}` | {status} | {note} |")
+          else:
+              lines.append("JUnit report was not generated.")
+
+          summary_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          PY
+
+      - name: Upload JUnit report artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bootstrap-junit-report
+          path: bootstrap-junit.xml
+          if-no-files-found: warn
