@@ -1,14 +1,28 @@
 # Validation
 
-Algebraic and numerical validation layer of the bootstrap pipeline (`bootstrap/validation`). Before moving to the K3 Hofstadter and monodromy seed (`bootstrap/seed`) and the bridge programme (`bridges/A–J`), this folder establishes and cross-checks the core `c = 1/2` free-fermion KMS / Virasoro character identity at 30-digit precision (`mpmath`).
+Algebraic and numerical validation layer of the bootstrap pipeline (`bootstrap/validation`). Before moving to the K3 Hofstadter and monodromy seed (`bootstrap/seed`) and the bridge programme (`bridges/A–J`), this folder establishes and cross-checks the core `c = 1/2` free-fermion KMS / Virasoro character identity.
 
 The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
 
 ## Validation chain
 
 1. **Theory — [`virasoro_algebras.md`](./virasoro_algebras.md):** lays out the Virasoro algebra, central charge `c`, modular group `SL(2, ℤ)` and `j`-invariant, minimal surfaces, Casson handles, and the link from Landau levels to theta series and Monstrous Moonshine.
-2. **Primary check — [`kms_character_check.md`](./kms_character_check.md) + [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py):** verifies numerically (`mpmath`, 30 digits) that the grand canonical KMS partition function of Landau levels reproduces the free NS fermion Virasoro character at `c = 1/2` (`S`-invariance to `10⁻³¹`), checks the CAR/KMS condition and the Tomita–Takesaki modular operator `Δ_n`, and traces 24 fermions (`c = 12`) to Conway and Monstrous Moonshine.
-3. **Independent cross-check — [`euler_vs_virasoro_check.md`](./euler_vs_virasoro_check.md) + [`artifacts/euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py):** cross-validates the same `c = 1/2` character by comparing two independent computations — the Landau-level KMS partition function via Pauli occupation numbers versus the Euler infinite product / Dedekind eta representation via Euler's pentagonal number theorem — at `β = 1` (30 digits), `q`-series coefficients up to `q²⁰`, and `S`-invariance.
+2. **Primary check — [`kms_character_check.md`](./kms_character_check.md) + [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py):** verifies numerically that the grand canonical KMS partition function of Landau levels reproduces the free NS fermion Virasoro character at `c = 1/2` (`S`-invariance to `10⁻³¹` in the original 30-digit run), checks the CAR/KMS condition and the Tomita–Takesaki modular operator `Δ_n`, and traces 24 fermions (`c = 12`) to Conway and Monstrous Moonshine.
+3. **Independent cross-check — [`euler_vs_virasoro_check.md`](./euler_vs_virasoro_check.md) + [`artifacts/euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py):** cross-validates the same `c = 1/2` character by comparing two independent computations — the Landau-level KMS partition function via Pauli occupation numbers versus the Euler infinite product / Dedekind eta representation via Euler's pentagonal number theorem — at `β = 1`, `q`-series coefficients up to `q²⁰`, and `S`-invariance.
+
+## Validation criteria (checks)
+
+Validation passes when all mandatory 50-digit `mpmath` checks (`mp.dps = 65`, tolerance `< 10⁻⁵⁰`) pass in [`tests/`](./tests/README.md):
+
+| Check | Status | Criterion | Test |
+| --- | --- | --- | --- |
+| CAR algebra & KMS condition | Mandatory (PASS) | `{a, a†} = I`, `a² = (a†)² = 0`, and `ω_β(A · α_{iβ}(B)) = ω_β(B · A)` on `E_n = n + 1/2` (`n = 0..9`) at `β ∈ {1, 2, 4}` with error `< 10⁻⁵⁰` | [`test_kms_character.py`](./tests/test_kms_character.py) |
+| Fermi–Dirac occupation & `Δ_0` | Mandatory (PASS) | `ω_β(a_n† a_n) = 1 / (exp(β E_n) + 1)` (`n = 0..9`, `β ∈ {1, 2, 4}`) and Tomita–Takesaki `Δ_0 = diag(1, e^{1/2}, e^{-1/2}, 1)` (`n = 0, β = 1`) with error `< 10⁻⁵⁰` | [`test_kms_character.py`](./tests/test_kms_character.py) |
+| Modular `S` and `T²` invariance | Mandatory (PASS) | `χ_NS(τ) = χ_NS(-1/τ)` and `χ_NS(τ + 2) = e^{-iπ/12} χ_NS(τ)` at `τ = iβ/(2π)` for `β ∈ {1, 2, 4, 2π}` with error `< 10⁻⁵⁰` | [`test_kms_character.py`](./tests/test_kms_character.py) |
+| Landau vs Euler character | Mandatory (PASS) | `|χ_Landau(β) − χ_Euler(β)| < 10⁻⁵⁰` for `β ∈ {1, 2, 4, 2π}` using `q^{-1/48} φ(q)² / (φ(q^{1/2}) φ(q²))` | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
+| `q`-series coefficients (`q⁰..q²⁰`) | Mandatory (PASS) | Exact agreement of all 41 coefficients (`q^{m/2}`, `m = 0..40`) between Pauli-occupation DP and Euler's pentagonal number theorem (`max diff < 10⁻⁵⁰`, exact integers) | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
+| Independent `S`-invariance (both) | Mandatory (PASS) | `|χ_Landau(β) − χ_Landau(4π²/β)| < 10⁻⁵⁰` and `|χ_Euler(β) − χ_Euler(4π²/β)| < 10⁻⁵⁰` for `β ∈ {1, 2, 4, 2π}` | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
+| SageMath symbolic / modular check | `SKIPPED` (`pending Sage`) | Independent symbolic verification in SageMath (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)`); visible in `pytest -rs`, non-blocking | [`test_sage_pending.py`](./tests/test_sage_pending.py) |
 
 ## Layout
 
@@ -18,7 +32,13 @@ The original Notion pages remain archived in the private `semjoninkin/Notion` re
 
 ## Running the checks
 
-Both scripts require Python 3 with `mpmath`:
+Automated test suite (Python 3, `pytest`, `mpmath`):
+
+```bash
+pytest -v -rs bootstrap/validation/tests
+```
+
+Reference standalone scripts (Python 3, `mpmath`):
 
 ```bash
 python3 bootstrap/validation/artifacts/kms_landau_check.py
