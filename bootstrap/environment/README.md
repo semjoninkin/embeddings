@@ -122,6 +122,10 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
+### Deployment strategy (planned)
+
+- **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
+
 ## SageMath status (`pending Sage`) & planned additions
 
 - **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `embeddings` environment, or on the GitHub-hosted `ubuntu-latest` runner.
