@@ -4,7 +4,7 @@
 
 ## 1. Diagram: Exact Hofstadter Butterfly and KMS Specific Heat
 
-![Exact Hofstadter Butterfly and KMS Specific Heat](./hofstadter_butterfly_k3.png)
+![Exact Hofstadter Butterfly and KMS Specific Heat](./artifacts/hofstadter_butterfly_k3.png)
 
 *Left:* Exact Harper–Hofstadter butterfly spectrum (E vs. magnetic flux per plaquette θ = p/q, q ≤ 36, t_x = t_y = 1) with vertical markers at the K3-motivated rational fluxes θ = 1/24 (24 singular I₁ fibers), θ = 1/8 (ℤ/8ℤ automorphism), and θ = 1/4 (|v²| = 4).
 
