@@ -1,4 +1,4 @@
-name: embeddings-default
+name: environment-default
 channels:
   - conda-forge
   - nodefaults
