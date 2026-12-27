@@ -46,7 +46,7 @@ In **Fractional Quantum Hall (FQH)** physics, an even rank-1 lattice Λ of discr
 
 ### Script Source Code (`k3_fqh_modular_monodromy.py`)
 
-[k3_fqh_modular_monodromy.py](./k3_fqh_modular_monodromy.py)
+[k3_fqh_modular_monodromy.py](./artifacts/k3_fqh_modular_monodromy.py)
 
 ---
 

@@ -24,7 +24,7 @@ The script `k3_hofstadter_flatbands_kms.py` computed the exact Hofstadter butter
 ### Script Source Code (`k3_hofstadter_flatbands_kms.py`)
 The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](./hofstadter/pre_root_hofstadter_kms.md).
 
-[k3_hofstadter_flatbands_kms.py](./hofstadter/k3_hofstadter_flatbands_kms.py)
+[k3_hofstadter_flatbands_kms.py](./hofstadter/artifacts/k3_hofstadter_flatbands_kms.py)
 
 ---
 ## 3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)

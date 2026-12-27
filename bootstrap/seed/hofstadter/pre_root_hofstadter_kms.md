@@ -45,7 +45,7 @@ Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) d
 
 ## 4. Complete Script Source Code (`k3_hofstadter_flatbands_kms.py`)
 
-[k3_hofstadter_flatbands_kms.py](./k3_hofstadter_flatbands_kms.py)
+[k3_hofstadter_flatbands_kms.py](./artifacts/k3_hofstadter_flatbands_kms.py)
 
 ---
 
