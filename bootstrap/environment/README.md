@@ -47,7 +47,7 @@ Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
 
 ### Conda environment: `embeddings-default` (`/workspace/miniforge3/envs/embeddings-default`)
 
-Managed via Miniforge3 and declared in [`environment.yml`](./environment.yml):
+Managed via Miniforge3 and declared in [`environment-default.yml`](./environment-default.yml):
 
 ```yaml
 name: embeddings-default
@@ -74,9 +74,9 @@ dependencies:
 Create or update locally with:
 
 ```bash
-/workspace/miniforge3/bin/mamba env create -f bootstrap/environment/environment.yml
+/workspace/miniforge3/bin/mamba env create -f bootstrap/environment/environment-default.yml
 # or, to update an existing environment:
-/workspace/miniforge3/bin/mamba env update -n embeddings-default -f bootstrap/environment/environment.yml
+/workspace/miniforge3/bin/mamba env update -n embeddings-default -f bootstrap/environment/environment-default.yml
 ```
 
 Verified package versions inside `/workspace/miniforge3/envs/embeddings-default` (checked via lightweight import and version inspection only; no test suite or calculation scripts run):
@@ -99,7 +99,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings-default`
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 
-*Note:* The local `embeddings-default` Conda environment was initially created before versions were pinned in `environment.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment.yml` exactly.
+*Note:* The local `embeddings-default` Conda environment was initially created before versions were pinned in `environment-default.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment-default.yml` exactly.
 
 ### Not installed locally (verified absent)
 
@@ -110,7 +110,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings-default`
 
 ### Conda environment: `cuda-embeddings` (GPU-only)
 
-Declared in [`environment-cuda.yml`](./environment-cuda.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment.yml`](./environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
+Declared in [`environment-cuda.yml`](./environment-cuda.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment-default.yml`](./environment-default.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
 
 Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `embeddings-default` environment, so the bootstrap validation environment stays small and unchanged.
 
@@ -165,10 +165,10 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | --- | --- | --- |
 | Runner | `ubuntu-latest` (GitHub-hosted, `x86_64`) | Triggers on `push`, `pull_request`, `workflow_dispatch`; `defaults.run.shell: bash -el {0}` |
 | Concurrency | `bootstrap-validation-${{ github.ref }}` | Cancels superseded in-progress runs on the same branch |
-| Environment setup | `mamba-org/setup-micromamba@v3` | Installs from [`environment.yml`](./environment.yml) (`conda-forge`, `nodefaults`) with `cache-environment: true` |
-| Python | `3.12.16` | Pinned in [`environment.yml`](./environment.yml) and verified explicitly in CI |
+| Environment setup | `mamba-org/setup-micromamba@v3` | Installs from [`environment-default.yml`](./environment-default.yml) (`conda-forge`, `nodefaults`) with `cache-environment: true` |
+| Python | `3.12.16` | Pinned in [`environment-default.yml`](./environment-default.yml) and verified explicitly in CI |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
-| Dependencies | [`environment.yml`](./environment.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `embeddings-default` |
+| Dependencies | [`environment-default.yml`](./environment-default.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `embeddings-default` |
 | Backend check | `Python 3.12.16` & `mpmath.libmp.BACKEND == "gmpy"` | Asserted explicitly before running standalone scripts and `pytest` |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |

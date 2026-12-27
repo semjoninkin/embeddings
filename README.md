@@ -139,12 +139,12 @@ Each folder contains a `README.md` and text copies of the corresponding Notion p
 
 ## Installation and running
 
-Create the pinned Conda environment from [`bootstrap/environment/environment.yml`](./bootstrap/environment/environment.yml) using `mamba`, `micromamba`, or `conda` (`conda-forge`, Python `3.12.16`):
+Create the pinned Conda environment from [`bootstrap/environment/environment-default.yml`](./bootstrap/environment/environment-default.yml) using `mamba`, `micromamba`, or `conda` (`conda-forge`, Python `3.12.16`):
 
 ```bash
-mamba env create -f bootstrap/environment/environment.yml
-# or: micromamba create -f bootstrap/environment/environment.yml
-# or: conda env create -f bootstrap/environment/environment.yml
+mamba env create -f bootstrap/environment/environment-default.yml
+# or: micromamba create -f bootstrap/environment/environment-default.yml
+# or: conda env create -f bootstrap/environment/environment-default.yml
 ```
 
 See [`bootstrap/environment/README.md`](./bootstrap/environment/README.md) for the full pinned dependency list and CI setup.

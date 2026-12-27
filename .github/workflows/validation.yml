@@ -20,10 +20,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Set up Conda environment from environment.yml
+      - name: Set up Conda environment from environment-default.yml
         uses: mamba-org/setup-micromamba@v3
         with:
-          environment-file: bootstrap/environment/environment.yml
+          environment-file: bootstrap/environment/environment-default.yml
           cache-environment: true
 
       - name: Verify Python version and mpmath gmpy backend
