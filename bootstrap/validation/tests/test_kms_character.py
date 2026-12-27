@@ -9,15 +9,14 @@ TOL = mp.mpf("1e-50")
 
 
 def _chi_ns(tau, n_max=600):
-    q = mp.exp(2j * mp.pi * tau)
     prod = mp.mpf(1)
     cutoff = mp.mpf("1e-62")
     for n in range(n_max):
-        term = q ** (mp.mpf(n) + mp.mpf("0.5"))
+        term = mp.exp(2j * mp.pi * tau * (mp.mpf(n) + mp.mpf("0.5")))
         if abs(term) < cutoff:
             break
         prod *= 1 + term
-    return (q ** (mp.mpf(-1) / 48)) * prod
+    return mp.exp(-2j * mp.pi * tau / 48) * prod
 
 
 def test_car_relations_and_kms_condition_50_digits():
