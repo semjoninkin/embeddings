@@ -168,12 +168,26 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 
 ## Local deployment steps
 
-Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) as an explicit deployment step after installing Miniforge3 and before activating an environment:
+Follow these steps when setting up or updating a local Debian host before activating a Conda environment:
 
 1. Install Miniforge3 (`conda` / `mamba`).
-2. Run `./bootstrap/environment/sync-conda-environments.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
-3. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
-4. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
+2. Install the native system build toolchain using [`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh): preview with `--dry-run`, then run without flags to install via `apt`.
+3. Run `./bootstrap/environment/sync-conda-environments.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
+4. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
+5. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
+
+### System toolchain
+
+[`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh) verifies that the host OS is Debian (`/etc/os-release`), installs the native build packages (`gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja-build`) via `sudo apt-get install -y`, and finishes with a `--version` smoke test for every utility (`gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja`).
+
+- **Preview (dry-run, no system changes):**
+  ```bash
+  ./bootstrap/environment/install-toolchain.sh --dry-run
+  ```
+- **Install and run smoke test:**
+  ```bash
+  ./bootstrap/environment/install-toolchain.sh
+  ```
 
 ### Synchronizing local Conda environment names
 
