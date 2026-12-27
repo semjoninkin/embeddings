@@ -108,7 +108,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52099373185` on `environment`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52100395654` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
