@@ -218,7 +218,8 @@ def main():
     ax2.grid(alpha=0.25)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/hofstadter_butterfly_k3.png"
+    from pathlib import Path
+    out_png = Path(__file__).resolve().parent / "hofstadter_butterfly_k3.png"
     plt.savefig(out_png)
     print(f"Saved clean Hofstadter butterfly & KMS plot to: {out_png}")
 

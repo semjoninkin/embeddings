@@ -4,7 +4,7 @@
 
 ## 1. Diagram: Exact Hofstadter Butterfly and KMS Specific Heat
 
-![Exact Hofstadter Butterfly and KMS Specific Heat](./hofstadter_butterfly_k3.png)
+![Exact Hofstadter Butterfly and KMS Specific Heat](./artifacts/hofstadter_butterfly_k3.png)
 
 *Left:* Exact Harper–Hofstadter butterfly spectrum (E vs. magnetic flux per plaquette θ = p/q, q ≤ 36, t_x = t_y = 1) with vertical markers at the K3-motivated rational fluxes θ = 1/24 (24 singular I₁ fibers), θ = 1/8 (ℤ/8ℤ automorphism), and θ = 1/4 (|v²| = 4).
 
@@ -45,15 +45,15 @@ Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) d
 
 ## 4. Complete Script Source Code (`k3_hofstadter_flatbands_kms.py`)
 
-[k3_hofstadter_flatbands_kms.py](./k3_hofstadter_flatbands_kms.py)
+[k3_hofstadter_flatbands_kms.py](./artifacts/k3_hofstadter_flatbands_kms.py)
 
 ---
 
 ## 5. Related Pages
 
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](./root_for_bridges.md)
-- [\[040\] Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
-- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)
-- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](../../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
-- [\[032\] K3 Surface Analysis](../../research/minimal_surfaces/k3/k3_surface_analysis.md)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../seed.md)
+- [\[040\] Monstrous Moonshine to Galois Representations](../../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
+- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md)
+- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
+- [\[036\] Ashtekar Variables and Self-Dual Connections](../../../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
+- [\[032\] K3 Surface Analysis](../../../research/minimal_surfaces/k3/k3_surface_analysis.md)
