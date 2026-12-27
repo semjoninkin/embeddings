@@ -29,7 +29,7 @@
 - **Transition to 24.** To pass to 24, first remove 1 time dimension, which leaves 25 spatial dimensions. Then remove the longitudinal mode — a standing wave along the axis of the string that lengthens and shortens it. This mode is unphysical, because it can be eliminated by a reparametrization (a shift of the origin along the string). After this, 24 transverse modes remain.
 - **Cross-references to yesterday’s pages:**
     - [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md)
-    - [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_landau_levels_virasoro.md)
+    - [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md)
 - **Open check.** It still remains to check whether yesterday’s computation to 30 decimal places was carried out in the transverse sector after gauge fixing.
 
 ### The star-shaped projection and its connection with this draft
@@ -177,7 +177,7 @@ A review of the sections of the page [\[033\] Skyrmionic M-theory — draft](#pa
 
 ### 1. Sections that rely on published sources
 - **Skyrme’s original idea.** Skyrme’s idea of obtaining baryons as solitons of a meson field.
-- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) and [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_landau_levels_virasoro.md). An open check about the computation to 30 decimal places remains in the section.
+- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) and [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md). An open check about the computation to 30 decimal places remains in the section.
 - **Connection of the skyrmionic string with the chiral bobber.** The description of the chiral bobber relies on the work of Zhao, Yan, Dong, arXiv:2607.04266. The matching of the phase factor φ₀ with the Kuramoto phase shift in this same section is recorded as a working connection.
 - **Self-duality in the context of the Plebański complex.** The Plebański complex according to the work of Krasnov–Shaw, arXiv:2502.19027, and the hyperkähler triple of self-dual 2-forms on K3.
 - **The star-shaped projection and its connection with this draft.** Partially: the description of K3 as a special case of Calabi–Yau and of the intersections of D4- and NS5-branes in the Hanany–Witten configuration. The source of the star-shaped picture itself is unknown, and the explanation of its shape has not been checked for this picture.
@@ -223,6 +223,6 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton (`[029]`).
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels.
 - [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
-- [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_landau_levels_virasoro.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
+- [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
 - [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
 - [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).
