@@ -186,3 +186,17 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Component | Source | Purpose |
 | --- | --- | --- |
 | SageMath (`sage`) | `conda-forge` | Symbolic verification (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)` modular transformations) to replace `test_sage_pending.py` |
+
+## Synchronizing local Conda environment names
+
+[`bootstrap/sync-conda-envs.sh`](../sync-conda-envs.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`.
+
+- **Dry-run (default, no changes made):**
+  ```bash
+  ./bootstrap/sync-conda-envs.sh
+  ```
+- **Apply renames:**
+  ```bash
+  ./bootstrap/sync-conda-envs.sh --apply
+  ```
+- **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
