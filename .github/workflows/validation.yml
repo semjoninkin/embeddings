@@ -13,18 +13,30 @@ jobs:
   bootstrap-tests:
     name: Bootstrap Tests (50-digit mpmath)
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
+      - name: Set up Conda environment from environment.yml
+        uses: mamba-org/setup-micromamba@v3
         with:
-          python-version: "3.12"
-          cache: "pip"
+          environment-file: bootstrap/environment/environment.yml
+          cache-environment: true
 
-      - name: Install dependencies from requirements.txt
-        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+      - name: Verify Python version and mpmath gmpy backend
+        run: |
+          python - <<'PY'
+          import sys
+          import mpmath
+
+          py_ver = sys.version.split()[0]
+          assert py_ver == "3.12.16", f"Expected Python 3.12.16, got {py_ver}"
+          assert mpmath.libmp.BACKEND == "gmpy", f"Expected mpmath gmpy backend, got {mpmath.libmp.BACKEND}"
+          print(f"Verified Python {py_ver} with mpmath backend={mpmath.libmp.BACKEND}")
+          PY
 
       - name: Verify standalone validation scripts
         run: |
