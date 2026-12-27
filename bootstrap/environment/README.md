@@ -205,6 +205,7 @@ Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environmen
 - **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) described above
 - **Containers:** `docker`
 - **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
+- **Native build tools (beyond `gcc`):** `g++`, `gfortran`, `cmake`, `make`, `pkg-config`
 
 ## Deployment strategy (planned)
 
