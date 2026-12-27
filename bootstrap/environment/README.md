@@ -42,8 +42,8 @@ Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
 | `matplotlib` | `3.11.2` | Diagnostic 2D plots and rainbow diagrams |
 | `mpmath` | `1.4.1` | `mpmath.libmp.BACKEND == "python"` (pure Python) |
 | `pytest` | `9.2.0` | Automated test runner |
-| `pandas` | `3.0.6` | Installed on host (not declared in `requirements.txt`) |
-| `pillow` | `13.0.0` | Image I/O (`matplotlib` dependency) |
+| `pandas` | `3.0.6` | Host OS Python only (managed explicitly as `3.1.2` in Conda `embeddings`) |
+| `pillow` | `13.0.0` | Host OS Python (`matplotlib` dependency; also explicit in Conda `embeddings`) |
 
 ### Conda environment: `embeddings` (`/workspace/miniforge3/envs/embeddings`)
 
@@ -60,6 +60,8 @@ dependencies:
   - numpy
   - scipy
   - matplotlib
+  - pandas
+  - pillow
   - mpmath
   - gmpy2
   - sympy
@@ -86,6 +88,8 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 | `numpy` | `2.5.5` | `conda-forge`, OpenBLAS `0.3.34` (BLAS & LAPACK) |
 | `scipy` | `1.18.1` | `conda-forge` |
 | `matplotlib` | `3.11.2` | `conda-forge` |
+| `pandas` | `3.1.2` | `conda-forge` (tabular data) |
+| `pillow` | `13.0.0` | `conda-forge` (image I/O, explicit spec) |
 | `mpmath` | `1.4.1` | `conda-forge` |
 | `gmpy2` | `2.3.2` (`GMP 6.3.0`, `MPFR 4.2.2`, `MPC 1.4.1`) | `conda-forge` |
 | `sympy` | `1.14.0` | `conda-forge` (symbolic mathematics) |
