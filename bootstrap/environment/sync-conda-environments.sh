@@ -12,7 +12,7 @@ APPLY=0
 
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/sync-conda-envs.sh [--apply] [-h|--help]
+Usage: bootstrap/environment/sync-conda-environments.sh [--apply] [-h|--help]
 
 Synchronize local Conda environment names against bootstrap/environment/*.yml.
 By default runs in dry-run mode and only reports planned renames and missing
@@ -46,8 +46,8 @@ while [ "$#" -gt 0 ]; do
 done
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
-ENV_DIR="${SCRIPT_DIR}/environment"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
+ENV_DIR="${SCRIPT_DIR}"
 
 if [ ! -d "${ENV_DIR}" ]; then
   printf 'Error: environment directory not found: %s\n' "${ENV_DIR}" >&2

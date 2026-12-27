@@ -175,11 +175,11 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 
 ### Local deployment steps
 
-Run [`bootstrap/sync-conda-envs.sh`](../sync-conda-envs.sh) as an explicit deployment step after installing Miniforge3 and before activating an environment:
+Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) as an explicit deployment step after installing Miniforge3 and before activating an environment:
 
 1. Install Miniforge3 (`conda` / `mamba`).
-2. Run `./bootstrap/sync-conda-envs.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
-3. If legacy names are reported, run `./bootstrap/sync-conda-envs.sh --apply` to rename them via `conda rename`.
+2. Run `./bootstrap/environment/sync-conda-environments.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
+3. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
 4. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
 
 ### Deployment strategy (planned)
@@ -198,14 +198,14 @@ Run [`bootstrap/sync-conda-envs.sh`](../sync-conda-envs.sh) as an explicit deplo
 
 ## Synchronizing local Conda environment names
 
-[`bootstrap/sync-conda-envs.sh`](../sync-conda-envs.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`.
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`.
 
 - **Dry-run (default, no changes made):**
   ```bash
-  ./bootstrap/sync-conda-envs.sh
+  ./bootstrap/environment/sync-conda-environments.sh
   ```
 - **Apply renames:**
   ```bash
-  ./bootstrap/sync-conda-envs.sh --apply
+  ./bootstrap/environment/sync-conda-environments.sh --apply
   ```
 - **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
