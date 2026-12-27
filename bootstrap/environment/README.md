@@ -104,9 +104,58 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 ### Not installed locally (verified absent)
 
 - **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
-- **ML / tensor frameworks:** `torch`, `jax` (deferred — heavy ecosystem not needed for bootstrap validation)
+- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `embeddings` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`cuda-embeddings`](#conda-environment-cuda-embeddings-gpu-only) described below
 - **Containers:** `docker`
 - **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
+
+### Conda environment: `cuda-embeddings` (GPU-only)
+
+Declared in [`environment-cuda.yml`](./environment-cuda.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment.yml`](./environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
+
+Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `embeddings` environment, so the bootstrap validation environment stays small and unchanged.
+
+Created locally with Miniforge3 `mamba` (verified on December 27, 2026):
+
+```bash
+# 1. Base environment: Python 3.12.16 + pip from conda-forge
+/workspace/miniforge3/bin/mamba create -y -n cuda-embeddings --override-channels -c conda-forge python=3.12.16 pip
+
+# 2. CUDA 12.4 PyTorch from the pytorch conda channel
+CONDA_OVERRIDE_CUDA="12.4" /workspace/miniforge3/bin/mamba install -y -n cuda-embeddings -c pytorch -c nvidia -c conda-forge pytorch pytorch-cuda=12.4
+
+# 3. JAX with CUDA 12 jaxlib from conda-forge
+CONDA_OVERRIDE_CUDA="12.4" /workspace/miniforge3/bin/mamba install -y -n cuda-embeddings --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
+```
+
+On a GPU machine, the same file can be used directly:
+
+```bash
+mamba env create -f bootstrap/environment/environment-cuda.yml
+```
+
+Activate with:
+
+```bash
+mamba activate cuda-embeddings
+# or, without activation:
+/workspace/miniforge3/envs/cuda-embeddings/bin/python
+```
+
+`CONDA_OVERRIDE_CUDA="12.4"` lets the solver select CUDA builds on this host, which has no CUDA driver.
+
+Verified versions inside `/workspace/miniforge3/envs/cuda-embeddings` (lightweight import and version checks only):
+
+| Component | Installed version | Source / notes |
+| --- | --- | --- |
+| Python | `3.12.16` (`GCC 15.3.0`) | `conda-forge` |
+| `pip` | `26.3.1` | `conda-forge` (no pip packages installed) |
+| `numpy` | `2.5.5` | `conda-forge` |
+| `scipy` | `1.18.1` | `conda-forge` |
+| PyTorch (`torch`) | `2.5.1` (`torch.version.cuda == "12.4"`, cuDNN `9.1.0`) | `pytorch` conda channel, build `py3.12_cuda12.4_cudnn9.1.0_0`, with `pytorch-cuda=12.4`; `torch.cuda.is_available()` is `False` on this CPU-only host |
+| `jax` | `0.4.35` | `conda-forge` |
+| `jaxlib` | `0.4.34` | `conda-forge`, CUDA 12 build `cuda120py312h9b6c45b_200`; `jax.default_backend()` is `cpu` on this host |
+
+All packages in `cuda-embeddings` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were used. The CPU `embeddings` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
 
 ## CI validation environment (GitHub Actions)
 
