@@ -21,7 +21,7 @@ The scripts are kept for reference and are linked from the notes instead of bein
 
 ## Related sections
 
-- [`../kms_states/README.md`](../kms_states/README.md) — KMS states: KMS energy states, the Hawking flux, and KMS and Landau levels.
-- [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — Landau levels: Hofstadter, Wannier and Landau levels, and the minimal orbit and Landau levels.
-- [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface (`[030]`), which cross-links to `[022]`, `[027]` and `[028]`.
-- [`../skyrmionic_string_theory/skyrmionic_m_theory.md`](../skyrmionic_string_theory/skyrmionic_m_theory.md) — Skyrmionic M-theory (`[033]` + `[034]`), whose section “From 26 to 24” cross-links to `[027]` and `[028]`.
+- [`../../research/kms_states/README.md`](../../research/kms_states/README.md) — KMS states: KMS energy states, the Hawking flux, and KMS and Landau levels.
+- [`../../research/kms_states/landau_levels/README.md`](../../research/kms_states/landau_levels/README.md) — Landau levels: Hofstadter, Wannier and Landau levels, and the minimal orbit and Landau levels.
+- [`../../research/minimal_surfaces/k3/k3_surface.md`](../../research/minimal_surfaces/k3/k3_surface.md) — K3 Surface (`[030]`), which cross-links to `[022]`, `[027]` and `[028]`.
+- [`../../research/skyrmionic_string_theory/skyrmionic_m_theory.md`](../../research/skyrmionic_string_theory/skyrmionic_m_theory.md) — Skyrmionic M-theory (`[033]` + `[034]`), whose section “From 26 to 24” cross-links to `[027]` and `[028]`.

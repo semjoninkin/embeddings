@@ -2,7 +2,7 @@
 
 `[023] Hofstadter butterfly` (`43b90e85`)
 
-*Translated from `[023]` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [\[022\] Virasoro algebras](../../algebras/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a spoken summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
+*Translated from `[023]` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [\[022\] Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a spoken summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
 
 ## Check of the hypothesis: the S-transformation and the zeros of the Riemann zeta function
 Check of the hypothesis: whether the S-transformation ($z \to -1/z$) is an automorphism of the set of nontrivial zeros of the Riemann zeta function.
@@ -16,7 +16,7 @@ The work is not finished: it remains to check how the Hofstadter butterfly (Fare
 All 35 non-identity words in the generators S, T of the modular group of length up to 4 were checked on the first 20 nontrivial zeros of the zeta function (via `mpmath.zetazero`).
 - **Result:** no word ($T, S, ST, TS, STS$ and others) preserves any zero — **0 out of 20**. The central inversion $-z$ and the inversion in the unit circle $1/\bar{z}$ — likewise **0 out of 20**.
 - Only the reflection $1 - z$ (the functional equation) and complex conjugation $\bar{z}$ preserve the set of zeros — **20 out of 20**.
-- **Conclusion:** $\mathrm{SL}(2,\mathbb{Z})$ does not act directly on the zeros of zeta. The connection goes through automorphic forms and $L$-functions (the Langlands program), as in the correction in the section “[Theta series as the missing link](../../algebras/virasoro_algebras.md)”. This confirms the hypothesis: for the $j$-invariant and the Monster the bridge is modular, and for the zeros of zeta it is arithmetic. The work continues.
+- **Conclusion:** $\mathrm{SL}(2,\mathbb{Z})$ does not act directly on the zeros of zeta. The connection goes through automorphic forms and $L$-functions (the Langlands program), as in the correction in the section “[Theta series as the missing link](../../../bootstrap/validation/virasoro_algebras.md)”. This confirms the hypothesis: for the $j$-invariant and the Monster the bridge is modular, and for the zeros of zeta it is arithmetic. The work continues.
 ## Bridge Virasoro → L-functions through the Langlands program: a complete analysis
 **Honest verdict:** the link from the theta series of the Leech lattice to $L$-functions and the Langlands program is fully proved and numerically computable.
 1. The theta series of the Leech lattice of weight 12 decomposes exactly into the Eisenstein series $E_{12}$ minus $\frac{65520}{691}$ times the Ramanujan cusp form $\Delta$:
