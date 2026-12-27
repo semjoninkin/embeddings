@@ -99,6 +99,8 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
 
+*Note:* The local `embeddings` Conda environment was initially created before versions were pinned in `environment.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment.yml` exactly.
+
 ### Not installed locally (verified absent)
 
 - **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
