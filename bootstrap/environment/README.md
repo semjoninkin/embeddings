@@ -66,3 +66,12 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 - **Current state:** SageMath (`sage`) is **not installed** in either the local working environment or the GitHub-hosted `ubuntu-latest` runner.
 - **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is intentionally kept as a `SKIPPED` test with reason `pending Sage`. It appears explicitly in `pytest -rs` output and in the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
 - **Planned next step:** Provision a reproducible SageMath setup here in `bootstrap/environment/` (for local runs and CI) and replace the `pending Sage` stub with live symbolic checks (Dedekind eta quotient, exact `q`-expansion, and `SL(2, ℤ)` modular transformations).
+
+## Planned additions
+
+The following components are **not installed yet** and are planned to be provisioned here in `bootstrap/environment/` (documented only; no installation performed yet):
+
+| Component | Source | Purpose |
+| --- | --- | --- |
+| `conda` | `conda-forge` | Environment manager for installing `gmpy2` and native system/mathematical libraries (GMP, MPFR, MPC, and future symbolic stacks) as prebuilt binaries without manual source compilation |
+| `gmpy2` | `conda-forge` | Native GMP/MPFR/MPC bignum accelerator for `mpmath`, replacing the current pure-Python backend (`mpmath.libmp.BACKEND == "python"`) with compiled bignum operations for high-precision (50+ digit) computations |
