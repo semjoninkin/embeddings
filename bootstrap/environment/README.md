@@ -223,3 +223,7 @@ Follow these steps when setting up or updating a local Debian host before activa
 ## Deployment strategy (planned)
 
 - **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
+
+## Lightweight environment (planned)
+
+- **Gentoo source-built environment (deferred):** future idea to compile all `environment-default` packages manually from source on Gentoo for minimal footprint; deferred and not a current priority.
