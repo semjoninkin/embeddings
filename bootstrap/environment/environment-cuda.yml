@@ -1,5 +1,5 @@
 # Separate GPU-only Conda environment (cuda-embeddings).
-# Not used by GitHub Actions CI; CI uses bootstrap/environment/environment.yml (CPU, conda-forge).
+# Not used by GitHub Actions CI; CI uses bootstrap/environment/environment-default.yml (CPU, conda-forge).
 #
 # Sources actually used to build this environment on the CPU-only host
 # (Debian 13 trixie, x86_64, no GPU / CUDA driver):
