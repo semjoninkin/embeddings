@@ -132,3 +132,24 @@ jobs:
           name: bootstrap-junit-report
           path: bootstrap-junit.xml
           if-no-files-found: warn
+
+  docker-validation:
+    name: Docker Image Build & Test (environment-default)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build CPU Docker image from environment-default.yml
+        run: |
+          set -euo pipefail
+          docker build \
+            -f bootstrap/environment/Dockerfile \
+            -t embeddings-env:ci \
+            .
+          docker images embeddings-env:ci
+
+      - name: Run bootstrap pytest suite inside container
+        run: |
+          set -euo pipefail
+          docker run --rm embeddings-env:ci
