@@ -1,4 +1,4 @@
-name: environment-default
+name: environment
 channels:
   - conda-forge
   - nodefaults
