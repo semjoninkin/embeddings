@@ -227,7 +227,7 @@ docker run --rm embeddings-env
 docker run --rm -it embeddings-env micromamba run -n environment bash
 ```
 
-GitHub Actions CI builds this image as `embeddings-env:ci` and runs the same default command inside the container.
+GitHub Actions CI builds this image as `embeddings-env:ci`, runs the same default command inside the container, scans the built image for verified secrets with TruffleHog, and on `push` publishes it to `ghcr.io/semjoninkin/embeddings`.
 
 ### Apple Silicon / Metal (macOS)
 
@@ -252,7 +252,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/environment/environment/tests bootstrap/validation/tests` | Runs the 14 tests in `environment/tests` and the 6 tests in `bootstrap/validation/tests` (CUDA and Metal test folders are excluded); publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
-The second job, `Docker Image Build & Test (environment)`, checks out the repository, builds the CPU image with `docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env:ci .`, prints the image size with `docker images embeddings-env:ci`, and runs `docker run --rm embeddings-env:ci`, which executes `pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests` inside the container (20 tests).
+The second job, `Docker Image Build & Test (environment)`, checks out the repository, sets up Docker Buildx (`docker/setup-buildx-action@v4.4.1`), and builds the CPU image `embeddings-env:ci` from `bootstrap/environment/environment/Dockerfile` with `docker/build-push-action@v7.4.0` (`load: true`, `push: false`, GitHub Actions layer cache `cache-from: type=gha` and `cache-to: type=gha,mode=max`). It then prints the image size with `docker images embeddings-env:ci` and runs `docker run --rm embeddings-env:ci`, which executes `pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests` inside the container (20 tests). After the tests pass, TruffleHog `3.101.0` scans the built image (`docker://embeddings-env:ci`, `--results=verified --fail --fail-on-scan-errors`) and fails the job if a verified secret is found or the scan cannot complete. Only after the tests and the secret scan succeed, and only on `push` events, the job logs in to `ghcr.io` and pushes the same tested image as `ghcr.io/semjoninkin/embeddings:<full commit SHA>` and `ghcr.io/semjoninkin/embeddings:latest`. The CUDA Dockerfile is not built in CI.
 
 ## Local deployment steps
 
