@@ -229,10 +229,12 @@ Execution rules for scripts and local commands:
 
 ## Not installed locally (verified absent)
 
-- **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
-- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) described above
-- **Containers:** `docker`
-- **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host). On Debian hosts with an NVIDIA GPU, [`bootstrap/environment/install-gpu-tools.sh`](./install-gpu-tools.sh) is available as an optional manual step to install `nvidia-smi` (supports `--dry-run`; exits `0` on CPU-only hosts, not invoked by `install-toolchain.sh` or `sync-conda-environments.sh`).
+This list applies to the host OS and the CPU Conda `environment-default` environment; the separate GPU-only [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) environment is documented above.
+
+- **`sage` (SageMath):** standalone distribution with its own dependencies, managed as a separate environment (remains `pending Sage`).
+- **`docker`:** container infrastructure tool (not a Python package), not installed on this host.
+- **`torch`, `jax`:** ML frameworks not installed in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); both are installed in [`environment-cuda`](#conda-environment-environment-cuda-gpu-only).
+- **`nvidia-smi` / CUDA:** CPU-only host with no NVIDIA GPU; on Debian hosts with an NVIDIA GPU, `nvidia-smi` can be installed optionally via [`bootstrap/environment/install-gpu-tools.sh`](./install-gpu-tools.sh) (supports `--dry-run`, exits `0` on CPU-only hosts).
 
 ## Deployment strategy (planned)
 
