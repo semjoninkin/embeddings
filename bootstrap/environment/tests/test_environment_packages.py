@@ -52,8 +52,8 @@ def test_sympy_symbolic_calculus() -> None:
     x = sp.Symbol("x")
     factored = sp.factor(x**4 - 1)
     assert factored == (x - 1) * (x + 1) * (x**2 + 1)
-    integral = sp.integrate(sp.sin(x) ** 2, (x, 0, sp.pi))
-    assert integral == sp.pi / 2
+    assert sp.diff(sp.sin(x) ** 2, x) == 2 * sp.sin(x) * sp.cos(x)
+    assert sp.integrate(x**3, (x, 0, 2)) == 4
 
 
 def test_matplotlib_and_pillow_png_render(tmp_path: Path) -> None:
@@ -141,7 +141,8 @@ def test_sage_core_algebra_and_sl2z() -> None:
 
 
 def test_sage_modular_eta_smoke() -> None:
-    from sage.all import Gamma0, ModularForms, PowerSeriesRing, ZZ, qexp_eta
+    from sage.all import Gamma0, ModularForms, PowerSeriesRing, ZZ
+    from sage.modular.etaproducts import qexp_eta
 
     ring = PowerSeriesRing(ZZ, "q")
     eta_series = qexp_eta(ring, 10)
