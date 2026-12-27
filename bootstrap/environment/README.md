@@ -191,7 +191,7 @@ Follow these steps when setting up or updating a local Debian host before activa
 
 ### Synchronizing local Conda environment names
 
-[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`.
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`. After the sync check, the script runs a built-in smoke test confirming that every declared environment exists in `conda env list` and responds to `conda run -n <name> python --version` (exiting `0` on success and non-zero on failure).
 
 - **Dry-run (default, no changes made):**
   ```bash

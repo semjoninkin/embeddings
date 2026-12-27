@@ -124,10 +124,7 @@ for yml in "${YAML_FILES[@]}"; do
 done
 
 # Parse existing named local Conda environments from `conda env list`.
-LOCAL_ENVS=()
-while IFS= read -r ename; do
-  [ -n "${ename}" ] && LOCAL_ENVS+=("${ename}")
-done < <(
+list_local_envs() {
   "${CONDA_CMD}" env list | awk '
     /^[[:space:]]*#/ || /^[[:space:]]*$/ { next }
     {
@@ -137,7 +134,12 @@ done < <(
       }
     }
   '
-)
+}
+
+LOCAL_ENVS=()
+while IFS= read -r ename; do
+  [ -n "${ename}" ] && LOCAL_ENVS+=("${ename}")
+done < <(list_local_envs)
 
 in_list() {
   local needle="$1"
@@ -183,6 +185,7 @@ COUNT_RENAME=0
 COUNT_RENAMED=0
 COUNT_MISSING=0
 COUNT_INVALID=0
+PENDING_RENAME_TARGETS=()
 
 for yml in "${YAML_FILES[@]}"; do
   rel_path="${yml#"${REPO_ROOT}/"}"
@@ -226,6 +229,7 @@ for yml in "${YAML_FILES[@]}"; do
       printf '          planned: %s rename -n %s %s\n' \
         "${CONDA_CMD}" "${matched_legacy}" "${target_name}"
       COUNT_RENAME=$((COUNT_RENAME + 1))
+      PENDING_RENAME_TARGETS+=("${target_name}")
     fi
   else
     printf '[MISSING] %s -> `%s` not found locally\n' "${rel_path}" "${target_name}"
@@ -249,3 +253,43 @@ fi
 if [ "${APPLY}" -eq 0 ] && [ "${COUNT_RENAME}" -gt 0 ]; then
   printf '\nNo changes were made (dry-run). Re-run with --apply to rename.\n'
 fi
+
+# Smoke test: verify each YAML target name exists in `conda env list` and Python responds.
+printf '\n=== Environment smoke test ===\n'
+CURRENT_ENVS=()
+while IFS= read -r ename; do
+  [ -n "${ename}" ] && CURRENT_ENVS+=("${ename}")
+done < <(list_local_envs)
+
+SMOKE_OK=0
+SMOKE_SKIP=0
+SMOKE_FAIL=0
+
+for yml in "${YAML_FILES[@]}"; do
+  target_name="$(read_yaml_name "${yml}")"
+  [ -z "${target_name}" ] && continue
+
+  if [ "${#CURRENT_ENVS[@]}" -gt 0 ] && in_list "${target_name}" "${CURRENT_ENVS[@]}"; then
+    if py_ver="$("${CONDA_CMD}" run -n "${target_name}" python --version 2>&1 | head -n 1)"; then
+      printf '[OK]   %-22s %s\n' "${target_name}" "${py_ver}"
+      SMOKE_OK=$((SMOKE_OK + 1))
+    else
+      rc=$?
+      printf '[FAIL] %-22s `conda run -n %s python --version` exited with code %d\n'         "${target_name}" "${target_name}" "${rc}"
+      SMOKE_FAIL=$((SMOKE_FAIL + 1))
+    fi
+  elif [ "${APPLY}" -eq 0 ] && [ "${#PENDING_RENAME_TARGETS[@]}" -gt 0 ] && in_list "${target_name}" "${PENDING_RENAME_TARGETS[@]}"; then
+    printf '[SKIP] %-22s pending rename (dry-run; re-run with --apply to verify)\n' "${target_name}"
+    SMOKE_SKIP=$((SMOKE_SKIP + 1))
+  else
+    printf '[FAIL] %-22s not found in `conda env list`\n' "${target_name}"
+    SMOKE_FAIL=$((SMOKE_FAIL + 1))
+  fi
+done
+
+if [ "${SMOKE_FAIL}" -gt 0 ]; then
+  printf '\nSmoke test failed: %d passed, %d skipped, %d failed.\n'     "${SMOKE_OK}" "${SMOKE_SKIP}" "${SMOKE_FAIL}" >&2
+  exit 1
+fi
+
+printf '\nSmoke test passed: %d verified, %d skipped, 0 failed.\n'   "${SMOKE_OK}" "${SMOKE_SKIP}"
