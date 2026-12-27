@@ -68,25 +68,24 @@ dependencies:
   - scipy=1.18.1
   - matplotlib=3.11.2
   - pandas=3.1.2
-  - pillow=13.0.0
+  - pillow=12.3.0
   - mpmath=1.4.1
   - gmpy2=2.3.2
   - sympy=1.14.0
   - numba=0.68.1
   - cython=3.3.2
   - networkx=3.7
+  - sage=10.10
   - pytest=9.2.0
 ```
 
-Create or update locally with:
+Create or recreate and verify locally with a single command:
 
 ```bash
-/workspace/miniforge3/bin/mamba env create -f bootstrap/environment/environment-default.yml
-# or, to update an existing environment:
-/workspace/miniforge3/bin/mamba env update -n environment-default -f bootstrap/environment/environment-default.yml
+bash bootstrap/environment/setup-environment.sh --recreate
 ```
 
-Verified package versions inside `/workspace/miniforge3/envs/environment-default` (checked via lightweight import and version inspection only; no test suite or calculation scripts run):
+Verified package versions inside `/workspace/miniforge3/envs/environment-default` (recreated cleanly from `environment-default.yml` via `setup-environment.sh --recreate`; disk footprint `6.4 GiB`):
 
 | Component | Installed version | Channel / notes |
 | --- | --- | --- |
@@ -96,17 +95,16 @@ Verified package versions inside `/workspace/miniforge3/envs/environment-default
 | `scipy` | `1.18.1` | `conda-forge` |
 | `matplotlib` | `3.11.2` | `conda-forge` |
 | `pandas` | `3.1.2` | `conda-forge` (tabular data) |
-| `pillow` | `13.0.0` | `conda-forge` (image I/O, explicit spec) |
+| `pillow` | `12.3.0` | `conda-forge` (image I/O, pinned `<13` for `sage=10.10` compatibility) |
 | `mpmath` | `1.4.1` | `conda-forge` |
 | `gmpy2` | `2.3.2` (`GMP 6.3.0`, `MPFR 4.2.2`, `MPC 1.4.1`) | `conda-forge` |
 | `sympy` | `1.14.0` | `conda-forge` (symbolic mathematics) |
 | `numba` | `0.68.1` (`llvmlite 0.50.0`) | `conda-forge` (JIT compilation) |
 | `cython` | `3.3.2` | `conda-forge` (C extensions) |
 | `networkx` | `3.7` | `conda-forge` (graph algorithms) |
+| `sage` | `10.10` (`sagelib 10.10`) | `conda-forge` (SageMath symbolic and modular-form engine) |
 | `pytest` | `9.2.0` | `conda-forge` |
 | `mpmath` arithmetic backend | `gmpy` (`gmpy2 2.3.2`) | Native GMP/MPFR/MPC bignum backend active |
-
-*Note:* The local `environment-default` Conda environment was initially created before versions were pinned in `environment-default.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment-default.yml` exactly.
 
 ### Conda environment: `environment-cuda` (GPU-only)
 
@@ -159,7 +157,7 @@ All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pyt
 
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52110780865` on `environment`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`, job `Bootstrap Tests (50-digit mpmath)`). Values below were verified against green run `#52116004858` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
@@ -168,10 +166,11 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Environment setup | `mamba-org/setup-micromamba@v3` | Installs from [`environment-default.yml`](./environment-default.yml) (`conda-forge`, `nodefaults`) with `cache-environment: true` |
 | Python | `3.12.16` | Pinned in [`environment-default.yml`](./environment-default.yml) and verified explicitly in CI |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
-| Dependencies | [`environment-default.yml`](./environment-default.yml) | Single source of truth (12 pinned packages + `python=3.12.16`, `pip=26.3.1`), identical to local Conda `environment-default` |
+| Dependencies | [`environment-default.yml`](./environment-default.yml) | Single source of truth (13 pinned packages including `sage=10.10` and `pillow=12.3.0`, plus `python=3.12.16`, `pip=26.3.1`), identical to local Conda `environment-default` |
 | System toolchain check | `Verify system build toolchain` | Verifies `--version` and exit code for `gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja` (fails CI if missing) |
 | Optional GPU tools check | `Verify optional GPU tools` | Runs `bash bootstrap/environment/install-gpu-tools.sh` (exits `0` cleanly on CPU-only runners) |
-| Backend check | `Python 3.12.16` & `mpmath.libmp.BACKEND == "gmpy"` | Asserted explicitly before running standalone scripts and `pytest` |
+| Setup script check | `Verify setup-environment.sh dry-run` | Runs `bash bootstrap/environment/setup-environment.sh --dry-run --recreate` |
+| Runtime check | `Verify Python, mpmath, Pillow, and SageMath` | Asserts `Python 3.12.16`, `mpmath.libmp.BACKEND == "gmpy"`, `Pillow 12.3.0`, and `SageMath 10.10` (`sage --version` and `import sage.all`) before running tests |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
@@ -183,7 +182,7 @@ Follow these steps when setting up or updating a local Debian host before activa
 2. Install the native system build toolchain using [`bootstrap/environment/install-toolchain.sh`](./install-toolchain.sh): preview with `--dry-run`, then run without flags to install via `apt`.
 3. Run `./bootstrap/environment/sync-conda-environments.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*.yml`.
 4. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
-5. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
+5. Provision or cleanly recreate `environment-default` and run the full verification suite in one command: `bash bootstrap/environment/setup-environment.sh --recreate`.
 
 Execution rules for scripts and local commands:
 
@@ -203,6 +202,20 @@ Execution rules for scripts and local commands:
   ./bootstrap/environment/install-toolchain.sh
   ```
 
+### Single-command environment setup and verification
+
+[`bootstrap/environment/setup-environment.sh`](./setup-environment.sh) provides a single fail-fast (`set -euo pipefail`) entry point to create or cleanly recreate a local Conda environment from its YAML file, run `sync-conda-environments.sh` and `install-gpu-tools.sh`, verify `Python 3.12.16`, `mpmath.libmp.BACKEND == "gmpy"`, `Pillow 12.3.0`, and `SageMath 10.10`, execute the standalone validation scripts and `pytest -v -rs bootstrap/`, and report the resulting disk footprint.
+
+- **Preview (dry-run, no changes made):**
+  ```bash
+  bash bootstrap/environment/setup-environment.sh --dry-run --recreate
+  ```
+- **Clean recreate from YAML and full verification:**
+  ```bash
+  bash bootstrap/environment/setup-environment.sh --recreate
+  ```
+- **Options:** `--env <name>` (default `environment-default`), `--recreate`, `--skip-tests`, `--dry-run`.
+
 ### Synchronizing local Conda environment names
 
 [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`. After the sync check, the script runs a strict built-in smoke test confirming that every declared environment exists in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch).
@@ -217,15 +230,10 @@ Execution rules for scripts and local commands:
   ```
 - **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
 
-## SageMath status (`pending Sage`) & planned additions
+## SageMath status
 
-- **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `environment-default` environment, or on the GitHub-hosted `ubuntu-latest` runner.
-- **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is kept as a `SKIPPED` test with reason `pending Sage`, visible in `pytest -rs` and the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
-- **Remaining planned addition:**
-
-| Component | Source | Purpose |
-| --- | --- | --- |
-| SageMath (`sage`) | `conda-forge` | Symbolic verification (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)` modular transformations) to replace `test_sage_pending.py` |
+- **Current state:** SageMath `10.10` (`sage=10.10` from `conda-forge`) is **installed and verified** in both the local Conda `environment-default` environment and GitHub Actions CI (`sage --version` and `import sage.all` pass alongside `Python 3.12.16`, `mpmath 1.4.1` with `gmpy` backend, and `pillow 12.3.0`).
+- **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) remains `SKIPPED` (`pending Sage`) while environment setup is finalized; full symbolic and modular-form tests will replace it in a later step.
 
 ## Not installed in environment-default
 
@@ -238,7 +246,6 @@ Components intentionally absent from the CPU Conda `environment-default` environ
 
 Separate environment and infrastructure items whose setup has not started yet:
 
-- **`sage` (SageMath):** standalone distribution with its own dependencies, planned as a separate environment (not started yet; remains `pending Sage`).
 - **`docker`:** container infrastructure tool (not a Python package), not installed on this host (not started yet).
 
 ## Deployment strategy (planned)
