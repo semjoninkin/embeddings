@@ -1,6 +1,6 @@
 # Environment
 
-Verified runtime, hardware, and toolchain specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda `environment-default` environment, and the GitHub-hosted CI runner used by [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml).
+Verified runtime, hardware, and toolchain specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda environments, and the GitHub-hosted CI runner used by [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml). Currently, there are two Conda environment paths: the CPU-only `environment-default` environment (without GPU, declared in [`environment-default.yml`](./environment-default.yml) and used in CI) and the separate GPU-only `environment-cuda` environment (declared in [`environment-cuda.yml`](./environment-cuda.yml), not used in CI).
 
 ## Local working environment
 
@@ -101,13 +101,6 @@ Verified package versions inside `/workspace/miniforge3/envs/environment-default
 
 *Note:* The local `environment-default` Conda environment was initially created before versions were pinned in `environment-default.yml`, so `conda env export --from-history` still records the original unpinned specs; however, all 14 installed versions (`python`, `pip`, and the 12 packages) match `environment-default.yml` exactly.
 
-### Not installed locally (verified absent)
-
-- **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
-- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) described below
-- **Containers:** `docker`
-- **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
-
 ### Conda environment: `environment-cuda` (GPU-only)
 
 Declared in [`environment-cuda.yml`](./environment-cuda.yml). This is a **separate environment for GPU machines only**. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment-default.yml`](./environment-default.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
@@ -173,7 +166,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/` | Auto-discovers tests under `bootstrap/`; publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
 
-### Local deployment steps
+## Local deployment steps
 
 Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) as an explicit deployment step after installing Miniforge3 and before activating an environment:
 
@@ -182,21 +175,7 @@ Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environmen
 3. If legacy names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
 4. If any environment is missing, create it with `conda env create -f bootstrap/environment/<file>.yml`, then activate it.
 
-### Deployment strategy (planned)
-
-- **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
-
-## SageMath status (`pending Sage`) & planned additions
-
-- **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `environment-default` environment, or on the GitHub-hosted `ubuntu-latest` runner.
-- **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is kept as a `SKIPPED` test with reason `pending Sage`, visible in `pytest -rs` and the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
-- **Remaining planned addition:**
-
-| Component | Source | Purpose |
-| --- | --- | --- |
-| SageMath (`sage`) | `conda-forge` | Symbolic verification (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)` modular transformations) to replace `test_sage_pending.py` |
-
-## Synchronizing local Conda environment names
+### Synchronizing local Conda environment names
 
 [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames legacy local environment names via `conda rename`.
 
@@ -209,3 +188,24 @@ Run [`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environmen
   ./bootstrap/environment/sync-conda-environments.sh --apply
   ```
 - **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
+
+## SageMath status (`pending Sage`) & planned additions
+
+- **Current state:** SageMath (`sage`) is **not installed** in the host OS, in the local Conda `environment-default` environment, or on the GitHub-hosted `ubuntu-latest` runner.
+- **Stub test:** [`bootstrap/validation/tests/test_sage_pending.py`](../validation/tests/test_sage_pending.py) is kept as a `SKIPPED` test with reason `pending Sage`, visible in `pytest -rs` and the GitHub Actions Step Summary without blocking the mandatory 50-digit `mpmath` checks.
+- **Remaining planned addition:**
+
+| Component | Source | Purpose |
+| --- | --- | --- |
+| SageMath (`sage`) | `conda-forge` | Symbolic verification (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)` modular transformations) to replace `test_sage_pending.py` |
+
+## Not installed locally (verified absent)
+
+- **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
+- **ML / tensor frameworks:** `torch`, `jax` are **not installed** in the CPU Conda `environment-default` environment or in the host OS Python (`/usr/bin/python3`); they are installed only in the separate GPU-only Conda environment [`environment-cuda`](#conda-environment-environment-cuda-gpu-only) described above
+- **Containers:** `docker`
+- **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
+
+## Deployment strategy (planned)
+
+- **Blue-green deployment:** not implemented and not currently needed at the bootstrap stage; planned for future adoption.
