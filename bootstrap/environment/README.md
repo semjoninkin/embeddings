@@ -98,6 +98,7 @@ Verified package versions inside `/workspace/miniforge3/envs/embeddings` (checke
 ### Not installed locally (verified absent)
 
 - **Computer algebra:** `sage` (SageMath — remains `pending Sage`)
+- **ML / tensor frameworks:** `torch`, `jax` (deferred — heavy ecosystem not needed for bootstrap validation)
 - **Containers:** `docker`
 - **GPU / CUDA:** none (`nvidia-smi` not installed; CPU-only host)
 
