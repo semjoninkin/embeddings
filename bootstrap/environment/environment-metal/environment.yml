@@ -1,0 +1,11 @@
+# Placeholder for the Apple Silicon (macOS Metal / MPS) environment.
+# Targets a native macOS Conda setup on Apple Silicon; Linux Docker containers
+# do not expose the Apple Metal GPU, so this variant is not containerized.
+# Not used by GitHub Actions CI (Linux, CPU-only), which uses
+# bootstrap/environment/environment/environment.yml.
+# Dependencies are intentionally left unspecified until the Metal setup is defined.
+name: environment-metal
+channels:
+  - conda-forge
+  - nodefaults
+dependencies: []

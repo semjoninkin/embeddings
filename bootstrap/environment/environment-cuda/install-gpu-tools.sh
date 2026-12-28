@@ -3,8 +3,8 @@
 # Not called by install-toolchain.sh or sync-conda-environments.sh; exits 0 on CPU-only hosts (safe in CI).
 #
 # Usage:
-#   ./bootstrap/environment/install-gpu-tools.sh --dry-run   # Preview only
-#   ./bootstrap/environment/install-gpu-tools.sh             # Install nvidia-smi if an NVIDIA GPU is present
+#   ./bootstrap/environment/environment-cuda/install-gpu-tools.sh --dry-run   # Preview only
+#   ./bootstrap/environment/environment-cuda/install-gpu-tools.sh             # Install nvidia-smi if an NVIDIA GPU is present
 
 set -euo pipefail
 
@@ -13,7 +13,7 @@ PACKAGE="nvidia-smi"
 
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/environment/install-gpu-tools.sh [--dry-run] [-h|--help]
+Usage: bootstrap/environment/environment-cuda/install-gpu-tools.sh [--dry-run] [-h|--help]
 
 Optional manual step for Debian hosts with an NVIDIA GPU:
   - Detects an NVIDIA GPU via nvidia-smi (if installed) or lspci | grep -i nvidia

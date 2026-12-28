@@ -22,13 +22,14 @@ Validation passes when all mandatory 50-digit `mpmath` checks (`mp.dps = 65`, to
 | Landau vs Euler character | Mandatory (PASS) | `|χ_Landau(β) − χ_Euler(β)| < 10⁻⁵⁰` for `β ∈ {1, 2, 4, 2π}` using `q^{-1/48} φ(q)² / (φ(q^{1/2}) φ(q²))` | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
 | `q`-series coefficients (`q⁰..q²⁰`) | Mandatory (PASS) | Exact agreement of all 41 coefficients (`q^{m/2}`, `m = 0..40`) between Pauli-occupation DP and Euler's pentagonal number theorem (`max diff < 10⁻⁵⁰`, exact integers) | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
 | Independent `S`-invariance (both) | Mandatory (PASS) | `|χ_Landau(β) − χ_Landau(4π²/β)| < 10⁻⁵⁰` and `|χ_Euler(β) − χ_Euler(4π²/β)| < 10⁻⁵⁰` for `β ∈ {1, 2, 4, 2π}` | [`test_euler_vs_virasoro.py`](./tests/test_euler_vs_virasoro.py) |
-| SageMath symbolic / modular check | `SKIPPED` (`pending Sage`) | Independent symbolic verification in SageMath (Dedekind eta quotient, exact `q`-expansion, `SL(2, ℤ)`); visible in `pytest -rs`, non-blocking | [`test_sage_pending.py`](./tests/test_sage_pending.py) |
+
+The independent SageMath symbolic and modular checks (Dedekind eta quotient, exact `q`-expansion, and `SL(2, ℤ)`) are the 3 tests in [`../environment/environment/tests/test_sage_validation.py`](../environment/environment/tests/test_sage_validation.py). They are part of the 14 tests in `bootstrap/environment/environment/tests`, not of `bootstrap/validation/tests/`.
 
 ## Layout
 
 - `*.md` — research notes and recorded verification results (kept as reported).
 - `artifacts/` — reference Python verification scripts (`kms_landau_check.py`, `euler_vs_virasoro_check.py`) and any generated outputs.
-- [`tests/`](./tests/README.md) — automated 50-digit `mpmath` validation suite plus a `pending Sage` skipped stub.
+- [`tests/`](./tests/README.md) — automated 50-digit `mpmath` validation suite (6 mandatory tests).
 
 ## Running the checks
 

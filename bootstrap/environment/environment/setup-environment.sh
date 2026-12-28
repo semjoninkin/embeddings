@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 # Single-command local setup and verification for a Conda environment declared
-# under bootstrap/environment/<env>.yml (default: environment-default).
+# under bootstrap/environment/<folder>/environment.yml (default: the Conda
+# environment `environment`, declared in bootstrap/environment/environment/environment.yml).
 #
 # Usage:
-#   bash bootstrap/environment/setup-environment.sh [options]
+#   bash bootstrap/environment/environment/setup-environment.sh [options]
 #
 # Options:
-#   --env <name>   Environment name matching bootstrap/environment/<name>.yml
-#                  (default: environment-default)
+#   --env <name>   Conda environment name to create or update from the
+#                  environment.yml next to this script (default: environment)
 #   --recreate     Remove any existing environment with that name and recreate
 #                  it cleanly from YAML (recommended after pin or solver changes)
 #   --skip-tests   Skip standalone validation scripts and pytest
@@ -16,20 +17,20 @@
 
 set -euo pipefail
 
-ENV_NAME="environment-default"
+ENV_NAME="environment"
 RECREATE=0
 SKIP_TESTS=0
 DRY_RUN=0
 
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/environment/setup-environment.sh [options]
+Usage: bootstrap/environment/environment/setup-environment.sh [options]
 
 Single-command local setup and verification for a Conda environment declared
-in bootstrap/environment/<name>.yml.
+in bootstrap/environment/environment/environment.yml.
 
 Options:
-  --env <name>   Environment name (default: environment-default)
+  --env <name>   Environment name (default: environment)
   --recreate     Remove existing environment and create cleanly from YAML
   --skip-tests   Skip standalone validation scripts and pytest
   --dry-run      Print planned steps without making changes
@@ -74,8 +75,8 @@ while [ "$#" -gt 0 ]; do
 done
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
-YAML_FILE="${SCRIPT_DIR}/${ENV_NAME}.yml"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/../../.." && pwd)"
+YAML_FILE="${SCRIPT_DIR}/environment.yml"
 
 if [ ! -f "${YAML_FILE}" ]; then
   printf 'Error: environment YAML not found: %s\n' "${YAML_FILE}" >&2
@@ -185,14 +186,14 @@ if [ "${DRY_RUN}" -eq 1 ]; then
   printf '[PLAN] %d. Run install-gpu-tools.sh (exits 0 on CPU-only hosts)\n' "${step}"
   step=$((step + 1))
   printf '[PLAN] %d. Verify Python 3.12.16, mpmath gmpy backend' "${step}"
-  if [ "${ENV_NAME}" = "environment-default" ]; then
+  if [ "${ENV_NAME}" = "environment" ]; then
     printf ', Pillow 12.3.0, and SageMath 10.10\n'
   else
     printf '\n'
   fi
-  if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment-default" ]; then
+  if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment" ]; then
     step=$((step + 1))
-    printf '[PLAN] %d. Run standalone validation scripts and pytest -v -rs bootstrap/\n' "${step}"
+    printf '[PLAN] %d. Run standalone validation scripts and pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests\n' "${step}"
   fi
   step=$((step + 1))
   printf '[PLAN] %d. Report environment disk footprint (du -sh)\n' "${step}"
@@ -220,13 +221,13 @@ else
 fi
 
 printf '\n=== Step 3: Checking environment names and smoke test ===\n'
-CONDA_BIN="${CONDA_CMD}" bash "${SCRIPT_DIR}/sync-conda-environments.sh"
+CONDA_BIN="${CONDA_CMD}" bash "${SCRIPT_DIR}/../sync-conda-environments.sh"
 
 printf '\n=== Step 4: Checking optional GPU tools ===\n'
-bash "${SCRIPT_DIR}/install-gpu-tools.sh"
+bash "${SCRIPT_DIR}/../environment-cuda/install-gpu-tools.sh"
 
 printf '\n=== Step 5: Verifying runtime packages in `%s` ===\n' "${ENV_NAME}"
-if [ "${ENV_NAME}" = "environment-default" ]; then
+if [ "${ENV_NAME}" = "environment" ]; then
   "${CONDA_CMD}" run -n "${ENV_NAME}" sage --version
   "${CONDA_CMD}" run -n "${ENV_NAME}" python - <<'PY'
 import sys
@@ -260,13 +261,13 @@ print(f"[OK] Python {py_ver} | mpmath {mpmath.__version__} ({mp_backend})")
 PY
 fi
 
-if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment-default" ]; then
+if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment" ]; then
   printf '\n=== Step 6: Running standalone validation scripts and pytest ===\n'
   (
     cd "${REPO_ROOT}"
     "${CONDA_CMD}" run -n "${ENV_NAME}" python bootstrap/validation/artifacts/kms_landau_check.py > /dev/null
     "${CONDA_CMD}" run -n "${ENV_NAME}" python bootstrap/validation/artifacts/euler_vs_virasoro_check.py > /dev/null
-    "${CONDA_CMD}" run -n "${ENV_NAME}" pytest -v -rs bootstrap/
+    "${CONDA_CMD}" run -n "${ENV_NAME}" pytest -v -rs bootstrap/environment/environment/tests bootstrap/validation/tests
   )
 fi
 

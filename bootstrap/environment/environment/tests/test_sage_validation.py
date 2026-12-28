@@ -1,5 +1,5 @@
 """
-SageMath capability validation tests inside bootstrap/environment/tests/:
+SageMath capability validation tests inside bootstrap/environment/environment/tests/:
   1. Basic SageMath runtime smoke test (version, PowerSeriesRing, qexp_eta).
   2. Algebraic verification of SL(2, Z) and the theta subgroup Gamma_theta = <S, T^2>.
   3. Exact Z[[t]] (t = q^(1/2)) expansions of the Dedekind eta quotient chi_NS and

@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
 # Synchronize local Conda environment names with the `name:` fields declared
-# in bootstrap/environment/*.yml.
+# in bootstrap/environment/*/environment.yml.
 #
 # Defaults to dry-run mode (no changes made). Pass --apply to execute
 # `conda rename` for any detected legacy environment names.
 # This script never deletes or recreates environments.
+#
+# Optional environments (`environment-cuda`, `environment-metal`) that are not
+# installed locally are reported as skipped instead of failing, so the script
+# exits 0 on hosts and CI runners where they are absent.
 
 set -euo pipefail
 
@@ -14,7 +18,7 @@ usage() {
   cat <<'USAGE'
 Usage: bootstrap/environment/sync-conda-environments.sh [--apply] [-h|--help]
 
-Synchronize local Conda environment names against bootstrap/environment/*.yml.
+Synchronize local Conda environment names against bootstrap/environment/*/environment.yml.
 By default runs in dry-run mode and only reports planned renames and missing
 environments.
 
@@ -107,7 +111,7 @@ read_yaml_name() {
 YAML_FILES=()
 while IFS= read -r f; do
   [ -n "${f}" ] && YAML_FILES+=("${f}")
-done < <(find "${ENV_DIR}" -maxdepth 1 -type f \( -name '*.yml' -o -name '*.yaml' \) | LC_ALL=C sort)
+done < <(find "${ENV_DIR}" -maxdepth 2 -type f \( -name '*.yml' -o -name '*.yaml' \) | LC_ALL=C sort)
 
 if [ "${#YAML_FILES[@]}" -eq 0 ]; then
   printf 'No YAML files found in %s\n' "${ENV_DIR}"
@@ -153,11 +157,20 @@ in_list() {
   return 1
 }
 
+# Optional environments may legitimately be absent (for example on CPU-only
+# hosts and in GitHub Actions CI); a missing optional environment is skipped.
+is_optional_env() {
+  case "$1" in
+    environment-cuda|environment-metal) return 0 ;;
+    *) return 1 ;;
+  esac
+}
+
 # Return candidate legacy local names for a given YAML target name.
 legacy_candidates_for() {
   local target="$1"
   case "${target}" in
-    environment-default)
+    environment)
       printf '%s\n' "embeddings-default" "embeddings"
       ;;
     environment-cuda)
@@ -184,6 +197,7 @@ COUNT_OK=0
 COUNT_RENAME=0
 COUNT_RENAMED=0
 COUNT_MISSING=0
+COUNT_OPTIONAL_MISSING=0
 COUNT_INVALID=0
 PENDING_RENAME_TARGETS=()
 
@@ -231,6 +245,10 @@ for yml in "${YAML_FILES[@]}"; do
       COUNT_RENAME=$((COUNT_RENAME + 1))
       PENDING_RENAME_TARGETS+=("${target_name}")
     fi
+  elif is_optional_env "${target_name}"; then
+    printf '[SKIP]    %s -> optional `%s` not found locally\n' "${rel_path}" "${target_name}"
+    printf '          optional; create when needed with: conda env create -f %s\n' "${rel_path}"
+    COUNT_OPTIONAL_MISSING=$((COUNT_OPTIONAL_MISSING + 1))
   else
     printf '[MISSING] %s -> `%s` not found locally\n' "${rel_path}" "${target_name}"
     printf '          create with: conda env create -f %s\n' "${rel_path}"
@@ -246,6 +264,9 @@ else
   printf '  Pending rename:  %d\n' "${COUNT_RENAME}"
 fi
 printf '  Missing:         %d\n' "${COUNT_MISSING}"
+if [ "${COUNT_OPTIONAL_MISSING}" -gt 0 ]; then
+  printf '  Optional absent: %d\n' "${COUNT_OPTIONAL_MISSING}"
+fi
 if [ "${COUNT_INVALID}" -gt 0 ]; then
   printf '  Skipped invalid: %d\n' "${COUNT_INVALID}"
 fi
@@ -282,6 +303,9 @@ for yml in "${YAML_FILES[@]}"; do
     fi
   elif [ "${APPLY}" -eq 0 ] && [ "${#PENDING_RENAME_TARGETS[@]}" -gt 0 ] && in_list "${target_name}" "${PENDING_RENAME_TARGETS[@]}"; then
     printf '[SKIP] %-22s pending rename (dry-run; re-run with --apply to verify)\n' "${target_name}"
+    SMOKE_SKIP=$((SMOKE_SKIP + 1))
+  elif is_optional_env "${target_name}"; then
+    printf '[SKIP] %-22s optional environment not installed locally\n' "${target_name}"
     SMOKE_SKIP=$((SMOKE_SKIP + 1))
   else
     printf '[FAIL] %-22s not found in `conda env list`\n' "${target_name}"

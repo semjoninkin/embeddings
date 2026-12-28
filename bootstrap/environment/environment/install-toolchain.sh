@@ -2,8 +2,8 @@
 # Install native C/C++/Fortran/CMake/Ninja build toolchain on Debian hosts.
 #
 # Usage:
-#   ./bootstrap/environment/install-toolchain.sh --dry-run   # Preview only
-#   ./bootstrap/environment/install-toolchain.sh             # Install via sudo apt-get
+#   ./bootstrap/environment/environment/install-toolchain.sh --dry-run   # Preview only
+#   ./bootstrap/environment/environment/install-toolchain.sh             # Install via sudo apt-get
 
 set -euo pipefail
 
@@ -11,7 +11,7 @@ DRY_RUN=0
 
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/environment/install-toolchain.sh [--dry-run] [-h|--help]
+Usage: bootstrap/environment/environment/install-toolchain.sh [--dry-run] [-h|--help]
 
 Install the native system build toolchain via apt on Debian:
   gcc, g++, clang, gfortran, cmake, make, pkg-config, ninja-build

@@ -13,6 +13,8 @@ jobs:
   bootstrap-tests:
     name: Bootstrap Tests (50-digit mpmath)
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults:
       run:
         shell: bash -el {0}
@@ -20,10 +22,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Set up Conda environment from environment-default.yml
+      - name: Set up Conda environment from environment/environment.yml
         uses: mamba-org/setup-micromamba@v3
         with:
-          environment-file: bootstrap/environment/environment-default.yml
+          environment-file: bootstrap/environment/environment/environment.yml
           cache-environment: true
 
       - name: Verify system build toolchain
@@ -39,10 +41,10 @@ jobs:
           done
 
       - name: Verify optional GPU tools
-        run: bash bootstrap/environment/install-gpu-tools.sh
+        run: bash bootstrap/environment/environment-cuda/install-gpu-tools.sh
 
       - name: Verify setup-environment.sh dry-run
-        run: bash bootstrap/environment/setup-environment.sh --dry-run --recreate
+        run: bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate
 
       - name: Verify Python, mpmath, Pillow, and SageMath
         run: |
@@ -74,7 +76,7 @@ jobs:
         id: pytest
         run: |
           set +e
-          pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/ | tee pytest-output.txt
+          pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/environment/environment/tests bootstrap/validation/tests | tee pytest-output.txt
           status=${PIPESTATUS[0]}
           echo "exit_code=$status" >> "$GITHUB_OUTPUT"
           exit $status
@@ -132,3 +134,66 @@ jobs:
           name: bootstrap-junit-report
           path: bootstrap-junit.xml
           if-no-files-found: warn
+
+  docker-validation:
+    name: Docker Image Build & Test (environment)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4.4.1
+
+      - name: Build CPU Docker image from environment/environment.yml
+        uses: docker/build-push-action@v7.4.0
+        with:
+          context: .
+          file: bootstrap/environment/environment/Dockerfile
+          tags: embeddings-env:ci
+          load: true
+          push: false
+          provenance: false
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Show built image size
+        run: docker images embeddings-env:ci
+
+      - name: Run bootstrap pytest suite inside container
+        run: |
+          set -euo pipefail
+          docker run --rm embeddings-env:ci
+
+      - name: Scan built image for secrets with TruffleHog
+        run: |
+          set -euo pipefail
+          docker run --rm \
+            -v /var/run/docker.sock:/var/run/docker.sock \
+            ghcr.io/trufflesecurity/trufflehog:3.101.0 \
+            docker --image docker://embeddings-env:ci \
+            --results=verified \
+            --fail \
+            --fail-on-scan-errors \
+            --no-update
+
+      - name: Log in to GitHub Container Registry
+        if: github.event_name == 'push'
+        uses: docker/login-action@v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Tag and push tested image to GHCR
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          image="ghcr.io/semjoninkin/embeddings"
+          docker tag embeddings-env:ci "${image}:${GITHUB_SHA}"
+          docker tag embeddings-env:ci "${image}:latest"
+          docker push "${image}:${GITHUB_SHA}"
+          docker push "${image}:latest"
