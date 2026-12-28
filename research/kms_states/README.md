@@ -34,7 +34,7 @@ Each source page is kept as a single file. The text is a complete translation: n
 
 ## Virasoro and von Neumann algebras
 
-The notes on the Virasoro algebra and on KMS states of Landau levels and the Virasoro character are kept in [`../algebras/`](../algebras/README.md): [`virasoro_algebras.md`](../algebras/virasoro_algebras.md) (`[022]`), [`kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md) (`[027]`) and [`euler_vs_virasoro_check.md`](../algebras/euler_vs_virasoro_check.md) (`[028]`).
+The notes on the Virasoro algebra and on KMS states of Landau levels and the Virasoro character are kept in [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md): [`virasoro_algebras.md`](../../bootstrap/validation/virasoro_algebras.md) (`[022]`), [`kms_character_check.md`](../../bootstrap/validation/kms_character_check.md) (`[027]`) and [`euler_vs_virasoro_check.md`](../../bootstrap/validation/euler_vs_virasoro_check.md) (`[028]`).
 
 ## Bridge experiments
 
@@ -44,10 +44,10 @@ KMS states also appear in the bridge experiments; see the [bridges table of cont
 
 Other Notion pages outside `[002] research` concern KMS states and have not yet been transferred:
 
-- `[027]` KMS states: Landau levels and Virasoro — migrated to [`../algebras/kms_landau_levels_virasoro.md`](../algebras/kms_landau_levels_virasoro.md)
+- `[027]` KMS states: Landau levels and Virasoro — migrated to [`../../bootstrap/validation/kms_character_check.md`](../../bootstrap/validation/kms_character_check.md)
 - `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis — migrated to [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md)
-- `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — migrated to [`../../bridges/root_to_zero/pre_root_hofstadter_kms.md`](../../bridges/root_to_zero/pre_root_hofstadter_kms.md)
-- `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS — migrated to [`../../bridges/root_to_zero/root_for_bridges.md`](../../bridges/root_to_zero/root_for_bridges.md)
+- `[042]` Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — migrated to [`../../bootstrap/seed/seed_1/hofstadter_kms.md`](../../bootstrap/seed/hofstadter/hofstadter_kms.md)
+- `[043]` Root for Bridges: Flat Bands and Fractional Hall States via KMS — migrated to [`../../bootstrap/seed/index.md`](../../bootstrap/seed/seed.md)
 
 Inside `[002] research`, “[Motive as a process](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md)” (`41490e85`) mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is kept separately in [`../homotopy_theory/motivic_homotopy_theory/`](../homotopy_theory/motivic_homotopy_theory/README.md).
 

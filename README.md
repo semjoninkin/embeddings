@@ -1,12 +1,12 @@
 # embeddings
 
-Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat Bands and Fractional Hall States via KMS](bridges/root_to_zero/root_for_bridges.md)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
+Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat Bands and Fractional Hall States via KMS](./bootstrap/seed/seed.md)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
 
 Division of roles: **GitHub** stores everything — code, run logs, diagrams, and page texts; **Notion** is the showcase with hypotheses and results.
 
 ## Structure rule
 
-- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes copied from Notion, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). Apart from `bridges/` and `research/`, the root contains only `README.md`, `LICENSE`, `requirements.txt` and `.gitignore`.
+- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes copied from Notion, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). Apart from `bridges/`, `research/`, and `bootstrap/`, the root contains `README.md`, `ACKNOWLEDGEMENTS.md`, `LICENSE`, `.gitignore`, `.dockerignore`, `.github/`, and `experiments/`.
 - Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `bridges/J/`; `GG` — in `bridges/G/`, `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
@@ -60,8 +60,6 @@ Division of roles: **GitHub** stores everything — code, run logs, diagrams, an
 ```
 embeddings/
 └── bridges/
-    ├── root_to_zero/              Root for Bridges (`[043]`) and Pre-Root (`[042]`)
-    ├── zero_to_A/                 Pre-Bridge 0 (`[041]`), transition to Bridge A
     ├── A/                     Bridge A
     ├── B/                     Bridge B
     ├── C/                     Bridge C
@@ -141,11 +139,43 @@ Each folder contains a `README.md` and text copies of the corresponding Notion p
 
 ## Installation and running
 
-`
-pip install -r requirements.txt
-`
+Create the pinned Conda environment from [`bootstrap/environment/environment/environment.yml`](./bootstrap/environment/environment/environment.yml) using `mamba`, `micromamba`, or `conda` (`conda-forge`, Python `3.12.16`):
 
-Dependencies: numpy, scipy, matplotlib; for `bridges/J/JXZ_FAIL/JXZ1_FAIL/` additionally mpmath.
+```bash
+mamba env create -f bootstrap/environment/environment/environment.yml
+# or: micromamba create -f bootstrap/environment/environment/environment.yml
+# or: conda env create -f bootstrap/environment/environment/environment.yml
+```
+
+`bootstrap/environment/environment/` is the CPU base environment and is always used. Choose the variant by hardware:
+
+| Target hardware | Folders to use |
+| --- | --- |
+| CPU only | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) |
+| NVIDIA CUDA GPU (Linux) | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) plus [`bootstrap/environment/environment-cuda/`](./bootstrap/environment/environment-cuda/) |
+| Apple Silicon / Metal GPU (macOS) | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) plus [`bootstrap/environment/environment-metal/`](./bootstrap/environment/environment-metal/) |
+
+Set up and verify the CPU environment in one command:
+
+```bash
+bash bootstrap/environment/environment/setup-environment.sh --recreate
+```
+
+Build and run the CPU Docker image (its default command runs the 20-test bootstrap suite: 14 tests in `bootstrap/environment/environment/tests` and 6 tests in `bootstrap/validation/tests`):
+
+```bash
+docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env .
+docker run --rm embeddings-env
+```
+
+Build and run the CUDA Docker image on an NVIDIA GPU host with the NVIDIA Container Toolkit:
+
+```bash
+docker build -f bootstrap/environment/environment-cuda/Dockerfile -t embeddings-env-cuda .
+docker run --rm --gpus all embeddings-env-cuda
+```
+
+See [`bootstrap/environment/README.md`](./bootstrap/environment/README.md) for the full pinned dependency list, setup commands, Docker images, and CI setup.
 
 During the transfer of all bridges, no calculation was rerun.
 

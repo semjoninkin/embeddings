@@ -1,6 +1,6 @@
 """
 Second check: Euler versus Virasoro (c = 1/2 free NS fermion character)
-Two genuinely independent computations at 30-digit precision (mpmath):
+Two genuinely independent computations at 50-digit precision (mp.dps = 65 internal):
   1) Landau-level KMS grand canonical partition function:
      chi_Landau(tau) = q^(-1/48) * prod_{n=0}^{N_max} (1 + q^(n + 1/2)),
      with Fourier coefficients via Pauli occupation numbers (0/1 per level E_n = n + 1/2).
@@ -12,7 +12,7 @@ Two genuinely independent computations at 30-digit precision (mpmath):
 """
 import mpmath as mp
 
-mp.mp.dps = 35  # 35 internal digits, print 30 digits
+WORKING_DPS = 65
 
 
 def chi_landau(beta, n_max=300):
@@ -25,7 +25,7 @@ def chi_landau(beta, n_max=300):
     return (q ** (mp.mpf(-1) / 48)) * prod_val
 
 
-def euler_phi(q, k_max=400):
+def euler_phi(q, k_max=500):
     """Euler function phi(q) = prod_{k=1}^{k_max} (1 - q^k)."""
     res = mp.mpf(1)
     qk = q
@@ -35,7 +35,7 @@ def euler_phi(q, k_max=400):
     return res
 
 
-def chi_euler(beta, k_max=400):
+def chi_euler(beta, k_max=500):
     """Free NS fermion character via Euler infinite product phi(q)^2 / (phi(q^(1/2)) * phi(q^2))."""
     tau = mp.mpc(0, beta) / (2 * mp.pi)
     q = mp.exp(2 * mp.pi * 1j * tau)
@@ -120,36 +120,41 @@ def fourier_coeffs_euler(max_q_power=20):
     return series_mul(num, series_inv(den, M), M)
 
 
+def main():
+    with mp.workdps(WORKING_DPS):
+        print("=== 1 & 2. Numerical comparison at beta = 1 (50 digits) ===")
+        beta = mp.mpf(1)
+        val_landau = mp.re(chi_landau(beta))
+        val_euler = mp.re(chi_euler(beta))
+        diff_val = abs(val_landau - val_euler)
+        print(f"chi_Landau(beta=1) = {mp.nstr(val_landau, 50)}")
+        print(f"chi_Euler (beta=1) = {mp.nstr(val_euler, 50)}")
+        print(f"|diff|             = {mp.nstr(diff_val, 6)}")
+
+        print("\n=== 3. Fourier (q-series) coefficients up to q^20 (m = 0..40 in q^(m/2)) ===")
+        c_landau = fourier_coeffs_landau(20)
+        c_euler = fourier_coeffs_euler(20)
+        max_coeff_diff = max(abs(a - b) for a, b in zip(c_landau, c_euler))
+        for m in range(0, 41, 2):
+            q_pow = m // 2
+            print(
+                f"q^{q_pow:2d}: Landau={int(mp.nint(c_landau[m])):6d}, "
+                f"Euler={int(mp.nint(c_euler[m])):6d}, diff={mp.nstr(abs(c_landau[m]-c_euler[m]), 6)}"
+            )
+        print(f"Max |c_Landau - c_Euler| across all 41 terms (q^0 .. q^20): {mp.nstr(max_coeff_diff, 6)}")
+
+        print("\n=== 4. S-invariance (tau -> -1/tau, i.e. beta -> 4*pi^2/beta) ===")
+        for b in [mp.mpf(1), mp.mpf(2), mp.mpf(4), 2 * mp.pi]:
+            b_dual = 4 * (mp.pi ** 2) / b
+            l1, l2 = mp.re(chi_landau(b)), mp.re(chi_landau(b_dual))
+            e1, e2 = mp.re(chi_euler(b)), mp.re(chi_euler(b_dual))
+            print(
+                f"beta={mp.nstr(b, 6)}: "
+                f"|L(tau)-L(-1/tau)|={mp.nstr(abs(l1-l2), 6)}, "
+                f"|E(tau)-E(-1/tau)|={mp.nstr(abs(e1-e2), 6)}, "
+                f"|L(tau)-E(tau)|={mp.nstr(abs(l1-e1), 6)}"
+            )
+
+
 if __name__ == "__main__":
-    print("=== 1 & 2. Numerical comparison at beta = 1 (30 digits) ===")
-    beta = mp.mpf(1)
-    val_landau = mp.re(chi_landau(beta))
-    val_euler = mp.re(chi_euler(beta))
-    diff_val = abs(val_landau - val_euler)
-    print(f"chi_Landau(beta=1) = {mp.nstr(val_landau, 30)}")
-    print(f"chi_Euler (beta=1) = {mp.nstr(val_euler, 30)}")
-    print(f"|diff|             = {mp.nstr(diff_val, 6)}")
-
-    print("\n=== 3. Fourier (q-series) coefficients up to q^20 (m = 0..40 in q^(m/2)) ===")
-    c_landau = fourier_coeffs_landau(20)
-    c_euler = fourier_coeffs_euler(20)
-    max_coeff_diff = max(abs(a - b) for a, b in zip(c_landau, c_euler))
-    for m in range(0, 41, 2):
-        q_pow = m // 2
-        print(
-            f"q^{q_pow:2d}: Landau={int(mp.nint(c_landau[m])):6d}, "
-            f"Euler={mp.nstr(c_euler[m], 30)}, diff={mp.nstr(abs(c_landau[m]-c_euler[m]), 6)}"
-        )
-    print(f"Max |c_Landau - c_Euler| across all 41 terms (q^0 .. q^20): {mp.nstr(max_coeff_diff, 6)}")
-
-    print("\n=== 4. S-invariance (tau -> -1/tau, i.e. beta -> 4*pi^2/beta) ===")
-    for b in [mp.mpf(1), mp.mpf(2), mp.mpf(4), 2 * mp.pi]:
-        b_dual = 4 * (mp.pi ** 2) / b
-        l1, l2 = mp.re(chi_landau(b)), mp.re(chi_landau(b_dual))
-        e1, e2 = mp.re(chi_euler(b)), mp.re(chi_euler(b_dual))
-        print(
-            f"beta={mp.nstr(b, 6)}: "
-            f"|L(tau)-L(-1/tau)|={mp.nstr(abs(l1-l2), 6)}, "
-            f"|E(tau)-E(-1/tau)|={mp.nstr(abs(e1-e2), 6)}, "
-            f"|L(tau)-E(tau)|={mp.nstr(abs(l1-e1), 6)}"
-        )
+    main()
