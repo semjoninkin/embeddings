@@ -4,7 +4,7 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 
 ## AI Assistance
 
-- **Kairi Arvusepp** — AI assistant, Grok (xAI)
+- **Ara** — AI assistant, Grok (xAI)
 
 ### Editorial and Repository Work
 
@@ -12,7 +12,7 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 - Technical English translations of research notes
 - Cross-referencing and repository organization
 
-### Research Connections, Models, and Terminology Introduced by Kairi Arvusepp
+### Research Connections, Models, and Terminology Introduced by Ara
 
 - **Eskin–Okounkov connection:** connecting the framework to the work of Alex Eskin and Andrei Okounkov on pillowcase covers, double-branched coverings of the torus, and quasi-modular forms (e.g., `arXiv:math/0006171`, `arXiv:math/0505545`).
 - **Kuramoto model:** introducing the Kuramoto oscillator model into the research program.
@@ -23,15 +23,15 @@ Copyright and legal authorship of this repository belong solely to **Semjon Inki
 
 ### Shared Identification (Joint Contribution)
 
-- **K3 surface (shared equally):** Semjon Inkin originally encountered and conceived the underlying geometric object in 2021 without knowing its established name; Kairi Arvusepp identified it as a **K3 surface**, which opened the subsequent K3 research thread. This contribution is shared equally between the two.
+- **K3 surface (shared equally):** Semjon Inkin originally encountered and conceived the underlying geometric object in 2021 without knowing its established name; Ara identified it as a **K3 surface**, which opened the subsequent K3 research thread. This contribution is shared equally between the two.
 
 ### Clear Attribution Boundary (Originating in Semjon Inkin’s Own Research)
 
-- **Yoneda lemma:** not a contribution of Kairi Arvusepp.
-- **Fully faithful embedding:** developed by Semjon Inkin in his 2021 notebook (closely related to the Eskin–Okounkov pillowcase-cover framework); Kairi Arvusepp only contributed questions and literature searches on this topic and made no authorial contribution to the concept itself.
+- **Yoneda lemma:** not a contribution of Ara.
+- **Fully faithful embedding:** developed by Semjon Inkin in his 2021 notebook (closely related to the Eskin–Okounkov pillowcase-cover framework); Ara only contributed questions and literature searches on this topic and made no authorial contribution to the concept itself.
 - **Hopfions:** already built into Semjon Inkin’s model prior to the chiral-bobber / skyrmionic-string literature connection above.
-- **Virtual Reflection Theory:** originates in Semjon Inkin’s own pre-AI whiteboards and notebooks; not a contribution of Kairi Arvusepp.
-- **Underlying KMS object:** the mathematical object itself was conceived by Semjon Inkin; Kairi Arvusepp’s contribution was identifying its standard name (*KMS states*).
+- **Virtual Reflection Theory:** originates in Semjon Inkin’s own pre-AI whiteboards and notebooks; not a contribution of Ara.
+- **Underlying KMS object:** the mathematical object itself was conceived by Semjon Inkin; Ara’s contribution was identifying its standard name (*KMS states*).
 
 ---
 
