@@ -14,8 +14,7 @@ Automated test suite for `bootstrap/validation`, verifying the `c = 1/2` free NS
     1. Independent numerical agreement `|χ_Landau(β) − χ_Euler(β)| < 10⁻⁵⁰` for `β ∈ {1, 2, 4, 2π}`, where `χ_Euler` uses `q^{-1/48} φ(q)² / (φ(q^{1/2}) φ(q²))`.
     2. Exact agreement of all 41 `q`-series coefficients (`q^{m/2}`, `m = 0..40`, up to `q²⁰`) between Pauli-occupation dynamic programming and Euler's pentagonal number theorem (`max diff < 10⁻⁵⁰`, exact integers).
     3. Independent `S`-invariance (`β → 4π²/β`) of both `χ_Landau` and `χ_Euler` for `β ∈ {1, 2, 4, 2π}` (`err < 10⁻⁵⁰`).
-- **Pending Sage (`skipped` — visible, non-blocking):**
-  - `test_sage_pending.py`: explicit stub marked `SKIPPED` with reason `pending Sage`, reserved for an independent symbolic and modular-form cross-check in SageMath (Dedekind eta / `q`-expansion / `SL(2, ℤ)`). It stays visible in the test report (`pytest -rs`) so it is not forgotten, without blocking the mandatory 50-digit `mpmath` suite.
+- **SageMath symbolic / modular checks:** the 3 SageMath validation tests live in [`../../environment/environment/tests/test_sage_validation.py`](../../environment/environment/tests/test_sage_validation.py) (runtime smoke, `SL(2, ℤ)` and the theta subgroup, and the eta quotient and theta series up to `q²⁰`). They are part of the 14 tests in `bootstrap/environment/environment/tests`, not of this folder.
 
 ## How to run
 
