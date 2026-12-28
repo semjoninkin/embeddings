@@ -229,7 +229,7 @@ bash "${SCRIPT_DIR}/../environment-cuda/install-gpu-tools.sh"
 printf '\n=== Step 5: Verifying runtime packages in `%s` ===\n' "${ENV_NAME}"
 if [ "${ENV_NAME}" = "environment" ]; then
   "${CONDA_CMD}" run -n "${ENV_NAME}" sage --version
-  "${CONDA_CMD}" run -n "${ENV_NAME}" python - <<'PY'
+  "${CONDA_CMD}" run -n "${ENV_NAME}" python -c '
 import sys
 import PIL
 import mpmath
@@ -246,9 +246,9 @@ assert pil_ver == "12.3.0", f"Expected Pillow 12.3.0, got {pil_ver}"
 assert "10.10" in sage_ver, f"Expected SageMath 10.10, got {sage_ver}"
 
 print(f"[OK] Python {py_ver} | mpmath {mpmath.__version__} ({mp_backend}) | Pillow {pil_ver} | {sage_ver}")
-PY
+'
 else
-  "${CONDA_CMD}" run -n "${ENV_NAME}" python - <<'PY'
+  "${CONDA_CMD}" run -n "${ENV_NAME}" python -c '
 import sys
 import mpmath
 
@@ -258,7 +258,7 @@ mp_backend = mpmath.libmp.BACKEND
 assert py_ver == "3.12.16", f"Expected Python 3.12.16, got {py_ver}"
 assert mp_backend == "gmpy", f"Expected mpmath gmpy backend, got {mp_backend}"
 print(f"[OK] Python {py_ver} | mpmath {mpmath.__version__} ({mp_backend})")
-PY
+'
 fi
 
 if [ "${SKIP_TESTS}" -eq 0 ] && [ "${ENV_NAME}" = "environment" ]; then
