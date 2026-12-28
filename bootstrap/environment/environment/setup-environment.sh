@@ -234,18 +234,19 @@ import sys
 import PIL
 import mpmath
 import sage.all
+import sage.version
 
 py_ver = sys.version.split()[0]
 pil_ver = PIL.__version__
 mp_backend = mpmath.libmp.BACKEND
-sage_ver = sage.all.version()
+sage_ver = sage.version.version
 
 assert py_ver == "3.12.16", f"Expected Python 3.12.16, got {py_ver}"
 assert mp_backend == "gmpy", f"Expected mpmath gmpy backend, got {mp_backend}"
 assert pil_ver == "12.3.0", f"Expected Pillow 12.3.0, got {pil_ver}"
-assert "10.10" in sage_ver, f"Expected SageMath 10.10, got {sage_ver}"
+assert sage_ver == "10.10", f"Expected SageMath 10.10, got {sage_ver}"
 
-print(f"[OK] Python {py_ver} | mpmath {mpmath.__version__} ({mp_backend}) | Pillow {pil_ver} | {sage_ver}")
+print(f"[OK] Python {py_ver} | mpmath {mpmath.__version__} ({mp_backend}) | Pillow {pil_ver} | SageMath {sage_ver}")
 '
 else
   "${CONDA_CMD}" run -n "${ENV_NAME}" python -c '
