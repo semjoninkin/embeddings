@@ -7,8 +7,8 @@
 #   bash bootstrap/environment/environment/setup-environment.sh [options]
 #
 # Options:
-#   --env <name>   Conda environment name to create or update from the
-#                  environment.yml next to this script (default: environment)
+#   --env <name>   Conda environment name to create or update from
+#                  bootstrap/environment/<name>/environment.yml (default: environment)
 #   --recreate     Remove any existing environment with that name and recreate
 #                  it cleanly from YAML (recommended after pin or solver changes)
 #   --skip-tests   Skip standalone validation scripts and pytest
@@ -27,7 +27,7 @@ usage() {
 Usage: bootstrap/environment/environment/setup-environment.sh [options]
 
 Single-command local setup and verification for a Conda environment declared
-in bootstrap/environment/environment/environment.yml.
+in bootstrap/environment/<name>/environment.yml.
 
 Options:
   --env <name>   Environment name (default: environment)
@@ -75,8 +75,9 @@ while [ "$#" -gt 0 ]; do
 done
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+ENV_BASE_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/../../.." && pwd)"
-YAML_FILE="${SCRIPT_DIR}/environment.yml"
+YAML_FILE="${ENV_BASE_DIR}/${ENV_NAME}/environment.yml"
 
 if [ ! -f "${YAML_FILE}" ]; then
   printf 'Error: environment YAML not found: %s\n' "${YAML_FILE}" >&2

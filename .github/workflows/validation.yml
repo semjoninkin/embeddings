@@ -44,7 +44,9 @@ jobs:
         run: bash bootstrap/environment/environment-cuda/install-gpu-tools.sh
 
       - name: Verify setup-environment.sh dry-run
-        run: bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate
+        run: |
+          bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate
+          bash bootstrap/environment/environment/setup-environment.sh --env environment-cuda --dry-run --recreate
 
       - name: Verify Python, mpmath, Pillow, and SageMath
         run: |
