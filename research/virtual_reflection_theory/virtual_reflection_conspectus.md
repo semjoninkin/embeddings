@@ -1,7 +1,7 @@
 # Virtual Reflection — Conspectus
 
 >
-> **Origin.** The conspectus originates from pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
+> **Origin.** The conspectus originates from early whiteboards and notebooks: it was assembled from 17 handwritten sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >
 > **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
 >
