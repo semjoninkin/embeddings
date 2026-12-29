@@ -1,6 +1,6 @@
 # Bridge GG7 — 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb
 
-**Location note:** this folder is `Bridge GGX1` (formerly `G/GG/GG7_FAIL/`), inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run (commit `9e81e09`) is preserved: the Python script, run log, and PNG figures are byte-identical; only relative Markdown links were adjusted for the new depth.
+**Location:** this folder is `Bridge GGX1`, inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run (commit `9e81e09`) is preserved: the Python script, run log, and PNG figures are unchanged from that run.
 
 **Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`; `bfs_vs_dist_edge_mismatch = 6`, while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e-14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4: numerical signals present but not accepted as evidence because the geometry gate failed. Block 4b DIAGNOSTIC: `lattice rows inside an EHT |beta_2| band: 4 of 24 defined`; isolated reference `|beta_2| = 1.00000`.
 

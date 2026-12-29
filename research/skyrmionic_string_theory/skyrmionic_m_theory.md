@@ -220,7 +220,7 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 - [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces; [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface, section 8 on the Plebański complex.
 - [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton.
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels.
-- [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
-- [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
-- [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
-- [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).
+- [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) — see [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
+- [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md) — see [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
+- [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — see [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
+- [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — see [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).

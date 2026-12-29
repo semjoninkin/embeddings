@@ -16,6 +16,6 @@
 - `GG5_PARTIAL/` — rotating Kerr analogue (PARTIAL (formal 13/13 checks passed, tagged `PARTIAL` for inherited `GG3`/`GG4` UV bulk entanglement dominance and `GG6` bare `|beta_2| = 1.0` gap))
 - `GG6_PARTIAL/` — empirical EHT benchmark (`M87*` and `Sgr A*`, PARTIAL: bare `|β_2| = 1.0` gap `4.2–14.3×`, shadow non-unique vs GR)
 - `GGX/` — sub-branch for the 3D bobber lattice ([`GGX/README.md`](GGX/README.md))
-  - `GGX/GGX1_FAIL/` — formerly `GG7_FAIL/`: 3D bobber lattice (commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; script, log, and figures preserved byte-identical)
-  - `GGX/GGX2/` — formerly `GG7.1/`: clean fix skeleton for `GGX1` (**NOT run yet**)
+  - `GGX/GGX1_FAIL/` — `GG7`: 3D bobber lattice (commit `9e81e09`, FAIL: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6`; script, log, and figures preserved byte-identical)
+  - `GGX/GGX2/` — `GG7.1`: clean fix skeleton for `GGX1` (**NOT run yet**)
 - `GG8/` — synthesis stub (preserved untouched)

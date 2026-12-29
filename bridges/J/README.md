@@ -2,7 +2,7 @@
 
 The first stage of the chain **J/ → JX/ → JXY/**. Zero fitting parameters, B_ext = 0.
 
-Files of stage J1 (now in the subfolder `J1/`):
+Files of stage J1 (in the subfolder `J1/`):
 - `k3_bridge_j_magic_angle.py` — script of stage J1. Imports the lattice/monodromy helper from the local folder. Differences from the source: only the repo-relative `sys.path` and output to this folder.
 - `bridge_j_magic_angle_run.txt` — run log.
 - `bridge_j_magic_angle.png` — main 4-panel diagnostics.

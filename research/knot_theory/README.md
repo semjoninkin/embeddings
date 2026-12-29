@@ -6,7 +6,7 @@ Research section dedicated to knot theory, link invariants, braids, and their co
 
 - [`virtual_knot_theory/`](./virtual_knot_theory/README.md) — Louis Kauffman’s virtual knot theory, virtual crossings, and bracket/smoothing structures.
 
-- [`topological_braiding/`](./topological_braiding/README.md) — topological braiding and non-Hermitian exceptional points (formerly `research/exceptional_points/`).
+- [`topological_braiding/`](./topological_braiding/README.md) — topological braiding and non-Hermitian exceptional points.
 
 ## Cross-links in this repository
 

@@ -6,11 +6,11 @@ This folder is a reserved, developing section for **Virtual Reflection Theory**,
 
 ## Current mentions in research/
 
-The existing mentions of virtual reflections stay where they are; no files have been moved or copied. They currently appear in:
+Mentions of virtual reflections appear in:
 
 - [`../skyrmionic_string_theory/brane_structure/d4_ns5_brane_configuration.md`](../skyrmionic_string_theory/brane_structure/d4_ns5_brane_configuration.md) — the unverified hypothesis on the D4–NS5 brane configuration: minimal surfaces stretched between the D4-branes and NS5-branes are described as virtual reflections. See also [`../skyrmionic_string_theory/brane_structure/README.md`](../skyrmionic_string_theory/brane_structure/README.md).
 - [`../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — section 7, “Own scheme (unverified)”: virtual reflections as chains of mirrors, with the refraction angle equal to monodromy; in the $p$-adic world there are no Euclidean angles, so reflections in the tree are combinatorial, not optical, and a “mirror” is formalized as a wall of an apartment in the building. In section 10, “Own interpretation” on the smoothing of knots: the connection with virtual reflections is that the holonomy/monodromy angle is preserved under smoothing.
-- [`../low_dimensional_topology/casson_handles/README.md`](../low_dimensional_topology/casson_handles/README.md) — the list of related pages that mention semantic tension: Virtual Reflection (conspectus) and Virtual Reflection (conspectus v2), now transferred together as [`virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md).
+- [`../low_dimensional_topology/casson_handles/README.md`](../low_dimensional_topology/casson_handles/README.md) — the list of related pages that mention semantic tension: Virtual Reflection (conspectus) and Virtual Reflection (conspectus v2), combined as [`virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md).
 
 ## Files
 

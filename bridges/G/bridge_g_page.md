@@ -1,6 +1,6 @@
 # Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure
 
-Status: Thesis Hub (Bridge G — Active; G1, G1 Analysis, G2 & G3 completed; G4–G5 reserved for concrete 2D materials & experimental verification merged from former H).<br>Format: Clean Unicode math, no LaTeX.<br>Parent / Reference: [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md) · [Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md)
+Status: Thesis Hub (Bridge G — Active; G1, G1 Analysis, G2 & G3 completed; G4–G5 reserved for concrete 2D materials & experimental verification, related to H).<br>Format: Clean Unicode math, no LaTeX.<br>Parent / Reference: [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md) · [Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md)
 
 ---
 
@@ -26,7 +26,7 @@ Two twisted layers of the hexagonal lattice of a topological two-dimensional mat
 
 ### Reserved future experiments
 
-- Thesis on concrete 2D materials and laboratory verification (moved from the former hub <code>H</code> as reserved future experiments): transfer of the KMS / Jacobi theta function structure, verified with zero free parameters, from the ideal chiral bilayer to real two-dimensional materials and signatures measurable in the laboratory:
+- Thesis on concrete 2D materials and laboratory verification (reserved future experiments, related to bridge <code>H</code>): transfer of the KMS / Jacobi theta function structure, verified with zero free parameters, from the ideal chiral bilayer to real two-dimensional materials and signatures measurable in the laboratory:
   - G4 (reserved — former reserve <code>H2</code>): non-chiral twisted bilayer graphene (TBG, <code>w₀ > 0</code>, <code>w₀ / w₁ ≈ 0.7–0.8</code>) — check of the topological robustness of the unit defect (<code>unit defect</code>, vortex <code>+1</code> at the AB-stacking point) when real AA tunneling is switched on, and simulation of an STM map of the zero at the AB point.
   - G5 (reserved — former reserve <code>H3</code>): twisted molybdenum ditelluride (<code>tMoTe₂</code>) with fractional Chern insulators (FCI) without an external magnetic field and the thermal Hall effect (<code>κ_xy</code>) on the 1D chiral boundary (check of the central charge <code>c = 1</code>, responsible for the factor <code>e^{−2πi/24}</code> in the KMS character <code>χ_a = θ_a / η</code>).
 

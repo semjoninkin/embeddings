@@ -9,12 +9,12 @@ This is the same as trying to reassemble entropy once it has already dissipated:
 
 ## Erdős–Rényi and transitivity of monodromy
 
-The section “Erdős–Rényi and transitivity of monodromy” has been moved to [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
+The section “Erdős–Rényi and transitivity of monodromy” is in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
 
 ## Percolation and transitivity
 
-The section “Percolation and transitivity” has been moved to [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
+The section “Percolation and transitivity” is in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
 
 ## Relational Thermodynamics
 
-The section “Relational Thermodynamics” has been moved to [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md).
+The section “Relational Thermodynamics” is in [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md).

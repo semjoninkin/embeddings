@@ -1,6 +1,6 @@
 # Fractional quantum Hall effect
 
-This subsection of [`../`](../README.md) collects research notes on the **fractional quantum Hall effect** (FQHE). It holds [`fractional_quantum_hall_monodromy.md`](./fractional_quantum_hall_monodromy.md), Fractional Quantum Hall Effect and Monodromy, which was moved from the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) (Eskin–Okounkov quasi-modular counts of flat surfaces).
+This subsection of [`../`](../README.md) collects research notes on the **fractional quantum Hall effect** (FQHE). It holds [`fractional_quantum_hall_monodromy.md`](./fractional_quantum_hall_monodromy.md), Fractional Quantum Hall Effect and Monodromy, which develops the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) (Eskin–Okounkov quasi-modular counts of flat surfaces).
 
 ## Files
 
@@ -12,7 +12,7 @@ The text is complete: no paragraph, list item, quotation, equation, or note has 
 
 ## Related sections
 
-- [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces, the page from which this note was moved; it links back here.
+- [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces, a related page that links back here.
 - [`../landau_levels/`](../landau_levels/README.md) — Landau levels, the sibling subsection of [`../`](../README.md).
 - [`../../minimal_surfaces/hitchin_section_and_spectral_covers.md`](../../minimal_surfaces/hitchin_section_and_spectral_covers.md) — the Hitchin section and spectral covers, which refers to this note as the same monodromy thread.
 - [`../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md) — the monodromy of Casson handles and Galois representations, with the related literature check on FQHE and the modular group.

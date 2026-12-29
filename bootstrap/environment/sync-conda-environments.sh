@@ -3,7 +3,7 @@
 # in bootstrap/environment/*/environment.yml.
 #
 # Defaults to dry-run mode (no changes made). Pass --apply to execute
-# `conda rename` for any detected legacy environment names.
+# `conda rename` for any detected previous environment names.
 # This script never deletes or recreates environments.
 #
 # Optional environments (`environment-cuda`, `environment-metal`) that are not
@@ -23,7 +23,7 @@ By default runs in dry-run mode and only reports planned renames and missing
 environments.
 
 Options:
-  --apply     Execute `conda rename` for environments found under legacy names.
+  --apply     Execute `conda rename` for environments found under previous names.
   -h, --help  Show this help message and exit.
 
 Environment variables:
@@ -166,8 +166,8 @@ is_optional_env() {
   esac
 }
 
-# Return candidate legacy local names for a given YAML target name.
-legacy_candidates_for() {
+# Return candidate previous local names for a given YAML target name.
+previous_candidates_for() {
   local target="$1"
   case "${target}" in
     environment)
@@ -217,7 +217,7 @@ for yml in "${YAML_FILES[@]}"; do
     continue
   fi
 
-  matched_legacy=""
+  matched_previous=""
   while IFS= read -r cand; do
     [ -z "${cand}" ] && continue
     [ "${cand}" = "base" ] && continue
@@ -225,23 +225,23 @@ for yml in "${YAML_FILES[@]}"; do
       continue
     fi
     if [ "${#LOCAL_ENVS[@]}" -gt 0 ] && in_list "${cand}" "${LOCAL_ENVS[@]}"; then
-      matched_legacy="${cand}"
+      matched_previous="${cand}"
       break
     fi
-  done < <(legacy_candidates_for "${target_name}")
+  done < <(previous_candidates_for "${target_name}")
 
-  if [ -n "${matched_legacy}" ]; then
+  if [ -n "${matched_previous}" ]; then
     if [ "${APPLY}" -eq 1 ]; then
       printf '[RENAME]  %s -> renaming local environment `%s` to `%s`...\n' \
-        "${rel_path}" "${matched_legacy}" "${target_name}"
-      "${CONDA_CMD}" rename -n "${matched_legacy}" "${target_name}"
-      printf '          done: `%s` -> `%s`\n' "${matched_legacy}" "${target_name}"
+        "${rel_path}" "${matched_previous}" "${target_name}"
+      "${CONDA_CMD}" rename -n "${matched_previous}" "${target_name}"
+      printf '          done: `%s` -> `%s`\n' "${matched_previous}" "${target_name}"
       COUNT_RENAMED=$((COUNT_RENAMED + 1))
     else
       printf '[RENAME]  %s -> local `%s` should be renamed to `%s` (dry-run)\n' \
-        "${rel_path}" "${matched_legacy}" "${target_name}"
+        "${rel_path}" "${matched_previous}" "${target_name}"
       printf '          planned: %s rename -n %s %s\n' \
-        "${CONDA_CMD}" "${matched_legacy}" "${target_name}"
+        "${CONDA_CMD}" "${matched_previous}" "${target_name}"
       COUNT_RENAME=$((COUNT_RENAME + 1))
       PENDING_RENAME_TARGETS+=("${target_name}")
     fi

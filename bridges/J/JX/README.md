@@ -2,7 +2,7 @@
 
 The second stage of the chain **J/ → JX/ → JXY/**. Full Bistritzer–MacDonald model, B_ext = 0, no fitting.
 
-Files of stage JX1 (now in the subfolder `JX1/`):
+Files of stage JX1 (in the subfolder `JX1/`):
 - `k3_bridge_jx1_real_graphene.py` — script of stage JX1. Imports from the local folder. Differences from the source: only the repo-relative `sys.path` and output to this folder.
 - `bridge_jx1_real_graphene_run.txt` — run log (repeated run 2026-12-24).
 - `bridge_jx1_real_graphene.png` — main 4-panel diagnostics.
