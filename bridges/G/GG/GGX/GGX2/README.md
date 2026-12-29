@@ -1,6 +1,6 @@
 # Bridge GGX2 — Clean Fix for Bridge GG7 ({7, 3, 3} Induced Closure & Factorial Controls)
 
-**Location:** this folder is `Bridge GGX2`, inside the [`GGX/`](../README.md) sub-branch. The Python script has the file name (`k3_bridge_gg7_1_bobber_lattice_3d.py`); the page file is `bridge_ggx2_page.md`.
+**Location:** this folder is `Bridge GGX2`, inside the [`GGX/`](../README.md) sub-branch. The Python script is `k3_bridge_gg7_1_bobber_lattice_3d.py`; the page file is `bridge_ggx2_page.md`.
 
 - **Status:** Skeleton prepared — **NOT run yet** (`py_compile`, `--help`, and `--dry-check` verified; `--run` remains pending).
 - **Predecessor (untouched):** [`../GGX1_FAIL/`](../GGX1_FAIL/) (commit `9e81e09`, Block 1 geometry gate FAIL).
