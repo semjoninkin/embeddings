@@ -17,7 +17,7 @@ python3 bridges/J/J1/k3_bridge_j_magic_angle.py
 python3 bridges/J/J1/k3_bridge_j_magic_angle.py --rainbow-only
 ```
 
-Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) uses α₁ of this stage as the chiral-limit benchmark.
+Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) takes α₁ of this stage as the chiral-limit benchmark.
 
 ## Addendum: Bridge pages of the J branch
 

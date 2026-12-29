@@ -62,7 +62,7 @@
 
 - ✅ The lemma needs the axiom of choice; over ZF they are equivalent.
 - ✅ The lemma says nothing about where the maximal element is or how to find it.
-- ✅ A standard tool for proving the existence of maximal ideals, bases of vector spaces and ultrafilters.
+- ✅ A standard method for proving the existence of maximal ideals, bases of vector spaces and ultrafilters.
 
 ### Connection with the framework of the page
 
@@ -156,7 +156,7 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 
 ## Casimir Force as Control of Vortices
 
-🌀 **Working hypothesis:** the Casimir force can be used to control vortices.
+🌀 **Working hypothesis:** the Casimir force can control vortices.
 
 - ✅ The Casimir effect is a measurable force between boundaries, not a hypothesis.
 - The vortices, meanwhile, live in the bulk.

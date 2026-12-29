@@ -13,7 +13,7 @@ y^2 = x^3 + (t^8 - 1) x + t^12
 over finite fields 𝔽\_p. These real Frobenius traces are the starting point for studying the Galois representation on H²\_ét, its local Euler factors, and the bridge to KMS states noted in section «4. Dark energy, KMS states and solitons» on [Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md).
 ## 2. Two Theorems of Lefschetz
 Two distinct theorems of Lefschetz enter this calculation:
-- **Grothendieck–Lefschetz Trace Formula** (the formula used directly in the script). For a smooth projective variety X over 𝔽\_p, the number of 𝔽\_p-points equals the alternating sum of Frobenius traces on étale cohomology. For a K3 surface, with Betti numbers \[1, 0, 22, 0, 1\], this gives:
+- **Grothendieck–Lefschetz Trace Formula** (the formula applied directly in the script). For a smooth projective variety X over 𝔽\_p, the number of 𝔽\_p-points equals the alternating sum of Frobenius traces on étale cohomology. For a K3 surface, with Betti numbers \[1, 0, 22, 0, 1\], this gives:
 `#K3(𝔽_p) = 1 + Tr(Frob_p | H²_ét) + p²`,
 so `Tr(Frob_p | H²_ét) = #K3(𝔽_p) − 1 − p²`.
 - **Lefschetz Hyperplane Theorem** (the topological/cohomological reason the odd terms vanish). For a smooth quartic K3 surface in ℙ³, the Lefschetz Hyperplane Theorem gives `H¹(K3) ≅ H¹(ℙ³) = 0`, hence `b₁ = b₃ = 0`. Since all smooth K3 surfaces are diffeomorphic, `H¹_ét = H³_ét = 0` holds for our elliptic K3 as well, leaving only `H⁰`, `H²`, and `H⁴` in the trace formula.
@@ -79,7 +79,7 @@ Console output `k3_frobenius_traces_output.txt`:
 
 ## Cross-References
 
-- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis, whose experiment (d) used the model Frobenius action replaced here by the computed traces.
+- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis, whose experiment (d) applied the model Frobenius action replaced here by the computed traces.
 - [`./k3_surface.md`](./k3_surface.md) — K3 surface, including the p-adic arithmetic of K3: supersingularity and the Tate conjecture.
 - [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈.
 - [`./README.md`](./README.md) — K3 surfaces.

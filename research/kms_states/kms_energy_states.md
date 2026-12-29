@@ -20,7 +20,7 @@ Legend: ✅ established in the literature · 🔶 published analogy · 🌀 the 
 $\Delta E=\dfrac{\varphi(A^*HA)}{\varphi(A^*A)}-\varphi(H)$ (for a single outcome), or $\sum_i\varphi(K_i^*HK_i)-\varphi(H)$ for a channel $\{K_i\}$, $\sum K_i^*K_i=1$.
 ✅ For unitary $A=U$ the formula of this work coincides with the correct one ($\varphi(U^*U)=1$). This is the definition of work in Pusz–Woronowicz and for ergotropy.
 ⚠️ Example (numerical): $A=|g\rangle\langle e|$ (downward transition). The unnormalized difference $>0$, the normalized one $<0$ — the sign can flip.
-✅ In infinite systems $\varphi(H)$ is usually not defined; one uses the energy difference via the generator (energy relative to $\varphi$).
+✅ In infinite systems $\varphi(H)$ is usually not defined; one takes the energy difference via the generator (energy relative to $\varphi$).
 ## 5. Negative energy and passivity
 ✅ Pusz–Woronowicz (1978): KMS states for $\beta\ge0$ and ground states are completely passive: for any unitary cyclic operation $\varphi(U^*HU)-\varphi(H)\ge0$. Work cannot be extracted by a cyclic unitary operation. Only such states are completely passive.
 ✅ Ergotropy (Allahverdyan–Balian–Nieuwenhuizen 2004): the maximal work extractable by unitary cycles; for passive/Gibbs states = 0.
@@ -75,7 +75,7 @@ Verified search, 2026-10-31.
 ### 3. Dynamics (the caveat of this work)
 - ⚠️ Schwarzschild is static and does not provide enough dynamics.
 - ✅ Kerr ($G=c=1$): $\kappa = \sqrt{M^2-a^2}\,/\,\bigl(2M(M+\sqrt{M^2-a^2})\bigr)$; as $a\to M$ (the extremal case) $\kappa\to 0$.
-- 🔶 For dynamical horizons (e.g., Vaidya) there is no unique definition of κ: one uses instantaneous / trapped horizons (isolated horizons of Ashtekar–Krishnan, trapping horizons of Hayward); different definitions give different κ.
+- 🔶 For dynamical horizons (e.g., Vaidya) there is no unique definition of κ: one takes instantaneous / trapped horizons (isolated horizons of Ashtekar–Krishnan, trapping horizons of Hayward); different definitions give different κ.
 - Open question: how κ behaves for a moving horizon and how this matches the Hawking flux.
 ### 4. Hypothesis
 - 🌀 The minimal surface is the boundary where a ball on the outside becomes a tube on the inside; kappa is the cost of crossing this boundary. Not from the literature.

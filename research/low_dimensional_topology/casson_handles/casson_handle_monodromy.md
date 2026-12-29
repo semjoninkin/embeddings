@@ -42,7 +42,7 @@
 ### 2. SL(2,ℤ), surgery, and exotic R⁴
 
 - ✅ Casson handles can be exotic: Gompf 1984 (Zbl 0534.57007), Bižaca 1995 (Zbl 0845.57015).
-- ✅ Logarithmic transformations on elliptic surfaces are used to construct exotic R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, the Dolgachev surface (arXiv 1205.0714).
+- ✅ Logarithmic transformations on elliptic surfaces construct exotic R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, the Dolgachev surface (arXiv 1205.0714).
 - ✅ Fintushel–Stern knot surgery (dg-ga/9612014) produces exotic smooth structures.
 - ✅ Recent examples of exotic R⁴ from Casson handles: arXiv 2607.07936, 2601.08767.
 - ❌ The phrase “surgery on SL(2,ℤ)” is non-standard (0 matches on arXiv). No mechanism by which such surgery avoids exoticness was found; the known constructions, on the contrary, create it.

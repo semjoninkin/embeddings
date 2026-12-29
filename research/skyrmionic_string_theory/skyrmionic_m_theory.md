@@ -64,7 +64,7 @@
 - **Construction.** On an A4 sheet, draw a 2D projection of Minkowski space, roll the sheet up in the third dimension around the central point where the two light cones meet, make several folds, pierce it through with a needle, and unfold it back.
 - **Result.** The punctured points turn out to be far outside the light cones, and it seems that the no-communication theorem has been nullified.
 - **Key conclusion.** The needle is an external intervention from the third dimension, not a channel inside the two-dimensional physics.
-- **Correlation.** The folds and the puncture set the correlation in advance, like the common preparation of an entangled pair, but in order to use it one has to fold the sheet again in the same way — the sides have no independent control.
+- **Correlation.** The folds and the puncture set the correlation in advance, like the common preparation of an entangled pair, but in order to apply it one has to fold the sheet again in the same way — the sides have no independent control.
 - **Deterministic chaos.** Without knowledge of the initial configuration everything falls apart — deterministic chaos, not quantum entanglement.
 - **Sensitivity to initial conditions.** Any slightest deviation gives completely different results, as in the three-body problem and chaos theory.
 

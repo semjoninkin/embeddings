@@ -6,7 +6,7 @@ This folder sits at the top level of [`research/`](../README.md), alongside [`..
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string. The notes on the elbow are collected in [`chiral_bobber/`](./chiral_bobber/README.md).
 
-This folder collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings. The term **elbow** is used consistently inside the files.
+This folder collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings. The term **elbow** appears consistently inside the files.
 
 ## The elbow
 

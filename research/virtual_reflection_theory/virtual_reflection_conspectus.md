@@ -35,7 +35,7 @@ The conspectus stays only at the level of Virtual Reflection. The mark (?) stand
 
 - **Construction of exotic R4 step by step.** I: a tubular neighbourhood of a knot is cut out of R4 and a smooth disk bounding the knot is glued in. II: topologically R4′ is the same, but the smoothness is different. III: R4′ is not smoothly equivalent to R4. IV: Gompf’s construction goes in one direction; the converse is false, because the R4 obtained from the knot contains a smoothly embedded three-sphere that is topologically standard but not smoothly standard.
 - Drawn: a pretzel knot, “not slice 4₁” and a knot “topologically slice but not smoothly slice”. Dehn surgery leads to the L-space conjecture and exotic R4; next to it link concordance, topological signature, Casson handles with KMS states.
-- **Casson handles and defects:** “a vortex in {7,3,3} can serve as a Casson handle operator”. Conclusion of the diagram: “the hyperbolic tiling is the medium, the vortex is the topological defect, the Casson handle is the operation that the defect uses”.
+- **Casson handles and defects:** “a vortex in {7,3,3} can serve as a Casson handle operator”. Conclusion of the diagram: “the hyperbolic tiling is the medium, the vortex is the topological defect, the Casson handle is the operation that the defect performs”.
 - The common link with Virtual Reflection is the topological defect as an equivalence class and the knots found by Thompson’s group F; there is no direct labelled connection in the diagrams.
 
 ## 5. Where solid-state physics fits in
@@ -109,7 +109,7 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 2. **The fraction in the circle.** In the circle is written Δ τ̂/G (?). In one diagram it is equated to Virtual Reflection, in another it is written as “<= 0”. It would be good to check whether this is one and the same quantity and what the inequality sign means.
 3. **The defect counter and entropy.** On the one hand, the defect counter “is” relational entropy; on the other hand, Virtual Reflection sets the scale by which the counter becomes entropy. These formulations should be reconciled.
 4. **Z2 and the gauging orbit.** The dual branched covering is described as a Z2 symmetry, and gauging yields an orbit. The standard language of coverings may help here: orbits of the Z2 action and monodromy around the branch points. This is directly connected with the question “How to find the Gauging Orbit?”.
-5. **Bridges to knots and physics.** The connection of Virtual Reflection with knots, exotic R4 and solid-state physics is shown mainly by adjacency in the diagrams, not by labelled arrows. The common words are defect, phase, SL(2,Z), Casson handles. It is useful to write these bridges out explicitly.
+5. **Bridges to knots and physics.** The connection of Virtual Reflection with knots, exotic R4 and solid-state physics is shown mainly by adjacency in the diagrams, not by labelled arrows. The common words are defect, phase, SL(2,Z), Casson handles. It is helpful to write these bridges out explicitly.
 6. **“Σ — suspension” and “Σ-suspension”.** The entry “Σ — suspension” at the bottom of the “Axioms” diagram coincides with “Σ-suspension”, which in the Σ-lang pipeline stands next to the unfold step.
 7. **slice and slice knots.** In axiom 4 of the Σ-lang pipeline there is “slice.frame”, and in axiom 5 “project(slice)”. The word slice may refer to the slice knots of section 4 (“not slice 4₁”, “topologically slice but not smoothly slice”), but in the diagrams this connection is not labelled.
 

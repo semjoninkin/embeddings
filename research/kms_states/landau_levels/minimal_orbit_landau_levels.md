@@ -21,5 +21,5 @@
 ### 4. Landau levels
 
 - ✅ The lowest Landau level on the torus — holomorphic sections of a line bundle; basis — Jacobi theta functions; dimension via Riemann–Roch (quant-ph/0007055).
-- 🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word "Whitney" is not used there.
+- 🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word "Whitney" does not appear there.
 - ❌ No stratification selecting a particle's Landau level found.

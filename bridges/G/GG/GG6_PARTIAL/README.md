@@ -21,7 +21,7 @@
 
 Details: [bridge_gg6_page.md](./bridge_gg6_page.md), Section 5.
 
-## Usage
+## Running the script
 
 - Default / dry check (prints plan only): `python3 k3_bridge_gg6_eht_benchmark.py`
 - Full benchmark (already executed once): `python3 k3_bridge_gg6_eht_benchmark.py --run`

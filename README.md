@@ -41,7 +41,7 @@ Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat 
 - `bridges/J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
 - `bridges/J/JXY/JXY1/` (JXY1) imports the local module `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
 - `bridges/J/JXP/` (JXP) is a parallel branch on top of `bridges/J/JX/JX1/`, alongside `bridges/J/JXY/` and `bridges/J/JXZ_FAIL/`.
-- `bridges/J/JXZ_FAIL/JXZ1_FAIL/` (JXZ1, [Failed]) uses the same JX1 and I1 from the local modules inside `bridges/J/JXZ_FAIL/JXZ1_FAIL/`.
+- `bridges/J/JXZ_FAIL/JXZ1_FAIL/` (JXZ1, [Failed]) relies on the same JX1 and I1 from the local modules inside `bridges/J/JXZ_FAIL/JXZ1_FAIL/`.
 
 ### bridges/J/J1/ — Bridge J1
 - α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ = 0.28035°), α₃ = 3.7514055591 (θ₃ = 0.16599°)
@@ -181,7 +181,7 @@ Each research folder contains a `README.md`. The research notes are organized in
 
 ## Installation and running
 
-Create the pinned Conda environment from [`bootstrap/environment/environment/environment.yml`](./bootstrap/environment/environment/environment.yml) using `mamba`, `micromamba`, or `conda` (`conda-forge`, Python `3.12.16`):
+Create the pinned Conda environment from [`bootstrap/environment/environment/environment.yml`](./bootstrap/environment/environment/environment.yml) with `mamba`, `micromamba`, or `conda` (`conda-forge`, Python `3.12.16`):
 
 ```bash
 mamba env create -f bootstrap/environment/environment/environment.yml
@@ -189,9 +189,9 @@ mamba env create -f bootstrap/environment/environment/environment.yml
 # or: conda env create -f bootstrap/environment/environment/environment.yml
 ```
 
-`bootstrap/environment/environment/` is the CPU base environment and is always used. Choose the variant by hardware:
+`bootstrap/environment/environment/` is the CPU base environment and is always required. Choose the variant by hardware:
 
-| Target hardware | Folders to use |
+| Target hardware | Required folders |
 | --- | --- |
 | CPU only | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) |
 | NVIDIA CUDA GPU (Linux) | [`bootstrap/environment/environment/`](./bootstrap/environment/environment/) plus [`bootstrap/environment/environment-cuda/`](./bootstrap/environment/environment-cuda/) |

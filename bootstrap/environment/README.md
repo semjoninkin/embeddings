@@ -1,6 +1,6 @@
 # Environment
 
-Verified runtime, hardware, and toolchain specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda environments, and the GitHub-hosted CI runner used by [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml). The directory is organized into three variant folders:
+Verified runtime, hardware, and build-software specification for the bootstrap pipeline (`bootstrap/environment`), recorded on December 27, 2026. This document separates the local system Python installation, the local Miniforge3 Conda environments, and the GitHub-hosted CI runner for [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml). The directory is organized into three variant folders:
 
 ```text
 bootstrap/environment/
@@ -24,15 +24,15 @@ bootstrap/environment/
     └── tests/                                 # placeholder for Metal-specific tests
 ```
 
-## Which environment to use
+## Which environment to choose
 
-`bootstrap/environment/environment/` is the base CPU environment and is always used. GPU variants are added **on top of** it; they never replace it.
+`bootstrap/environment/environment/` is the base CPU environment and is always required. GPU variants are added **on top of** it; they never replace it.
 
-| Target hardware | Folders to use | Conda environments | Container |
+| Target hardware | Required folders | Conda environments | Container |
 | --- | --- | --- | --- |
 | CPU only | [`environment/`](./environment/) | `environment` | [`environment/Dockerfile`](./environment/Dockerfile) |
 | NVIDIA CUDA GPU (Linux) | [`environment/`](./environment/) **plus** [`environment-cuda/`](./environment-cuda/) | `environment` and `environment-cuda` | [`environment/Dockerfile`](./environment/Dockerfile) for CPU work, [`environment-cuda/Dockerfile`](./environment-cuda/Dockerfile) for GPU work |
-| Apple Silicon / Metal GPU (macOS) | [`environment/`](./environment/) **plus** [`environment-metal/`](./environment-metal/) | `environment` and `environment-metal` | None: Linux Docker containers cannot access the Apple Metal GPU, so Metal uses native macOS Conda |
+| Apple Silicon / Metal GPU (macOS) | [`environment/`](./environment/) **plus** [`environment-metal/`](./environment-metal/) | `environment` and `environment-metal` | None: Linux Docker containers cannot access the Apple Metal GPU, so Metal relies on native macOS Conda |
 
 - **CPU only:** take everything from `bootstrap/environment/environment/`: [`environment.yml`](./environment/environment.yml) (`name: environment`), [`Dockerfile`](./environment/Dockerfile), [`setup-environment.sh`](./environment/setup-environment.sh), [`install-toolchain.sh`](./environment/install-toolchain.sh), and the 14 tests in [`tests/`](./environment/tests/).
 - **NVIDIA CUDA:** set up the CPU base from `bootstrap/environment/environment/` first, then add `bootstrap/environment/environment-cuda/`: [`environment.yml`](./environment-cuda/environment.yml) (`name: environment-cuda`, CUDA builds of PyTorch and JAX), [`Dockerfile`](./environment-cuda/Dockerfile), [`install-gpu-tools.sh`](./environment-cuda/install-gpu-tools.sh) (optional `nvidia-smi`), and [`tests/`](./environment-cuda/tests/) (placeholder for CUDA-specific tests).
@@ -40,7 +40,7 @@ bootstrap/environment/
 
 Shared by all variants: [`sync-conda-environments.sh`](./sync-conda-environments.sh) (checks local Conda environment names against every `*/environment.yml`) and the mathematical validation tests in [`bootstrap/validation/tests/`](../validation/tests/) (6 tests). The 20-test bootstrap suite is the 14 tests in `bootstrap/environment/environment/tests` plus the 6 tests in `bootstrap/validation/tests`.
 
-The CPU base environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is used in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not installed in CI. CI runs `environment-cuda/install-gpu-tools.sh` and a dry run of `environment/setup-environment.sh` for `environment-cuda`. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
+The CPU base environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is installed in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not installed in CI. CI runs `environment-cuda/install-gpu-tools.sh` and a dry run of `environment/setup-environment.sh` for `environment-cuda`. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
 
 ## Local working environment
 
@@ -55,9 +55,9 @@ The CPU base environment (without GPU) is declared in [`environment/environment.
 | Disk capacity | `/` `128 GiB` (~`122 GiB` available), disk containing the repository `125 GiB` (~`103 GiB` available) |
 | GPU / CUDA | None (`nvidia-smi` not installed; CPU-only environment) |
 
-### System runtimes & CLI toolchains
+### System runtimes & CLI software
 
-| Tool | Location | Verified version | Scope |
+| Program | Location | Verified version | Scope |
 | --- | --- | --- | --- |
 | `python3` | `command -v python3` | CPython `3.13.5` (`GCC 14.2.0`) | System |
 | `pip3` | `command -v pip3` | `25.1.1` | System |
@@ -76,11 +76,11 @@ The CPU base environment (without GPU) is declared in [`environment/environment.
 | `pkg-config` | `command -v pkg-config` | `1.8.1` | System |
 | `ninja` (`ninja-build`) | `command -v ninja` | `1.12.1` | System |
 
-Miniforge3 is installed outside the repository and is not tracked by Git. In the following text, `MINIFORGE_ROOT` denotes its installation directory: by default, the setup scripts look in `PATH` and then in `../miniforge3` relative to the repository root, or use `MINIFORGE_ROOT` when it is set.
+Miniforge3 is installed outside the repository and is not tracked by Git. In the following text, `MINIFORGE_ROOT` denotes its installation directory: by default, the setup scripts look in `PATH` and then in `../miniforge3` relative to the repository root, or read `MINIFORGE_ROOT` when it is set.
 
 ### System Python (host OS `python3`, CPython `3.13.5`)
 
-Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
+Installed globally on the host OS (no `gmpy2`; `mpmath` runs in pure Python):
 
 | Package / Backend | Version | Notes |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ Verified package versions inside `${MINIFORGE_ROOT}/envs/environment` (recreated
 
 ### Conda environment: `environment-cuda` (NVIDIA CUDA, added on top of `environment`)
 
-Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for NVIDIA GPU machines**, used **in addition to** the CPU base `environment`. It is **not installed in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The workflow also runs `environment-cuda/install-gpu-tools.sh` and previews the setup of `environment-cuda` with a dry run, which makes no changes. The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
+Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for NVIDIA GPU machines**, added **on top of** the CPU base `environment`. It is **not installed in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The workflow also runs `environment-cuda/install-gpu-tools.sh` and previews the setup of `environment-cuda` with a dry run, which makes no changes. The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
 
 Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `environment` environment, so the bootstrap validation environment stays small and unchanged.
 
@@ -165,7 +165,7 @@ CONDA_OVERRIDE_CUDA="12.4" mamba install -y -n environment-cuda -c pytorch -c nv
 CONDA_OVERRIDE_CUDA="12.4" mamba install -y -n environment-cuda --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
 ```
 
-On a GPU machine, the same file can be used directly:
+On a GPU machine, the same file can be passed directly to mamba:
 
 ```bash
 mamba env create -f bootstrap/environment/environment-cuda/environment.yml
@@ -193,7 +193,7 @@ Verified versions inside `${MINIFORGE_ROOT}/envs/environment-cuda` (lightweight 
 | `jax` | `0.4.35` | `conda-forge` |
 | `jaxlib` | `0.4.34` | `conda-forge`, CUDA 12 build `cuda120py312h9b6c45b_200`; `jax.default_backend()` is `cpu` on this host |
 
-All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were used. The CPU `environment` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
+All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pytorch`, `nvidia`); no pip wheels were installed. The CPU `environment` environment was not modified (`torch`, `jax`, and `jaxlib` remain absent there).
 
 #### CUDA Docker image
 
@@ -219,7 +219,7 @@ Without `--gpus all` the same image still starts, but PyTorch and JAX run on CPU
 
 ### CPU Docker image
 
-[`environment/Dockerfile`](./environment/Dockerfile) builds the CPU container image from `mambaorg/micromamba:2.10.0-debian13-slim` and [`environment/environment.yml`](./environment/environment.yml). It installs the same native build toolchain as `install-toolchain.sh`, verifies Python `3.12.16`, the `gmpy` mpmath backend, Pillow `12.3.0`, and SageMath `10.10`, and defines a healthcheck. Its default command runs the full 20-test bootstrap suite:
+[`environment/Dockerfile`](./environment/Dockerfile) builds the CPU container image from `mambaorg/micromamba:2.10.0-debian13-slim` and [`environment/environment.yml`](./environment/environment.yml). It installs the same native build software as `install-toolchain.sh`, verifies Python `3.12.16`, the `gmpy` mpmath backend, Pillow `12.3.0`, and SageMath `10.10`, and defines a healthcheck. Its default command runs the full 20-test bootstrap suite:
 
 ```bash
 docker build -f bootstrap/environment/environment/Dockerfile -t embeddings-env .
@@ -232,7 +232,7 @@ GitHub Actions CI builds this image as `embeddings-env:ci`, runs the same defaul
 
 ### Apple Silicon / Metal (macOS)
 
-[`environment-metal/`](./environment-metal/) is a placeholder for Apple Silicon Macs using the Metal / MPS GPU backends. It is used **in addition to** the CPU base `environment`. Linux Docker containers cannot access the Apple Metal GPU, so this variant targets native macOS Conda and has no Dockerfile. [`environment-metal/environment.yml`](./environment-metal/environment.yml) (`name: environment-metal`) currently declares only `conda-forge` and `nodefaults` with no dependencies; see [`environment-metal/README.md`](./environment-metal/README.md).
+[`environment-metal/`](./environment-metal/) is a placeholder for Apple Silicon Macs with the Metal / MPS GPU backends. It is added **on top of** the CPU base `environment`. Linux Docker containers cannot access the Apple Metal GPU, so this variant targets native macOS Conda and has no Dockerfile. [`environment-metal/environment.yml`](./environment-metal/environment.yml) (`name: environment-metal`) currently declares only `conda-forge` and `nodefaults` with no dependencies; see [`environment-metal/README.md`](./environment-metal/README.md).
 
 ## CI validation environment (GitHub Actions)
 
@@ -246,8 +246,8 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Python | `3.12.16` | Pinned in [`environment/environment.yml`](./environment/environment.yml) and verified explicitly in CI |
 | Actions Node runtime | Node.js 24 | `actions/checkout@v7`, `mamba-org/setup-micromamba@v3`, `actions/upload-artifact@v7` (zero warnings) |
 | Dependencies | [`environment/environment.yml`](./environment/environment.yml) | Single source of truth (13 pinned packages including `sage=10.10` and `pillow=12.3.0`, plus `python=3.12.16`, `pip=26.3.1`), identical to local Conda `environment` |
-| System toolchain check | `Verify system build toolchain` | Verifies `--version` and exit code for `gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja` (fails CI if missing) |
-| Optional GPU tools check | `Verify optional GPU tools` | Runs `bash bootstrap/environment/environment-cuda/install-gpu-tools.sh` (exits `0` cleanly on CPU-only runners) |
+| System build software check | `Verify system build toolchain` | Verifies `--version` and exit code for `gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja` (fails CI if missing) |
+| Optional GPU utilities check | `Verify optional GPU tools` | Runs `bash bootstrap/environment/environment-cuda/install-gpu-tools.sh` (exits `0` cleanly on CPU-only runners) |
 | Setup script check | `Verify setup-environment.sh dry-run` | Runs `bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate` and `bash bootstrap/environment/environment/setup-environment.sh --env environment-cuda --dry-run --recreate` |
 | Runtime check | `Verify Python, mpmath, Pillow, and SageMath` | Asserts `Python 3.12.16`, `mpmath.libmp.BACKEND == "gmpy"`, `Pillow 12.3.0`, and `SageMath 10.10` (`sage --version` and `import sage.all`) before running tests |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
@@ -260,16 +260,16 @@ The second job, `Docker Image Build & Test (environment)`, checks out the reposi
 Follow these steps when setting up or updating a local Debian host before activating a Conda environment:
 
 1. Install Miniforge3 (`conda` / `mamba`).
-2. Install the native system build toolchain using [`bootstrap/environment/environment/install-toolchain.sh`](./environment/install-toolchain.sh): preview with `--dry-run`, then run without flags to install via `apt`.
+2. Install the native system build software with [`bootstrap/environment/environment/install-toolchain.sh`](./environment/install-toolchain.sh): preview with `--dry-run`, then run without flags to install via `apt`.
 3. Run `./bootstrap/environment/sync-conda-environments.sh` to check local Conda environment names against `bootstrap/environment/*/environment.yml`.
 4. Provision or cleanly recreate `environment` and run the full verification suite in one command: `bash bootstrap/environment/environment/setup-environment.sh --recreate`.
 
 Execution rules for scripts and local commands:
 
 - **Explicit Python interpreter:** any Python script or command must explicitly invoke the interpreter from the Conda `environment` environment (via `conda run -n environment python ...` or the direct path `${MINIFORGE_ROOT}/envs/environment/bin/python`), never relying on the default `python3` in `PATH`, because the host has multiple Python installations (system Python, Conda `base`, and project environments).
-- **Fail-fast command chains:** all command chains in scripts and local shell invocations must use `set -e` (or `set -euo pipefail`) or `&&` so execution stops immediately on the first error without continuing after a failure.
+- **Fail-fast command chains:** all command chains in scripts and local shell invocations must include `set -e` (or `set -euo pipefail`) or `&&` so execution stops immediately on the first error without continuing after a failure.
 
-### System toolchain
+### System build software
 
 [`bootstrap/environment/environment/install-toolchain.sh`](./environment/install-toolchain.sh) verifies that the host OS is Debian (`/etc/os-release`), installs the native build packages (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja-build`) via `sudo apt-get install -y`, and finishes with a `--version` smoke test for every utility (`gcc`, `g++`, `clang`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja`).
 
@@ -298,7 +298,7 @@ Execution rules for scripts and local commands:
 
 ### Checking local Conda environments
 
-[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` to verify that each environment declared by the `name:` field exists locally. This check is read-only: it never deletes or recreates environments and only reports missing environments (with the `conda env create -f` command). After this check, the script runs a strict built-in smoke test confirming that every existing declared environment is listed in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch). If the optional `environment-cuda` or `environment-metal` environment is not installed, it is reported as skipped and does not cause the check to fail.
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` to verify that each environment declared by the `name:` field exists locally. This check is read-only: it never deletes or recreates environments and only reports missing environments (with the `conda env create -f` command). After this check, the script runs a strict built-in smoke test confirming that every existing declared environment is listed in `conda env list`, runs exact `Python 3.12.16`, and satisfies `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch). If the optional `environment-cuda` or `environment-metal` environment is not installed, it is reported as skipped and does not cause the check to fail.
 
 - **Check (read-only, no changes made):**
   ```bash

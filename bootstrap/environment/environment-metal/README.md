@@ -1,8 +1,8 @@
 # environment-metal (Apple Silicon / Metal)
 
-Apple Silicon variant of the bootstrap environment: native macOS Conda on Apple Silicon, using the Metal / MPS GPU backends. Use it **in addition to** the CPU base environment in [`../environment/`](../environment/): set up `environment` first, then add `environment-metal`.
+Apple Silicon variant of the bootstrap environment: native macOS Conda on Apple Silicon, with the Metal / MPS GPU backends. Add it **on top of** the CPU base environment in [`../environment/`](../environment/): set up `environment` first, then add `environment-metal`.
 
-| Target hardware | Folders to use |
+| Target hardware | Required folders |
 | --- | --- |
 | CPU only | [`../environment/`](../environment/) |
 | NVIDIA CUDA GPU (Linux) | [`../environment/`](../environment/) **plus** [`../environment-cuda/`](../environment-cuda/) |
@@ -31,4 +31,4 @@ mamba env create -f bootstrap/environment/environment-metal/environment.yml
 
 ## CI
 
-This variant is not used by GitHub Actions CI, which runs on Linux CPU-only runners with [`../environment/environment.yml`](../environment/environment.yml).
+This variant is not installed by GitHub Actions CI, which runs on Linux CPU-only runners with [`../environment/environment.yml`](../environment/environment.yml).

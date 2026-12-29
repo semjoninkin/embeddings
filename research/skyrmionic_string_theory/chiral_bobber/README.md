@@ -2,7 +2,7 @@
 
 This subfolder of [`skyrmionic_string_theory/`](../README.md) is the home of the **elbow**.
 
-> **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** is used consistently throughout.
+> **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** appears consistently throughout.
 
 ## The elbow
 

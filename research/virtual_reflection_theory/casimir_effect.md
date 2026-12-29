@@ -78,12 +78,12 @@ In the works of Eskin–Okounkov the word “Casimir” does not occur even once
 - The Sugawara construction relates L₀ to C₂/(2(k+h∨)).
 **Foundations of Lie theory**: Casimir 1931, Racah 1950, Gelfand 1950 and Humphreys’ textbook. There C₂ is a label of a representation: j(j+1) for spin, C₂ for colour.
 It turns out that the chain “Casimir → quasi-modular forms → coverings of the torus” exists in the literature, but only for ordinary coverings and in physical language. No one has carried out the transfer to the double (pillowcase) coverings of Eskin–Okounkov and to quasi-modularity for Γ₀(2), so this is a possible direction for this work 🌀.
-This study did not open the full texts of the works of Kaneko–Zagier, Dijkgraaf 1995, Zhu and Goulden–Jackson, and checked only their bibliographic data. MathSciNet is closed by subscription, so zbMATH was used instead.
+This study did not open the full texts of the works of Kaneko–Zagier, Dijkgraaf 1995, Zhu and Goulden–Jackson, and checked only their bibliographic data. MathSciNet is closed by subscription, so zbMATH was consulted instead.
 
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./negative_energy.md`](./negative_energy.md) — negative energy, the Casimir effect, and the working hypothesis that the Casimir force can be used to control vortices.
+- [`./negative_energy.md`](./negative_energy.md) — negative energy, the Casimir effect, and the working hypothesis that the Casimir force can control vortices.
 - [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — the Virtual Reflection conspectus.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`, including modular forms and Relational Thermodynamics.
 - [`../number_theory/quasi_modular_forms/README.md`](../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.
