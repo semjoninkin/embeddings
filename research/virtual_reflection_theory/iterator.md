@@ -82,7 +82,7 @@
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — the Virtual Reflection conspectus.
+- [`./virtual_reflection_notes.md`](./virtual_reflection_notes.md) — the Virtual Reflection notes.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../group_theory/thompson_group/README.md`](../group_theory/thompson_group/README.md) — Thompson’s group, including Thompson’s group V and the Hofstadter butterfly, and the Minkowski question-mark function.
 - [`../skyrmionic_string_theory/chiral_bobber/README.md`](../skyrmionic_string_theory/chiral_bobber/README.md) — the chiral bobber.

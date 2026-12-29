@@ -10,11 +10,11 @@
 
 ## 2. Sub-bridges
 
-1. [Bridge GGX1](GGX1_FAIL/bridge_ggx1_page.md) — `Bridge GG7`. Original run, commit `9e81e09`. **FAIL**: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6` (while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e−14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4 signals are not accepted as evidence because the geometry gate failed. Preserved: script, run log, and figures byte-identical.
+1. [Bridge GGX1](GGX1_FAIL/bridge_ggx1_page.md) — `Bridge GG7`. Original run. **FAIL**: Block 1 geometry gate `bfs_vs_dist_edge_mismatch = 6` (while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e−14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4 signals are not accepted as evidence because the geometry gate failed. Preserved: script, run log, and figures byte-identical.
 2. [Bridge GGX2](GGX2/bridge_ggx2_page.md) — `Bridge GG7.1`. Clean fix skeleton: induced outer-shell closure of the `{7, 3, 3}` boundary, factorial link-vs-texture controls, and non-overlapping Block 4b EHT legends. **NOT run yet**; `--run` remains pending. No verdict tag.
 
 ## 3. Related
 
-- Empirical input (read-only): [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md) (commit `99a971b`)
+- Empirical input (read-only): [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)
 - Next step: [Bridge GG8](../GG8/bridge_gg8_page.md) — synthesis stub, kept in `G/GG/GG8/`
 - Parent index: [Bridge GG chain index](../bridge_gg_page.md)

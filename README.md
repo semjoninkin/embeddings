@@ -141,7 +141,7 @@ embeddings/
 │   │   ├── galois_representations/
 │   │   └── thompson_group/
 │   ├── virtual_reflection_theory/
-│   │   ├── virtual_reflection_conspectus.md
+│   │   ├── virtual_reflection_notes.md
 │   │   └── relational_thermodynamics/
 │   ├── algorithmic_information_theory/
 │   │   ├── aixi/

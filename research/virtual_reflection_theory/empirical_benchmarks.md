@@ -29,6 +29,6 @@ Controlled chaos is a real, established technique: in nonlinear systems, a small
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — working conspectus of Virtual Reflection Theory.
+- [`./virtual_reflection_notes.md`](./virtual_reflection_notes.md) — working notes of Virtual Reflection Theory.
 - [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
 - [`../README.md`](../README.md) — top-level `research/` index.

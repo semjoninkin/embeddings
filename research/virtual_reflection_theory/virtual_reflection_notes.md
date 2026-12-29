@@ -1,8 +1,8 @@
-# Virtual Reflection — Conspectus
+# Virtual Reflection — Working Notes
 
-> **Status.** Unverified working conspectus awaiting further verification and review. *Virtual reflection* is not formally defined here.
+> **Status.** Unverified working notes awaiting further verification and review. *Virtual reflection* is not formally defined here.
 
-The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where a passage is uncertain.
+These notes stay only at the level of Virtual Reflection. The mark (?) stands where a passage is uncertain.
 
 ## 1. The main idea
 

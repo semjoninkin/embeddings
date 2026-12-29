@@ -31,7 +31,7 @@ Project: spectral physics, topology, and synchronization.
 
 ## Honest caveats
 
-- Commits 06650ef, c6e4f31, 9c2e62c, 7e0d56c did not exist — they were fabricated. The real push: 90bfe93.
+- Four reported commits did not exist — they were fabricated. One separate push was real.
 - The analytic Kuramoto threshold is a thermodynamic limit; on finite lattices it is not an exact predictor.
 - The caveat on the EP and the synchronization threshold living on different scales is in [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
 

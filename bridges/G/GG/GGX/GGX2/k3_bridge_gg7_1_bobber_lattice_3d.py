@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bridge GG7.1 — Clean fix for Bridge GG7 (commit 9e81e09) in the 3D {7, 3, 3} honeycomb.
+"""Bridge GG7.1 — Clean fix for Bridge GG7 in the 3D {7, 3, 3} honeycomb.
 
 What Bridge GG7.1 fixes relative to Bridge GG7 (zero fitting; GG7 and GG8 left untouched):
   1. Block 1 (bfs_vs_dist_edge_mismatch = 6 -> 0): GG7 stopped BFS at shell == n_shell
@@ -23,7 +23,7 @@ What Bridge GG7.1 fixes relative to Bridge GG7 (zero fitting; GG7 and GG8 left u
   3. Block 4b figure legends: places all 4 panel legends outside to the right so they
      never overlap curves, markers, or EHT bands (in GG7, 3 of 4 panels overlapped).
 
-Base heritage from Bridge GG7 (which fixed Bridge GG1, commit 22bd601):
+Base heritage from Bridge GG7 (which fixed Bridge GG1):
 
 Hypothesis (reserved, not run): replacing the single isolated defect and the
 truncated Coxeter-word generator of Bridge GG1 with a genuine 3D lattice of
@@ -31,7 +31,7 @@ interacting chiral bobbers on an exact Lorentzian O(3, 1) Coxeter-reflection
 {7, 3, 3} hyperbolic honeycomb tests whether non-Abelian SU(2) monodromy and
 an emergent KMS state arise from multi-defect interaction in the 3D bulk.
 
-What this script fixes relative to Bridge GG1 (commit 22bd601):
+What this script fixes relative to Bridge GG1:
   1. GG1 ran a breadth-first search of depth 3 in the raw Coxeter generators
      {R_0, R_1, R_2, R_3}. Because R_1, R_2, R_3 stabilize v_0 and R_2, R_3
      commute with R_0, depth 3 yielded only 1 -> 2 -> 3 -> 5 vertices and did
@@ -54,7 +54,7 @@ What this script fixes relative to Bridge GG1 (commit 22bd601):
 
 Parent hypothesis: Bridge GG (G/GG/bridge_gg_page.md).
 Predecessor: Bridge GG1 (G/GG/GG1_PARTIAL/bridge_gg1_page.md).
-Empirical input: Bridge GG6 (G/GG/GG6_PARTIAL/bridge_gg6_run.txt, commit 99a971b), the
+Empirical input: Bridge GG6 (G/GG/GG6_PARTIAL/bridge_gg6_run.txt), the
 completed EHT benchmark for M87* and Sgr A*. GG6 ruled out the static GG4
 polarization angle (angle(beta_2) = 0 deg, 85-127 deg away from every EHT band),
 found that the helical GG5 defect covers all EHT angle bands with implied
@@ -135,7 +135,7 @@ class GG71Config:
     tol_kms_excess: float = 1e-4
     # Block 4b: EHT-linked collective beta_2 diagnostic (unfitted external input from GG6).
     gg6_log_relpath: str = os.path.join("..", "..", "GG6_PARTIAL", "bridge_gg6_run.txt")
-    # Verified fallback constants transcribed from G/GG/GG6_PARTIAL/bridge_gg6_run.txt (commit 99a971b).
+    # Verified fallback constants transcribed from G/GG/GG6_PARTIAL/bridge_gg6_run.txt.
     gg6_bare_beta2_abs: float = 1.0000000
     gg6_m87_gamma_window_deg: Tuple[float, float] = (-81.5, -63.5)
     gg6_sgra_derot_gamma_window_deg: Tuple[float, float] = (-84.0, -42.5)
@@ -1286,7 +1286,7 @@ def load_gg6_eht_inputs(cfg: GG71Config) -> Dict[str, object]:
     mism = 0
     text = _read_text(os.path.join(HERE, cfg.gg6_log_relpath))
     if text is None:
-        notes.append("GG6 log not found; verified fallback constants from GG6 (commit 99a971b) used")
+        notes.append("GG6 log not found; verified fallback constants from GG6 used")
     else:
         notes.append("GG6 log parsed (read-only): ../../GG6_PARTIAL/bridge_gg6_run.txt")
         num = r"([-+]?\d+(?:\.\d+)?)"
@@ -1754,7 +1754,7 @@ def describe_plan(cfg: GG71Config = GG71Config()) -> str:
         f"  KMS beta grid:          {cfg.beta_grid}",
         f"  Thresholds:             edge_spread < {cfg.tol_edge_spread:.0e}, comm > {cfg.tol_commutator:.0e}, dS_KMS > {cfg.tol_kms_excess:.0e}",
         f"  Exact (7, 3) face area: pi/3 = {cfg.exact_face_area:.6f} (Gauss-Bonnet check)",
-        "  Fixes relative to GG7 (commit 9e81e09; GG7 and GG8 untouched):",
+        "  Fixes relative to GG7 (GG7 and GG8 untouched):",
         "    - Block 1: close induced shell-3 <-> shell-3 edges via step_ops (fixes 6 missing chords of 7-gons through v_0)",
         "    - Blocks 3-4: 5-mode factorial control separating link SU(2) vs on-site texture:",
         "        flat_collinear (true Abelian null), flat_z_only (moving collinear Abelian),",

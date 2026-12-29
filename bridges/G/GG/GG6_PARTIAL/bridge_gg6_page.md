@@ -6,7 +6,7 @@
 
 ## 1. Purpose and Hypothesis GG6
 
-[Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md) (commit `29df95e`) and [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md) (commit `6f4a9da`) produced dimensionless shadow, circularity and polarization observables of the effective Schwarzschild and Kerr metrics of the 3D topological defect. **Bridge GG6** confronts exactly these already computed numbers with the published horizon-scale observations of the Event Horizon Telescope (EHT) for `M87*` and `Sgr A*`, **without fitting any parameter**.
+[Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md) and [Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md) produced dimensionless shadow, circularity and polarization observables of the effective Schwarzschild and Kerr metrics of the 3D topological defect. **Bridge GG6** confronts exactly these already computed numbers with the published horizon-scale observations of the Event Horizon Telescope (EHT) for `M87*` and `Sgr A*`, **without fitting any parameter**.
 
 **Hypothesis GG6.** The dimensionless shadow diameter `d / r_g` and the fractional deviation `δ = (d / r_g) / (6√3) − 1` of `GG4` and `GG5`, and the `GG5` shadow shape at the `M87*`-like inclination `i = 17°`, are empirically consistent with the published EHT intervals for `M87*` and `Sgr A*`, while a flat / Newtonian ballistic capture baseline is rejected. The EHT linear-polarization angle `∠β_2` tests whether the static radial monopole of `GG4` (`γ_hel = 0`, `∠β_2 = 0°`) is excluded in favour of a helical / twisting defect (`γ_hel ≠ 0`, `GG5`).
 

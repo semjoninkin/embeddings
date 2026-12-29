@@ -31,9 +31,7 @@ The notes on the elbow also mention handles, but only as “a sphere with handle
 
 ## Related pages
 
-- Other pages explicitly mentioning `Semantic Tension`, combined as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
-  - “Virtual Reflection” — conspectus (2 mentions)
-  - “Virtual Reflection” — conspectus v2 (2 mentions)
+- Another page mentioning `Semantic Tension` is [`virtual_reflection_notes.md`](../../virtual_reflection_theory/virtual_reflection_notes.md).
 
 ## KMS states
 
@@ -41,7 +39,7 @@ The page “KMS states and p-adic structures” is in [`../../number_theory/perf
 
 ## Virtual reflections and perfectoid spaces
 
-- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The two Virtual Reflection conspectus pages listed above are indexed there and are combined as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
+- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Virtual Reflection notes listed above are indexed there as [`../../virtual_reflection_theory/virtual_reflection_notes.md`](../../virtual_reflection_theory/virtual_reflection_notes.md).
 - [`../../number_theory/perfectoid_spaces/README.md`](../../number_theory/perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
 
 ## Low-dimensional topology

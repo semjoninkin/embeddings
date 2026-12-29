@@ -1,14 +1,14 @@
 # Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State
 
-**Location:** this folder is `Bridge GGX1`, inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run (commit `9e81e09`) is preserved: the Python script, run log, and PNG figures are unchanged from that run.
+**Location:** this folder is `Bridge GGX1`, inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run is preserved: the Python script, run log, and PNG figures are unchanged from that run.
 
-**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`, `bfs_vs_dist_edge_mismatch = 6`; the other three Block 1 gates pass). Block 2 PASS; Blocks 3–4 show numerical signals but are not accepted as evidence because the geometry gate failed; Block 4b DIAGNOSTIC (4 of 24 lattice rows inside an EHT `|β_2|` band). See Section 6.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor:** [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Empirical input:** [Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
+**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`, `bfs_vs_dist_edge_mismatch = 6`; the other three Block 1 gates pass). Block 2 PASS; Blocks 3–4 show numerical signals but are not accepted as evidence because the geometry gate failed; Block 4b DIAGNOSTIC (4 of 24 lattice rows inside an EHT `|β_2|` band). See Section 6.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor:** [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Empirical input:** [Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (completed; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
 ## 1. Motivation and Honest Summary of Bridge GG1
 
-`Bridge GG1` (commit `22bd601`) produced a partial, honest result:
+`Bridge GG1` produced a partial, honest result:
 
 - **What passed:** the isolated 3D chiral bobber reproduced an internal Bloch point with Berg–Lüscher charge `Q_BP = −0.999910` (`|Q_BP| ≈ 1`), a sharp skyrmion-number step `Q_sk(z): −1.000 → 0.000` across `z_BP`, and a 2D projection collapsing to an ordinary vortex with winding `W = +1` (`360°`) and Abelian `U(1)` holonomy.
 - **What failed (exact generator diagnosis):** the `{7, 3, 3}` builder produced only `5` vertices, `2` edges, and `1` face (`interior_degree4_fraction = 0`, `edge_length_spread = 0.928`). Inspection of `G/GG/GG1_PARTIAL/k3_bridge_gg1_bobber_3d.py` identifies three coupled defects:
@@ -21,7 +21,7 @@
 
 ---
 
-### 1.1 Completed Empirical EHT Findings of Bridge GG6 (commit `99a971b`)
+### 1.1 Completed Empirical EHT Findings of Bridge GG6
 
 `Bridge GG6` compared the already computed `GG4` / `GG5` outputs with the published EHT data, with zero fitted parameters. Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL).
 

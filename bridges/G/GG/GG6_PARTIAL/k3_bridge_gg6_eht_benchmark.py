@@ -2,8 +2,8 @@
 """Bridge GG6 - empirical benchmark against published EHT data (M87* and Sgr A*).
 
 Hypothesis (prepared, NOT run): the exact, already computed dimensionless
-outputs of Bridge GG4 (static Schwarzschild analogue, commit 29df95e) and
-Bridge GG5 (rotating Kerr analogue, commit 6f4a9da) are compared, with zero
+outputs of Bridge GG4 (static Schwarzschild analogue) and
+Bridge GG5 (rotating Kerr analogue) are compared, with zero
 fitted parameters, against the published Event Horizon Telescope (EHT)
 observational intervals for M87* and Sgr A*.
 
@@ -77,12 +77,12 @@ class EHTInterval:
 
 @dataclass(frozen=True)
 class GG6Config:
-    # Verified fallback constants from the GG4 log (commit 29df95e).
+    # Verified fallback constants from the GG4 log.
     gg4_d_over_rg: float = 10.39230
     gg4_r_ph_over_r_h: float = 1.5000000
     gg4_circularity: float = 1.00000000
     gg4_asymmetry: float = 0.0
-    # Verified fallback constants from the GG5 log (commit 6f4a9da).
+    # Verified fallback constants from the GG5 log.
     spins: Tuple[float, ...] = (0.0, 0.3, 0.6, 0.9, 0.95)
     inclinations_deg: Tuple[float, ...] = (17.0, 90.0)
     gg5_d_over_rg: Tuple[Tuple[float, Tuple[float, ...]], ...] = (
