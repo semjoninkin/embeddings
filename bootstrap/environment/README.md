@@ -260,9 +260,8 @@ Follow these steps when setting up or updating a local Debian host before activa
 
 1. Install Miniforge3 (`conda` / `mamba`).
 2. Install the native system build toolchain using [`bootstrap/environment/environment/install-toolchain.sh`](./environment/install-toolchain.sh): preview with `--dry-run`, then run without flags to install via `apt`.
-3. Run `./bootstrap/environment/sync-conda-environments.sh` (dry-run by default) to check local Conda environment names against `bootstrap/environment/*/environment.yml`.
-4. If previous names are reported, run `./bootstrap/environment/sync-conda-environments.sh --apply` to rename them via `conda rename`.
-5. Provision or cleanly recreate `environment` and run the full verification suite in one command: `bash bootstrap/environment/environment/setup-environment.sh --recreate`.
+3. Run `./bootstrap/environment/sync-conda-environments.sh` to check local Conda environment names against `bootstrap/environment/*/environment.yml`.
+4. Provision or cleanly recreate `environment` and run the full verification suite in one command: `bash bootstrap/environment/environment/setup-environment.sh --recreate`.
 
 Execution rules for scripts and local commands:
 
@@ -296,17 +295,13 @@ Execution rules for scripts and local commands:
   ```
 - **Options:** `--env <name>` (default `environment`), `--recreate`, `--skip-tests`, `--dry-run`.
 
-### Synchronizing local Conda environment names
+### Checking local Conda environments
 
-[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` and synchronizes local Conda environment names with the `name:` field in each YAML file. It never deletes or recreates environments; it only reports missing environments (with the `conda env create -f` command) and renames previous local environment names via `conda rename`. After the sync check, the script runs a strict built-in smoke test confirming that every declared environment exists in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch).
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` to verify that each environment declared by the `name:` field exists locally. This check is read-only: it never deletes or recreates environments and only reports missing environments (with the `conda env create -f` command). After this check, the script runs a strict built-in smoke test confirming that every declared environment exists in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch).
 
-- **Dry-run (default, no changes made):**
+- **Check (read-only, no changes made):**
   ```bash
   ./bootstrap/environment/sync-conda-environments.sh
-  ```
-- **Apply renames:**
-  ```bash
-  ./bootstrap/environment/sync-conda-environments.sh --apply
   ```
 - **Custom Conda binary (optional):** set `CONDA_BIN` to the Conda executable if `conda` is not on `PATH` or in a standard location.
 

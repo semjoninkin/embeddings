@@ -1,10 +1,8 @@
 #!/usr/bin/env bash
-# Synchronize local Conda environment names with the `name:` fields declared
+# Check local Conda environments against the `name:` fields declared
 # in bootstrap/environment/*/environment.yml.
 #
-# Defaults to dry-run mode (no changes made). Pass --apply to execute
-# `conda rename` for any detected previous environment names.
-# This script never deletes or recreates environments.
+# This script is read-only: it never deletes or recreates environments.
 #
 # Optional environments (`environment-cuda`, `environment-metal`) that are not
 # installed locally are reported as skipped instead of failing, so the script
@@ -12,18 +10,14 @@
 
 set -euo pipefail
 
-APPLY=0
-
 usage() {
   cat <<'USAGE'
-Usage: bootstrap/environment/sync-conda-environments.sh [--apply] [-h|--help]
+Usage: bootstrap/environment/sync-conda-environments.sh [-h|--help]
 
-Synchronize local Conda environment names against bootstrap/environment/*/environment.yml.
-By default runs in dry-run mode and only reports planned renames and missing
-environments.
+Check local Conda environments against bootstrap/environment/*/environment.yml
+and run a smoke test. This script makes no changes.
 
 Options:
-  --apply     Execute `conda rename` for environments found under previous names.
   -h, --help  Show this help message and exit.
 
 Environment variables:
@@ -34,9 +28,6 @@ USAGE
 
 while [ "$#" -gt 0 ]; do
   case "$1" in
-    --apply)
-      APPLY=1
-      ;;
     -h|--help)
       usage
       exit 0
@@ -145,15 +136,6 @@ if [ "${#YAML_FILES[@]}" -eq 0 ]; then
   exit 0
 fi
 
-# Collect all target names declared across YAML files to avoid accidental collisions.
-TARGET_NAMES=()
-for yml in "${YAML_FILES[@]}"; do
-  tname="$(read_yaml_name "${yml}")"
-  if [ -n "${tname}" ]; then
-    TARGET_NAMES+=("${tname}")
-  fi
-done
-
 # Parse existing named local Conda environments from `conda env list`.
 list_local_envs() {
   "${CONDA_CMD}" env list | awk '
@@ -193,40 +175,14 @@ is_optional_env() {
   esac
 }
 
-# Return candidate previous local names for a given YAML target name.
-previous_candidates_for() {
-  local target="$1"
-  case "${target}" in
-    environment)
-      printf '%s\n' "embeddings-default" "embeddings"
-      ;;
-    environment-cuda)
-      printf '%s\n' "cuda-embeddings" "embeddings-cuda"
-      ;;
-    environment-*)
-      local suffix="${target#environment-}"
-      printf '%s\n' "embeddings-${suffix}" "${suffix}-embeddings"
-      ;;
-  esac
-}
-
-if [ "${APPLY}" -eq 1 ]; then
-  MODE_LABEL="APPLY"
-else
-  MODE_LABEL="DRY-RUN"
-fi
-
-printf 'Conda environment name sync (%s)\n' "${MODE_LABEL}"
+printf 'Conda environment check\n'
 printf 'Conda binary: %s\n' "${CONDA_CMD}"
 printf 'YAML directory: %s\n\n' "${ENV_DIR#"${REPO_ROOT}/"}"
 
 COUNT_OK=0
-COUNT_RENAME=0
-COUNT_RENAMED=0
 COUNT_MISSING=0
 COUNT_OPTIONAL_MISSING=0
 COUNT_INVALID=0
-PENDING_RENAME_TARGETS=()
 
 for yml in "${YAML_FILES[@]}"; do
   rel_path="${yml#"${REPO_ROOT}/"}"
@@ -244,35 +200,7 @@ for yml in "${YAML_FILES[@]}"; do
     continue
   fi
 
-  matched_previous=""
-  while IFS= read -r cand; do
-    [ -z "${cand}" ] && continue
-    [ "${cand}" = "base" ] && continue
-    if [ "${#TARGET_NAMES[@]}" -gt 0 ] && in_list "${cand}" "${TARGET_NAMES[@]}"; then
-      continue
-    fi
-    if [ "${#LOCAL_ENVS[@]}" -gt 0 ] && in_list "${cand}" "${LOCAL_ENVS[@]}"; then
-      matched_previous="${cand}"
-      break
-    fi
-  done < <(previous_candidates_for "${target_name}")
-
-  if [ -n "${matched_previous}" ]; then
-    if [ "${APPLY}" -eq 1 ]; then
-      printf '[RENAME]  %s -> renaming local environment `%s` to `%s`...\n' \
-        "${rel_path}" "${matched_previous}" "${target_name}"
-      "${CONDA_CMD}" rename -n "${matched_previous}" "${target_name}"
-      printf '          done: `%s` -> `%s`\n' "${matched_previous}" "${target_name}"
-      COUNT_RENAMED=$((COUNT_RENAMED + 1))
-    else
-      printf '[RENAME]  %s -> local `%s` should be renamed to `%s` (dry-run)\n' \
-        "${rel_path}" "${matched_previous}" "${target_name}"
-      printf '          planned: %s rename -n %s %s\n' \
-        "${CONDA_CMD}" "${matched_previous}" "${target_name}"
-      COUNT_RENAME=$((COUNT_RENAME + 1))
-      PENDING_RENAME_TARGETS+=("${target_name}")
-    fi
-  elif is_optional_env "${target_name}"; then
+  if is_optional_env "${target_name}"; then
     printf '[SKIP]    %s -> optional `%s` not found locally\n' "${rel_path}" "${target_name}"
     printf '          optional; create when needed with: conda env create -f %s\n' "${rel_path}"
     COUNT_OPTIONAL_MISSING=$((COUNT_OPTIONAL_MISSING + 1))
@@ -283,23 +211,14 @@ for yml in "${YAML_FILES[@]}"; do
   fi
 done
 
-printf '\nSummary (%s):\n' "${MODE_LABEL}"
+printf '\nSummary:\n'
 printf '  Matched (OK):    %d\n' "${COUNT_OK}"
-if [ "${APPLY}" -eq 1 ]; then
-  printf '  Renamed:         %d\n' "${COUNT_RENAMED}"
-else
-  printf '  Pending rename:  %d\n' "${COUNT_RENAME}"
-fi
 printf '  Missing:         %d\n' "${COUNT_MISSING}"
 if [ "${COUNT_OPTIONAL_MISSING}" -gt 0 ]; then
   printf '  Optional absent: %d\n' "${COUNT_OPTIONAL_MISSING}"
 fi
 if [ "${COUNT_INVALID}" -gt 0 ]; then
   printf '  Skipped invalid: %d\n' "${COUNT_INVALID}"
-fi
-
-if [ "${APPLY}" -eq 0 ] && [ "${COUNT_RENAME}" -gt 0 ]; then
-  printf '\nNo changes were made (dry-run). Re-run with --apply to rename.\n'
 fi
 
 # Smoke test: verify each YAML target name exists in `conda env list` and Python responds.
@@ -328,9 +247,6 @@ for yml in "${YAML_FILES[@]}"; do
       printf '[FAIL] %-22s %s (exit %d)\n' "${target_name}" "${smoke_err}" "${rc}"
       SMOKE_FAIL=$((SMOKE_FAIL + 1))
     fi
-  elif [ "${APPLY}" -eq 0 ] && [ "${#PENDING_RENAME_TARGETS[@]}" -gt 0 ] && in_list "${target_name}" "${PENDING_RENAME_TARGETS[@]}"; then
-    printf '[SKIP] %-22s pending rename (dry-run; re-run with --apply to verify)\n' "${target_name}"
-    SMOKE_SKIP=$((SMOKE_SKIP + 1))
   elif is_optional_env "${target_name}"; then
     printf '[SKIP] %-22s optional environment not installed locally\n' "${target_name}"
     SMOKE_SKIP=$((SMOKE_SKIP + 1))

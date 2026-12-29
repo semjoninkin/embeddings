@@ -213,7 +213,7 @@ if [ "${DRY_RUN}" -eq 1 ]; then
     printf '[PLAN] %d. Create or update environment from YAML:   %s env create/update -n %s -f %s\n' "${step}" "${PKG_MGR}" "${ENV_NAME}" "${YAML_FILE#"${REPO_ROOT}/"}"
   fi
   step=$((step + 1))
-  printf '[PLAN] %d. Run sync-conda-environments.sh (dry-run smoke test)\n' "${step}"
+  printf '[PLAN] %d. Run sync-conda-environments.sh (read-only check and smoke test)\n' "${step}"
   step=$((step + 1))
   printf '[PLAN] %d. Run install-gpu-tools.sh (exits 0 on CPU-only hosts)\n' "${step}"
   step=$((step + 1))
