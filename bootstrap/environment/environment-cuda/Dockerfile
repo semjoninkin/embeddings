@@ -10,7 +10,7 @@ FROM nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04
 
 LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment-cuda)" \
       org.opencontainers.image.description="Reproducible NVIDIA CUDA scientific environment (Python 3.12.16, PyTorch 2.5.1 CUDA 12.4, JAX 0.4.35 CUDA 12)" \
-      org.opencontainers.image.licenses="MIT"
+      org.opencontainers.image.licenses="LicenseRef-Proprietary"
 
 ENV DEBIAN_FRONTEND=noninteractive \
     MAMBA_ROOT_PREFIX=/opt/conda \

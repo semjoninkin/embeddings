@@ -4,7 +4,7 @@ FROM mambaorg/micromamba:2.10.0-debian13-slim
 
 LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment)" \
       org.opencontainers.image.description="Reproducible CPU scientific environment (Python 3.12.16, mpmath/gmpy2, SageMath 10.10)" \
-      org.opencontainers.image.licenses="MIT" \
+      org.opencontainers.image.licenses="LicenseRef-Proprietary" \
       org.opencontainers.image.source="https://github.com/semjoninkin/embeddings"
 
 ENV DEBIAN_FRONTEND=noninteractive \
