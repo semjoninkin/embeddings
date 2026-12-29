@@ -93,6 +93,6 @@ The `Bridge JXY` hypothesis is **numerically confirmed** on our full realistic m
 
 ---
 
-## 4. Full source code (`/workspace/k3_bridge_jxy1_topological_insulator.py`)
+## 4. Full source code ([`k3_bridge_jxy1_topological_insulator.py`](./k3_bridge_jxy1_topological_insulator.py))
 
 Full source code: [`k3_bridge_jxy1_topological_insulator.py`](./k3_bridge_jxy1_topological_insulator.py) · Run log: [`bridge_jxy1_run.txt`](./bridge_jxy1_run.txt)

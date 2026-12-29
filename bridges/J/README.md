@@ -3,7 +3,7 @@
 The first stage of the chain **J/ → JX/ → JXY/**. Zero fitting parameters, B_ext = 0.
 
 Files of stage J1 (in the subfolder `J1/`):
-- `k3_bridge_j_magic_angle.py` — script of stage J1. Imports the lattice/monodromy helper from the local folder. Differences from the source: only the repo-relative `sys.path` and output to this folder.
+- `k3_bridge_j_magic_angle.py` — script of stage J1. Imports the lattice/monodromy helper from the local folder.
 - `bridge_j_magic_angle_run.txt` — run log.
 - `bridge_j_magic_angle.png` — main 4-panel diagnostics.
 - `bridge_j1_rainbow.png` — 4-panel 2D rainbow diagnostics.
@@ -34,4 +34,4 @@ The previously verified files of this folder were not modified; only these two p
 - [`JXZ_FAIL/`](JXZ_FAIL/) — Bridge JXZ [Failed] (with the subfolder [`JXZ1_FAIL/`](JXZ_FAIL/JXZ1_FAIL/)): Spectral Zeta & Riemann-Zero Tests.
 - [`JXP/`](JXP/) — Bridge JXP (hypothesis): Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds.
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).

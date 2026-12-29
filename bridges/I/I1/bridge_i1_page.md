@@ -60,8 +60,7 @@ The first computational test under the thesis of [Bridge I](../bridge_i_page.md)
 
 ---
 
-## 3. Full Executed Source Code (`k3_bridge_i1_defect_configuration.py`, verbatim)
-
+## 3. Full Executed Source Code (`k3_bridge_i1_defect_configuration.py`)
 Full source code: [`k3_bridge_i1_defect_configuration.py`](./k3_bridge_i1_defect_configuration.py) · Run log: [`bridge_i1_defect_configuration_run.txt`](./bridge_i1_defect_configuration_run.txt)
 
 ---

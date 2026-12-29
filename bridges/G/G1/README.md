@@ -4,8 +4,6 @@
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_g1_analysis_page.md` — page text
 - `bridge_g1_page.md` — page text

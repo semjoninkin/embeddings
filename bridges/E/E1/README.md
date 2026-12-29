@@ -4,8 +4,6 @@ Class D, Φ = 1/4: topological ℤ₂ Pfaffian −1 and zero modes E₀ ≈ 10�
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_e1_analysis_page.md` — page text
 - `bridge_e1_page.md` — page text

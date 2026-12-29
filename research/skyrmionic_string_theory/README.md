@@ -31,8 +31,6 @@ The two pages on the elbow from “research”, `elbow` and `Elbow — winding a
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
 | [winding_chain.md](winding_chain.md) | Winding chain | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
 
-The text inside the files is complete: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
-
 The notes on the sheath and on helicity and twisted Seifert surfaces are in [`../minimal_surfaces/`](../minimal_surfaces/README.md).
 
 ### Skyrmionic M-theory

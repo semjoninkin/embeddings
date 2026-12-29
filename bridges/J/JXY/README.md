@@ -3,7 +3,7 @@
 The third stage of the chain **J/ → JX/ → JXY/**. B_ext = 0, no fitting.
 
 Files of stage JXY1 (in the subfolder `JXY1/`):
-- `k3_bridge_jxy1_topological_insulator.py` — script of stage JXY1. Imports the realistic JX1 model and the I1 helper from local copies in `JXY1/` (the folder is self-contained). Differences from the source: only `sys.path` and output to this folder.
+- `k3_bridge_jxy1_topological_insulator.py` — script of stage JXY1. Imports the realistic JX1 model and the I1 helper from the local modules in `JXY1/` (the folder is self-contained).
 - `bridge_jxy1_run.txt` — run log (repeated run 2026-12-24).
 - `bridge_jxy1_topological_insulator.png` — Figure 1, main 4-panel diagnostics.
 - `bridge_jxy1_rainbow.png` — Figure 2, 4-panel 2D rainbow diagnostics.
@@ -32,4 +32,4 @@ The previously verified files of this folder were not modified; only the page te
 - [`JXY1/`](JXY1/) — Bridge JXY1: Topological Chern Insulator & Integer QAHE.
 - [`JXY2/`](JXY2/) — Bridge JXY2: Spin–Valley Polarization and Net Observable QAHE (experimental hypothesis / stub).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).

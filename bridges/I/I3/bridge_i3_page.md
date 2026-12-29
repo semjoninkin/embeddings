@@ -26,7 +26,7 @@ Checking the interaction of the 2D defect configuration (`16` unit vortices `+1`
 3. **Panel 3 (2D map of the KMS response `ΔZ_conf(β, t/T)`):** a rainbow heat map of `Z_conf(β, t/T) − Z_conf(β, 0)` in the `(t/T, β)` plane — a dark band of complete pinning in the low-temperature limit (`low-T`, `Z = 4`, `δZ = 0`) and a symmetric reversible response at finite `β` (`τ = e^{2πi/3}`, `τ = 1.0i`, `τ = 2.0i`) are clearly visible.
 4. **Panel 4 (2D map of real Schrödinger 2D Berry braiding):** the norm of the non-Abelian commutator `‖[U_x(s; T), U_y(s; T)]‖_F` in the plane `(progress along the 3-ray contour s = t/T, total duration T)` — the transition from diabatic oscillations at small `T` to a stable non-Abelian plateau `√2 = 1.4142` as `T → 128` is visible.
 
-### 0) Reused baseline (`Bridge G3` and `Bridge I2`)
+### 0) Baseline (`Bridge G3` and `Bridge I2`)
 - Chiral bilayer (`α₁ = 0.58566356`, `θ₁ = 1.06326°`): `E₀(K) = 3.720 × 10⁻¹⁵`, `Δ_remote = 0.788087`, `AB winding = +1.000000000000`, cylinder `N_y = 24` → `2` modes.
 - Periodic 2D lattice `4 × 4` (`16` vortices `+1`): max. winding error `2.220 × 10⁻¹⁶`, 2D diffraction — `8` Bragg peaks (`> 1%`), isotropy `1.000000`.
 
@@ -68,6 +68,5 @@ Checking the interaction of the 2D defect configuration (`16` unit vortices `+1`
 
 ---
 
-## 3. Full Executed Source Code (`/workspace/k3_bridge_i3_kms_dynamics.py`, verbatim)
-
+## 3. Full Executed Source Code ([`k3_bridge_i3_kms_dynamics.py`](./k3_bridge_i3_kms_dynamics.py))
 Full source code: [`k3_bridge_i3_kms_dynamics.py`](./k3_bridge_i3_kms_dynamics.py) · Run log: [`bridge_i3_kms_dynamics_run.txt`](./bridge_i3_kms_dynamics_run.txt)

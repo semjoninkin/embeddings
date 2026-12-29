@@ -28,10 +28,11 @@ RUN apt-get update && \
 
 # 2. Create Conda environment strictly from environment/environment.yml (cached layer)
 USER $MAMBA_USER
-COPY --chown=$MAMBA_USER:$MAMBA_USER bootstrap/environment/environment/environment.yml /tmp/environment.yml
-RUN micromamba create -y -f /tmp/environment.yml && \
+ARG BUILD_ENV_FILE=/tmp/environment.yml
+COPY --chown=$MAMBA_USER:$MAMBA_USER bootstrap/environment/environment/environment.yml ${BUILD_ENV_FILE}
+RUN micromamba create -y -f ${BUILD_ENV_FILE} && \
     micromamba clean --all --yes && \
-    rm -f /tmp/environment.yml
+    rm -f ${BUILD_ENV_FILE}
 
 # 3. Verify pinned runtime invariants inside the image
 RUN micromamba run -n environment python -c "\
@@ -43,8 +44,11 @@ assert sage.version.version == '10.10'; \
 print('Verified container runtime:', sys.version.split()[0], mpmath.libmp.BACKEND, PIL.__version__, sage.version.version)"
 
 # 4. Copy repository workspace
-WORKDIR /workspace
-COPY --chown=$MAMBA_USER:$MAMBA_USER . /workspace
+ARG CONTAINER_WORKDIR=/workspace
+ENV CONTAINER_WORKDIR=${CONTAINER_WORKDIR}
+
+WORKDIR ${CONTAINER_WORKDIR}
+COPY --chown=$MAMBA_USER:$MAMBA_USER . ./
 
 # 5. Container healthcheck (foundation for blue-green deployment)
 HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \

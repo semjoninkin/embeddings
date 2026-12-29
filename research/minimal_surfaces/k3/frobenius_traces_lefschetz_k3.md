@@ -2,7 +2,7 @@
 
 Frobenius Traces and Lefschetz Formula on K3
 
-*The embedded script and the attached console output are kept as separate files.*
+*The embedded script and the attached console output are available as separate files.*
 
 ## 1. Motivation
 This page moves beyond the toy model in «Experiment (d): Galois Representations Comparison» on [K3 Surface Analysis](./k3_surface_analysis.md), where the Frobenius action was modeled by a hand-picked 22 × 22 diagonal matrix of 24th roots of unity (modulus 1 instead of Weil modulus p).
@@ -70,7 +70,7 @@ In the Weierstrass model `y² = x³ + A(t)x + B(t)` with `A(t) = t⁸ − 1` and
     - Historically, Thom spaces `Th(E)` are tied directly to cobordism (the Pontryagin–Thom construction). Without cobordism, a Thom space does not act as a single bridge linking Shimura varieties and braid groups at once.
     - The precise role of Thom objects on the orthogonal Shimura variety of K3 surfaces is the **Kudla–Millson Thom form** on the normal bundles of special (Noether–Lefschetz) divisors, where the Picard rank jumps; this connects special cycles on the Shimura variety to modular forms and theta lifts.
 ## 7. Script Source Code (`k3_frobenius_traces.py`)
-**Script.** The embedded Python script of the original page is kept as a separate file: [`k3_frobenius_traces.py`](./k3_frobenius_traces.py). For the elliptic K3 surface y² = x³ + (t⁸ − 1)x + t¹² it checks good and bad reduction for the primes 5 ≤ p ≤ 97, counts #K3(𝔽_p) exactly through Legendre symbols, and computes Tr(Frob_p | H²_ét) = #K3(𝔽_p) − 1 − p² and Tr(Frob_p | T₂₀) = Tr(Frob_p | H²_ét) − 2p, checking the Weil bound |Tr(Frob_p | T₂₀)| ≤ 20p.
+**Script.** Python script: [`k3_frobenius_traces.py`](./k3_frobenius_traces.py). For the elliptic K3 surface y² = x³ + (t⁸ − 1)x + t¹² it checks good and bad reduction for the primes 5 ≤ p ≤ 97, counts #K3(𝔽_p) exactly through Legendre symbols, and computes Tr(Frob_p | H²_ét) = #K3(𝔽_p) − 1 − p² and Tr(Frob_p | T₂₀) = Tr(Frob_p | H²_ét) − 2p, checking the Weil bound |Tr(Frob_p | T₂₀)| ≤ 20p.
 ## Attachments
 Script `k3_frobenius_traces.py` (saved as `k3_frobenius_traces.py.txt`):
 [`k3_frobenius_traces.py`](./k3_frobenius_traces.py)

@@ -62,7 +62,7 @@ Zero free fitting parameters. Pure Hamiltonian roots alpha_n; theta_n uses Bridg
       Berry uniformity std/|m|  = 0.173839  (ideal LLL = 0.000000)
       Berry Omega [min, max]    = [+1.778954, +3.382983]  (sign constancy = 100.00%)
 
-[4] plot_bridge_j_diagnostics saved to: /workspace/galois_k3/bridge_j_magic_angle.png
+[4] plot_bridge_j_diagnostics saved to: ./bridge_j_magic_angle.png
 
 ==============================================================================================
 HONEST VERDICT (BRIDGE J, ZERO FREE PARAMETERS, B_ext = 0):

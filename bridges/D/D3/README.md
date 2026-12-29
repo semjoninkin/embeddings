@@ -4,8 +4,6 @@ Chiral Lee–Haldane counting 1, 1, 2, 3, 5, 7, 11 (Experiment 15), 100% match.
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_d3_analysis_page.md` — page text
 - `bridge_d3_li_haldane_es.png` — diagram

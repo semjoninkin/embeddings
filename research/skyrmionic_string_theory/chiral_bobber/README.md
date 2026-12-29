@@ -42,8 +42,6 @@ Line numbers refer to the original page `elbow`; for `Elbow — winding and view
 | [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
 | [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
 
-The text inside the files is complete: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
-
 ### Literature on the chiral bobber
 
 | File | Source | Description |
@@ -56,6 +54,6 @@ The text inside the files is complete: no paragraph, list item, link, quotation,
 - [`../skyrmions_grammar_of_handles.md`](../skyrmions_grammar_of_handles.md) — Zhao’s bobber as a skyrmion on a lattice and the grammar of handles.
 - [`../winding_chain.md`](../winding_chain.md) — winding across FQHE, skyrmions (Zhao bobbers, hopfions), and the Kitaev code.
 - [`../brane_structure/`](../brane_structure/README.md) — brane structure and the D4–NS5 brane configuration.
-- [`../../majorana_particles/`](../../majorana_particles/README.md) — Majorana particles and anyons, including the sections extracted from [`06_majorana_knot_quasiholes.md`](06_majorana_knot_quasiholes.md).
+- [`../../majorana_particles/`](../../majorana_particles/README.md) — Majorana particles and anyons, including the sections related to [`06_majorana_knot_quasiholes.md`](06_majorana_knot_quasiholes.md).
 - [`../../minimal_surfaces/`](../../minimal_surfaces/README.md) — minimal surfaces and the sheath, distinct from the distortion sheath of the bobber.
 - [`../../../bridges/G/GG/README.md`](../../../bridges/G/GG/README.md) — 3D chiral bobber experiments in the ${7, 3, 3}$ honeycomb (`GG` / `GGX`).

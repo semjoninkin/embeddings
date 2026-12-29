@@ -15,8 +15,6 @@ Working research notes on **Casson handles** and everything about handles: the b
 | [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) | Theta function and the grammar of handles | Theta function, lattice, and handles; transfer operator and Perron–Frobenius; symbolic dynamics as the language of handles; Schottky and the cone field |
 | [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Grothendieck threshold | Grothendieck threshold & semantic tension (item 10, the connection to our own framework); the Ryu–Takayanagi surfaces summary (items 1–9) is in [`../../holographic_principle/ryu_takayanagi.md`](../../holographic_principle/ryu_takayanagi.md); Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
 
-Each source page is kept as a single file. The text is complete: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
-
 The two elbow pages of “research” also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already included in [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) and are not duplicated here.
 
 ## Skyrmions

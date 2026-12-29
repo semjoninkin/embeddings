@@ -4,7 +4,7 @@ Bridge JXY2 (Zero Free Parameters, B_ext = 0):
 Two-Valley Spin-Valley Polarization, Spontaneous Time-Reversal Breaking and Net Observable QAHE
 in Realistic TBG / hBN via Screened Coulomb Hartree-Fock in the 8 Isolated Flat Bands.
 
-Reused realistic model and fixed baseline from Bridge JX1 / Bridge JXY1 (zero parameter fitting):
+Realistic model and fixed baseline from Bridge JX1 / Bridge JXY1 (zero parameter fitting):
   - Graphene lattice constant:    a_0 = 2.46 A
   - Dirac velocity parameter:     hbar * v_F = 5.944 eV * A
   - AB interlayer tunneling:      w_1 = 110 meV
@@ -36,7 +36,7 @@ Implemented blocks:
       and clean scans over eps_r and (eps_r, Delta_hBN).
   [4] Two 4-panel figures: bridge_jxy2_spin_valley_qahe.png and bridge_jxy2_rainbow.png.
 
-Stand-alone folder: imports only local copies of k3_bridge_i1_defect_configuration,
+Stand-alone folder: imports only the local modules k3_bridge_i1_defect_configuration,
 k3_bridge_jx1_real_graphene and k3_bridge_jxy1_topological_insulator in this folder.
 """
 

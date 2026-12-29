@@ -82,7 +82,7 @@ Sources: web search and arXiv. MathSciNet, Google Scholar and zbMATH not checked
 
 ## Cross-References
 
-- [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) — the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, extracted from this note.
-- [`../../majorana_particles/kitaev_and_the_braid_group.md`](../../majorana_particles/kitaev_and_the_braid_group.md) — the section “Kitaev and the braid group” with its subsection “Comparison with the chain of this work”, extracted from this note.
-- [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md) — the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, extracted from this note.
+- [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) — the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, related to this note.
+- [`../../majorana_particles/kitaev_and_the_braid_group.md`](../../majorana_particles/kitaev_and_the_braid_group.md) — the section “Kitaev and the braid group” with its subsection “Comparison with the chain of this work”, related to this note.
+- [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md) — the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, related to this note.
 - [`./README.md`](./README.md) — `casson_handles/` overview.

@@ -21,7 +21,7 @@ What exactly is to be checked in the future experiment <code>Bridge JX1</code> (
 ## 2. Status
 
 - Status: the hypothesis is quantitatively confirmed without fitting under realistic graphene relaxation (<code>κ = w₀ / w₁ ≈ 0.75–0.80</code>).
-- Completed experiment: [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) (<code>/workspace/k3_bridge_jx1_real_graphene.py</code>).
+- Completed experiment: [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) (<a href="./JX1/k3_bridge_jx1_real_graphene.py"><code>k3_bridge_jx1_real_graphene.py</code></a>).
 
 - [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md)
 

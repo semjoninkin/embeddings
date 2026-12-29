@@ -25,7 +25,7 @@ As in GG2, the verified GG1 parametrization is a skyrmion only for `z < z_BP` an
 
 ### 2.1 Block 1 — effective metric and surface gravity `κ(z)`
 
-Bobber profile (GG1, reproduced verbatim): for `z < z_BP`, `θ(r; z) = π · exp(−(r / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `R_b = 6.0`; horizon `R_H(z) = s(z) · √(ln 2)`.
+Bobber profile (GG1, reproduced exactly): for `z < z_BP`, `θ(r; z) = π · exp(−(r / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `R_b = 6.0`; horizon `R_H(z) = s(z) · √(ln 2)`.
 
 Effective radial metric (Painlevé–Gullstrand form), with fixed `c_eff = 2 t = 2.0`:
 

@@ -28,7 +28,7 @@ In the verified GG1 parametrization the field is a skyrmion only for `z < z_BP` 
 
 ### 2.1 Block 1 — 3D chiral bobber and 2D horizon slicing
 
-The GG1 bobber is reproduced verbatim (autonomously, with no import from GG1), in lattice units `a = 1` with bobber radius `6.0` (GG1 used `0.25` in Poincaré-ball units; only the ratio matters):
+The GG1 bobber is reproduced exactly (autonomously, with no import from GG1), in lattice units `a = 1` with bobber radius `6.0` (GG1 used `0.25` in Poincaré-ball units; only the ratio matters):
 
 - for `z < z_BP`: `θ(ρ, z) = π · exp(−(ρ / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `n_z = cos θ`, in-plane azimuth `φ + π/2` (Bloch type, chirality `+1`);
 - for `z ≥ z_BP`: `n = +ẑ`.

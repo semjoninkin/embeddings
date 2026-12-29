@@ -2,7 +2,7 @@
 
 Ashtekar Variables and Self-Dual Connections
 
-*The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on [Flag Configurations](./gradual_descent_flag_configurations.md)) are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on [Flag Configurations](./gradual_descent_flag_configurations.md)) are available as separate files in this folder.*
 
 Recorded on December 20, 2026.
 The standard name is **Ashtekar variables** (also Ashtekar's variables). They are canonical variables, not varieties.

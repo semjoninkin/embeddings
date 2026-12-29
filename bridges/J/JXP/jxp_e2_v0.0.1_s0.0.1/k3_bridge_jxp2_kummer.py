@@ -21,7 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # --------------------------------------------------------------------------------------
-# Fixed inputs (taken verbatim from JXY1 / JXY2; zero fitting parameters, B_ext = 0)
+# Fixed inputs (as in JXY1 / JXY2; zero fitting parameters, B_ext = 0)
 # --------------------------------------------------------------------------------------
 B_EXT_T = 0.0
 KAPPA_REAL = 0.75
@@ -115,7 +115,7 @@ def dry_check():
     for i, obs in enumerate(PLANNED_OBSERVABLES, 1):
         print(f"  {i}. {obs}")
     print()
-    print("Local helper modules (copied from ../../JXY/JXY2/, not imported in dry check):")
+    print("Local helper modules (see also ../../JXY/JXY2/; not imported in dry check):")
     for mod in HELPER_MODULES:
         state = "present" if os.path.isfile(os.path.join(HERE, mod)) else "MISSING"
         print(f"  {mod}: {state}")

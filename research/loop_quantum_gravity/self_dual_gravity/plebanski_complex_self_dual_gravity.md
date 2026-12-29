@@ -2,7 +2,7 @@
 
 Plebanski Complex and Self-Dual Gravity
 
-*The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and console tables are available as separate files in this folder.*
 
 This page covers the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
 ## 1. The Formalism

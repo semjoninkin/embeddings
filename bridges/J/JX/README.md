@@ -3,7 +3,7 @@
 The second stage of the chain **J/ → JX/ → JXY/**. Full Bistritzer–MacDonald model, B_ext = 0, no fitting.
 
 Files of stage JX1 (in the subfolder `JX1/`):
-- `k3_bridge_jx1_real_graphene.py` — script of stage JX1. Imports from the local folder. Differences from the source: only the repo-relative `sys.path` and output to this folder.
+- `k3_bridge_jx1_real_graphene.py` — script of stage JX1. Imports from the local folder.
 - `bridge_jx1_real_graphene_run.txt` — run log (repeated run 2026-12-24).
 - `bridge_jx1_real_graphene.png` — main 4-panel diagnostics.
 - `bridge_jx1_rainbow.png` — 4-panel 2D rainbow diagnostics.
@@ -19,7 +19,7 @@ python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py
 python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
-Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses a local copy of this module.
+Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses its own local module.
 
 ## Addendum: Bridge pages of the JX branch
 
@@ -32,4 +32,4 @@ The previously verified files of this folder were not modified; only these two p
 
 - [`JX1/`](JX1/) — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).

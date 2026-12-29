@@ -13,7 +13,7 @@ boundary / area law, no fitted parameters).
 
 Autonomous: imports only the standard library, numpy, scipy, matplotlib.
 Nothing is imported from GG1 or any parent folder; the GG1 bobber
-parametrization is reproduced here verbatim.
+parametrization is reproduced here exactly.
 
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
@@ -89,7 +89,7 @@ class GG2Config:
 
 
 # ---------------------------------------------------------------------------
-# 3D chiral bobber (GG1 parametrization, reproduced verbatim)
+# 3D chiral bobber (GG1 parametrization, reproduced exactly)
 # ---------------------------------------------------------------------------
 def chiral_bobber_vectors(
     positions: np.ndarray,

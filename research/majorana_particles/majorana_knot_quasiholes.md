@@ -1,6 +1,6 @@
 # Majorana particles, the Majorana knot, and quasiholes
 
-*Extracted verbatim from [`06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md), the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of the pages `elbow` and “Elbow — winding and viewpoint”. The source file keeps a cross-link here: [`../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md).*
+*See also [`06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md), the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of the pages `elbow` and “Elbow — winding and viewpoint”. The related note links back here: [`../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md).*
 
 ## Majorana particles
 *(unverified note — intuitive idea, not a verified mathematical statement)*

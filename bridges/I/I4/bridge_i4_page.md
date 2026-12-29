@@ -1,4 +1,4 @@
-**Status:** Completed — Executed with Zero Free Parameters, `B_ext = 0` (`/workspace/k3_bridge_i4_landau_levels.py`).  
+**Status:** Completed — Executed with Zero Free Parameters, `B_ext = 0` ([`k3_bridge_i4_landau_levels.py`](./k3_bridge_i4_landau_levels.py)).  
 **Format:** Clean Unicode math, no LaTeX.  
 **Parent Thesis / Cross-References:** [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../bridge_i_page.md) · [Bridge I1: 2D Multi-Defect Configuration — Berry Braiding and Direct Level-4 KMS Test](../I1/bridge_i1_page.md) · [Bridge I2: 2D Lattice of Defects — Diffraction Across the Plane](../I2/bridge_i2_page.md) · [Bridge I3: 2D Multi-Defect Configuration — Real-Time KMS Dynamics](../I3/bridge_i3_page.md) · [Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../II/bridge_ii_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md)
 
@@ -68,6 +68,6 @@ Mean relative deviation for `n = 2..5`: against the linear ladder `n` — **`48.
 
 ---
 
-## 4. Full source code (`/workspace/k3_bridge_i4_landau_levels.py`, verbatim)
+## 4. Full source code ([`k3_bridge_i4_landau_levels.py`](./k3_bridge_i4_landau_levels.py))
 
 Full source code: [`k3_bridge_i4_landau_levels.py`](./k3_bridge_i4_landau_levels.py) · Run log: [`bridge_i4_landau_levels_run.txt`](./bridge_i4_landau_levels_run.txt)

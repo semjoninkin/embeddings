@@ -56,8 +56,8 @@ Benchmark (N_shell=5, 20x20 BZ = 400 k-pts, kappa=0.75, B_ext=0.0):
     Mean |D_BM_flat| at 13 Riemann zeros gamma_n = 1.45992 vs uniform t = 1.39079
     HONEST VERDICT 3B (Does D_BM(t) track Riemann zeros gamma_n?): NO
 [BLOCK 3 done in 9.82s]
-Saved main 4-panel figure: /workspace/galois_k3/bridge_jxz1_zeta_graphene.png
-Saved 2D Rainbow 4-panel figure: /workspace/galois_k3/bridge_jxz1_rainbow.png  (plotting took 3.31s)
+Saved main 4-panel figure: ./bridge_jxz1_zeta_graphene.png
+Saved 2D Rainbow 4-panel figure: ./bridge_jxz1_rainbow.png  (plotting took 3.31s)
 
 ====================================================================================
 BRIDGE JXZ1 COMPLETE in 66.58s

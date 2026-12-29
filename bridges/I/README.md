@@ -14,9 +14,9 @@ Results (zero free parameters):
 - **I4**: chiral TBG at α₁ = 0.58566356: W₀ = 5.777 × 10⁻⁸, Δ₀ = 0.547143, C = +1.000000 at B_ext = 0 — a zero Landau level exists; there is no full ladder of Landau levels (n ≥ 1) (honest negative result).
 - **II**: hypothesis, not run, no scripts or diagrams.
 
-Dependencies within the folder: I2 imports I1; I3 imports I1 and I2; I4 imports I1, I2, and I3 — all lie locally here. Only the `sys.path` line was changed (to the directory of this file).
+Dependencies within the folder: I2 imports I1; I3 imports I1 and I2; I4 imports I1, I2, and I3 — all lie locally here.
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed.
 
 ## Files (in this folder)
 - `bridge_i_page.md` — page text
@@ -29,4 +29,4 @@ The scripts were copied unchanged from the source files on disk (these are the s
 - [`I4/`](I4/) — Bridge I4: Landau Levels from Vacuum Symmetry Breaking (+I4 Analysis).
 - [`II/`](II/) — Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking (hypothesis page).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).

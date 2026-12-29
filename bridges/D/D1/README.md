@@ -4,8 +4,6 @@ Open Hofstadter cylinder (Experiment 13): edge chirality ±1 = |C₀| — exact 
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_d1_analysis_page.md` — page text
 - `bridge_d1_page.md` — page text

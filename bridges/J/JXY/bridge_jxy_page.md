@@ -19,7 +19,7 @@ Hypothesis of <code>Bridge JXY</code>: using the whole model already built, with
 ## 2. Status and verification summary (<code>Bridge JXY1</code>)
 
 - Status: the hypothesis is numerically confirmed (completed and verified, <code>B_ext = 0</code>, zero free parameters).
-- Completed experiment: [Bridge JXY1: Topological Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG (B\_ext = 0)](JXY1/bridge_jxy1_page.md) (script <code>/workspace/k3_bridge_jxy1_topological_insulator.py</code>).
+- Completed experiment: [Bridge JXY1: Topological Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG (B\_ext = 0)](JXY1/bridge_jxy1_page.md) (script <a href="./JXY1/k3_bridge_jxy1_topological_insulator.py"><code>k3_bridge_jxy1_topological_insulator.py</code></a>).
 - Key verified numbers (<code>κ = 0.75</code>, <code>θ₁ = 1.07647°</code>, <code>Δ_hBN = 15 meV</code>, <code>B_ext = 0</code>, <code>N_shell = 6</code>, <code>24×24 BZ</code>):
   - One-sided hBN substrate (<code>Δ_hBN · σ_z ⊗ P_top</code>): topological gap <code>E_gap = 4.2976 meV</code> (<code>Δ₀ = 28.4416 meV</code>, convergence <code>|E_gap(N=6) − E_gap(N=5)| = 0.00000 meV</code>); symmetric hBN: <code>E_gap = 10.2771 meV</code>.
   - Exact Chern numbers (FHS): <code>C_− = −1.000000</code>, <code>C_+ = +1.000000</code> (<code>C_− + C_+ = −2.22 × 10⁻¹⁶</code>).

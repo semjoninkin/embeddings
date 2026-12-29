@@ -37,4 +37,4 @@ Chiral Edge Modes, Bulk-Edge Counting, and IR SL(2, Z) KMS Duality
   => Max IR chiral edge SL(2, Z) S-duality error (Phi = 1/8): 1.59e-15
   Honest UV lattice cutoff scale: Delta_gap ~ 1.200 -> lattice breaks SL(2, Z) duality for beta_phys <~ 0.83
 
-Saved cylinder spectrum plot to /workspace/galois_k3/bridge_d_cylinder_edge.png
+Saved cylinder spectrum plot to ./bridge_d_cylinder_edge.png

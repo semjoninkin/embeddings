@@ -33,4 +33,4 @@ Max relative error across all Jacobi identities & even->odd shift: 1.443e-15
   S-duality error on U(1)_4 character vector chi_a(0.3i): 1.608e-16
   Topological phase winding of theta_1(z | 0.3i) around z = 0: +1.000000000000 (exact +1)
 
-Saved figure: /workspace/galois_k3/bridge_f1_jacobi_theta.png
+Saved figure: ./bridge_f1_jacobi_theta.png

@@ -4,8 +4,6 @@ The right Majorana mode γ_R = γ_R⁺ is isolated independently (Experiment 17)
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_e2_analysis_page.md` — page text
 - `bridge_e2_page.md` — page text

@@ -38,7 +38,7 @@ Exotic Phenomena dimension 4
     1. *Check of what already exists:* numerically check the Jones polynomial for a braid on 3 strands (B₃) at small level k against the prediction of Chern–Simons theory (q = e^{2πi/(k+2)}).
     2. *Substantive step:* investigate whether the level k (and hence c) can be derived from the endomorphic action of the braid group Bₙ on the free group Fₙ without external input.
 ### Result of step 2: derivation of k from endomorphisms
-*(Numerical check: `mpmath`, 30 digits, `/workspace/braid_step2_k_check.py`.)*
+*(Numerical check: `mpmath`, 30 digits, `braid_step2_k_check.py` (script not included in the repository).)*
 - **Check for a fixed number of strands (n = 2, 3):**
     - Fox differentiation of the Artin action Bₙ ↪ Aut(Fₙ) gives the Burau representation, in which the braid relations, the quadratic Hecke relation and the central full twist hold identically for **any** complex t ∈ ℂ^×, including transcendental values (t = √2, π + ei, e^{0.7i}; error ≤ 10⁻³⁰).
     - There are no elements of finite order in Bₙ (the group is torsion-free); the traces are free polynomials in t.
@@ -47,10 +47,10 @@ Exotic Phenomena dimension 4
 - **Outcome:** the discreteness of k is indeed born from the algebra of the infinite tower without external Chern–Simons, but a **minimal external input remains** — the choice of one specific integer k ≥ 1 (the number of the step m = k + 2 at which the tower vanishes). Hence c = 3k/(k+2) is dictated by the algebra **halfway**: the spectrum is quantized, but the specific value is not.
 #### Script of step 2: derivation of the discreteness of k from the tower of braid groups
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`braid_tower_k_test.py`](./braid_tower_k_test.py). It checks the Fox calculus (Burau) of the Artin action B₃ → Aut(F₃) at arbitrary t, the unitarity of the reduced Burau representation for fixed n = 3 via the Squier Hermitian form H(θ), and the inductive tower B₂ ⊂ B₃ ⊂ ⋯ ⊂ B_∞ (Jones index / Wenzl positivity).
+**Script.** Python script: [`braid_tower_k_test.py`](./braid_tower_k_test.py). It checks the Fox calculus (Burau) of the Artin action B₃ → Aut(F₃) at arbitrary t, the unitarity of the reduced Burau representation for fixed n = 3 via the Squier Hermitian form H(θ), and the inductive tower B₂ ⊂ B₃ ⊂ ⋯ ⊂ B_∞ (Jones index / Wenzl positivity).
 
 ### Result: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k
-*(Numerical check: `mpmath`, `/workspace/k3_co0_e8_arithmetic_check.py`.)*
+*(Numerical check: `mpmath`, `k3_co0_e8_arithmetic_check.py` (script not included in the repository).)*
 - **Task:** check whether the chain K3 / Co₀ / E₈ produces a specific discrete value of the parameter k through its own internal arithmetic without an external condition.
 - **Results:**
     1. All basic lattices are unimodular: det(E₈(−1)) = 1, the discriminant of the hyperbolic plane U is −1 (it is non-degenerate), the discriminant of the K3 form 2E₈(−1) ⊕ 3U is −1 (|det| = 1), det(Λ₂₄) = 1. No nontrivial number comes out of the discriminants.
@@ -60,10 +60,10 @@ Exotic Phenomena dimension 4
 - **Open question:** where in the chain the mechanism fixing a specific k should appear.
 #### Script: internal arithmetic of the chain K3 / Co₀ / E₈
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`k3_co0_e8_arithmetic_test.py`](./k3_co0_e8_arithmetic_test.py). It computes the exact determinants (discriminants) of E₈(−1), U and the K3 lattice 2E₈(−1) ⊕ 3U, lists the invariant sublattices Λ₂₄^G and orthogonal complements S_G for prime-order symplectic automorphisms of K3 in the unimodular lattice Λ₂₄, and checks the prime factorization of N₄ = 196 560 and its divisibility by (k + 2).
+**Script.** Python script: [`k3_co0_e8_arithmetic_test.py`](./k3_co0_e8_arithmetic_test.py). It computes the exact determinants (discriminants) of E₈(−1), U and the K3 lattice 2E₈(−1) ⊕ 3U, lists the invariant sublattices Λ₂₄^G and orthogonal complements S_G for prime-order symplectic automorphisms of K3 in the unimodular lattice Λ₂₄, and checks the prime factorization of N₄ = 196 560 and its divisibility by (k + 2).
 
 ## Experimental confirmation of Chern–Simons and the Jones polynomial
-- **Numerical comparison (step 1, `mpmath`, 30 digits, `/workspace/braid_jones_cs_check.py`):** the matrix representation of B₃ in the Temperley–Lieb algebra and the independent SU(2)ₖ Chern–Simons formulas (S₂₂/S₂₁ for the Hopf link given by the closure of σ₁²σ₂, and the Rosso–Jones formula for the trefoil 3₁ given by the closure of (σ₁σ₂)²) agreed to within 10⁻³⁰ (the closure of σ₁σ₂ on 3 strands gives the unknot, V(t) = 1):
+- **Numerical comparison (step 1, `mpmath`, 30 digits, `braid_jones_cs_check.py` (script not included in the repository)):** the matrix representation of B₃ in the Temperley–Lieb algebra and the independent SU(2)ₖ Chern–Simons formulas (S₂₂/S₂₁ for the Hopf link given by the closure of σ₁²σ₂, and the Rosso–Jones formula for the trefoil 3₁ given by the closure of (σ₁σ₂)²) agreed to within 10⁻³⁰ (the closure of σ₁σ₂ on 3 strands gives the unknot, V(t) = 1):
     - k = 1, t = e^{2πi/3}, c = 1.0: V(Hopf) = −1, V(3₁) = 1 (discrepancy ≤ 8.0 × 10⁻³¹).
     - k = 2, t = i, c = 1.5: V(Hopf) = 0, V(3₁) = −1 (discrepancy ≤ 5.7 × 10⁻³¹).
     - k = 3, t = e^{2πi/5}, c = 1.8: V(Hopf) = 0.190983 − 0.587785i (|V| = φ⁻¹ ≈ 0.618034), V(3₁) = −0.809017 + 1.314328i (discrepancy ≤ 1.3 × 10⁻³⁰).
@@ -74,7 +74,7 @@ Exotic Phenomena dimension 4
 - **Conclusion and status of the hypothesis “braids → c through Chern–Simons”:** the bridge between the braid algebra, the central charge c and experiment is not only theoretical. **Step 1** (check of what already exists) is confirmed both numerically and experimentally; **step 2** (derivation of the level k itself from the endomorphic action Bₙ ↪ Aut(Fₙ) without external input) remains open.
 ### Verification script: Jones polynomial vs Chern–Simons (Temperley–Lieb)
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`jones_chern_simons_tl_test.py`](./jones_chern_simons_tl_test.py). It computes the Jones polynomial from 3-strand braid words through the exact 5-dimensional regular representation of the Temperley–Lieb algebra TL₃(δ), δ = −A² − A⁻², and compares it, for k = 1, 2, 3, with the independent SU(2)ₖ Chern–Simons formulas (S₂₂/S₂₁ for the Hopf link and the Rosso–Jones formula for the trefoil), for the unknot, the Hopf link, the trefoil and the figure-eight knot.
+**Script.** Python script: [`jones_chern_simons_tl_test.py`](./jones_chern_simons_tl_test.py). It computes the Jones polynomial from 3-strand braid words through the exact 5-dimensional regular representation of the Temperley–Lieb algebra TL₃(δ), δ = −A² − A⁻², and compares it, for k = 1, 2, 3, with the independent SU(2)ₖ Chern–Simons formulas (S₂₂/S₂₁ for the Hopf link and the Rosso–Jones formula for the trefoil), for the unknot, the Hopf link, the trefoil and the figure-eight knot.
 
 ## Cross-References
 

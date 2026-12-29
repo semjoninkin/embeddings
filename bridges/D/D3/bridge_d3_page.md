@@ -41,7 +41,7 @@ Left: Exact Peschel single-particle entanglement spectrum <code>ξ(k_y) = ln((1 
 
 ---
 
-## 4. Script Source Code (<code>k3_bridge_d3_li_haldane_es.py</code> — Complete Verbatim Source)
+## 4. Script Source Code (<code>k3_bridge_d3_li_haldane_es.py</code>)
 
 Full source code: [`k3_bridge_d3_li_haldane_es.py`](./k3_bridge_d3_li_haldane_es.py) · Run log: [`bridge_d3_li_haldane_es_run.txt`](./bridge_d3_li_haldane_es_run.txt)
 

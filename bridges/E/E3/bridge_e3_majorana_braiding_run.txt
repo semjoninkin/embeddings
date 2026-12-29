@@ -41,4 +41,4 @@ Zero Free Parameters. Site-by-site domain-wall exchange & Wilczek-Zee holonomy U
   U_ctrl = [[+1.000000, +0.000000], [-0.000000, +1.000000]]
   ||U_ctrl - (+I)||            = 3.307e-14
 
-Saved Bridge E3 plot to /workspace/galois_k3/bridge_e3_majorana_braiding.png
+Saved Bridge E3 plot to ./bridge_e3_majorana_braiding.png

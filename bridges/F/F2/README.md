@@ -4,8 +4,6 @@ Behavior of θ₂/θ₁ near the boundary and the defect; winding +1 (Experiment
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_f2_odd_sector.png` — diagram
 - `bridge_f2_odd_sector_run.txt` — run log

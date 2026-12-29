@@ -9,7 +9,7 @@ The Bridge A page combines three directions (Direction 1–3), all with the stat
 - **Direction 3** (`k3_categorical_commutativity.py`, Experiment 9): machine-verified commutativity of the categorical diagram (intertwining ≈ 10⁻¹⁶) and a check of the U(2) Haar moments; diagram `k3_categorical_diagram.png`.
 
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed.
 
 ## Files
 - `borcherds_kudla_millson_run.txt` — run log

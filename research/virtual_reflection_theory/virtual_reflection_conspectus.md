@@ -1,17 +1,17 @@
 # Virtual Reflection — Conspectus
 
 >
-> **Origin.** The conspectus originates from early whiteboards and notebooks: it was assembled from 17 handwritten sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
+> **Version.** Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >
 > **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
 >
 > **How the two versions are combined.** The main body below is the complete text of v2. A full comparison of the two sources shows that v2 differs from v1 only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1](#appendix-differences-from-v1), so that no content of either version is lost.
 
-> 🚧 **Work in progress.** Draft assembled from 17 handwritten sheets dated 16 December 2026.
+> 🚧 **Work in progress.** Draft.
 
 Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.
 
-Assembled from 17 handwritten sheets dated 16 December 2026. Axioms 4 and 5 and the Σ-lang pipeline were added from a photograph of the board dated 17 December 2026. The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where the handwriting was read with uncertainty.
+The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where a passage was read with uncertainty.
 
 ## 1. The main idea
 

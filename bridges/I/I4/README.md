@@ -2,11 +2,9 @@
 
 A zero Landau level at B_ext = 0 exists; there is no full ladder n ≥ 1 (honest negative result).
 
-Dependencies: imports I1, I2, and I3 — their local copies lie in this folder.
+Dependencies: imports I1, I2, and I3 — their local modules are in this folder.
 
 Parent folder: [`../`](../).
-
-No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_i4_analysis_page.md` — page text

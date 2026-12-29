@@ -54,6 +54,6 @@ From our verified, parameter-free calculations across the bridge spine:
 2. <b>Exact IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> KMS Duality:</b> Using the cylinder's own measured Fermi velocity <code>|v_F|</code> (zero fitting) to set the dimensionless thermal modular parameter <code>τ = i β_eff / (2π)</code> (<code>β_eff = (2π |v_F| / L_y) β_phys</code>), the gapless <code>U(1)₄</code> chiral edge KMS characters <code>χ_a(τ) = θ_a(τ) / η(τ)</code> obey exact <code>SL(2, ℤ)</code> <code>S</code>-duality <code>χ_a(τ) = ∑_b S_{ab} χ_b(−1/τ)</code> across <code>β_phys ∈ [0.5, 5.0]</code> to <b><code>5.57 × 10⁻¹⁶</code></b> (<code>Φ = 1/4</code>) and <b><code>1.59 × 10⁻¹⁵</code></b> (<code>Φ = 1/8</code>).
 3. <b>Honest UV Lattice Boundary:</b> On the finite lattice cylinder itself, exact <code>SL(2, ℤ)</code> <code>S</code>-duality is an <b>infrared (continuum edge) symmetry</b>; once temperature reaches the bulk Chern gap <code>T ~ Δ_gap</code> (<code>β_phys ≲ 0.71</code> at <code>Φ = 1/4</code>, <code>β_phys ≲ 0.83</code> at <code>Φ = 1/8</code>), the lattice UV cutoff breaks modular duality and merges the edge into the bounded bulk Hofstadter bands.
 
-### Script Source Code (<code>k3_bridge_d_cylinder_edge.py</code> — Complete Verbatim Source)
+### Script Source Code (<code>k3_bridge_d_cylinder_edge.py</code>)
 
 Full source code: [`k3_bridge_d_cylinder_edge.py`](./k3_bridge_d_cylinder_edge.py) · Run log: [`bridge_d_cylinder_edge_run.txt`](./bridge_d_cylinder_edge_run.txt)

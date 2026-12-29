@@ -12,14 +12,12 @@ The two notes below are related to skyrmionic string theory ([`../skyrmionic_str
 | [`helicity_twisted_seifert_surfaces.md`](./helicity_twisted_seifert_surfaces.md) | Helicity and twisted Seifert surfaces | References: twisted Seifert surfaces and helicity of vortices (Salman), vortex reconnection as a saddle on the worldsheet (Kauffman), irreversibility of vortex reconnection (Stasiak, Galantucci, Krstulovic), renders of a vortex tangle (Baggaley & Barenghi) |
 | [`hitchin_section_and_spectral_covers.md`](./hitchin_section_and_spectral_covers.md) | Hitchin section and spectral covers | October 21, 2026: the minimal surface as the Hitchin section, branched covers as spectral curves, tori as Jacobians / Prym varieties, the Poincaré disk and monodromy, the nonlinear section, gauging as fixing a frame, chaos and the geometry of the cover, de Sitter vs anti-de Sitter, cohesive toposes, chaos and energy cost, semantic information at the edge of the disc, reverse energy flow and its asymmetry; point 5 links to point 7 of [`sheath.md`](./sheath.md) |
 
-Each source page is kept as a single file. The text is complete: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
-
 ## Related sections kept in other folders
 
 - [`../skyrmionic_string_theory/chiral_bobber/04_mobius_covering_minimal_surfaces.md`](../skyrmionic_string_theory/chiral_bobber/04_mobius_covering_minimal_surfaces.md) — Möbius and folds, the orientable double cover, and *Minimal surfaces and holomorphic functions*; part of the numbered elbow sequence, so it is kept in `skyrmionic_string_theory/chiral_bobber/`.
 - [`../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md) — the chiral bobber, the Bloch point and the *distortion sheath*; part of the numbered elbow sequence, so it is kept in `skyrmionic_string_theory/chiral_bobber/`.
 - [`../skyrmionic_string_theory/chiral_bobber/05_worldsheet_strings_monodromy.md`](../skyrmionic_string_theory/chiral_bobber/05_worldsheet_strings_monodromy.md) — the worldsheet (here referring to counters and holes, semantic foam in analogy with spin foam in LQG), which the Nambu–Goto action requires to be minimal, and its connection with the section on minimal surfaces.
-- [`../holographic_principle/ryu_takayanagi.md`](../holographic_principle/ryu_takayanagi.md) — the summary on Ryu–Takayanagi minimal surfaces and the covariant (extremal) version, extracted from the Grothendieck threshold.
+- [`../holographic_principle/ryu_takayanagi.md`](../holographic_principle/ryu_takayanagi.md) — the summary on Ryu–Takayanagi minimal surfaces and the covariant (extremal) version, related to the Grothendieck threshold.
 - [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) — the Grothendieck threshold: semantic tension as a channel between two minimal surfaces.
 
 ## Subsections

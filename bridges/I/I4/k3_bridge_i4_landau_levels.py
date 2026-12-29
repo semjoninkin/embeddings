@@ -34,7 +34,7 @@ import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # local helper modules in this folder
 
-# Reused zero-free-parameter components from Bridge I1 / I2 / I3:
+# Zero-free-parameter components of Bridge I1 / I2 / I3:
 from k3_bridge_i1_defect_configuration import (
     ALPHA_MAGIC_G1,
     B1,

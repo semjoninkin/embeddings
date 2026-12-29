@@ -15,7 +15,7 @@ KMS states: Landau levels and Virasoro
 
 ## BREAKTHROUGH: the partition function of Landau levels = the Virasoro fermion character ($c = 1/2$)
 
-*(Status:* ***BREAKTHROUGH****, confirmed numerically to an accuracy of* $10^{-31}$*,* `mpmath`*, 30 digits,* `/workspace/kms_landau_check.py`*.)*
+*(Status:* ***BREAKTHROUGH****, confirmed numerically to an accuracy of* $10^{-31}$*,* `mpmath`*, 30 digits,* [`kms_landau_check.py`](./artifacts/kms_landau_check.py)*.)*
 
 - **Construction:** for the half-integer spectrum of Landau levels $E_n = \hbar\omega\left(n + \frac{1}{2}\right)$ ($\hbar\omega = 1$, $n = 0, 1, 2, \dots$) at the modular parameter $\tau = \frac{i\beta}{2\pi}$ ($q = e^{2\pi i\tau} = e^{-\beta}$), the grand canonical KMS partition function with the Casimir vacuum factor $q^{-c/24} = q^{-1/48}$ has the form: $\chi_{\mathrm{NS}}(\tau) = q^{-1/48}\prod_{n=0}^{\infty}\left(1 + q^{n + 1/2}\right) = \sqrt{\frac{\theta_3(\tau)}{\eta(\tau)}}$.
 - **Coincidence with Virasoro (**$c = 1/2$**):** this KMS partition function literally coincides with the character of the free chiral NS fermion of the Virasoro algebra at central charge $c = \frac{1}{2}$ (the Ising model).
@@ -67,6 +67,6 @@ KMS states: Landau levels and Virasoro
 
 ## Script: KMS partition function of Landau levels and $S$-invariance
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`kms_landau_check.py`](./artifacts/kms_landau_check.py). It computes, with `mpmath` (30 digits), the Fermi–Dirac occupation numbers of the Landau levels $E_n = n + 1/2$ for $n = 0 \dots 9$ at $\beta = 1, 2, 4$, checks the CAR relations and the KMS condition on the CAR algebra, prints the diagonal of the Tomita–Takesaki modular operator $\Delta_0$ for $n = 0$, $\beta = 1$, and checks the $S$-invariance $\chi_{\mathrm{NS}}(\tau) = \chi_{\mathrm{NS}}(-1/\tau)$ and the $T^2$ relation for $\tau = i\beta/(2\pi)$ at $\beta = 1, 2, 4, 2\pi$. The numerical results recorded on the original page are kept above as reported there.
+**Script.** Python script: [`kms_landau_check.py`](./artifacts/kms_landau_check.py). It computes, with `mpmath` (30 digits), the Fermi–Dirac occupation numbers of the Landau levels $E_n = n + 1/2$ for $n = 0 \dots 9$ at $\beta = 1, 2, 4$, checks the CAR relations and the KMS condition on the CAR algebra, prints the diagonal of the Tomita–Takesaki modular operator $\Delta_0$ for $n = 0$, $\beta = 1$, and checks the $S$-invariance $\chi_{\mathrm{NS}}(\tau) = \chi_{\mathrm{NS}}(-1/\tau)$ and the $T^2$ relation for $\tau = i\beta/(2\pi)$ at $\beta = 1, 2, 4, 2\pi$. The numerical results are recorded above.
 
 [`kms_landau_check.py`](./artifacts/kms_landau_check.py)

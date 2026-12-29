@@ -51,33 +51,33 @@ The CPU base environment (without GPU) is declared in [`environment/environment.
 | Kernel | Linux `6.12.115+` (`x86_64`) |
 | CPU | 8 vCPUs — Intel Xeon Processor (8 cores, 1 thread per core, `x86_64`) |
 | Memory / swap | `15 GiB` RAM (`0 B` swap) |
-| Disk capacity | `/` `128 GiB` (~`122 GiB` available), `/workspace` `125 GiB` (~`103 GiB` available) |
+| Disk capacity | `/` `128 GiB` (~`122 GiB` available), disk containing the repository `125 GiB` (~`103 GiB` available) |
 | GPU / CUDA | None (`nvidia-smi` not installed; CPU-only environment) |
 
 ### System runtimes & CLI toolchains
 
 | Tool | Location | Verified version | Scope |
 | --- | --- | --- | --- |
-| `python3` | `/usr/bin/python3` | CPython `3.13.5` (`GCC 14.2.0`) | System |
-| `pip3` | `/usr/bin/pip3` | `25.1.1` | System |
-| `conda` | `/workspace/miniforge3/bin/conda` | `26.11.0` | Miniforge3 (`conda-forge` default) |
-| `mamba` | `/workspace/miniforge3/bin/mamba` | `2.10.0` | Miniforge3 (`conda-forge` default) |
-| `node` | `/usr/local/bin/node` | `v24.22.3` | System (not Conda) |
-| `npm` | `/usr/local/bin/npm` | `11.21.1` | System (not Conda) |
-| `git` | `/usr/bin/git` | `2.47.3` | System |
-| `gh` | `/usr/local/bin/gh` | `2.103.0` (`2026-10-21`) | System |
-| `gcc` | `/usr/bin/gcc` | `14.2.0` (`Debian 14.2.0-19`) | System |
-| `g++` | `/usr/bin/g++` | `14.2.0` (`Debian 14.2.0-19`) | System |
-| `clang` | `/usr/bin/clang` | `19.1.7` (`Debian 19.1.7-3+b1`) | System |
-| `gfortran` | `/usr/bin/gfortran` | `14.2.0` (`Debian 14.2.0-19`) | System |
-| `cmake` | `/usr/bin/cmake` | `3.31.6` | System |
-| `make` | `/usr/bin/make` | `4.4.1` (`GNU Make`) | System |
-| `pkg-config` | `/usr/bin/pkg-config` | `1.8.1` | System |
-| `ninja` (`ninja-build`) | `/usr/bin/ninja` | `1.12.1` | System |
+| `python3` | `command -v python3` | CPython `3.13.5` (`GCC 14.2.0`) | System |
+| `pip3` | `command -v pip3` | `25.1.1` | System |
+| `conda` | `${MINIFORGE_ROOT}/bin/conda` | `26.11.0` | Miniforge3 (`conda-forge` default) |
+| `mamba` | `${MINIFORGE_ROOT}/bin/mamba` | `2.10.0` | Miniforge3 (`conda-forge` default) |
+| `node` | `command -v node` | `v24.22.3` | System (not Conda) |
+| `npm` | `command -v npm` | `11.21.1` | System (not Conda) |
+| `git` | `command -v git` | `2.47.3` | System |
+| `gh` | `command -v gh` | `2.103.0` (`2026-10-21`) | System |
+| `gcc` | `command -v gcc` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `g++` | `command -v g++` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `clang` | `command -v clang` | `19.1.7` (`Debian 19.1.7-3+b1`) | System |
+| `gfortran` | `command -v gfortran` | `14.2.0` (`Debian 14.2.0-19`) | System |
+| `cmake` | `command -v cmake` | `3.31.6` | System |
+| `make` | `command -v make` | `4.4.1` (`GNU Make`) | System |
+| `pkg-config` | `command -v pkg-config` | `1.8.1` | System |
+| `ninja` (`ninja-build`) | `command -v ninja` | `1.12.1` | System |
 
-Miniforge3 is installed outside the repository at `/workspace/miniforge3` and is not tracked by Git.
+Miniforge3 is installed outside the repository and is not tracked by Git. In the following text, `MINIFORGE_ROOT` denotes its installation directory: by default, the setup scripts look in `PATH` and then in `../miniforge3` relative to the repository root, or use `MINIFORGE_ROOT` when it is set.
 
-### System Python (`/usr/bin/python3`, CPython `3.13.5`)
+### System Python (host OS `python3`, CPython `3.13.5`)
 
 Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
 
@@ -91,7 +91,7 @@ Installed globally on the host OS (no `gmpy2`; `mpmath` uses pure Python):
 | `pandas` | `3.0.6` | Host OS Python only (managed explicitly as `3.1.2` in Conda `environment`) |
 | `pillow` | `13.0.0` | Host OS Python (`matplotlib` dependency; also explicit in Conda `environment`) |
 
-### Conda environment: `environment` (`/workspace/miniforge3/envs/environment`)
+### Conda environment: `environment` (`${MINIFORGE_ROOT}/envs/environment`)
 
 Managed via Miniforge3 and declared in [`environment/environment.yml`](./environment/environment.yml) (`name: environment`):
 
@@ -124,7 +124,7 @@ Create or recreate and verify locally with a single command:
 bash bootstrap/environment/environment/setup-environment.sh --recreate
 ```
 
-Verified package versions inside `/workspace/miniforge3/envs/environment` (recreated cleanly from `environment/environment.yml` via `setup-environment.sh --recreate`; disk footprint `6.4 GiB`):
+Verified package versions inside `${MINIFORGE_ROOT}/envs/environment` (recreated cleanly from `environment/environment.yml` via `setup-environment.sh --recreate`; disk footprint `6.4 GiB`):
 
 | Component | Installed version | Channel / notes |
 | --- | --- | --- |
@@ -155,13 +155,13 @@ Created locally with Miniforge3 `mamba` (verified on December 27, 2026):
 
 ```bash
 # 1. Base environment: Python 3.12.16 + pip from conda-forge
-/workspace/miniforge3/bin/mamba create -y -n environment-cuda --override-channels -c conda-forge python=3.12.16 pip
+mamba create -y -n environment-cuda --override-channels -c conda-forge python=3.12.16 pip
 
 # 2. CUDA 12.4 PyTorch from the pytorch conda channel
-CONDA_OVERRIDE_CUDA="12.4" /workspace/miniforge3/bin/mamba install -y -n environment-cuda -c pytorch -c nvidia -c conda-forge pytorch pytorch-cuda=12.4
+CONDA_OVERRIDE_CUDA="12.4" mamba install -y -n environment-cuda -c pytorch -c nvidia -c conda-forge pytorch pytorch-cuda=12.4
 
 # 3. JAX with CUDA 12 jaxlib from conda-forge
-CONDA_OVERRIDE_CUDA="12.4" /workspace/miniforge3/bin/mamba install -y -n environment-cuda --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
+CONDA_OVERRIDE_CUDA="12.4" mamba install -y -n environment-cuda --override-channels -c conda-forge "jaxlib=*=*cuda12*" jax
 ```
 
 On a GPU machine, the same file can be used directly:
@@ -175,12 +175,12 @@ Activate with:
 ```bash
 mamba activate environment-cuda
 # or, without activation:
-/workspace/miniforge3/envs/environment-cuda/bin/python
+mamba run -n environment-cuda python
 ```
 
 `CONDA_OVERRIDE_CUDA="12.4"` lets the solver select CUDA builds on this host, which has no CUDA driver.
 
-Verified versions inside `/workspace/miniforge3/envs/environment-cuda` (lightweight import and version checks only):
+Verified versions inside `${MINIFORGE_ROOT}/envs/environment-cuda` (lightweight import and version checks only):
 
 | Component | Installed version | Source / notes |
 | --- | --- | --- |
@@ -266,7 +266,7 @@ Follow these steps when setting up or updating a local Debian host before activa
 
 Execution rules for scripts and local commands:
 
-- **Explicit Python interpreter:** any Python script or command must explicitly invoke the interpreter from the Conda `environment` environment (via `conda run -n environment python ...` or the direct path `/workspace/miniforge3/envs/environment/bin/python`), never relying on the default `python3` in `PATH`, because the host has multiple Python installations (system Python, Conda `base`, and project environments).
+- **Explicit Python interpreter:** any Python script or command must explicitly invoke the interpreter from the Conda `environment` environment (via `conda run -n environment python ...` or the direct path `${MINIFORGE_ROOT}/envs/environment/bin/python`), never relying on the default `python3` in `PATH`, because the host has multiple Python installations (system Python, Conda `base`, and project environments).
 - **Fail-fast command chains:** all command chains in scripts and local shell invocations must use `set -e` (or `set -euo pipefail`) or `&&` so execution stops immediately on the first error without continuing after a failure.
 
 ### System toolchain
@@ -308,7 +308,7 @@ Execution rules for scripts and local commands:
   ```bash
   ./bootstrap/environment/sync-conda-environments.sh --apply
   ```
-- **Custom Conda binary (optional):** set `CONDA_BIN=/path/to/conda` if `conda` is not on `PATH` or in a standard location.
+- **Custom Conda binary (optional):** set `CONDA_BIN` to the Conda executable if `conda` is not on `PATH` or in a standard location.
 
 ## Deployment strategy (planned)
 

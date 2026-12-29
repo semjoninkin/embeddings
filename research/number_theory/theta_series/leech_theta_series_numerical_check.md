@@ -2,7 +2,7 @@
 
 Leech theta series: numerical check
 
-*The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”.*
+*The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is available as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”.*
 
 ## Context
 A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (separate from the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”, devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).
@@ -47,7 +47,7 @@ $$L(\Theta_{\Lambda_{24}}, s) = \frac{65520}{691}\bigl(\zeta(s)\,\zeta(s-11) - L
 ### Conclusion
 The bridge through the Mellin transform and the Ramanujan $L$-function $L(\Delta, s)$ is confirmed numerically.
 ### Full Python code (`mpmath`, 30 digits)
-The embedded Python script is kept as a separate file: [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py).
+Python script: [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py).
 ## Unverified hypothesis: $N_4$ and exotic spheres
 *Status: an open question for further work.*
 The coefficient $N_4 = 196\,560$ of the theta series of the Leech lattice coincides by index with dimension 4, with which the question of exotic spheres is associated (Milnor, the group of exotic spheres $\Theta_n$).

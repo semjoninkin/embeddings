@@ -54,8 +54,8 @@ python3 bootstrap/validation/artifacts/euler_vs_virasoro_check.py
 
 ## Scripts
 
-- [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py) — the script embedded in [KMS states: Landau levels and Virasoro](./kms_character_check.md), extracted verbatim (the note refers to it as `/workspace/kms_landau_check.py`).
-- [`artifacts/euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py) — the script embedded in [Second check: Euler versus Virasoro](./euler_vs_virasoro_check.md), extracted verbatim (the note refers to it as `/workspace/euler_vs_virasoro_check.py`).
+- [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py) — script for [KMS states: Landau levels and Virasoro](./kms_character_check.md).
+- [`artifacts/euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py) — script for [Second check: Euler versus Virasoro](./euler_vs_virasoro_check.md).
 
 The scripts are kept for reference and are linked from the notes instead of being duplicated there. The numerical results recorded in the notes are kept in the notes as reported.
 

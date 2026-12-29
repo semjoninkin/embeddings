@@ -1,4 +1,4 @@
-**Status:** Completed — executed with zero free parameters, `B_ext = 0` (`/workspace/k3_bridge_jx1_real_graphene.py`).  
+**Status:** Completed — executed with zero free parameters, `B_ext = 0` ([`k3_bridge_jx1_real_graphene.py`](./k3_bridge_jx1_real_graphene.py)).  
 **Format:** clean Unicode, no LaTeX.  
 **Related pages:** [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](../bridge_jx_page.md) · [Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](../../bridge_j_page.md) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](../../J1/bridge_j1_page.md) · [Bridge I4: 2D Multi-Defect Configuration — Landau Levels from Vacuum Symmetry Breaking](../../../I/I4/bridge_i4_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../../G/G3/bridge_g3_page.md)
 
@@ -29,7 +29,7 @@ The **`Bridge JX1`** experiment tests the **`Bridge JX`** hypothesis by passing 
 
 ![](bridge_jx1_rainbow.png)
 
-*2D rainbow (`/workspace/galois_k3/bridge_jx1_rainbow.png`):* **(1)** HSV phase portrait `arg(ψ_B(r))` at the point `K_m` (`2 × 2` moiré cells) in the chiral limit `κ = 0.00` (`θ₁ = 1.063°`): 4 vortex zeros at the `AB` points with exact winding `+1.000` (`‖ψ_B‖ = 1.000`). **(2)** The same HSV phase portrait for realistic relaxed graphene `κ = 0.75` (`θ₁ = 1.076°`): the rainbow phase structure and the exact winding `AB = +1.000` survive despite AA tunneling (`‖ψ_B‖ = 0.821`). **(3)** 2D map (`turbo`) of the flat-band width `log₁₀(W₀ [meV])` in the `(θ, κ = w₀ / w₁)` plane (`25 × 15`, `N_shell = 4`): the glowing magic-angle valley passes exactly through `1.07°–1.08°` inside the experimental window of Pablo Jarillo-Herrero 2018 (`1.05°–1.16°`, white dashed lines) and crosses the relaxed-graphene line `κ = 0.75` at `1.076°`. **(4)** 2D map (`turbo`) of the Berry curvature `Ω(k)` on an `18 × 18` Brillouin-zone grid at `κ = 0.75` and `B_ext = 0`: quantized flux `C = +1.0000` (`std/|mean| = 2.124`, `Ω > 0` over `87.7%` of the BZ, `⟨|σ_z|⟩ = 0.390`) — a direct bridge to `Bridge JXY / JXY1`.
+*2D rainbow ([`bridge_jx1_rainbow.png`](./bridge_jx1_rainbow.png)):* **(1)** HSV phase portrait `arg(ψ_B(r))` at the point `K_m` (`2 × 2` moiré cells) in the chiral limit `κ = 0.00` (`θ₁ = 1.063°`): 4 vortex zeros at the `AB` points with exact winding `+1.000` (`‖ψ_B‖ = 1.000`). **(2)** The same HSV phase portrait for realistic relaxed graphene `κ = 0.75` (`θ₁ = 1.076°`): the rainbow phase structure and the exact winding `AB = +1.000` survive despite AA tunneling (`‖ψ_B‖ = 0.821`). **(3)** 2D map (`turbo`) of the flat-band width `log₁₀(W₀ [meV])` in the `(θ, κ = w₀ / w₁)` plane (`25 × 15`, `N_shell = 4`): the glowing magic-angle valley passes exactly through `1.07°–1.08°` inside the experimental window of Pablo Jarillo-Herrero 2018 (`1.05°–1.16°`, white dashed lines) and crosses the relaxed-graphene line `κ = 0.75` at `1.076°`. **(4)** 2D map (`turbo`) of the Berry curvature `Ω(k)` on an `18 × 18` Brillouin-zone grid at `κ = 0.75` and `B_ext = 0`: quantized flux `C = +1.0000` (`std/|mean| = 2.124`, `Ω > 0` over `87.7%` of the BZ, `⟨|σ_z|⟩ = 0.390`) — a direct bridge to `Bridge JXY / JXY1`.
 
 ### 2.1. Dependence of the magic angle, band width, gap, and topology on the corrugation `κ = w₀ / w₁` (`N_shell = 6`, `12 × 12` BZ grid)
 
@@ -77,6 +77,6 @@ The **`Bridge JX1`** experiment tests the **`Bridge JX`** hypothesis by passing 
 
 ---
 
-## 4. Full source code (`/workspace/k3_bridge_jx1_real_graphene.py`)
+## 4. Full source code ([`k3_bridge_jx1_real_graphene.py`](./k3_bridge_jx1_real_graphene.py))
 
 Full source code: [`k3_bridge_jx1_real_graphene.py`](./k3_bridge_jx1_real_graphene.py) · Run log: [`bridge_jx1_real_graphene_run.txt`](./bridge_jx1_real_graphene_run.txt)

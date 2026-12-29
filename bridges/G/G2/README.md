@@ -4,8 +4,6 @@ The edge KMS partition function coincides with the even vacuum character (Experi
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_g2_edge_theta3.png` — diagram
 - `bridge_g2_edge_theta3_run.txt` — run log

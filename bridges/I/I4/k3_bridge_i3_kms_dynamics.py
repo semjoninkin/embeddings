@@ -3,7 +3,7 @@
 Bridge I3 (Zero Free Parameters):
 2D Multi-Defect Configuration — Real-Time KMS Dynamics, Response & Level-4 Preservation
 
-Reused baseline (from Bridge G3, Bridge I1 & Bridge I2):
+Baseline (see also Bridge G3, Bridge I1 & Bridge I2):
   - Chiral TBG magic angle: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, N_y = 24 cylinder
   - Periodic 2D 4x4 defect lattice (16 unit +1 vortices, max winding err 2.220e-16) & 2D diffraction
   - Exact nu = 1/4 U(1)_4 torus Hamiltonian H(aspect) & 6-Majorana plaquette braid generators
@@ -693,7 +693,7 @@ def main():
     log(f"Zero free parameters (baseline: alpha_1 = {ALPHA_MAGIC_G1}, theta_1 = {THETA_1_DEG:.5f} deg, Ny = 24)")
     log("=" * 96)
 
-    # [0] Reused Bridge G3 / I2 baseline
+    # [0] Bridge G3 / I2 baseline
     sites, idx_map = build_lattice_sites(shell_radius=6)
     psi_k, e0_k, gap_k = flat_band_state(np.array([0.0, 0.0]), ALPHA_MAGIC_G1, sites, idx_map)
     ab_wind = float(measure_ab_loop_monodromy(psi_k, sites)[1])

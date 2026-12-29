@@ -18,7 +18,7 @@ horizon-ring eigenmodes.
 
 Autonomous: imports only the standard library, numpy and matplotlib. Nothing is
 imported from GG1 or GG2; the GG1 bobber parametrization and the GG2
-2D-material Hamiltonian are reproduced here verbatim.
+2D-material Hamiltonian are reproduced here exactly.
 
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
@@ -98,7 +98,7 @@ class GG3Config:
 
 
 # ---------------------------------------------------------------------------
-# 3D chiral bobber (GG1 parametrization, reproduced verbatim)
+# 3D chiral bobber (GG1 parametrization, reproduced exactly)
 # ---------------------------------------------------------------------------
 def chiral_bobber_vectors(
     positions: np.ndarray,
@@ -263,7 +263,7 @@ def run_block1(cfg: GG3Config) -> Dict[str, object]:
 
 
 # ---------------------------------------------------------------------------
-# 2D-material tight-binding slice (GG2 Hamiltonian, reproduced verbatim)
+# 2D-material tight-binding slice (GG2 Hamiltonian, reproduced exactly)
 # ---------------------------------------------------------------------------
 SX = np.array([[0, 1], [1, 0]], dtype=complex)
 SY = np.array([[0, -1j], [1j, 0]], dtype=complex)

@@ -4,8 +4,6 @@ Adiabatic exchange of Majorana modes: U_braid² → −I (Experiment 18), non-Ab
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_e3_analysis_page.md` — page text
 - `bridge_e3_majorana_braiding.png` — diagram

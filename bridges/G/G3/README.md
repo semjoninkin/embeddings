@@ -4,8 +4,6 @@ C = +1, AB defect +1; honest negative result: a single H_TBG gives an Abelian ho
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_g3_monodromy_hamiltonian.png` — diagram
 - `bridge_g3_monodromy_run.txt` — run log

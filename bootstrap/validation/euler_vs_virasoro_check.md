@@ -13,13 +13,13 @@ Second check: Euler versus Virasoro
 
 ## Script: Euler versus Virasoro (two independent computations of the c = 1/2 fermion character)
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py). It carries out two genuinely independent computations at 30-digit precision (`mpmath`): (1) the Landau-level KMS grand canonical partition function $\chi_{\mathrm{Landau}}(\tau) = q^{-1/48}\prod_{n=0}^{N_{\max}}(1 + q^{n + 1/2})$, with Fourier coefficients via Pauli occupation numbers (0/1 per level $E_n = n + 1/2$); (2) the Euler infinite product / Dedekind eta representation $\chi_{\mathrm{Euler}}(\tau) = q^{-1/48}\,\phi(q)^2 / (\phi(q^{1/2})\,\phi(q^2)) = \eta(\tau)^2 / (\eta(\tau/2)\,\eta(2\tau))$, where $\phi(q) = \prod_{k=1}^{\infty}(1 - q^k)$, with Fourier coefficients via Euler’s pentagonal number theorem. It compares the values at $\beta = 1$, the $q$-series coefficients up to $q^{20}$, and the $S$-invariance $\tau \to -1/\tau$.
+**Script.** Python script: [`euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py). It carries out two genuinely independent computations at 30-digit precision (`mpmath`): (1) the Landau-level KMS grand canonical partition function $\chi_{\mathrm{Landau}}(\tau) = q^{-1/48}\prod_{n=0}^{N_{\max}}(1 + q^{n + 1/2})$, with Fourier coefficients via Pauli occupation numbers (0/1 per level $E_n = n + 1/2$); (2) the Euler infinite product / Dedekind eta representation $\chi_{\mathrm{Euler}}(\tau) = q^{-1/48}\,\phi(q)^2 / (\phi(q^{1/2})\,\phi(q^2)) = \eta(\tau)^2 / (\eta(\tau/2)\,\eta(2\tau))$, where $\phi(q) = \prod_{k=1}^{\infty}(1 - q^k)$, with Fourier coefficients via Euler’s pentagonal number theorem. It compares the values at $\beta = 1$, the $q$-series coefficients up to $q^{20}$, and the $S$-invariance $\tau \to -1/\tau$.
 
 [`euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py)
 
 ## Run result
 
-*(Status:* ***CONFIRMED VERIFICATION****, December 19, 2026,* `mpmath`*, 30 digits,* `/workspace/euler_vs_virasoro_check.py`*.)*
+*(Status:* ***CONFIRMED VERIFICATION****, December 19, 2026,* `mpmath`*, 30 digits,* [`euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py)*.)*
 
 1. **Coincidence of the two independent computations (**$c = 1/2$**):**
     - At $\beta = 1$ ($\tau = i/(2\pi)$):

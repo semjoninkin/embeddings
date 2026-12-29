@@ -2,11 +2,9 @@
 
 κ = 0.75 → θ₁ = 1.07647°, n_s = 2.6940 × 10¹² cm⁻², C = +1; consistent with the 2018 experiment.
 
-Dependencies: imports `k3_bridge_i1_defect_configuration` — a local copy lies in this folder. Run: `python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py`.
+Dependencies: imports `k3_bridge_i1_defect_configuration` — a local module is in this folder. Run: `python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py`.
 
 Parent folder: [`../`](../).
-
-No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_jx1_page.md` — page text

@@ -6,8 +6,6 @@ Dependencies: imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_rea
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer.
-
 ## Files
 - `bridge_jxy1_page.md` — page text
 - `bridge_jxy1_rainbow.png` — diagram

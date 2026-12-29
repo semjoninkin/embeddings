@@ -39,6 +39,7 @@ Options:
 Environment variables:
   MAMBA_BIN      Optional path to mamba or micromamba executable
   CONDA_BIN      Optional path to conda executable
+  MINIFORGE_ROOT Optional path to the Miniforge installation (default: miniforge3 next to the repository)
 USAGE
 }
 
@@ -78,11 +79,35 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ENV_BASE_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/../../.." && pwd)"
 YAML_FILE="${ENV_BASE_DIR}/${ENV_NAME}/environment.yml"
+MINIFORGE_DIR="${MINIFORGE_ROOT:-$REPO_ROOT/../miniforge3}"
 
 if [ ! -f "${YAML_FILE}" ]; then
   printf 'Error: environment YAML not found: %s\n' "${YAML_FILE}" >&2
   exit 1
 fi
+
+# Look for a Conda tool in locations provided by the active Conda environment.
+find_in_conda_environment() {
+  local root
+  local -a roots=()
+  if [ -n "${CONDA_PREFIX:-}" ]; then
+    roots+=("${CONDA_PREFIX}" "${CONDA_PREFIX}/../..")
+  fi
+  if [ -n "${CONDA_EXE:-}" ]; then
+    roots+=("$(dirname "$(dirname "${CONDA_EXE}")")")
+  fi
+  if [ -n "${MAMBA_ROOT_PREFIX:-}" ]; then
+    roots+=("${MAMBA_ROOT_PREFIX}")
+  fi
+  for root in "${roots[@]}"; do
+    if [ -x "${root}/bin/${1}" ]; then
+      root="$(cd "${root}" && pwd)"
+      printf '%s\n' "${root}/bin/${1}"
+      return 0
+    fi
+  done
+  return 1
+}
 
 find_manager() {
   for var_cmd in "${MAMBA_BIN:-}" "${CONDA_BIN:-}" "${MAMBA_EXE:-}"; do
@@ -98,16 +123,20 @@ find_manager() {
     fi
   done
   for candidate in \
-    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/mamba" \
-    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/conda" \
+    "${MINIFORGE_DIR}/bin/mamba" \
+    "${MINIFORGE_DIR}/bin/conda" \
     "${HOME}/miniforge3/bin/mamba" \
     "${HOME}/miniforge3/bin/conda" \
     "${HOME}/mambaforge/bin/mamba" \
-    "${HOME}/miniconda3/bin/conda" \
-    "/opt/conda/bin/conda"
+    "${HOME}/miniconda3/bin/conda"
   do
     if [ -x "${candidate}" ]; then
       printf '%s\n' "${candidate}"
+      return 0
+    fi
+  done
+  for local_tool in mamba conda; do
+    if find_in_conda_environment "${local_tool}"; then
       return 0
     fi
   done
@@ -124,17 +153,19 @@ find_conda() {
     return 0
   fi
   for candidate in \
-    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/conda" \
+    "${MINIFORGE_DIR}/bin/conda" \
     "${HOME}/miniforge3/bin/conda" \
     "${HOME}/mambaforge/bin/conda" \
-    "${HOME}/miniconda3/bin/conda" \
-    "/opt/conda/bin/conda"
+    "${HOME}/miniconda3/bin/conda"
   do
     if [ -x "${candidate}" ]; then
       printf '%s\n' "${candidate}"
       return 0
     fi
   done
+  if find_in_conda_environment conda; then
+    return 0
+  fi
   return 1
 }
 

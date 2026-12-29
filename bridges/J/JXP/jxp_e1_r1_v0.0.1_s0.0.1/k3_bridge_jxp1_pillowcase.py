@@ -34,7 +34,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # --------------------------------------------------------------------------------------
-# Fixed inputs (taken verbatim from J1 / JX1 / JXY1; zero fitting parameters, B_ext = 0)
+# Fixed inputs (as in J1 / JX1 / JXY1; zero fitting parameters, B_ext = 0)
 # --------------------------------------------------------------------------------------
 B_EXT_T = 0.0
 A_GRAPHENE_ANG = 2.46
@@ -130,7 +130,7 @@ def dry_check():
     for i, obs in enumerate(PLANNED_OBSERVABLES, 1):
         print(f"  {i}. {obs}")
     print()
-    print("Local helper modules (copied from ../../JXY/JXY1/, not imported in dry check):")
+    print("Local helper modules (see also ../../JXY/JXY1/; not imported in dry check):")
     for mod in HELPER_MODULES:
         state = "present" if os.path.isfile(os.path.join(HERE, mod)) else "MISSING"
         print(f"  {mod}: {state}")

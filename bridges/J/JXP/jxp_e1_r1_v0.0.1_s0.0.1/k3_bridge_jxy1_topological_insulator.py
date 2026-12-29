@@ -3,7 +3,7 @@
 Bridge JXY1 (Zero Free Parameters, B_ext = 0):
 Topological / Chern Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG
 
-Reused realistic twisted bilayer graphene model from Bridge JX1 (zero parameter fitting):
+Realistic twisted bilayer graphene model from Bridge JX1 (zero parameter fitting):
   - Graphene lattice constant:    a_0 = 2.46 A
   - Dirac velocity parameter:     hbar * v_F = 5.944 eV * A
   - AB interlayer tunneling:      w_1 = 110 meV

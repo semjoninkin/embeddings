@@ -114,5 +114,5 @@ Direction [0, 0, 1, 0, 0, 0, 0, 0]: left 1, right 1, imaginary parts -1.000000, 
 === Summary ===
 Over the CP^2 parameters: chiral
 Over the random directions: non-chiral
-Plot: /workspace/plebanski_chiral_check_su3.png
+Plot: ./plebanski_chiral_check_su3.png
 This is a model calculation: the script does not solve the Plebanski equations.

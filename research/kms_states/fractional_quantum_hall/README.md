@@ -8,8 +8,6 @@ This subsection of [`../`](../README.md) collects research notes on the **fracti
 | --- | --- | --- |
 | [`fractional_quantum_hall_monodromy.md`](./fractional_quantum_hall_monodromy.md) | Fractional Quantum Hall Effect and Monodromy | What matched from the literature on the fractional quantum Hall effect (an unverified note): Laughlin, the Abelian case (Wen–Niu); Moore–Read (Nayak–Wilczek); the Jain hierarchy (Georgelin–Wallet) and Γ₀(2) ⊂ SL(2,Z); Galois conjugates (Freedman et al., Dong–Lin–Ng); Burgess–Dolan; Fibonacci anyons (Kuperberg); a defensible formulation; a caveat on Zhao–Yan–Dong; a clarification of θ versus φ₀; and 13 references on Landau levels |
 
-The text is complete: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
-
 ## Related sections
 
 - [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces, a related page that links back here.
