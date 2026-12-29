@@ -68,7 +68,7 @@ Python script `hofstadter_butterfly.py`:
 Related pages: [Hofstadter, Wannier and Landau levels](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) and [K3 Surface](../../minimal_surfaces/k3/k3_surface.md).
 ## Butterfly from Galois and Twistors
 **Status: rough model and analogy, not a proof.**
-The Python script [`hofstadter_from_twistors.py`](./hofstadter_from_twistors_order24.py) tries the reverse direction: it starts from model Frobenius eigenvalues associated with Galois representations and a model twistor bundle, and checks whether a Hofstadter butterfly appears.
+The Python script [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) tries the reverse direction: it starts from model Frobenius eigenvalues associated with Galois representations and a model twistor bundle, and checks whether a Hofstadter butterfly appears.
 The construction follows these steps:
 1. It uses the finite fields F\_p for the primes p = 5, 7, 11 and 13. For each p it sets a diagonal 22 × 22 matrix as a model of Frobenius on H² of a K3 surface. The diagonal entries are 24th roots of unity.
 2. The eigenvalues of this matrix are taken as the periods of a model twistor bundle, described as a holomorphic rank 2 bundle on CP³ with a self-dual connection. The bundle and the connection are not constructed by the script.
@@ -80,11 +80,11 @@ As an additional comparison beyond the main rule, the script also plotted the ar
 ![hofstadter_from_twistors.png](./hofstadter_from_twistors.png)
 Side-by-side comparison: the Hofstadter butterfly from the Harper operator is on the left, and the model from Frobenius eigenvalues is on the right.
 ![hofstadter_comparison.png](./hofstadter_comparison.png)
-Python script `hofstadter_from_twistors.py`:
+Python script `hofstadter_from_twistors_order24.py`:
 [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py)
 ### Note: rerun with 22nd roots of unity
 The second Betti number of a K3 surface is b₂ = 22. The number 24 is the degree of the discriminant of the elliptic K3 surface used earlier. These are two different numbers, and they do not have to coincide.
-The script [`hofstadter_from_twistors.py`](./hofstadter_from_twistors_order24.py) was rerun with 22nd roots of unity instead of 24th roots of unity. The rest of the construction was kept: the model Frobenius matrix on H², the periods, the logarithms of the moduli, the phases, and the plot against φ. The corresponding order-24 calculation is in [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py).
+The script [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) was rerun with 22nd roots of unity instead of 24th roots of unity. The rest of the construction was kept: the model Frobenius matrix on H², the periods, the logarithms of the moduli, the phases, and the plot against φ. The corresponding order-24 calculation is in [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py).
 **Result.** The model with 22 did not produce a fractal or a butterfly. Every 22nd root of unity also has modulus 1, so the logarithm of every modulus is still 0, up to rounding errors of about 2 × 10⁻¹⁶. The plot of log |period| against φ remains a single horizontal line at 0. The phases give 11 distinct values and form 11 horizontal lines, compared with 12 horizontal lines for order 24. Changing 24 to 22 changes the spacing of the phase lines, but the picture remains a set of horizontal lines.
 ![hofstadter_from_twistors_b22.png](./hofstadter_from_twistors_b22.png)
 Comparison: the result with order 24 is on the left, and the result with order 22 is on the right.
@@ -139,7 +139,7 @@ Script with higher vertical resolution:
 ### Observation on the higher vertical resolution result
 The result with higher vertical resolution shows the pattern more clearly, but this result is of course not a butterfly: as a whole it does not look like a butterfly, although one part looks more like one. The interpretation is unclear.
 In summary: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; part of it looks more like one. The observation is incomplete.
-The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py.txt` are in the subsection «Higher vertical resolution: q up to 60» above.
+The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py` are in the subsection «Higher vertical resolution: q up to 60» above.
 The figure with higher vertical resolution is shown here again:
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)
 ## All figures

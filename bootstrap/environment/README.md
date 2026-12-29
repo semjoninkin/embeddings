@@ -13,7 +13,8 @@ bootstrap/environment/
 │   ├── install-toolchain.sh
 │   └── tests/                                 # package and SageMath tests (14 tests)
 ├── environment-cuda/
-│   ├── environment.yml                        # name: environment-cuda (NVIDIA CUDA, not used in CI)
+│   ├── README.md
+│   ├── environment.yml                        # name: environment-cuda (NVIDIA CUDA; environment not installed in CI)
 │   ├── Dockerfile                             # nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04 + micromamba 2.10.0
 │   ├── install-gpu-tools.sh
 │   └── tests/                                 # placeholder for CUDA-specific tests
@@ -39,7 +40,7 @@ bootstrap/environment/
 
 Shared by all variants: [`sync-conda-environments.sh`](./sync-conda-environments.sh) (checks local Conda environment names against every `*/environment.yml`) and the mathematical validation tests in [`bootstrap/validation/tests/`](../validation/tests/) (6 tests). The 20-test bootstrap suite is the 14 tests in `bootstrap/environment/environment/tests` plus the 6 tests in `bootstrap/validation/tests`.
 
-The CPU base environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is used in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not used in CI. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
+The CPU base environment (without GPU) is declared in [`environment/environment.yml`](./environment/environment.yml) with `name: environment` and is used in CI. The separate GPU-only `environment-cuda` environment is declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml) and is not installed in CI. CI runs `environment-cuda/install-gpu-tools.sh` and a dry run of `environment/setup-environment.sh` for `environment-cuda`. The `environment-metal` folder is a placeholder for Apple Silicon (macOS Metal / MPS) native Conda setup; see [`environment-metal/README.md`](./environment-metal/README.md). Mathematical validation tests remain in [`bootstrap/validation/tests/`](../validation/tests/).
 
 ## Local working environment
 
@@ -147,7 +148,7 @@ Verified package versions inside `${MINIFORGE_ROOT}/envs/environment` (recreated
 
 ### Conda environment: `environment-cuda` (NVIDIA CUDA, added on top of `environment`)
 
-Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for NVIDIA GPU machines**, used **in addition to** the CPU base `environment`. It is **not used in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
+Declared in [`environment-cuda/environment.yml`](./environment-cuda/environment.yml). This is a **separate environment for NVIDIA GPU machines**, used **in addition to** the CPU base `environment`. It is **not installed in GitHub Actions CI**: the `Bootstrap Validation` workflow installs only the CPU environment from [`environment/environment.yml`](./environment/environment.yml). The workflow also runs `environment-cuda/install-gpu-tools.sh` and previews the setup of `environment-cuda` with a dry run, which makes no changes. The local host is CPU-only (no GPU, no CUDA driver), so the CUDA builds below import and run on CPU here; `torch.cuda.is_available()` is `False` and JAX reports the `cpu` backend.
 
 Purpose: hold the CUDA-enabled builds of PyTorch and JAX apart from the CPU `environment` environment, so the bootstrap validation environment stays small and unchanged.
 
@@ -235,7 +236,7 @@ GitHub Actions CI builds this image as `embeddings-env:ci`, runs the same defaul
 
 ## CI validation environment (GitHub Actions)
 
-Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`) in two jobs: `Bootstrap Tests (50-digit mpmath)` (Conda) and `Docker Image Build & Test (environment)` (CPU Docker image). Both jobs use only the CPU base `bootstrap/environment/environment/`; the CUDA and Metal variants are not built or tested in CI. Values below were verified against green run `#52116004858` on `environment`:
+Automated validation runs on GitHub-hosted runners via [`.github/workflows/validation.yml`](../../.github/workflows/validation.yml) (`Bootstrap Validation`) in two jobs: `Bootstrap Tests (50-digit mpmath)` (Conda) and `Docker Image Build & Test (environment)` (CPU Docker image). Both jobs install only the CPU base `bootstrap/environment/environment/`. The bootstrap tests job also runs `bootstrap/environment/environment-cuda/install-gpu-tools.sh` and a setup dry run for `environment-cuda`. The CUDA and Metal environments themselves are not installed, and the CUDA Docker image is not built in CI. Values below were verified against green run `#52116004858` on `environment`:
 
 | Component | Setting / Verified value | Notes |
 | --- | --- | --- |
@@ -247,7 +248,7 @@ Automated validation runs on GitHub-hosted runners via [`.github/workflows/valid
 | Dependencies | [`environment/environment.yml`](./environment/environment.yml) | Single source of truth (13 pinned packages including `sage=10.10` and `pillow=12.3.0`, plus `python=3.12.16`, `pip=26.3.1`), identical to local Conda `environment` |
 | System toolchain check | `Verify system build toolchain` | Verifies `--version` and exit code for `gcc`, `g++`, `gfortran`, `cmake`, `make`, `pkg-config`, `ninja` (fails CI if missing) |
 | Optional GPU tools check | `Verify optional GPU tools` | Runs `bash bootstrap/environment/environment-cuda/install-gpu-tools.sh` (exits `0` cleanly on CPU-only runners) |
-| Setup script check | `Verify setup-environment.sh dry-run` | Runs `bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate` |
+| Setup script check | `Verify setup-environment.sh dry-run` | Runs `bash bootstrap/environment/environment/setup-environment.sh --dry-run --recreate` and `bash bootstrap/environment/environment/setup-environment.sh --env environment-cuda --dry-run --recreate` |
 | Runtime check | `Verify Python, mpmath, Pillow, and SageMath` | Asserts `Python 3.12.16`, `mpmath.libmp.BACKEND == "gmpy"`, `Pillow 12.3.0`, and `SageMath 10.10` (`sage --version` and `import sage.all`) before running tests |
 | Standalone checks | `kms_landau_check.py`, `euler_vs_virasoro_check.py` | Both scripts in [`bootstrap/validation/artifacts/`](../validation/artifacts/) are executed directly |
 | Test suite | `pytest -v -rs --junitxml=bootstrap-junit.xml bootstrap/environment/environment/tests bootstrap/validation/tests` | Runs the 14 tests in `environment/tests` and the 6 tests in `bootstrap/validation/tests` (CUDA and Metal test folders are excluded); publishes Markdown Step Summary and uploads `bootstrap-junit-report` |
@@ -297,7 +298,7 @@ Execution rules for scripts and local commands:
 
 ### Checking local Conda environments
 
-[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` to verify that each environment declared by the `name:` field exists locally. This check is read-only: it never deletes or recreates environments and only reports missing environments (with the `conda env create -f` command). After this check, the script runs a strict built-in smoke test confirming that every declared environment exists in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch).
+[`bootstrap/environment/sync-conda-environments.sh`](./sync-conda-environments.sh) checks every YAML file in `bootstrap/environment/` and its variant subfolders (`*/environment.yml`) against `conda env list` to verify that each environment declared by the `name:` field exists locally. This check is read-only: it never deletes or recreates environments and only reports missing environments (with the `conda env create -f` command). After this check, the script runs a strict built-in smoke test confirming that every existing declared environment is listed in `conda env list`, runs exact `Python 3.12.16`, and uses `mpmath.libmp.BACKEND == "gmpy"` (exiting `0` on success and non-zero on any mismatch). If the optional `environment-cuda` or `environment-metal` environment is not installed, it is reported as skipped and does not cause the check to fail.
 
 - **Check (read-only, no changes made):**
   ```bash

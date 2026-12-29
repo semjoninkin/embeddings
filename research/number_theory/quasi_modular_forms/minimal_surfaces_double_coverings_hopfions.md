@@ -39,7 +39,7 @@
 
 - [`./README.md`](./README.md) — `quasi_modular_forms/` overview.
 - [`./eskin_okounkov_quasi_modular_counts.md`](./eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts on flat surfaces.
-- [`../minimal_surfaces/README.md`](../../minimal_surfaces/README.md) — minimal surfaces (K3, sheath, and related notes).
-- [`../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
-- [`../kms_states/README.md`](../../kms_states/README.md) — KMS states.
-- [`../low_dimensional_topology/casson_handles/README.md`](../../low_dimensional_topology/casson_handles/README.md) — Casson handles.
+- [`../../minimal_surfaces/README.md`](../../minimal_surfaces/README.md) — minimal surfaces (K3, sheath, and related notes).
+- [`../../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory, chiral bobber (elbow), and windings.
+- [`../../kms_states/README.md`](../../kms_states/README.md) — KMS states.
+- [`../../low_dimensional_topology/casson_handles/README.md`](../../low_dimensional_topology/casson_handles/README.md) — Casson handles.

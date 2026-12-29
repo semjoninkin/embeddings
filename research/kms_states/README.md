@@ -42,8 +42,8 @@ Related pages are also available in the following locations:
 
 - KMS states: Landau levels and Virasoro — [`../../bootstrap/validation/kms_character_check.md`](../../bootstrap/validation/kms_character_check.md)
 - Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis — [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md)
-- Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — [`../../bootstrap/seed/seed_1/hofstadter_kms.md`](../../bootstrap/seed/hofstadter/hofstadter_kms.md)
-- Root for Bridges: Flat Bands and Fractional Hall States via KMS — [`../../bootstrap/seed/index.md`](../../bootstrap/seed/seed.md)
+- Pre-Root: Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison — [`../../bootstrap/seed/hofstadter/hofstadter_kms.md`](../../bootstrap/seed/hofstadter/hofstadter_kms.md)
+- Root for Bridges: Flat Bands and Fractional Hall States via KMS — [`../../bootstrap/seed/seed.md`](../../bootstrap/seed/seed.md)
 
 “[Motive as a process](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md)” mentions KMS states (the Bost–Connes system and “almost-KMS”), but it is primarily about motives and is located in [`../homotopy_theory/motivic_homotopy_theory/`](../homotopy_theory/motivic_homotopy_theory/README.md).
 

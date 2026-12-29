@@ -72,7 +72,7 @@ In the Weierstrass model `y² = x³ + A(t)x + B(t)` with `A(t) = t⁸ − 1` and
 ## 7. Script Source Code (`k3_frobenius_traces.py`)
 **Script.** Python script: [`k3_frobenius_traces.py`](./k3_frobenius_traces.py). For the elliptic K3 surface y² = x³ + (t⁸ − 1)x + t¹² it checks good and bad reduction for the primes 5 ≤ p ≤ 97, counts #K3(𝔽_p) exactly through Legendre symbols, and computes Tr(Frob_p | H²_ét) = #K3(𝔽_p) − 1 − p² and Tr(Frob_p | T₂₀) = Tr(Frob_p | H²_ét) − 2p, checking the Weil bound |Tr(Frob_p | T₂₀)| ≤ 20p.
 ## Attachments
-Script `k3_frobenius_traces.py` (saved as `k3_frobenius_traces.py.txt`):
+Script `k3_frobenius_traces.py`:
 [`k3_frobenius_traces.py`](./k3_frobenius_traces.py)
 Console output `k3_frobenius_traces_output.txt`:
 [`k3_frobenius_traces_output.txt`](./k3_frobenius_traces_output.txt)

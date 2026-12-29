@@ -1,6 +1,6 @@
 # Lossless compression
 
-This folder collects research notes on **lossless compression**, including asymmetric numeral systems (ANS). It sits at the top level of [`research/`](../../README.md), alongside [`../../loop_quantum_gravity/`](../../loop_quantum_gravity/README.md), [`../../number_theory/perfectoid_spaces/`](../../number_theory/perfectoid_spaces/README.md) and the other thematic folders.
+This folder collects research notes on **lossless compression**, including asymmetric numeral systems (ANS). It is located in `research/algorithmic_information_theory/lossless_compression/`, inside [`algorithmic_information_theory/`](../README.md). Other folders in [`research/`](../../README.md) include [`../../loop_quantum_gravity/`](../../loop_quantum_gravity/README.md), [`../../number_theory/perfectoid_spaces/`](../../number_theory/perfectoid_spaces/README.md), as well as other thematic folders.
 
 ## Files
 

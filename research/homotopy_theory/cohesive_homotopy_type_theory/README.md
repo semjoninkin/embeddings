@@ -11,5 +11,5 @@ This folder collects research notes and references on **cohesive Homotopy Type T
 ## Related sections
 
 - [`../motivic_homotopy_theory/`](../motivic_homotopy_theory/README.md) — motivic homotopy theory, motives as processes, and the K-theory / spectra route.
-- [`../kuramoto_model/kuramoto_compilation.md`](../../kuramoto_model/kuramoto_compilation.md) — mentions cohesive HoTT (Schreiber–Shulman) as an open hint toward a motive.
-- [`../README.md`](../../README.md) — top-level `research/` index.
+- [`../../kuramoto_model/kuramoto_compilation.md`](../../kuramoto_model/kuramoto_compilation.md) — mentions cohesive HoTT (Schreiber–Shulman) as an open hint toward a motive.
+- [`../../README.md`](../../README.md) — top-level `research/` index.

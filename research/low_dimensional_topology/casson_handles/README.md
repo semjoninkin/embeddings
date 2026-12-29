@@ -37,12 +37,12 @@ The notes on the elbow also mention handles, but only as “a sphere with handle
 
 ## KMS states
 
-The page “KMS states and p-adic structures” is in [`../kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md). It is connected to Casson handles through section 10 (the Whitney trick fails in dimension four; Freedman’s workaround is the Casson handle) and section 11 (Gompf, exotic R⁴ and concordance; see [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md)). “Schottky: two bridges” is in [`../../group_theory/schottky_two_bridges.md`](../../group_theory/schottky_two_bridges.md). See [`../../group_theory/`](../../group_theory/README.md).
+The page “KMS states and p-adic structures” is in [`../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md). It is connected to Casson handles through section 10 (the Whitney trick fails in dimension four; Freedman’s workaround is the Casson handle) and section 11 (Gompf, exotic R⁴ and concordance; see [`gompf_exotic_r4_concordance.md`](./gompf_exotic_r4_concordance.md)). “Schottky: two bridges” is in [`../../group_theory/schottky_two_bridges.md`](../../group_theory/schottky_two_bridges.md). See [`../../group_theory/`](../../group_theory/README.md).
 
 ## Virtual reflections and perfectoid spaces
 
 - [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The two Virtual Reflection conspectus pages listed above are indexed there and are combined as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
-- [`../README.md`](../../number_theory/perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
+- [`../../number_theory/perfectoid_spaces/README.md`](../../number_theory/perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
 
 ## Low-dimensional topology
 

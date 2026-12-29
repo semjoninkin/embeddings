@@ -125,4 +125,4 @@
 - ❌ No p-adic or arithmetic connections were found.
 - More details — the separate page “Gompf, exotic R⁴, and concordance” in the research section (see [`gompf_exotic_r4_concordance.md`](../../low_dimensional_topology/casson_handles/gompf_exotic_r4_concordance.md)).
 
-Notes on Galois representations are collected in [`../group_theory/galois_representations/`](../../group_theory/galois_representations/README.md).
+Notes on Galois representations are collected in [`../../group_theory/galois_representations/`](../../group_theory/galois_representations/README.md).
