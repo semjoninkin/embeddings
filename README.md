@@ -6,7 +6,7 @@ Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat 
 
 ## Structure rule
 
-- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes organized by topic, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). The folder **`bootstrap/`** holds the [validation layer](bootstrap/validation/README.md), the [seed of the bridge programme](bootstrap/seed/README.md), and the [computational environment](bootstrap/environment/README.md). Apart from `bridges/`, `research/`, and `bootstrap/`, the root contains `README.md`, `ACKNOWLEDGEMENTS.md`, `LICENSE`, `.gitignore`, `.dockerignore`, `.github/`, and `experiments/`.
+- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes organized by topic, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). The folder **`bootstrap/`** holds the [validation layer](bootstrap/validation/README.md), the [seed of the bridge programme](bootstrap/seed/README.md), and the [computational environment](bootstrap/environment/README.md). Apart from `bridges/`, `research/`, and `bootstrap/`, the root contains `README.md`, `REFERENCES.md`, `LICENSE`, `.gitignore`, `.dockerignore`, `.github/`, and `experiments/`.
 - Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ`, `JXP` are nested in `bridges/J/`; `GG` — in `bridges/G/` (`GGX` — in `bridges/G/GG/`), `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
@@ -221,6 +221,6 @@ See [`bootstrap/environment/README.md`](./bootstrap/environment/README.md) for t
 
 During the transfer of all bridges, no calculation was rerun.
 
-## Acknowledgements
+## References
 
-See [`ACKNOWLEDGEMENTS.md`](./ACKNOWLEDGEMENTS.md).
+See [`REFERENCES.md`](./REFERENCES.md).
