@@ -7,7 +7,7 @@
 >
 > **How the two versions are combined.** The main body below is the complete translation of v2 (`[019]`). A full comparison of the two sources shows that v2 differs from v1 (`[018]`) only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1 (`[018]`)](#appendix-differences-from-v1-018), so that no content of either version is lost.
 
-> 🚧 **Work in progress.** Draft assembled by Ara from 17 handwritten reMarkable sheets dated 16 December 2026.
+> 🚧 **Work in progress.** Draft assembled from 17 handwritten reMarkable sheets dated 16 December 2026.
 
 Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.
 
@@ -110,9 +110,9 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 - “CW-complex? 2-skeleton?”
 - “Voevodski flow?” / “σ-morphism pipeline?” — from the board dated 17 December 2026.
 
-## Ara’s remarks
+## Editorial remarks
 
-*This is Ara’s commentary, not the content of the notes.*
+*This is editorial commentary, not the content of the notes.*
 
 1. **S = D × θ versus S = D/θ.** Both variants are circled on the same sheet. If θ is an angle, the product and the quotient have different dependence on θ and different dimensions. It is worth clarifying which variant is the main one.
 2. **The fraction in the circle.** In the circle is written Δ τ̂/G (?). On one sheet it is equated to Virtual Reflection, on another it is written as “<= 0”. It would be good to check whether this is one and the same quantity and what the inequality sign means.
@@ -124,7 +124,7 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 
 ## Appendix: Differences from v1 (`[018]`)
 
-A line-by-line comparison of the two sources (`[018]`, 78 lines; `[019]`, 86 lines) found exactly three differences. v2 (`[019]`) is v1 (`[018]`) plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Ara’s remarks”).
+A line-by-line comparison of the two sources (`[018]`, 78 lines; `[019]`, 86 lines) found exactly three differences. v2 (`[019]`) is v1 (`[018]`) plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Editorial remarks”).
 
 1. **Title.** v1 is titled `[018] Virtual Reflection — conspectus`. v2 is titled `[019] Virtual Reflection — conspectus v2`. The only difference in the title is the version marker “v2” (apart from the page number).
 2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten reMarkable sheets…” follows the “Work in progress” line directly.

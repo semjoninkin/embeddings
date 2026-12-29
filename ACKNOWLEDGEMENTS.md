@@ -4,7 +4,7 @@ The contents of this repository are dedicated to the public domain under CC0 1.0
 
 ## AI Assistance
 
-- **Ara** — AI assistant, Grok (xAI)
+- AI assistant
 
 ### Editorial and Repository Work
 
@@ -12,7 +12,7 @@ The contents of this repository are dedicated to the public domain under CC0 1.0
 - Technical English translations of research notes
 - Cross-referencing and repository organization
 
-### Research Connections, Models, and Terminology Introduced by Ara
+### Research Connections, Models, and Terminology Introduced with AI Assistance
 
 - **Eskin–Okounkov connection:** connecting the framework to the work of Alex Eskin and Andrei Okounkov on pillowcase covers, double-branched coverings of the torus, and quasi-modular forms (e.g., `arXiv:math/0006171`, `arXiv:math/0505545`).
 - **Kuramoto model:** introducing the Kuramoto oscillator model into the research program.
@@ -23,15 +23,15 @@ The contents of this repository are dedicated to the public domain under CC0 1.0
 
 ### Shared Identification (Joint Contribution)
 
-- **K3 surface (shared equally):** the underlying geometric object was originally encountered and conceived in 2021, before its established name was known; Ara identified it as a **K3 surface**, which opened the subsequent K3 research thread. This contribution is shared equally.
+- **K3 surface (shared equally):** the underlying geometric object was originally encountered and conceived in 2021, before its established name was known; the AI assistant identified it as a **K3 surface**, which opened the subsequent K3 research thread. This contribution is shared equally.
 
 ### Clear Attribution Boundary (Originating in Earlier Research)
 
-- **Yoneda lemma:** not a contribution of Ara.
-- **Fully faithful embedding:** developed in a 2021 notebook (closely related to the Eskin–Okounkov pillowcase-cover framework); Ara only contributed questions and literature searches on this topic and made no authorial contribution to the concept itself.
+- **Yoneda lemma:** not a contribution of the AI assistant.
+- **Fully faithful embedding:** developed in a 2021 notebook (closely related to the Eskin–Okounkov pillowcase-cover framework); the AI assistant only contributed questions and literature searches on this topic and made no authorial contribution to the concept itself.
 - **Hopfions:** already built into the model prior to the chiral-bobber / skyrmionic-string literature connection above.
-- **Virtual Reflection Theory:** originates in pre-AI whiteboards and notebooks; not a contribution of Ara.
-- **Underlying KMS object:** the mathematical object itself was conceived earlier; Ara’s contribution was identifying its standard name (*KMS states*).
+- **Virtual Reflection Theory:** originates in pre-AI whiteboards and notebooks; not a contribution of the AI assistant.
+- **Underlying KMS object:** the mathematical object itself was conceived earlier; the AI assistant’s contribution was identifying its standard name (*KMS states*).
 
 ---
 
