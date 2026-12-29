@@ -1,6 +1,6 @@
 # Ashtekar Variables and Self-Dual Connections
 
-`[036] Ashtekar Variables and Self-Dual Connections` (`43c90e85`)
+`[036] Ashtekar Variables and Self-Dual Connections`
 
 *The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on `[035]`) are kept as separate files in this folder, with Russian comments, printed strings and plot labels translated into English without altering the mathematics; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 

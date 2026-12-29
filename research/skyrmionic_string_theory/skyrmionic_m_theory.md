@@ -1,6 +1,6 @@
 # Skyrmionic M-theory (Draft and Analysis)
 
-`[033] Skyrmionic M-theory — draft` (`43c90e85`) + `[034] Skyrmionic M-theory analysis` (`43c90e85`)
+`[033] Skyrmionic M-theory — draft` + `[034] Skyrmionic M-theory analysis`
 
 *This note is kept under `skyrmionic_string_theory/`: the working umbrella is **skyrmionic string theory**. The name *M-theory* is preserved from the title of the original draft.*
 

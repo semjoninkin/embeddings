@@ -1,6 +1,6 @@
 # Exotic phenomena in dimension 4
 
-`[025] Exotic Phenomena dimension 4` (`43b90e85`)
+`[025] Exotic Phenomena dimension 4`
 
 ## Starting context
 1. **Exotic spheres and 4D:** the first exotic Milnor spheres live in dimension 7 (Θ₇ ≅ ℤ/28ℤ); the existence of exotic 4-spheres is an open question (the smooth Poincaré conjecture in 4D is unsolved).

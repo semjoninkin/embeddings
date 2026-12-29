@@ -1,6 +1,6 @@
 # KMS states: Landau levels and Virasoro
 
-`[027] KMS states: Landau levels and Virasoro` (`43b90e85`)
+`[027] KMS states: Landau levels and Virasoro`
 
 ## Starting context
 

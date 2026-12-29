@@ -8,8 +8,8 @@ The first file here holds the section “Relational Thermodynamics”, extracted
 
 | File | Source | Description |
 | --- | --- | --- |
-| [`relational_thermodynamics.md`](./relational_thermodynamics.md) | Bubble counter (`40090e85`), extracted from [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md) | *(unverified note)* Entropy as a property of comparison rather than of a system; the plan to develop this starting from E7 and then move toward SL(2,Z); the connection with percolation and transitivity of monodromy, tubes in the holes, and Kuramoto on random lifts near the transitivity threshold |
-| [`modular_forms_and_relational_thermodynamics.md`](./modular_forms_and_relational_thermodynamics.md) | `[007] Modular forms and Relational Thermodynamics` (`40490e85`) | Modular forms under $\mathrm{SL}(2,\mathbb{Z})$ ($q$-expansion, weight $k$, Ramanujan identities) bridged to the holonomy angle $\theta$ and defect counter $D$ |
+| [`relational_thermodynamics.md`](./relational_thermodynamics.md) | Bubble counter, extracted from [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md) | *(unverified note)* Entropy as a property of comparison rather than of a system; the plan to develop this starting from E7 and then move toward SL(2,Z); the connection with percolation and transitivity of monodromy, tubes in the holes, and Kuramoto on random lifts near the transitivity threshold |
+| [`modular_forms_and_relational_thermodynamics.md`](./modular_forms_and_relational_thermodynamics.md) | `[007] Modular forms and Relational Thermodynamics` | Modular forms under $\mathrm{SL}(2,\mathbb{Z})$ ($q$-expansion, weight $k$, Ramanujan identities) bridged to the holonomy angle $\theta$ and defect counter $D$ |
 
 The extracted block is kept verbatim; no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 

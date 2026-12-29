@@ -1,6 +1,6 @@
 # K3 Surface Analysis
 
-`[032] K3 Surface Analysis` (`43c90e85`)
+`[032] K3 Surface Analysis`
 
 *Its attached scripts and console outputs were in Russian; they are kept here as separate files with their Russian comments and printed text translated into English and their logic unchanged.*
 

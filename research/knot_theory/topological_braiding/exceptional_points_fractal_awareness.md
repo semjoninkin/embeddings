@@ -1,6 +1,6 @@
 # Exceptional points and fractal awareness
 
-*Extracted verbatim from [`hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), the section “Exceptional points and fractal awareness”, the legacy page “Hofstadter, Wannier, Landau levels” (`41490e85`). The source note keeps a cross-link here.*
+*Extracted verbatim from [`hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md), the section “Exceptional points and fractal awareness”, the legacy page “Hofstadter, Wannier, Landau levels”. The source note keeps a cross-link here.*
 
 Exceptional points are degeneracies in non-Hermitian systems where an eigenvalue and an eigenvector coalesce simultaneously, so that the operator ceases to be diagonalizable (a Jordan block). This is an established fact of non-Hermitian spectral theory.
 🌀 Working hypothesis, not verified — and not part of the definition of exceptional points. Interpretation: “the observer and the observed become one”; the difference of configurations becomes noticeable precisely because at these points they are already indistinguishable. Exceptional points are fractal: awareness is not tied to a moment in 3D reality and can sit at any scale, like the butterfly at every level. Resonance between layers is identified with an exceptional point: one layer notices a change in the configuration of the other through resonance, in steps.

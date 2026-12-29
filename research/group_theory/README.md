@@ -8,7 +8,7 @@ Through group theory, this section is connected with **hexagonal numbers** and *
 
 | File | Source | Description |
 | --- | --- | --- |
-| [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`), moved here from [`../kms_states/`](../kms_states/README.md) (previously moved there from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md)) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
+| [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges, moved here from [`../kms_states/`](../kms_states/README.md) (previously moved there from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md)) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
 
 ## Subsections
 

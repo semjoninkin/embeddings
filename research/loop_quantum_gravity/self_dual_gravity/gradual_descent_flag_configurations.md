@@ -1,13 +1,13 @@
 # Flag Configurations
 
-`[035] Flag Configurations` (`43c90e85`)
+`[035] Flag Configurations`
 
 *The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage), with its Russian comments and printed strings translated into English without altering the mathematics; the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same translated script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
 
 A thought expressed on the call of December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.
 Knowing a more global picture of the flag configuration, one can always create a configuration that will not fall all the way down to the absolute minimum inside the local configuration.
-This is connected with the notion of negative temperature: in systems with spectrally bounded energy, the upper levels can be populated more densely than the lower ones, and the temperature formally goes negative.
+This is connected with the concept of negative temperature: in systems with spectrally bounded energy, the upper levels can be populated more densely than the lower ones, and the temperature formally goes negative.
 Question: who said that absolute zero is an absolute quantity rather than an extrapolation?
 Negative temperature may be a mask for the existence of further levels that are not yet known.
 Idea: the hierarchy of flag configurations may be infinite rather than closed.

@@ -8,7 +8,7 @@ The first file here is the summary on Ryu–Takayanagi surfaces (items 1–9, Oc
 
 | File | Source | Description |
 | --- | --- | --- |
-| [`ryu_takayanagi.md`](./ryu_takayanagi.md) | Grothendieck threshold (`40090e85`), items 1–9, extracted from [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) | *(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026: the Ryu–Takayanagi formula, the covariant (extremal) version, the FLM quantum correction, islands and the Page curve, Kaplan–Marolf, Held–Kaplan–Marolf–Wu, Hartman, Faulkner and Schottky uniformization, and the main finding that no bridge to quasi-modular forms or Masur–Veech strata has been built |
+| [`ryu_takayanagi.md`](./ryu_takayanagi.md) | Grothendieck threshold, items 1–9, extracted from [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) | *(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026: the Ryu–Takayanagi formula, the covariant (extremal) version, the FLM quantum correction, islands and the Page curve, Kaplan–Marolf, Held–Kaplan–Marolf–Wu, Hartman, Faulkner and Schottky uniformization, and the main finding that no bridge to quasi-modular forms or Masur–Veech strata has been built |
 
 ## Related sections
 

@@ -14,7 +14,7 @@
 - 🌀 In Munich the lattice was tilted and released, and the system relaxed. The idea: not to let the system relax, but to capture the negative energy and return it to the system — a recursive loop (loopback), self-referential feedback.
 - 🌀 The vortices are then built not from external chaos, but from controlled chaos: tuning of the system + recursive feedback. This is negative feedback with the sign reversed.
 - 🌀 In the language of dynamical systems: recursive feedback generates attractors; the attractor as a branch point around which monodromy lives (connection with helicity and branched coverings above).
-- ✅ The closest established notion is self-organized criticality (Bak, Tang, Wiesenfeld 1987): the system tunes itself to the critical point. 🌀 The authors’ inversion: not tuning to the critical point, but recursive capture of negative energy for building structure.
+- ✅ The closest established concept is self-organized criticality (Bak, Tang, Wiesenfeld 1987): the system tunes itself to the critical point. 🌀 The authors’ inversion: not tuning to the critical point, but recursive capture of negative energy for building structure.
 - ✅ Feedback in a BEC has been studied for cooling and stabilization (Szigeti et al. 2009, 2010; Hush et al. 2013). ❌ No works on feedback for creating vortices, or at negative temperature, were found.
 
 ### References (negative energy)

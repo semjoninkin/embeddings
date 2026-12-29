@@ -1,6 +1,6 @@
 # Internal arithmetic of the K3 / Co₀ / E₈ chain
 
-`[026] Internal arithmetic of the K3 / Co_0 / E_8 chain` (`43b90e85`)
+`[026] Internal arithmetic of the K3 / Co_0 / E_8 chain`
 
 ## Verdict: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k
 *(Numerical check: `mpmath`, 30 digits, `/workspace/k3_co0_e8_arithmetic_check.py`.)*

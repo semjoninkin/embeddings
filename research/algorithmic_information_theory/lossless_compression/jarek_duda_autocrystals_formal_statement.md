@@ -1,6 +1,6 @@
 # Formal Statement: Jarek Duda
 
-`[015] Formal Statement: Jarek Duda` (`40e90e85`)
+`[015] Formal Statement: Jarek Duda`
 
 *The page has no attachments, embedded scripts or figures.*
 

@@ -1,6 +1,6 @@
 # Frobenius Traces and Lefschetz Formula on K3
 
-`[038] Frobenius Traces and Lefschetz Formula on K3` (`43e90e85`)
+`[038] Frobenius Traces and Lefschetz Formula on K3`
 
 *The embedded script and the attached console output had Russian comments and printed text; these are translated into English, with the logic unchanged.*
 

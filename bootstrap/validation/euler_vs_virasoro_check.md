@@ -1,6 +1,6 @@
 # Second check: Euler versus Virasoro
 
-`[028] Second check: Euler versus Virasoro` (`43b90e85`)
+`[028] Second check: Euler versus Virasoro`
 
 ## Starting context
 

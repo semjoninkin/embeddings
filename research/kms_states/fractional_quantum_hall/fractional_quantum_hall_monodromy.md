@@ -1,6 +1,6 @@
 # Fractional Quantum Hall Effect and Monodromy
 
-`[011] Fractional Quantum Hall Effect and Monodromy` (`3fe90e85`)
+`[011] Fractional Quantum Hall Effect and Monodromy`
 
 *The page has no attachments, embedded scripts or figures.*
 

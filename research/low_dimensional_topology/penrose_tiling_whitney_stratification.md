@@ -1,6 +1,6 @@
 # Penrose Tessellation and Whitney Stratification
 
-`[008] Penrose Tessellation and Whitney Stratification` (`40a90e85`) + `[009] Tiling` (`40c90e85`)
+`[008] Penrose Tessellation and Whitney Stratification` + `[009] Tiling`
 
 ## Part I — Penrose Tessellation and Whitney Stratification ([008])
 

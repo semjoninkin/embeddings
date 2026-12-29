@@ -1,6 +1,6 @@
 # K3 Surface
 
-`[030] K3 Surface` (`43b90e85`)
+`[030] K3 Surface`
 
 ## Holomorphic 2-form and Ricci-flat metric on K3
 - **Geometry of K3:** a compact Calabi–Yau manifold of complex dimension $2$ (real dimension $4$) with holonomy group $\mathrm{SU}(2) = \mathrm{Sp}(1)$ (hyperkähler structure).

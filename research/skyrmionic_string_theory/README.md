@@ -27,9 +27,9 @@ The two legacy pages on the elbow from `[002] research`, `elbow` and `Elbow — 
 
 | File | Source | Description |
 | --- | --- | --- |
-| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
-| [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles (`40890e85`) | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
-| [winding_chain.md](winding_chain.md) | Winding chain (`40890e85`) | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
+| [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles, moved here from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
+| [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
+| [winding_chain.md](winding_chain.md) | Winding chain | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
 
 The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
 
@@ -39,7 +39,7 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 | File | Source | Description |
 | --- | --- | --- |
-| [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | `[033] Skyrmionic M-theory — draft` (`43c90e85`) + `[034] Skyrmionic M-theory analysis` (`43c90e85`), combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
+| [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | `[033] Skyrmionic M-theory — draft` + `[034] Skyrmionic M-theory analysis`, combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
 
 ## Subsections
 

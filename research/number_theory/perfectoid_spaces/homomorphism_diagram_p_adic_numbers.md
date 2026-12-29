@@ -1,6 +1,6 @@
 # Diagram of Homomorphisms (Endo / Mono / Epi) and p-adic Numbers
 
-`[021] Diagram of Homomorphisms (Endo / Mono / Epi) and p-adic Numbers` (`43a90e85`)
+`[021] Diagram of Homomorphisms (Endo / Mono / Epi) and p-adic Numbers`
 
 *The page has no attachments, embedded scripts or figures.*
 

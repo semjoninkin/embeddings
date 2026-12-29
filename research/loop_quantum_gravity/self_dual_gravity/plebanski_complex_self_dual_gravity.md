@@ -1,6 +1,6 @@
 # Plebanski Complex and Self-Dual Gravity
 
-`[037] Plebanski Complex and Self-Dual Gravity` (`43e90e85`)
+`[037] Plebanski Complex and Self-Dual Gravity`
 
 *The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder, with Russian printed strings and plot labels translated into English without altering the mathematics or the numerical values; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 

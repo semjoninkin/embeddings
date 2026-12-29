@@ -1,6 +1,6 @@
 # Hofstadter butterfly
 
-`[023] Hofstadter butterfly` (`43b90e85`)
+`[023] Hofstadter butterfly`
 
 *The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [\[022\] Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a spoken summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
 

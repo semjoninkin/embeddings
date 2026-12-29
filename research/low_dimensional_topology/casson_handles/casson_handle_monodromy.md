@@ -37,7 +37,7 @@
 ### 1. “Topological trapping”
 
 - 🔶 The term occurs only in physics and applied mathematics (about 17 matches on arXiv): traps in opinion dynamics on the circle (arXiv 2603.19774, 2603.21838), vortices in a Bose–Einstein condensate (0810.4403), “topological traps” in ordering dynamics and evolutionary games (0705.2560, 2601.17821). In zbMATH there are 2 records, both on opinion dynamics.
-- ❌ Not found in the topology of 4-manifolds or in gauge theory; it is not an established notion. MathSciNet was not checked (subscription required).
+- ❌ Not found in the topology of 4-manifolds or in gauge theory; it is not an established concept. MathSciNet was not checked (subscription required).
 
 ### 2. SL(2,ℤ), surgery, and exotic R⁴
 

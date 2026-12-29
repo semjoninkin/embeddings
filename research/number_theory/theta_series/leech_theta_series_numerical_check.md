@@ -1,6 +1,6 @@
 # Leech theta series: numerical check
 
-`[024] Leech theta series: numerical check` (`43b90e85`)
+`[024] Leech theta series: numerical check`
 
 *The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py), with its three Russian comments translated into English without altering the code; the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)” (`[023]`).*
 
