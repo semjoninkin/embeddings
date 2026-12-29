@@ -1,6 +1,6 @@
 # Kuramoto thread map
 
-Project: spectral physics, topology, and synchronization. Code link: [https://github.com/kairiarvusepp/research](https://github.com/kairiarvusepp/research)
+Project: spectral physics, topology, and synchronization.
 
 ## Thread map
 
