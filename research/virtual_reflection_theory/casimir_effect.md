@@ -43,9 +43,9 @@ Modular forms and the Casimir effect are linked directly. The free energy of the
 - The −c/12 correction and modular invariance on the torus in Cardy: [Cardy 1986](https://doi.org/10.1016/0550-3213(86)90552-3).
 - Energy in boxes and on tori through the Epstein zeta function: [Ambjørn, Wolfram 1983](https://doi.org/10.1016/0003-4916(83)90065-9) and the books of Elizalde. Modularity there is implicit.
 There are false matches: in many works “Casimir” means the Casimir operator, not the effect. They were discarded in this study.
-Draft of a paragraph for the page “Casimir Effect”. It had not yet been added:
+Summary of results on the Casimir energy:
 > ✅ The free energy of a Casimir system (plates at a distance d at temperature T) is symmetric under T ↔ 1/(4d²T) (Brown–Maclay 1969; Ravndal–Tollefsen 1989) — this is a special case of the modular S-transformation. ✅ Alessio and Barnich showed that, with an imaginary chemical potential for spin, the partition function of the field between the plates is invariant under the whole of SL(2,ℤ) and is expressed through an Eisenstein series (arXiv:2007.13334); the same holds for gravitons (arXiv:2011.14432). ✅ For a conformal theory on the torus, the Casimir energy is a function of the modulus τ, constrained by modular invariance (Shaghoulian, arXiv:1508.02728; Luo–Wang, arXiv:2212.14866). 🌀 A bridge to quasi-modular forms (E₂, Eskin–Okounkov) is possible through the “modular-covariant derivative” of Dowker–Kirsten (arXiv:0807.1995), but it has not been established in the literature.
-Two caveats. For the works of 1969–1989 this study checked only the bibliographic data; the texts themselves were not read. And this study did not check whether the Dowker–Kirsten derivative coincides with the Serre derivative, so this bridge is marked 🌀. If this is decided later, the paragraph will be added at the end of the page.
+Two caveats. For the works of 1969–1989 this study checked only the bibliographic data; the texts themselves were not read. And this study did not check whether the Dowker–Kirsten derivative coincides with the Serre derivative, so this bridge is marked 🌀.
 ## Modular forms and Casimir energy
 ✅ The free energy of a Casimir system (plates at a distance d at temperature T) is symmetric under the replacement T ↔ 1/(4d²T) ([Brown–Maclay 1969](https://doi.org/10.1103/PhysRev.184.1272); [Ravndal–Tollefsen 1989](https://doi.org/10.1103/PhysRevD.40.4191)). This is a special case of the modular S-transformation.
 ✅ Alessio and Barnich ([JHEP 2020, arXiv:2007.13334](https://arxiv.org/abs/2007.13334)) showed that, with an imaginary chemical potential for spin, the partition function of the electromagnetic field between the plates is invariant under the whole of SL(2,ℤ) and is expressed through an Eisenstein series. The same holds for gravitons ([Alessio, Barnich, Bonte, JHEP 2021, arXiv:2011.14432](https://arxiv.org/abs/2011.14432)).
@@ -84,6 +84,6 @@ This study did not open the full texts of the works of Kaneko–Zagier, Dijkgraa
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
 - [`./negative_energy.md`](./negative_energy.md) — negative energy, the Casimir effect, and the working hypothesis that the Casimir force can be used to control vortices.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined text of the first and second versions of the Virtual Reflection conspectus.
+- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — the Virtual Reflection conspectus.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`, including modular forms and Relational Thermodynamics.
 - [`../number_theory/quasi_modular_forms/README.md`](../number_theory/quasi_modular_forms/README.md) — quasi-modular forms, pillowcases, and Eskin–Okounkov counts.

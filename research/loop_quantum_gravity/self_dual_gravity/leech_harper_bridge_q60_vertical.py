@@ -2,7 +2,7 @@
 # Version with increased vertical resolution: q up to 60, 96 values of k,
 # the full range and enlarged energy ranges near the upper and lower edges.
 # The version with q up to 60 and 32 values of k is kept in leech_harper_bridge_q60.py.
-# The previous version with q up to 30 is kept in leech_harper_bridge_q30.py.
+# The corresponding calculation with q up to 30 is in leech_harper_bridge_q30.py.
 #
 # Model attempt to connect the Leech lattice, a 22-dimensional slice and a Harper-type spectrum.
 #
@@ -10,7 +10,7 @@
 #   This is a model analogy, not a proven connection between the Leech lattice
 #   and the spectrum of the Harper operator.
 #
-# Step 1. First the construction named in the request is checked:
+# Step 1. First the candidate construction is checked:
 #   D24 (vectors in Z^24 with even coordinate sum) plus vectors
 #   of the form (+-1/2, ..., +-1/2) with an even number of minus signs.
 #   Then the standard Leech lattice is built via the extended
@@ -29,12 +29,12 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-Q_MAX = 60  # increased resolution; the previous version used 30
+Q_MAX = 60  # higher resolution than q up to 30
 MASK_FLUXES = {Fraction(1, 2), Fraction(1, 3), Fraction(2, 5)}
 
 
 # ---------------------------------------------------------------
-# Step 1a. Construction from the request: D24 + half-integer vectors
+# Step 1a. Candidate construction: D24 + half-integer vectors
 # ---------------------------------------------------------------
 def check_requested_construction():
     # Minimal vectors of D24: permutations of (+-1, +-1, 0, ..., 0).
@@ -45,7 +45,7 @@ def check_requested_construction():
     half_norm = 24 * 0.25
     half_count_even_minus = 2 ** 23
 
-    print("=== 1a. Construction from the request: D24 + (+-1/2, ..., +-1/2) ===")
+    print("=== 1a. Candidate construction: D24 + (+-1/2, ..., +-1/2) ===")
     print("Minimal vectors of D24 with squared length", d24_norm, ":", d24_min)
     print("Squared length of the half-integer vector (+-1/2)^24:", half_norm)
     print("Number of half-integer vectors with an even number of minus signs:", half_count_even_minus)

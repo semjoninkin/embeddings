@@ -1,6 +1,6 @@
 # Monodromy of Casson handles
 
-*Marks: ✅ established; ❌ not found. October 31, 2026.*
+*Marks: ✅ established; ❌ not found.*
 
 ## SL(2,ℤ), surgery, and finite fields
 
@@ -32,7 +32,7 @@
 - ❌ No works linking modular categories with Veech groups were found.
 - ❌ There are no Casson handles in any of these works: SL(2,ℤ) there is the mapping class group of the torus, not from 4-dimensional surgery.
 
-## Search: topological trapping, SL(2,ℤ) surgery and exotic R⁴, FQHE (October 31, 2026)
+## Search: topological trapping, SL(2,ℤ) surgery and exotic R⁴, FQHE
 
 ### 1. “Topological trapping”
 

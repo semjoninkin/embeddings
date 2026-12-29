@@ -11,7 +11,7 @@ This folder collects research notes on **number theory**, including the theta se
 
 ## Related sections
 
-- [`../kms_states/landau_levels/hofstadter_butterfly.md`](../kms_states/landau_levels/hofstadter_butterfly.md) — Hofstadter butterfly, the page named in the context of [Leech theta series: numerical check](./theta_series/leech_theta_series_numerical_check.md), with the bridge Virasoro → $L$-functions through the Leech theta series, $E_{12}$, $\Delta$ and $L(\Delta, s)$.
+- [`../kms_states/landau_levels/hofstadter_butterfly.md`](../kms_states/landau_levels/hofstadter_butterfly.md) — Hofstadter butterfly, related to [Leech theta series: numerical check](./theta_series/leech_theta_series_numerical_check.md), with the bridge Virasoro → $L$-functions through the Leech theta series, $E_{12}$, $\Delta$ and $L(\Delta, s)$.
 - [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface, which lists [Leech theta series: numerical check](./theta_series/leech_theta_series_numerical_check.md) among its cross-links to related pages.
 - [`../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md`](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md) — Internal arithmetic of the K3 / Co₀ / E₈ chain, with the factorization of $N_4 = 196\,560$.
 - [`../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../low_dimensional_topology/exotic_phenomena_dimension_4.md) — Exotic Phenomena dimension 4, related to the unverified hypothesis on $N_4$ and exotic spheres.

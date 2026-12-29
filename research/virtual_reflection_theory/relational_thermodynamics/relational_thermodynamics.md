@@ -1,6 +1,6 @@
 # Relational Thermodynamics
 
-*See also [`bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md), the section “Relational Thermodynamics” of the page “Bubble counter”.*
+*See also [`bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md), the section “Relational Thermodynamics”.*
 
 ## Relational Thermodynamics
 

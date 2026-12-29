@@ -11,7 +11,7 @@ The first 10 zeros on the critical line $\mathrm{Re}(s) = 1/2$ were taken (imagi
 - **Functional equation:** the reflection $1 - \rho$ preserves all zeros to an accuracy of $10^{-30}$.
 - **Conclusion:** the inner automorphism of the set of zeros is not $S$, but the functional equation.
 ## Further work
-The work is not finished: it remains to check how the Hofstadter butterfly (Farey fractions, Ford circles) relates to this symmetry, and whether it is connected with the zeroth Landau level through the large-flux limit. The page was created for continuation.
+The work is not finished: it remains to check how the Hofstadter butterfly (Farey fractions, Ford circles) relates to this symmetry, and whether it is connected with the zeroth Landau level through the large-flux limit.
 ## Check of the invariants of the set of zeta zeros under the action of SL(2,Z)
 All 35 non-identity words in the generators S, T of the modular group of length up to 4 were checked on the first 20 nontrivial zeros of the zeta function (via `mpmath.zetazero`).
 - **Result:** no word ($T, S, ST, TS, STS$ and others) preserves any zero — **0 out of 20**. The central inversion $-z$ and the inversion in the unit circle $1/\bar{z}$ — likewise **0 out of 20**.

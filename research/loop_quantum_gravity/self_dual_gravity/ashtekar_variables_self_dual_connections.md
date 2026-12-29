@@ -4,7 +4,6 @@ Ashtekar Variables and Self-Dual Connections
 
 *The figures are shown inline; the scripts of this note and of the monodromy check (see also [Flag Configurations](./gradual_descent_flag_configurations.md)) are in this folder.*
 
-Recorded on December 20, 2026.
 The standard name is **Ashtekar variables** (also Ashtekar's variables). They are canonical variables, not varieties.
 ## 1. Ashtekar variables
 Ashtekar variables are the canonical variables used in loop quantum gravity. They are built on self-dual connections: the gravitational connection is taken in its self-dual form, with values in the Lie algebra of SL(2, ℂ), and the conjugate variable is a densitized triad. This is the same language as the Plebański formalism, which also expresses gravity through self-dual 2-forms and a self-dual connection.
@@ -64,7 +63,7 @@ The script was run successfully. It used 775 distinct fluxes and plotted 3,747,1
 - φ = 2/5, with q = 5: from −2.618034 to 2.618034.
 **Limitations.** The comparison of the Harper operator with a self-dual connection is an analogy used for visualization. The script does not compute the Penrose twistor transform or an action of a Galois group. The highlighting marks the chosen fluxes and does not by itself verify the interpretation of the mask as a choice of gauge section.
 ![hofstadter_butterfly.png](./hofstadter_butterfly.png)
-Python script `hofstadter_butterfly.py`. The attached file was saved with the added extension `.txt`:
+Python script `hofstadter_butterfly.py`:
 [`hofstadter_butterfly.py`](./hofstadter_butterfly.py)
 Related pages: [Hofstadter, Wannier and Landau levels](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) and [K3 Surface](../../minimal_surfaces/k3/k3_surface.md).
 ## Butterfly from Galois and Twistors
@@ -76,27 +75,27 @@ The construction follows these steps:
 3. The spectrum is extracted as the logarithms of the moduli of the periods, and these values are plotted against rational fluxes φ = p/q in \[0, 1\], with q from 1 to 50.
 4. The result is saved as `hofstadter_from_twistors.png`.
 **Result.** The script ran without errors. Every 24th root of unity has modulus 1, so the logarithm of every modulus is 0, up to rounding errors of about 10⁻¹⁶. The plot of log |period| against φ is therefore a single horizontal line at 0. A Hofstadter butterfly did not appear.
-As an additional comparison, which is outside the requested rule, the script also plotted the arguments of the periods divided by 2π. There are 12 distinct phases, and they form 12 horizontal lines. This plot does not show a butterfly either.
+As an additional comparison beyond the main rule, the script also plotted the arguments of the periods divided by 2π. There are 12 distinct phases, and they form 12 horizontal lines. This plot does not show a butterfly either.
 **Caveats.** This is a rough model and an analogy, not a computation of the Galois action, the Penrose twistor transform or the Harper spectrum. The Frobenius matrix was assigned by hand. For a surface over F\_p, the Weil conjectures give modulus p for the Frobenius eigenvalues on H², not modulus 1. The picture differs completely from the Hofstadter butterfly in `hofstadter_butterfly.png`, which was obtained from the eigenvalues of the Harper matrices.
 ![hofstadter_from_twistors.png](./hofstadter_from_twistors.png)
 Side-by-side comparison: the Hofstadter butterfly from the Harper operator is on the left, and the model from Frobenius eigenvalues is on the right.
 ![hofstadter_comparison.png](./hofstadter_comparison.png)
-Python script `hofstadter_from_twistors.py`. The attached file was saved with the added extension `.txt`:
+Python script `hofstadter_from_twistors.py`:
 [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py)
 ### Note: rerun with 22nd roots of unity
 The second Betti number of a K3 surface is b₂ = 22. The number 24 is the degree of the discriminant of the elliptic K3 surface used earlier. These are two different numbers, and they do not have to coincide.
-The script [`hofstadter_from_twistors.py`](./hofstadter_from_twistors_order24.py) was rerun with 22nd roots of unity instead of 24th roots of unity. The rest of the construction was kept: the model Frobenius matrix on H², the periods, the logarithms of the moduli, the phases, and the plot against φ. The previous version with order 24 is kept separately as [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py).
+The script [`hofstadter_from_twistors.py`](./hofstadter_from_twistors_order24.py) was rerun with 22nd roots of unity instead of 24th roots of unity. The rest of the construction was kept: the model Frobenius matrix on H², the periods, the logarithms of the moduli, the phases, and the plot against φ. The corresponding order-24 calculation is in [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py).
 **Result.** The model with 22 did not produce a fractal or a butterfly. Every 22nd root of unity also has modulus 1, so the logarithm of every modulus is still 0, up to rounding errors of about 2 × 10⁻¹⁶. The plot of log |period| against φ remains a single horizontal line at 0. The phases give 11 distinct values and form 11 horizontal lines, compared with 12 horizontal lines for order 24. Changing 24 to 22 changes the spacing of the phase lines, but the picture remains a set of horizontal lines.
 ![hofstadter_from_twistors_b22.png](./hofstadter_from_twistors_b22.png)
 Comparison: the result with order 24 is on the left, and the result with order 22 is on the right.
 ![hofstadter_comparison_24_22.png](./hofstadter_comparison_24_22.png)
-Updated script with 22nd roots of unity. The attached file was saved as `hofstadter_from_twistors_b22.py.txt`:
+Updated script with 22nd roots of unity:
 [`hofstadter_from_twistors_b22.py`](./hofstadter_from_twistors_b22.py)
 ## Leech Lattice Bridge to Harper Spectrum
 **Status: model analogy, not a proof.**
 The Python script [`leech_harper_bridge.py`](./leech_harper_bridge.py) tries to connect the 24-dimensional Leech lattice, a 22-dimensional slice and a Harper-like spectrum.
 ### 1. Construction of the Leech lattice
-The construction named in the request, D24 together with the vectors (±1/2, …, ±1/2) with an even number of minus signs, does not give the Leech lattice. D24 has 1104 minimal vectors of squared length 2. Each half-integer vector (±1/2)^24 has squared length 6. This construction therefore does not have 196560 minimal vectors.
+The candidate construction, D24 together with the vectors (±1/2, …, ±1/2) with an even number of minus signs, does not give the Leech lattice. D24 has 1104 minimal vectors of squared length 2. Each half-integer vector (±1/2)^24 has squared length 6. This construction therefore does not have 196560 minimal vectors.
 The script also builds the Leech lattice by the standard construction from the extended binary Golay code \[24, 12, 8\]. The generated code has dimension 12 and 4096 words, including 759 words of weight 8, the octads. The minimal vectors of the resulting lattice have squared length 4, and there are 196560 of them. This agrees with the known number of minimal vectors of the Leech lattice. The Leech lattice has no vectors of squared length 2, so its minimal vectors have squared length 4 rather than length 2.
 ### 2. The 22-dimensional slice
 The last two coordinate directions were removed and called “hidden roots”. The slice consists of the minimal Leech vectors whose two removed coordinates are both zero. There are 43164 such vectors.
@@ -107,22 +106,22 @@ The script ran without errors. It used 279 fluxes and plotted 589248 spectral po
 The picture is neither a set of horizontal lines nor the Hofstadter butterfly. The points form dense vertical bands that extend across most of the energy range from −4 to 4, with some gaps and horizontal bands of different density. The self-similar gaps characteristic of the Hofstadter butterfly are not visible in this picture. This model therefore did not reproduce the fractal structure of the Hofstadter butterfly.
 **Caveat.** This is a model analogy. The rule that turns coordinates of slice vectors into phases was chosen for this model. The result does not establish a connection between the Leech lattice and the Harper spectrum.
 ![leech_harper_bridge.png](./leech_harper_bridge.png)
-Python script `leech_harper_bridge.py`. The attached file was saved with the added extension `.txt`:
+Python script `leech_harper_bridge.py`:
 [`leech_harper_bridge.py`](./leech_harper_bridge.py)
 ### Observation on the vertical bands
 **Requires further verification.**
 The vertical bands at rational φ may be a hint of a fractal. In the actual Hofstadter butterfly, a gap appears at every rational flux, and the bands become denser near the fluxes p/q with small q.
-Image `leech_harper_bridge.png`, added again so that it is present in this section:
+Image `leech_harper_bridge.png`:
 ![leech_harper_bridge.png](./leech_harper_bridge.png)
-Script `leech_harper_bridge.py`, added again. The attached file was saved as `leech_harper_bridge.py.txt`:
+Script `leech_harper_bridge.py`:
 [`leech_harper_bridge.py`](./leech_harper_bridge.py)
 ### Higher-resolution run: q up to 60
-The updated script [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py) (an updated `leech_harper_bridge.py`) was run with q up to 60 instead of 30. The grid was made denser: 32 values of k instead of 8, and 24 vectors from the 22-dimensional slice instead of 12. The image was saved at 3080 × 2200 pixels as `leech_harper_bridge_q60.png`.
+The updated script [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py) (an updated `leech_harper_bridge.py`) was run with q up to 60 instead of 30. The grid was made denser: 32 values of k instead of 8, and 24 vectors from the 22-dimensional slice instead of 12. The image has dimensions of 3080 × 2200 pixels and is named `leech_harper_bridge_q60.png`.
 The run used 1103 fluxes and produced 18,636,288 spectral points. The energies range from −4 to 4. The Leech lattice again had 196560 minimal vectors, and the 22-dimensional slice again contained 43164 of them.
 **Result.** At higher resolution the picture still consists of dense vertical stripes extending across almost the whole energy range from −4 to 4. Narrow white vertical gaps separate groups of stripes. Near the upper and lower edges, around E = ±3 to ±4, faint horizontal bands are visible. The nested gaps and wing-like shapes of the Hofstadter butterfly do not appear. The higher resolution therefore did not reveal a fractal structure like that of the Hofstadter butterfly.
-The previous image with q up to 30 is kept on the page, so that the old version remains available for comparison.
+For comparison, the image with q up to 30 is shown above.
 ![leech_harper_bridge_q60.png](./leech_harper_bridge_q60.png)
-Updated script with q up to 60. The attached file was saved as `leech_harper_bridge_q60.py.txt`:
+Updated script with q up to 60:
 [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py)
 ### Higher vertical resolution: q up to 60
 The script [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py) (a rerun of `leech_harper_bridge.py`) was rerun with q up to 60. The number of values of k was increased from 32 to 96, so that the points are denser along the energy axis. The phases used 12 vectors from the 22-dimensional slice.
@@ -132,15 +131,15 @@ The new figure `leech_harper_bridge_q60_vertical.png` has a size of 3520 × 5280
 3. An enlarged range from E = −4.05 to E = −2.6, around the bands near the lower edge.
 The run used 1103 fluxes and produced 27,954,432 spectral points. The energies range from −4 to 4.
 **Result.** In the full range, the dense vertical stripes and the narrow white vertical gaps remain. In the two enlarged panels, many fine horizontal lines and curved bands become visible, separated by narrow gaps. The curves bend as the flux changes, and the upper and lower enlarged panels are mirror images of each other. The vertical stripes cross these curved bands. The picture shows a finer structure than the previous version, but the nested gaps and wing-like shapes of the Hofstadter butterfly are still not visible. Whether this structure is fractal requires further verification.
-The earlier images with q up to 30 and q up to 60 are kept above on this page.
-The image was saved with a reduced colour palette so that the file stayed within the upload size limit. The pixel dimensions are unchanged.
+The images with q up to 30 and q up to 60 are shown above.
+The image uses a reduced colour palette. The image has dimensions of 3520 × 5280 pixels.
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)
-Script with higher vertical resolution. The attached file was saved as `leech_harper_bridge_q60_vertical.py.txt`:
+Script with higher vertical resolution:
 [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py)
 ### Observation on the higher vertical resolution result
 The result with higher vertical resolution shows the pattern more clearly, but this result is of course not a butterfly: as a whole it does not look like a butterfly, although one part looks more like one. The interpretation is unclear.
 In summary: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; part of it looks more like one. The observation is incomplete.
-The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py.txt` are attached in the subsection «Higher vertical resolution: q up to 60» above. The earlier versions remain on the page.
+The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py.txt` are in the subsection «Higher vertical resolution: q up to 60» above.
 The figure with higher vertical resolution is shown here again:
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)
 ## All figures

@@ -1,8 +1,8 @@
 # Ryu–Takayanagi
 
-*See also [`grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) (items 1–9), the page `Grothendieck threshold`.*
+*See also [`grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) (items 1–9).*
 
-*(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026.
+*(unverified note)* Summary on Ryu–Takayanagi surfaces.
 
 1. **Ryu–Takayanagi formula.** The entanglement entropy of a region $A$ equals the area of the minimal surface $\gamma_A$ divided by $4G_N$: $S_A = \mathrm{Area}(\gamma_A) / (4G_N)$ (Ryu–Takayanagi, 2006, `hep-th/0603001`, `hep-th/0605073`).
 2. **Covariant version.** The minimal surface is replaced by an extremal surface (Hubeny–Rangamani–Takayanagi, 2007, `0705.0016`).

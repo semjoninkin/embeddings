@@ -1,6 +1,6 @@
 # hofstadter_from_twistors.py
 # Version with 22nd roots of unity, after the Betti number b2 = 22 of K3.
-# The previous version with order 24 is kept in hofstadter_from_twistors_order24.py.
+# The corresponding model with order 24 is in hofstadter_from_twistors_order24.py.
 #
 # Rough model: an attempt to obtain a "spectrum" in the direction
 # from the Galois group and twistors to the Hofstadter butterfly.

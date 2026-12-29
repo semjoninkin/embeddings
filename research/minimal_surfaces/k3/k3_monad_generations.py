@@ -17,7 +17,7 @@ Method.
        c(E) = c(O(a) + O(b)) / c(O(c) + O(d)),
        ch(E) = ch(O(a) + O(b)) - ch(O(c) + O(d)).
 4. The index is computed in two ways:
-   - by the formula from the request (c1^2 - 2 c2) / 12;
+   - by the comparison formula (c1^2 - 2 c2) / 12;
    - by Riemann-Roch for a bundle on K3:
        chi(E) = 2 rank(E) + c1(E)^2 / 2 - c2(E).
    Earlier the formula (c1^2 - 2 c2) / 12 gave -4 for the spinor bundle
@@ -90,7 +90,7 @@ def main():
         "n -> n (F + S)": np.array([1, 1]),
     }
 
-    print("\n=== 2. Examples of monads from the request ===")
+    print("\n=== 2. Selected examples of monads ===")
     found_requested_3 = []
     found_rr_3 = []
     for reading, basis in readings.items():
@@ -177,7 +177,7 @@ def main():
         print("Example with chi = 3: a =", fmt(a), "b =", fmt(b), "c =", fmt(c), "d =", fmt(d),
               ", c1 =", fmt(c1), ", c2 =", f"{c2:g}", ", kernel rank = 0")
 
-    print("\n=== 6. Comparison with S^2 = +2 from the request ===")
+    print("\n=== 6. Comparison with S^2 = +2 ===")
     G2 = intersection_matrix(2)
     _, _, req2, rr2 = vector_indices(G2, A, B, C, D)
     count_rr2 = int(np.sum(np.abs(rr2 - 3) < 1e-9))
@@ -214,9 +214,9 @@ def main():
 
     print("\n=== Summary ===")
     print("The kernel of the map O(a) + O(b) -> O(c) + O(d) has rank 0.")
-    print("Among the three examples from the request, index 3 by the formula (c1^2 - 2 c2)/12:",
+    print("Among the three selected examples, index 3 by the formula (c1^2 - 2 c2)/12:",
           found_requested_3 if found_requested_3 else "no")
-    print("Among the three examples from the request, chi = 3 by Riemann-Roch:",
+    print("Among the three selected examples, chi = 3 by Riemann-Roch:",
           found_rr_3 if found_rr_3 else "no")
     print("In the enumeration of classes of general form, sets with chi = 3 by Riemann-Roch exist:", count_rr,
           ", but all of them have kernel rank 0.")

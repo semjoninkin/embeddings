@@ -1,6 +1,6 @@
 # Minimal orbit and Landau levels
 
-*See also [`casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md), the page “Monodromy of Casson handles and Galois representations”. See also [`../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
+*See also [Monodromy of Casson handles and Galois representations](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
 
 ## Unverified hypothesis: minimal orbit → Landau levels
 

@@ -13,14 +13,14 @@ This folder collects research notes on **self-dual gravity**, the gauge formulat
 
 The figures for these notes are in this folder and shown as inline images in the notes.
 
-- From [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md): [`hofstadter_butterfly.png`](./hofstadter_butterfly.png), [`hofstadter_from_twistors.png`](./hofstadter_from_twistors.png), [`hofstadter_comparison.png`](./hofstadter_comparison.png), [`hofstadter_from_twistors_b22.png`](./hofstadter_from_twistors_b22.png), [`hofstadter_comparison_24_22.png`](./hofstadter_comparison_24_22.png), [`leech_harper_bridge.png`](./leech_harper_bridge.png), [`leech_harper_bridge_q60.png`](./leech_harper_bridge_q60.png), [`leech_harper_bridge_q60_vertical.png`](./leech_harper_bridge_q60_vertical.png) (the attached version, saved with a reduced colour palette).
+- From [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md): [`hofstadter_butterfly.png`](./hofstadter_butterfly.png), [`hofstadter_from_twistors.png`](./hofstadter_from_twistors.png), [`hofstadter_comparison.png`](./hofstadter_comparison.png), [`hofstadter_from_twistors_b22.png`](./hofstadter_from_twistors_b22.png), [`hofstadter_comparison_24_22.png`](./hofstadter_comparison_24_22.png), [`leech_harper_bridge.png`](./leech_harper_bridge.png), [`leech_harper_bridge_q60.png`](./leech_harper_bridge_q60.png), [`leech_harper_bridge_q60_vertical.png`](./leech_harper_bridge_q60_vertical.png) (reduced colour palette).
 - From [Plebanski Complex and Self-Dual Gravity](./plebanski_complex_self_dual_gravity.md): [`plebanski_connection_section_k3.png`](./plebanski_connection_section_k3.png), [`plebanski_connection_section_k3_eps.png`](./plebanski_connection_section_k3_eps.png), [`plebanski_chiral_check.png`](./plebanski_chiral_check.png), [`plebanski_chiral_check_su3.png`](./plebanski_chiral_check_su3.png), [`plebanski_chiral_check_su3_su2_u1.png`](./plebanski_chiral_check_su3_su2_u1.png).
 
 ## Scripts and tables
 
 - [`k3_mask_check.py`](./k3_mask_check.py) and [`sage_k3_mask_check.sage`](./sage_k3_mask_check.sage) — the Python and SageMath monodromy checks on the elliptic K3 described in [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md); see also [Flag Configurations](./gradual_descent_flag_configurations.md) for the SageMath file.
 - [`hofstadter_butterfly.py`](./hofstadter_butterfly.py) — the Hofstadter butterfly from the Harper operator.
-- [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) — the model from 24th roots of unity (attached as `hofstadter_from_twistors.py`).
+- [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) — the model from 24th roots of unity.
 - [`hofstadter_from_twistors_b22.py`](./hofstadter_from_twistors_b22.py) — the rerun with 22nd roots of unity.
 - [`leech_harper_bridge.py`](./leech_harper_bridge.py) — the Leech lattice bridge, q up to 30.
 - [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py) — the higher-resolution run, q up to 60.
@@ -30,7 +30,7 @@ The figures for these notes are in this folder and shown as inline images in the
 - [`plebanski_chiral_check_su3.py`](./plebanski_chiral_check_su3.py) and [`plebanski_chiral_check_su3_table.txt`](./plebanski_chiral_check_su3_table.txt) — the chirality check for su(3) and its full console table.
 - [`plebanski_chiral_check_su3_su2_u1.py`](./plebanski_chiral_check_su3_su2_u1.py) and [`plebanski_chiral_check_su3_su2_u1_table.txt`](./plebanski_chiral_check_su3_su2_u1_table.txt) — the chirality check for su(3) ⊕ su(2) ⊕ u(1) and its full console table.
 
-Each attached script is the full version. The scripts are kept for reference and are linked from the notes instead of being duplicated there. The numerical results recorded in the notes are kept in the notes as reported.
+Each linked script is the full version. The notes link to the scripts and report the numerical results.
 
 ## Related sections
 

@@ -25,7 +25,7 @@ The independent SageMath symbolic and modular checks (Dedekind eta quotient, exa
 
 ## Layout
 
-- `*.md` — research notes and recorded verification results (kept as reported).
+- `*.md` — research notes and verification results.
 - `artifacts/` — reference Python verification scripts (`kms_landau_check.py`, `euler_vs_virasoro_check.py`) and any generated outputs.
 - [`tests/`](./tests/README.md) — automated 50-digit `mpmath` validation suite (6 mandatory tests).
 
@@ -57,7 +57,7 @@ python3 bootstrap/validation/artifacts/euler_vs_virasoro_check.py
 - [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py) — script for [KMS states: Landau levels and Virasoro](./kms_character_check.md).
 - [`artifacts/euler_vs_virasoro_check.py`](./artifacts/euler_vs_virasoro_check.py) — script for [Second check: Euler versus Virasoro](./euler_vs_virasoro_check.md).
 
-The scripts are kept for reference and are linked from the notes instead of being duplicated there. The numerical results recorded in the notes are kept in the notes as reported.
+The notes link to the scripts and report the numerical results.
 
 ## Related sections
 

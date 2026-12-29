@@ -1,6 +1,6 @@
-# Gompf, exotic R⁴, and concordance (October 30, 2026)
+# Gompf, exotic R⁴, and concordance
 
-*Marks: ✅ established; ❌ not found. Briefly, for reading in the morning.*
+*Marks: ✅ established; ❌ not found.*
 
 1. ✅ **Gompf’s theorem** (1985, J. Diff. Geom., Lemma 1.1; explanation — Ray’s notes, `arXiv:2311.12168`) works in one direction: a knot that bounds a topological disk in the 4-ball, but not a smooth one, gives an exotic R⁴. Nobody has proved that different concordance classes give different exotic R⁴.
 2. ✅ **Why:** the Whitney trick does not work in 4D; Freedman’s workaround (Casson handles) is only topological, not smooth. This gap is precisely “topologically slice, but not smoothly slice”. Standard example: the Whitehead double of the trefoil.

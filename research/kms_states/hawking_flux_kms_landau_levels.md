@@ -1,6 +1,6 @@
 # Hawking flux, KMS, Landau levels
 
-Literature check, 31.10.2026. Legend: ✅ established · 🔶 published analogy · 🌀 the interpretation of this work · ❌ not found · ⚠️ conflict with standard facts. The classics that are not on arXiv were not opened directly for this study; where this is the case, it is stated separately.
+Literature check. Legend: ✅ established · 🔶 published analogy · 🌀 the interpretation of this work · ❌ not found · ⚠️ conflict with standard facts. The classics that are not on arXiv were not opened directly for this study; where this is the case, it is stated separately.
 ## Summary
 - ✅ The pairwise connections (1)–(2) and (2)–(3) are well confirmed.
 - 🔶 The connection of Landau levels (LLL) with thermal Hawking/Unruh radiation is published, but only as an analogue model (quantum Hall).

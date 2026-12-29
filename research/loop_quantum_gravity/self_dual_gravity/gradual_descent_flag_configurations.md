@@ -4,14 +4,13 @@ Flag Configurations
 
 *The SageMath script is [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage).*
 
-A thought recorded on December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.
 Knowing a more global picture of the flag configuration, one can always create a configuration that will not fall all the way down to the absolute minimum inside the local configuration.
 This is connected with the concept of negative temperature: in systems with spectrally bounded energy, the upper levels can be populated more densely than the lower ones, and the temperature formally goes negative.
 Question: what is the source of the claim that absolute zero is an absolute quantity rather than an extrapolation?
 Negative temperature may be a mask for the existence of further levels that are not yet known.
 Idea: the hierarchy of flag configurations may be infinite rather than closed.
-Related page: [Skyrmionic M-theory — draft](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
+Related page: [Skyrmionic M-theory — proposal](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
 ## Working hypothesis: sequences of flag configurations, OEIS and Monstrous Moonshine
 **Status: working hypothesis, awaiting verification.**
 Each flag configuration is essentially a sequence, and all such sequences should be recorded on the OEIS website (The On-Line Encyclopedia of Integer Sequences).
@@ -71,5 +70,5 @@ The script [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage) builds the ellip
 **Note.** SageMath is required to run it: `sage sage_k3_mask_check.sage`. At the time of addition, the script had not been run in SageMath. The Python version [`k3_mask_check.py`](k3_mask_check.py), which performs the same computations without SageMath, was run.
 **SageMath file:** [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)
 
-Sage script file `sage_k3_mask_check.sage` (saved with an added `.txt` extension; before running it in SageMath it can be renamed back to `.sage`):
+Sage script file `sage_k3_mask_check.sage`:
 [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)

@@ -1,6 +1,6 @@
 # Monstrous Moonshine to Galois Representations
 
-*The script is in this folder: [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py). The full 282-line script (including `main()` and Part B `j`-invariant / theta-series calculations) replaces the truncated 66-line excerpt.*
+*The script is in this folder: [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py). The full 282-line script includes `main()` and Part B `j`-invariant / theta-series calculations.*
 
 **Status: working hypothesis, awaiting verification (next experimental line, continuing from Experiments 1–4).**
 ## 1. Purpose and Context

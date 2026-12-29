@@ -10,7 +10,7 @@ Method.
    For a complex surface p1 = c1^2 - 2 c2, therefore
        ind(D) = -integral (c1^2 - 2 c2) / 24 = integral (2 c2 - c1^2) / 24.
    For K3 this is 48 / 24 = 2.
-   The formula (c1^2 - 2 c2) / 12 from the request is computed separately for comparison.
+   The formula (c1^2 - 2 c2) / 12 is computed separately for comparison.
    The holomorphic Euler characteristic by Riemann-Roch:
        chi(O) = integral (c1^2 + c2) / 12 = 2.
 3. The spinor bundle on a Kähler surface:
@@ -69,10 +69,10 @@ def main():
     requested = (c1_sq - 2 * c2) / 12
     index_dirac = (2 * c2 - c1_sq) / 24
     chi_O = (c1_sq + c2) / 12
-    print("Formula from the request (c1^2 - 2 c2) / 12 =", requested)
+    print("Comparison formula (c1^2 - 2 c2) / 12 =", requested)
     print("Dirac index by the index theorem, (2 c2 - c1^2) / 24 =", index_dirac)
     print("Riemann-Roch: chi(O) = (c1^2 + c2) / 12 =", chi_O)
-    print("The value of the formula from the request equals 2:", requested == 2)
+    print("The value of the comparison formula equals 2:", requested == 2)
     print("The Dirac index equals 2:", index_dirac == 2)
 
     print("\n=== 3. Spinor bundle and zero modes ===")
@@ -122,7 +122,7 @@ def main():
 
     print("\n=== Summary ===")
     print("Dirac index on K3:", index_dirac)
-    print("The formula from the request (c1^2 - 2 c2) / 12 gives", requested, ", not 2.")
+    print("The comparison formula (c1^2 - 2 c2) / 12 gives", requested, ", not 2.")
     print("Left zero modes:", left)
     print("Right zero modes:", right)
     print("Difference:", diff)

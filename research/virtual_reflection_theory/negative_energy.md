@@ -10,7 +10,7 @@
 
 ### self-organized criticality
 
-- 🌀 The hypothesis of this work (02.11.2026), not an established result.
+- 🌀 The hypothesis of this work, not an established result.
 - 🌀 In Munich the lattice was tilted and released, and the system relaxed. The idea: not to let the system relax, but to capture the negative energy and return it to the system — a recursive loop (loopback), self-referential feedback.
 - 🌀 The vortices are then built not from external chaos, but from controlled chaos: tuning of the system + recursive feedback. This is negative feedback with the sign reversed.
 - 🌀 In the language of dynamical systems: recursive feedback generates attractors; the attractor as a branch point around which monodromy lives (connection with helicity and branched coverings above).
@@ -166,7 +166,7 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined text of the first and second versions of the Virtual Reflection conspectus.
+- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — the Virtual Reflection conspectus.
 - [`./empirical_benchmarks.md`](./empirical_benchmarks.md) — external physical benchmarks, including controlled chaos (OGY).
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../kms_states/kms_energy_states.md`](../kms_states/kms_energy_states.md) — KMS energy states: KMS states at negative temperature (β < 0) and the interpretation “negative energy as a resource”.

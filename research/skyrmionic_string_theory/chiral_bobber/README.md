@@ -27,7 +27,7 @@ This subfolder contains the notes on the elbow.
 
 | File | Title | Description |
 | --- | --- | --- |
-| [`chiral_bobber_zhao_2026.md`](./chiral_bobber_zhao_2026.md) | “bobber” | Analysis of Zhao–Yan–Dong (`arXiv:2607.04266`, July 2026): chiral bobber geometry ($L_D/2$, Bloch point), phase-factor-controlled ($\phi_0$) interaction and bonding with a skyrmion string in the conical phase, hysteresis, and honest scope caveats (purely classical micromagnetics; no monodromy, Majorana modes, or non-Abelian statistics in the paper) |
+| [`chiral_bobber_zhao_2026.md`](./chiral_bobber_zhao_2026.md) | Chiral Bobber: Zhao–Yan–Dong (2026) | Analysis of Zhao–Yan–Dong (`arXiv:2607.04266`, July 2026): chiral bobber geometry ($L_D/2$, Bloch point), phase-factor-controlled ($\phi_0$) interaction and bonding with a skyrmion string in the conical phase, hysteresis, and honest scope caveats (purely classical micromagnetics; no monodromy, Majorana modes, or non-Abelian statistics in the paper) |
 
 ## Cross-References
 

@@ -100,7 +100,7 @@ def main():
     all_chiral = all(r[8] == "chiral" for r in rows)
     print("The asymmetry is preserved in all checked representations:", all_chiral)
     print("The difference equals 2 * dim R and is not cancelled in any case.")
-    print("The number of generations by the formula from the request equals", left0, "for each representation.")
+    print("The number of generations by the comparison formula equals", left0, "for each representation.")
     print("This number equals the Dirac index and does not depend on the group.")
     print("Three generations were not obtained.")
 

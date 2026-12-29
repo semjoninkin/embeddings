@@ -5,7 +5,7 @@ Leech theta series: numerical check
 *The Python script (“Full Python code (`mpmath`, 30 digits)”) is [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); see also [Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md).*
 
 ## Context
-A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (separate from the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”, devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).
+A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (distinct from [Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md), devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).
 - **Goal:** to generate the theta series of the Leech lattice $\Theta_{\Lambda_{24}}(\tau) = \sum_{n=0}^{\infty} N_{2n} q^n$ from its coefficients and to compare it with the expansion through the Eisenstein series of weight 12 and the Ramanujan cusp form $\Delta$:
 $$\Theta_{\Lambda_{24}}(\tau) = E_{12}(\tau) - \frac{65520}{691}\,\Delta(\tau).$$
 - **Physical and geometric context:**

@@ -1,10 +1,8 @@
-# Skyrmionic M-theory (Draft and Analysis)
+# Skyrmionic M-theory: Proposal and Analysis
 
-Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
+*Skyrmionic M-theory belongs to the broader framework of **skyrmionic string theory**.*
 
-*This note is kept under `skyrmionic_string_theory/`: the working umbrella is **skyrmionic string theory**. The name *M-theory* is preserved from the title of the original draft.*
-
-## Part I — Draft
+## Part I — Proposal
 
 **Status: draft**
 
@@ -25,19 +23,19 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 ### From 26 to 24
 - **Critical dimension 26.** The critical dimension 26 of bosonic string theory arises from the vanishing of the conformal anomaly: the central charge of the Virasoro algebra equals 26.
 - **Transition to 24.** To pass to 24, first remove 1 time dimension, which leaves 25 spatial dimensions. Then remove the longitudinal mode — a standing wave along the axis of the string that lengthens and shortens it. This mode is unphysical, because it can be eliminated by a reparametrization (a shift of the origin along the string). After this, 24 transverse modes remain.
-- **Cross-references to yesterday’s pages:**
+- **Related pages:**
     - [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md)
     - [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md)
-- **Open check.** It still remains to check whether yesterday’s computation to 30 decimal places was carried out in the transverse sector after gauge fixing.
+- **Open check.** It still remains to check whether the computation to 30 decimal places was carried out in the transverse sector after gauge fixing.
 
-### The star-shaped projection and its connection with this draft
+### The star-shaped projection and its connection with this proposal
 - **What is visible in the picture.** The picture shows a star-shaped surface: along the edge there are many sharp protrusions, and inside, coloured regions converge at several points. This projection is described as a three-dimensional projection onto a two-dimensional screen. The question was why its shape resembles a star rather than a sphere, unlike Riemann spheres, which twist into themselves.
 - **Source of the picture.** The file has no caption, equation or information about its source, so the file itself cannot confirm that this is indeed a projection of a Calabi–Yau manifold. Externally it resembles the known three-dimensional projections of slices of such manifolds, but this is a resemblance, not a proof.
 - **Previous explanation.** Previously, the star-shaped form was explained as a consequence of a section: the Calabi–Yau surface itself is smooth and has no corners, but when a six-dimensional body is intersected by a three-dimensional hyperplane, the contour of the intersection can produce spikes, because different cycles inside pass through this plane at different angles. This explanation has not been checked for this picture and is not considered reliable.
 - **Explanation through folds of the projection.** When a curved surface is projected onto a screen, folds appear, that is, places where the surface turns edge-on to the direction of view. On the visible contour these folds can end in cusps, and then the contour looks like a star. The coloured regions usually correspond to the different pieces into which the surface is divided when the image is constructed. For this particular picture this remains a plausible explanation as long as the equation by which it was constructed is unknown.
 - **Calabi–Yau and the Plebański complex.** Plebański does not replace Calabi–Yau. Calabi–Yau specifies the space, and the Plebański formalism describes self-duality on it. On K3, a special case of Calabi–Yau, the holomorphic 2-form is among the self-dual 2-forms with which the Plebański formalism works. The projection under consideration is not constructed through the Plebański complex: it is constructed from the Calabi–Yau metric itself, and Plebański is needed later, to understand which 2-forms on it are self-dual. The Plebański complex is described in more detail on the page [K3 Surface](../minimal_surfaces/k3/k3_surface.md), in section 8.
 - **D4- and NS5-branes in M-theory.** A question arises whether intersections occur in a system of D4- and NS5-branes in M-theory, or between other branes. In D4–NS5 geometry intersections form a central part of the construction: D4-branes end on NS5-branes, and an effective theory arises at the place where they end. In the Hanany–Witten configuration such intersections generate gauge groups and matter between the branes. Whether the sharp protrusions and the points at which the coloured regions converge in the picture are connected with these intersections has not been established. See also the page [Unverified hypothesis: configuration of D4–NS5 branes](./brane_structure/d4_ns5_brane_configuration.md).
-- **Connection with the proposal of this draft.** In the section “Proposal”, the topological texture on K3 is promoted to a fundamental variable, and M-theory is regarded as a low-energy effective picture after the textures collapse into eleven-dimensional supergravity. The common point with the discussion of the projection is the geometry of K3 and Calabi–Yau, as well as M-theory, considered in connection with D4- and NS5-branes. However, it has not been established that the star-shaped picture depicts such a topological texture or its deformation modes. This connection remains an open question, as does the weak point recorded above: there is no mechanism that would derive 11 dimensions from the texture.
+- **Connection with the main proposal.** In the section “Proposal”, the topological texture on K3 is promoted to a fundamental variable, and M-theory is regarded as a low-energy effective picture after the textures collapse into eleven-dimensional supergravity. The common point with the discussion of the projection is the geometry of K3 and Calabi–Yau, as well as M-theory, considered in connection with D4- and NS5-branes. However, it has not been established that the star-shaped picture depicts such a topological texture or its deformation modes. This connection remains an open question, as does the weak point recorded above: there is no mechanism that would derive 11 dimensions from the texture.
 
 ### Minkowski space, light cones and the no-communication theorem
 - What is meant is that all of this must be on the light cones of Minkowski space.
@@ -48,18 +46,18 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 - The 4D Lorentz factor must be recorded.
 - All of this is Minkowski space-time.
 - All of this is through the Plebański complex.
-- Connection with what was recorded earlier: above, in the section “The star-shaped projection and its connection with this draft”, K3 is called a special case of Calabi–Yau, and it is also stated there that the projection under consideration is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
+- Connection with what was recorded earlier: above, in the section “The star-shaped projection and its connection with this proposal”, K3 is called a special case of Calabi–Yau, and it is also stated there that the projection under consideration is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
 - This work will return to this later.
 
 ### Thought experiment
-- **Status.** This is a thought experiment recorded in the draft. This work will return to it later.
+- **Status.** This is a thought experiment. This work will return to it later.
 - **K3.** K3 must be a Calabi–Yau manifold.
 - **4D Lorentz factor.** The thought experiment involves the 4D Lorentz factor.
 - **Minkowski space-time.** All of this is Minkowski space-time.
 - **Light cones.** What is meant is that all of this must be on the light cones of Minkowski space.
 - **Folds and the no-communication theorem.** When this work folds all the spaces into folds, the no-communication theorem must not be violated, that is, the theorem on the impossibility of transmitting information by means of quantum entanglement.
 - **Plebański complex.** All of this is through the Plebański complex.
-- **Open question.** Above, in the section “The star-shaped projection and its connection with this draft”, it is stated that the projection under consideration is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
+- **Open question.** Above, in the section “The star-shaped projection and its connection with this proposal”, it is stated that the projection under consideration is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
 - **Star-shaped projection.** The picture shows a star-shaped surface: along the edge there are many sharp protrusions, and inside, coloured regions converge at several points. The source and the equation of the picture are unknown. The explanation through folds of the projection, in which the surface turns edge-on to the direction of view and cusps can appear on the visible contour, remains plausible, but has not been checked for this picture.
 
 ### Thought experiment: an A4 sheet, light cones and a needle puncture
@@ -90,7 +88,7 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 - Self-duality on K3. On a K3 surface the hyperkähler triple of symplectic forms (ω\_I, ω\_J, ω\_K) is a triple of self-dual Plebański 2-forms. K3 is a compact self-dual solution of the Einstein–Plebański equations with holonomy group SU(2). The holomorphic 2-form Ω on K3 is among the self-dual 2-forms with which the Plebański formalism works.
 - The Plebański complex. Kirill Krasnov, Adam Shaw, “Plebański complex”, [arXiv:2502.19027](https://arxiv.org/abs/2502.19027), February 2025. The linearization of the hyperkähler equations on a 4-manifold, given by a triple of self-dual Plebański 2-forms, produces the elliptic Plebański complex. The second step of this sequence, together with the adjoint operator, gives the full linearized vacuum Einstein equations.
 - Calabi–Yau and Plebański. Plebański does not replace Calabi–Yau: Calabi–Yau specifies the space, and the Plebański formalism describes self-duality on it.
-- Open question, preserved from the earlier sections. It is recorded above that the projection under consideration is not constructed through the Plebański complex, and it is also recorded there that all of this goes through the Plebański complex. How these two records agree still remains to be sorted out.
+- Open question from the sections above. It is recorded above that the projection under consideration is not constructed through the Plebański complex, and it is also recorded there that all of this goes through the Plebański complex. How these two records agree still remains to be sorted out.
 - Open question about the bobber. It has not been established how the connection of the chiral bobber with the skyrmionic string and the phase factor φ₀ are related to the self-dual Plebański 2-forms. This is recorded here as a question for further consideration in the context of the Plebański complex.
 - The Plebański complex and the researchers at this intersection are described in more detail on the page [K3 Surface](../minimal_surfaces/k3/k3_surface.md), in section 8.
 
@@ -142,7 +140,7 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 **Status: a working hypothesis, a working connection that is still awaiting verification. This is not a derived mechanism and not an established result.**
 - Question: will gradual descent potentially give a sequence of flags that will dictate how bobbers wind onto skyrmionic strings?
 - Hypothesis: gradual descent gives a sequence of flags whose phases are set by the Kuramoto model. If the phase of each flag from the Kuramoto model sets the increment of the winding, then these phases dictate the gradual winding of chiral bobbers onto skyrmionic strings. The bobber winds not arbitrarily, but step by step, beat by beat, as the descent proceeds, and the phase of each flag sets the increment of the winding.
-- This is a hypothesis on top of what has already been recorded. A direct connection of the bobber with flags had not been recorded on the page before this.
+- This hypothesis builds on the preceding discussion and proposes a direct connection between the bobber and flags.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag marks a path that descends from larger values to smaller ones under the action of a potential difference.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
 - Connection with the section “Connection of the skyrmionic string with the chiral bobber” on this page: it is described there that the interaction of the chiral bobber and the skyrmionic string is controlled by the phase factor φ₀, and the matching of this phase factor with the Kuramoto phase shift is recorded as a working connection. Cross-reference: [bobber](./chiral_bobber/chiral_bobber_zhao_2026.md).
@@ -157,7 +155,7 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag is a unit with a unique identifier that marks a descent path under the action of a potential difference.
 - Connection with the section “Working hypothesis: the sequence of flags and the winding of chiral bobbers onto skyrmionic strings” on this page: the hypothesis is recorded there that the phase of each flag from the Kuramoto model sets the increment of the winding.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- The Hofstadter butterfly had not been mentioned on this page before this. Cross-reference to a separate page: [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
+- See also [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
 
 ### Working hypothesis: semantic flags and the Harper operator
 **Status: a working hypothesis that is still awaiting verification. This is not an established result.**
@@ -171,18 +169,18 @@ Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 
 ## Part II — Analysis
 
-A review of the sections of the page [Skyrmionic M-theory — draft](#part-i--draft). The draft itself was not changed during this review. One section can simultaneously rely on a source in one part and contain a working hypothesis in another, so for such sections it is indicated below which part relates to what.
+A review of the sections of the page [Skyrmionic M-theory — proposal](#part-i--proposal). One section can simultaneously rely on a source in one part and contain a working hypothesis in another, so for such sections it is indicated below which part relates to what.
 
 ### 1. Sections that rely on published sources
 - **Skyrme’s original idea.** Skyrme’s idea of obtaining baryons as solitons of a meson field.
 - **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) and [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md). An open check about the computation to 30 decimal places remains in the section.
 - **Connection of the skyrmionic string with the chiral bobber.** The description of the chiral bobber relies on the work of Zhao, Yan, Dong, arXiv:2607.04266. The matching of the phase factor φ₀ with the Kuramoto phase shift in this same section is recorded as a working connection.
 - **Self-duality in the context of the Plebański complex.** The Plebański complex according to the work of Krasnov–Shaw, arXiv:2502.19027, and the hyperkähler triple of self-dual 2-forms on K3.
-- **The star-shaped projection and its connection with this draft.** Partially: the description of K3 as a special case of Calabi–Yau and of the intersections of D4- and NS5-branes in the Hanany–Witten configuration. The source of the star-shaped picture itself is unknown, and the explanation of its shape has not been checked for this picture.
+- **The star-shaped projection and its connection with this proposal.** Partially: the description of K3 as a special case of Calabi–Yau and of the intersections of D4- and NS5-branes in the Hanany–Witten configuration. The source of the star-shaped picture itself is unknown, and the explanation of its shape has not been checked for this picture.
 - **Gradual descent, the Ricci tensor and the Plebański complex.** Partially: Yau’s theorem on a Ricci-flat Kähler metric when the first Chern class vanishes. The statement that gradual descent flattens the Ricci tensor to zero remains a working hypothesis.
 - **Working hypothesis: flags and the Hofstadter butterfly in reciprocal space.** Partially: the Harper–Hofstadter model itself is known in the literature, but transferring it to the phases of flags is a hypothesis.
 
-The Eskin–Okounkov double branched coverings are not mentioned on the draft page. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md), but its application to the morphisms of flags is part of the working hypothesis.
+The Eskin–Okounkov double branched coverings are not mentioned in the proposal. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md), but its application to the morphisms of flags is part of the working hypothesis.
 
 ### 2. Working hypotheses that have not yet been checked
 - **Proposal.** Promote the topological texture on K3 to a fundamental variable.
@@ -203,17 +201,17 @@ The Eskin–Okounkov double branched coverings are not mentioned on the draft pa
 - **Working hypothesis: semantic flags and the Harper operator.** The section notes that there is no direct connection between semantic flags and the Harper operator in the literature.
 
 ### 3. Duplicates and overlapping sections that could be merged
-These are only candidates for merging. Nothing has been merged or deleted in the draft.
+These are only candidates for merging. These sections remain separate in the proposal.
 - **Thought experiment** and **Thought experiment: an A4 sheet, light cones and a needle puncture.** The first repeats the items about K3 as Calabi–Yau, the 4D Lorentz factor, Minkowski space-time, light cones, the no-communication theorem and the Plebański complex. The second describes the experiment with the A4 sheet itself.
 - **Minkowski space, light cones and the no-communication theorem**, **K3 as a Calabi–Yau manifold, the 4D Lorentz factor, Minkowski space-time and the Plebański complex** and **Thought experiment.** The items about light cones, folds, the no-communication theorem and the Plebański complex are repeated in these sections.
 - **Flags on potential surfaces**, **Sequence of flags, gradual descent and the Calabi–Yau manifold** and **Chain of flags, saddle points and a single surface.** All three continue one theme about flags and descent along a potential surface.
 - **Working hypothesis: flags and the Hofstadter butterfly in reciprocal space** and **Working hypothesis: semantic flags and the Harper operator.** The second section continues the first: both are about the phases of flags, the Harper–Hofstadter model and the butterfly in reciprocal space.
-- **The star-shaped projection and its connection with this draft**, **Self-duality in the context of the Plebański complex** and **Gradual descent, the Ricci tensor and the Plebański complex.** In all three, the open discrepancy about whether the projection is connected with the Plebański complex is repeated.
+- **The star-shaped projection and its connection with this proposal**, **Self-duality in the context of the Plebański complex** and **Gradual descent, the Ricci tensor and the Plebański complex.** In all three, the open discrepancy about whether the projection is connected with the Plebański complex is repeated.
 
 ## Cross-References
 
 - [`./README.md`](./README.md) — index of `skyrmionic_string_theory/`.
-- [`./chiral_bobber/README.md`](./chiral_bobber/README.md) — the elbow (skyrmionic strings + chiral bobber), including the page “Elbow — winding and viewpoint”.
+- [`./chiral_bobber/README.md`](./chiral_bobber/README.md) — the elbow (skyrmionic strings + chiral bobber).
 - [`./chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md) — bobber: analysis of Zhao–Yan–Dong (`arXiv:2607.04266`).
 - [`./winding_chain.md`](./winding_chain.md) — winding chain.
 - [`./brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md) — unverified hypothesis: configuration of D4–NS5 branes.

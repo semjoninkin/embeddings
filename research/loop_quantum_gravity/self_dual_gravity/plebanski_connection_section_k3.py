@@ -12,7 +12,7 @@
 #
 # Limitation: the Plebanski connection is represented here by a model matrix
 # of a self-dual 2-form. The script does not solve the Plebanski equations and does not construct
-# a connection on a bundle. The two classes called hidden in the request
+# a connection on a bundle. The two classes referred to as hidden
 # (the Kahler class and the holomorphic volume form) are represented by the fiber class
 # of the elliptic fibration and by the periods of the holomorphic 2-form.
 
