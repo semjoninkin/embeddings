@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-`Bridge jxp_e3 (v0.0.1, s0.0.1)` is the further horizon of the `Bridge JXP` ladder. In the Kummer orbifold limit `T⁴/ℤ₂`, the `K3` elliptic genus and the microscopic entropy of 5D black holes are expected to decompose into an untwisted `T⁴` sector plus 16 twisted sectors, one per Kummer node. The test checks this decomposition exactly and examines its link to the product of two pillowcases and to the Eskin–Okounkov `Γ₀(2)` quasi-modular forms. It is a mathematical check on modular and Jacobi forms; it uses no graphene parameters.
+`Bridge jxp_e3 (v0.0.1, s0.0.1)` is the further horizon of the `Bridge JXP` ladder. In the Kummer orbifold limit `T⁴/ℤ₂`, the `K3` elliptic genus and the microscopic entropy of 5D black holes are expected to decompose into an untwisted `T⁴` sector plus 16 twisted sectors, one per Kummer node. The test checks this decomposition exactly and examines its link to the product of two pillowcases and to the Eskin–Okounkov `Γ₀(2)` quasi-modular forms. It is a mathematical check on modular and Jacobi forms; it takes no graphene parameters.
 
 ## 2. Fixed target objects (no free parameters)
 

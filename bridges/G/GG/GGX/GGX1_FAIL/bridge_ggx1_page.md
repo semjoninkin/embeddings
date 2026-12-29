@@ -46,7 +46,7 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 - Exact Lorentzian reflections `R_i(x) = x − 2 ⟨x, n_i⟩ n_i`, verified for `R_iᵀ η R_i = η` and `R_i² = I`.
 - Exact fundamental vertex `v_0` orthogonal to `n_1, n_2, n_3` with `⟨v_0, v_0⟩ = −1`, `v_0[0] > 0`; its stabilizer `⟨R_1, R_2, R_3⟩ = [3, 3] ≅ S_4` (order `24`) produces the regular tetrahedral vertex figure of degree `4`.
 - Adjacent vertex `v_1 = R_0(v_0)` and exact uniform hyperbolic edge length `d_edge = arcosh(−⟨v_0, v_1⟩)`.
-- Finite multi-shell 3D lattice (`n_shell = 3`) built by **graph-distance BFS** using the 4 exact neighbor-step operators `g · (s_k R_0)`, deduplicated in hyperboloid/Poincaré-ball coordinates, connecting all pairs at `|d_H(p_i, p_j) − d_edge| < 10⁻⁶` (cross-checked against BFS edges), and extracting unique simple 7-gon faces as `g · s` images of `[(R_0 R_1)^k v_0]` (`k = 0..6`).
+- Finite multi-shell 3D lattice (`n_shell = 3`) built by **graph-distance BFS** with the 4 exact neighbor-step operators `g · (s_k R_0)`, deduplicated in hyperboloid/Poincaré-ball coordinates, connecting all pairs at `|d_H(p_i, p_j) − d_edge| < 10⁻⁶` (cross-checked against BFS edges), and extracting unique simple 7-gon faces as `g · s` images of `[(R_0 R_1)^k v_0]` (`k = 0..6`).
 - Mandatory geometric gates before interpreting Blocks 3–4:
   - `interior_degree4_fraction = 1.0` (all interior vertices in shells `0, 1, 2` have exact degree `4`);
   - `edge_length_spread < 10⁻¹⁰` (strictly uniform hyperbolic edge length);
@@ -75,7 +75,7 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 
 ### Block 4 — Emergent KMS State from Defect-Defect Interaction
 
-- Evaluated across `β ∈ {0.25, 0.5, 1.0, 2.0, 4.0}` using `ρ(β) = exp(−β H) / Z(β)`:
+- Evaluated across `β ∈ {0.25, 0.5, 1.0, 2.0, 4.0}` with `ρ(β) = exp(−β H) / Z(β)`:
   - **Excess KMS entropy (coupled vs additive isolated defects):**
     `ΔS_KMS(β) = S(ρ_int(β)) − [ S(ρ_0(β)) + Σ_a (S(ρ_single,a(β)) − S(ρ_0(β))) ]`,
     which vanishes identically for `M = 0` and `M = 1`, isolating genuine nonlinear defect-defect interaction shifts for `M ≥ 2`.

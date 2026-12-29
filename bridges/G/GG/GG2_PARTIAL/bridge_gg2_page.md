@@ -28,7 +28,7 @@ In the verified GG1 parametrization the field is a skyrmion only for `z < z_BP` 
 
 ### 2.1 Block 1 — 3D chiral bobber and 2D horizon slicing
 
-The GG1 bobber is reproduced exactly (autonomously, with no import from GG1), in lattice units `a = 1` with bobber radius `6.0` (GG1 used `0.25` in Poincaré-ball units; only the ratio matters):
+The GG1 bobber is reproduced exactly (autonomously, with no import from GG1), in lattice units `a = 1` with bobber radius `6.0` (GG1 had `0.25` in Poincaré-ball units; only the ratio matters):
 
 - for `z < z_BP`: `θ(ρ, z) = π · exp(−(ρ / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `n_z = cos θ`, in-plane azimuth `φ + π/2` (Bloch type, chirality `+1`);
 - for `z ≥ z_BP`: `n = +ẑ`.
@@ -47,7 +47,7 @@ On an `L × L` square lattice (`L = 20`, open boundaries, `2 × 400 = 800` spin-
 
 `H_2D(z) = −t Σ_⟨i,j⟩ (c_i† c_j + h.c.) + J_H Σ_i c_i† (σ · n(r_i; z)) c_i + λ_SO Σ_⟨i,j⟩ c_i† (i σ · (d_ij × ẑ)) c_j`
 
-with fixed canonical dimensionless parameters `t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, half filling `μ = 0`. The Rashba term uses ordered nearest-neighbour pairs with `d_ij × ẑ = (d_y, −d_x, 0)`, which keeps `H_2D` Hermitian.
+with fixed canonical dimensionless parameters `t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, half filling `μ = 0`. The Rashba term is defined on ordered nearest-neighbour pairs with `d_ij × ẑ = (d_y, −d_x, 0)`, which keeps `H_2D` Hermitian.
 
 ### 2.3 Peschel correlation matrix and entanglement entropy
 

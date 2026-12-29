@@ -8,7 +8,7 @@ Status: the hypothesis was confirmed in the experiment [Bridge JXY1: Topological
 
 The entire preceding chain (<code>Bridge G3 → I1–I4 → J/J1 → JX/JX1</code>) built and verified, without fitting, a realistic model of twisted bilayer graphene (<code>κ = w₀ / w₁ = 0.75</code>, <code>θ₁ = 1.076°</code>, <code>Δ₀ = 34.9 meV</code>, <code>n_s = 2.694 × 10¹² cm⁻²</code>) in which, at zero external magnetic field (<code>B_ext = 0</code>), the quantized Chern number <code>C = +1</code> survives in the sublattice-polarized basis.
 
-Hypothesis of <code>Bridge JXY</code>: using the whole model already built, without new free parameters, we can pass from the magic angles of real graphene directly to:
+Hypothesis of <code>Bridge JXY</code>: starting from the whole model already built, without new free parameters, we can pass from the magic angles of real graphene directly to:
 
 1. A topological (Chern) insulator (Chern / Topological Insulator): a weak breaking of the sublattice symmetry <code>C_2z</code> (physically realizable, for example, by alignment with a hexagonal boron nitride <code>hBN</code> substrate, which adds a mass <code>Δ_hBN · σ_z</code>) should open a topological gap <code>E_gap > 0</code> inside the flat band and isolate a band with an exact nonzero Chern number <code>C = ±1</code> at <code>B_ext = 0</code>.
 2. The Integer Quantum Anomalous Hall Effect (QAHE): in the opened topological gap, the Hall conductivity by the Kubo formula should quantize on an exact plateau <code>σ_xy = C · (e² / h) = ±1 · (e² / h)</code> without an external magnetic field (<code>B_ext = 0</code>), accompanied by a chiral edge mode at the boundary of the sample (the bulk–boundary correspondence from <code>Bridge G2 / G3</code>).

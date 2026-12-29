@@ -14,7 +14,7 @@
 
 ## 2. Exact Band Spectrum, Flatness Ratios, and Chern Numbers
 
-Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) discrete Berry curvature on the periodic magnetic Brillouin zone [0, 2π) × [0, 2π):
+Computed with zero parameter fitting via the Fukui–Hatsugai–Suzuki (FHS) discrete Berry curvature on the periodic magnetic Brillouin zone [0, 2π) × [0, 2π):
 
 | Flux θ | K3 structural origin | Lowest band W₀ | First gap Δ₀ | Flatness Δ₀ / W₀ | Chern numbers C_n (middle Dirac pair grouped) | ∑ C_n |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -16,7 +16,7 @@ Hypothesis: Landau levels (discrete flat spectral bands / quantized energy level
 
 Principles of the future check:
 
-- Clean experiment (zero free parameters): only the already fixed Hamiltonians and parameters from <code>Bridge G3</code> and the <code>Bridge I</code> series are used, without introducing an external magnetic field and without artificially fitting the spectra.
+- Clean experiment (zero free parameters): only the already fixed Hamiltonians and parameters from <code>Bridge G3</code> and the <code>Bridge I</code> series enter the calculation, without introducing an external magnetic field and without artificially fitting the spectra.
 - Direct spectral criterion: the energy spectrum itself is checked (flat segments, gaps <code>ΔE_n</code>, density of states, and the order parameter of vacuum symmetry breaking), with honest recording of any outcome — both confirmation and absence of Landau levels.
 
 ---

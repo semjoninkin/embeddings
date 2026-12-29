@@ -64,7 +64,7 @@ All physical constants remain fixed and identical to `GG7`: `schlafli = (7, 3, 3
    - Identical read-only parser for `../../GG6_PARTIAL/bridge_gg6_run.txt` (`γ_EHT = −72.5°`, midpoint of `M87*` window `[−81.5°, −63.5°]`; zero fitting).
    - Widens `bridge_gg7_1_eht_beta2.png` to `(17.2, 10.5)` with `constrained_layout=True` and places **all 4 panel legends outside right** (`bbox_to_anchor=(1.02, 1.0)`, `loc="upper left"`).
 4. **Main figure (`bridge_gg7_1_bobber_lattice_3d.png`):**
-   - Uses `constrained_layout=True` and updated panels 3–4 displaying the 5-mode factorial holonomy commutators and `ΔS_KMS` link-vs-texture isolation with non-overlapping outside-right legends.
+   - Has `constrained_layout=True` and updated panels 3–4 displaying the 5-mode factorial holonomy commutators and `ΔS_KMS` link-vs-texture isolation with non-overlapping outside-right legends.
 
 ---
 
@@ -79,7 +79,7 @@ All physical constants remain fixed and identical to `GG7`: `schlafli = (7, 3, 3
 
 ## 4. Planned Outputs (Created Only Under `--run`)
 
-Once `--run` is completed, the three figures below will be embedded inline using `![alt](./file.png)`:
+Once `--run` is completed, the three figures below will be embedded inline with `![alt](./file.png)`:
 
 - Run log (planned): `./bridge_gg7_1_run.txt`
 - Main 4-panel figure (planned): `./bridge_gg7_1_bobber_lattice_3d.png`

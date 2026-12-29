@@ -50,7 +50,7 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 
 *Additional Kuramoto review and synchronization-topology references; papers already cited in Sections 2–5 are not duplicated here.*
 
-- [Synchronization of Heterogeneous Kuramoto Oscillators with Arbitrary Topology](https://arxiv.org/abs/1410.7448) — `arXiv:1410.7448`, Gushchin, Mallada, Tang. Positively invariant sets; computational-analytical bounds exploiting topology.
+- [Synchronization of Heterogeneous Kuramoto Oscillators with Arbitrary Topology](https://arxiv.org/abs/1410.7448) — `arXiv:1410.7448`, Gushchin, Mallada, Tang. Positively invariant sets; computational-analytical bounds based on topology.
 - [Sufficiently dense Kuramoto networks are globally synchronizing](https://arxiv.org/abs/2105.11406) — `arXiv:2105.11406`, Kassabov, Strogatz, Townsend. Connectivity threshold $\mu_c \le 0.75$; global synchronization regardless of wiring.
 - [Synchronisation Properties of Trees in the Kuramoto Model](https://arxiv.org/abs/1210.1273) — `arXiv:1210.1273`, Dekker, Taylor. Closed-form critical coupling for trees.
 - [Synchronization of Kuramoto Oscillators via Cutset Projections](https://arxiv.org/abs/1711.03711) — `arXiv:1711.03711`. Kuramoto map; nodal/edge balance; cutset projection theorem.

@@ -20,7 +20,7 @@ Working hypothesis of <code>Bridge JXZ</code>:<br>If the realistic graphene mode
 
 ## 2. Criteria of an honest check (passed on to <code>Bridge JXZ1</code>)
 
-- Zero free parameters: only the verified constants of <code>Bridge JX1</code> and the exact <code>ζ(s)</code> are used.
+- Zero free parameters: only the verified constants of <code>Bridge JX1</code> and the exact <code>ζ(s)</code> enter the construction.
 - Falsifiability: any negative or partial result (for example, if the statistics turn out to be Poissonian, <code>⟨r⟩ ≈ 0.386</code>, rather than GUE <code>0.600</code>, or if there is no direct agreement with the zeros <code>γ_n</code>) is recorded honestly, without fitting.
 - Experimental verification: placed on a separate page, <code>Bridge JXZ1</code> (including both 4-panel figures — the quantitative diagnostics and the 2D rainbow).
 

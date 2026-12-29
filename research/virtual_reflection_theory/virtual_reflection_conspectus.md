@@ -35,7 +35,7 @@ The conspectus stays only at the level of Virtual Reflection. The mark (?) stand
 
 - **Construction of exotic R4 step by step.** I: a tubular neighbourhood of a knot is cut out of R4 and a smooth disk bounding the knot is glued in. II: topologically R4′ is the same, but the smoothness is different. III: R4′ is not smoothly equivalent to R4. IV: Gompf’s construction goes in one direction; the converse is false, because the R4 obtained from the knot contains a smoothly embedded three-sphere that is topologically standard but not smoothly standard.
 - Drawn: a pretzel knot, “not slice 4₁” and a knot “topologically slice but not smoothly slice”. Dehn surgery leads to the L-space conjecture and exotic R4; next to it link concordance, topological signature, Casson handles with KMS states.
-- **Casson handles and defects:** “a vortex in {7,3,3} can serve as a Casson handle operator”. Conclusion of the diagram: “the hyperbolic tiling is the medium, the vortex is the topological defect, the Casson handle is the operation that the defect performs”.
+- **Casson handles and defects:** “a vortex in {7,3,3} can serve as a Casson handle operator”. Conclusion of the diagram: the hyperbolic tiling is the medium, the vortex is the topological defect, and the Casson handle is the operation that the defect performs.
 - The common link with Virtual Reflection is the topological defect as an equivalence class and the knots found by Thompson’s group F; there is no direct labelled connection in the diagrams.
 
 ## 5. Where solid-state physics fits in

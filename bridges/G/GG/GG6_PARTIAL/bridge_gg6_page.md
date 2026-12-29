@@ -59,14 +59,14 @@ EHT convention (M87* Paper VIII): `∠β_2 = 0°` is a radial EVPA pattern, `∠
 ### Block 1 — shadow diameter `d / r_g` and fractional deviation `δ` vs `M87*` and `Sgr A*`
 
 - `δ = (d / r_g) / (6√3) − 1` for `GG4` (`δ = 0`) and every `GG5` entry (`a_* ∈ {0, 0.3, 0.6, 0.9, 0.95}`, `i = 17°` and `90°`; expected range about `[−0.0603, 0]`).
-- For each EHT dataset (`M87*`, `Sgr A*` VLTI, `Sgr A*` Keck): `z = \|δ_model − δ_EHT\| / σ_EHT`, using the published error on the side facing the model for the asymmetric `Sgr A*` intervals, and `χ²` summed over the three datasets.
+- For each EHT dataset (`M87*`, `Sgr A*` VLTI, `Sgr A*` Keck): `z = \|δ_model − δ_EHT\| / σ_EHT`, taking the published error on the side facing the model for the asymmetric `Sgr A*` intervals, and `χ²` summed over the three datasets.
 - Null / falsification control: flat / Newtonian ballistic capture with `r_cap = r_H = 2 r_g`, i.e. `d_Newt / r_g = 4`, `δ_Newt ≈ −0.6151`.
 - Checks: `gg4_within_m87_1sigma`, `gg4_within_sgra_1sigma`, `gg5_all_spins_within_eht_1sigma`, `newtonian_null_rejected_by_eht` (Newtonian `z > 3` for every dataset).
 
 ### Block 2 — ring circularity / asymmetry vs EHT bounds
 
 - `GG4` circularity `1.0` and the `GG5` axis ratios (`min(width, height) / max(width, height)`) and D-shape asymmetries (`\|shift\| / (width / 2)`) at `i = 17°` (`M87*`-like) and `i = 90°`.
-- EHT bounds used as published: axial ratio `< 4:3` (axis ratio `> 3/4`) and deviation from circularity `≲ 10%`.
+- EHT bounds taken as published: axial ratio `< 4:3` (axis ratio `> 3/4`) and deviation from circularity `≲ 10%`.
 - Inclination diagnostic: compare the maximal `i = 17°` asymmetry (about `0.135` at `a_* = 0.95`) with the edge-on value (about `0.456`), quantifying why `M87*` can look nearly circular even at high spin.
 - Checks: `gg4_circularity_passes_eht`, `gg5_m87_inclination_asymmetry_suppressed`, `gg5_edge_on_stronger_than_m87_inclination`.
 

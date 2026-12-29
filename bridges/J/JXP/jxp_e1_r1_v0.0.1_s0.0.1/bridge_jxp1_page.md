@@ -42,13 +42,13 @@ The fixed points of `C₂` inversion on the moiré torus `T²` are the four time
 2. `C₂` inversion parities `ξ_i ∈ {+1, −1}` at `Γ, M₁, M₂, M₃` (only for `Δ_hBN = 0`).
 3. Parity product `∏_i ξ_i` and its consistency with the recorded band topology.
 4. Spin-structure **Arf invariant** `Arf(q) ∈ ℤ₂`, built from the TRIM parity data through the fixed correspondence between spin structures and theta characteristics (Atiyah, 1971); the discrete rule is to be written into the script before the run, with no adjustable parameter.
-5. Mesh convergence on the `24×24` and `36×36` BZ grids already used in `JXY1`.
+5. Mesh convergence on the `24×24` and `36×36` BZ grids taken from `JXY1`.
 
 ## 5. Pass / fail criteria (declared in advance)
 
 - **C1 (geometry):** the fixed-point set of inversion about `Γ_m` consists of exactly 4 points, identical to `Γ, M₁, M₂, M₃`, and contains neither `K_m` nor `K_m'`.
 - **C2 (descent to the pillowcase):** for `Δ_hBN = 0`, `Ω(k)` is `C₂`-even, so it descends to `T²/ℤ₂`.
-- **C3 (`C₃` consistency):** `Ω(M₁) = Ω(M₂) = Ω(M₃)` within the numerical precision already used in `JXY1`, since `C₃` cycles the three `M` points.
+- **C3 (`C₃` consistency):** `Ω(M₁) = Ω(M₂) = Ω(M₃)` within the numerical precision already established in `JXY1`, since `C₃` cycles the three `M` points.
 - **C4 (localization):** every grid maximum of `|Ω(k)|` lies at one of the 4 TRIM points, at `α₁, α₂, α₃` (chiral) and at the `JX1` benchmark.
 - **C5 (parities and Arf):** for `Δ_hBN = 0`, all `ξ_i` are well defined (`±1`) and `Arf(q)` is uniquely determined by the 4 TRIM data.
 
@@ -80,7 +80,7 @@ by the smallest singular values of `L`. The original implementation assembled th
 - `U → U A_j − sign · B_j U`
 - `V → V A_jᴴ − sign · B_jᴴ V`
 
-and computes the smallest eigenvalues of `Lᴴ L` with `eigsh(..., which='SM')`. The `(3 d²) × d²` Kronecker matrix is never formed. Each Hamiltonian pair is normalized by `scale = max(||A_j||₂, ||B_j||₂)` before the Lanczos iteration, and the singular values are multiplied back by `scale` when reported. Shift-invert is not used: `eigsh(G, sigma=0)` requires an inverse operator that a `LinearOperator` does not provide, and the fallback `which='SM'` on the unnormalized meV-scale Hamiltonian was the stalled path.
+and computes the smallest eigenvalues of `Lᴴ L` with `eigsh(..., which='SM')`. The `(3 d²) × d²` Kronecker matrix is never formed. Each Hamiltonian pair is normalized by `scale = max(||A_j||₂, ||B_j||₂)` before the Lanczos iteration, and the singular values are multiplied back by `scale` when reported. Shift-invert is not applied: `eigsh(G, sigma=0)` requires an inverse operator that a `LinearOperator` does not provide, and the fallback `which='SM'` on the unnormalized meV-scale Hamiltonian was the stalled path.
 
 `C₂` and `C₂T` are also applied directly as permutation-with-phase operators (`apply_c2_perm_phase`, `apply_c2t_perm_phase`), without assembling a dense symmetry matrix.
 
@@ -158,9 +158,9 @@ Full log: [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt).
 
 **Verdict: FAIL.** `C1` passes. `C2`, `C3` and `C4` fail. `C5` is not satisfied: the inversion parities at the four pillowcase TRIM points are undefined, so the parity product and the Arf invariant are not assigned.
 
-Run settings: `N_shell = 6`, BZ grids `24×24` and `36×36`, `B_ext = 0`, zero fitting parameters. Symmetry checks use the permutation-with-phase `C₂` / `C₂T` operators only. No dense Kronecker SVD is used in `--run`. Wall time of the recorded `--run`: `978.66 s` (the machine was heavily loaded during part of the run).
+Run settings: `N_shell = 6`, BZ grids `24×24` and `36×36`, `B_ext = 0`, zero fitting parameters. Symmetry checks apply the permutation-with-phase `C₂` / `C₂T` operators only. No dense Kronecker SVD is computed in `--run`. Wall time of the recorded `--run`: `978.66 s` (the machine was heavily loaded during part of the run).
 
-The FHS curvature `Ω[i, j]` is the plaquette whose lower-left corner is `(i, j)`. Inversion about `Γ_m` sends that plaquette to the plaquette with lower-left corner `(-i-1, -j-1)`. The evenness residual below uses that plaquette map.
+The FHS curvature `Ω[i, j]` is the plaquette whose lower-left corner is `(i, j)`. Inversion about `Γ_m` sends that plaquette to the plaquette with lower-left corner `(-i-1, -j-1)`. The evenness residual below is defined in terms of that plaquette map.
 
 ![Bridge jxp_e1 (v0.0.1, s0.0.1) main diagnostics](./bridge_jxp1_pillowcase.png)
 
