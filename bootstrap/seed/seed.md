@@ -27,7 +27,7 @@ The full script source code is on [Hofstadter Butterfly, Chern Flat Bands, and K
 [k3_hofstadter_flatbands_kms.py](./hofstadter/artifacts/k3_hofstadter_flatbands_kms.py)
 
 ---
-## 3. Planned Verification — Experiment 6B (Awaiting Go-Ahead)
+## 3. Planned Verification — Experiment 6B (Not Yet Run)
 - **Experiment 6B — FQH Torus Modular** `SL(2, ℤ)` **Representation (**`ν = 1/4`**,** `v² = −4`**) vs. K3 Monodromy:**
     - Build the exact 4-dimensional unitary modular representation `(S, T)` of `SL(2, ℤ)` for the even lattice `Λ = ⟨v⟩` with Gram matrix `(4)` (discriminant `4`, matching our Experiment 4 Picard orthogonal vector `v = P − S − 2F` and bosonic Laughlin `ν = 1/4` state).
     - Verify `(ST)³ = e^{2π i c / 8} S²`, `S² = C`, and test the exact image of our K3 monodromy generators `U = [[1,0],[1,1]]` and `T⁻¹ = [[1,-1],[0,1]]` and `(U T⁻¹)¹²`.

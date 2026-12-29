@@ -2,7 +2,7 @@
 
 Second step of the [`Bridge JXP`](../bridge_jxp_page.md) ladder, on the `JXY1` / `JXY2` states. Zero fitting parameters, `B_ext = 0`.
 
-- **Status:** Stub / Not yet run. No numerical calculation has been executed; `--run` is locked until an explicit user green light.
+- **Status:** Stub / Not yet run. No numerical calculation has been executed; `--run` is locked.
 
 Dependencies: the helper modules `k3_bridge_i1_defect_configuration`, `k3_bridge_jx1_real_graphene`, `k3_bridge_jxy1_topological_insulator` and `k3_bridge_jxy2_spin_valley_qahe` are copied locally from [`../../JXY/JXY2/`](../../JXY/JXY2/), so jxp_e2 (v0.0.1, s0.0.1) is self-contained. The stub does not import them during `--dry-check`.
 

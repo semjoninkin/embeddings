@@ -2,7 +2,7 @@
 
 `[032] K3 Surface Analysis`
 
-*Its attached scripts and console outputs were in Russian; they are kept here as separate files with their Russian comments and printed text translated into English and their logic unchanged.*
+*Its attached scripts and console outputs are kept here as separate files, with their logic unchanged.*
 
 ## 1. Motivation
 The line of work on connection sections, the Hofstadter butterfly, and chirality has run into a wall. Neither a fractal structure, nor stable chirality, nor three generations was obtained in any of the algebras: su(2), su(3), and su(3) ⊕ su(2) ⊕ u(1). All of these calculations are model calculations.

@@ -174,7 +174,7 @@ embeddings/
         └── tests/
 ```
 
-Each research folder contains a `README.md`. The research notes are translated into technical English and split into thematic files; some folders also contain verification scripts, run logs, and diagrams.
+Each research folder contains a `README.md`. The research notes are organized and split into thematic files; some folders also contain verification scripts, run logs, and diagrams.
 
 - [research/README.md](research/README.md) — index of research notes; [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, in `research/homotopy_theory/topos_theory/`; [research/skyrmionic_string_theory/README.md](research/skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), with the subsections [chiral_bobber/](research/skyrmionic_string_theory/chiral_bobber/README.md) (the elbow) and [brane_structure/](research/skyrmionic_string_theory/brane_structure/README.md) (the D4–NS5 brane configuration).
 - [research/low_dimensional_topology/README.md](research/low_dimensional_topology/README.md) — four-dimensional topology, including [casson_handles/](research/low_dimensional_topology/casson_handles/README.md); [research/minimal_surfaces/k3/README.md](research/minimal_surfaces/k3/README.md) — the K3 surface; [research/number_theory/README.md](research/number_theory/README.md) — number theory, with [perfectoid_spaces/](research/number_theory/perfectoid_spaces/README.md), [quasi_modular_forms/](research/number_theory/quasi_modular_forms/README.md), and [theta_series/](research/number_theory/theta_series/README.md).

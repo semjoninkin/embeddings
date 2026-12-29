@@ -16,9 +16,9 @@
 
 ## 3. Double Branched Covering
 
-- 🌀 **The authors’ hypothesis:** a double branched covering turns a minimal surface into a twisted tube — the covering carries the twist while the base remains almost flat.
+- 🌀 **The hypothesis of this work:** a double branched covering turns a minimal surface into a twisted tube — the covering carries the twist while the base remains almost flat.
 - ✅ Eskin–Okounkov use branched coverings (pillowcases, origamis) to compute volumes of moduli spaces.
-- 🌀 The triad “Eskin–Okounkov + KMS states + Casson handles” as three pillars is **the authors’ framework**; it was not found in the literature.
+- 🌀 The triad “Eskin–Okounkov + KMS states + Casson handles” as three pillars is **the framework of this work**; it was not found in the literature.
 
 ## 4. Twisted Seifert Surfaces — Home for Helicity
 

@@ -2,7 +2,7 @@
 
 This subfolder of [`skyrmionic_string_theory/`](../README.md) is the home of the **elbow**.
 
-> **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** is kept untranslated.
+> **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** is used consistently throughout.
 
 ## The two elbow pages
 
@@ -23,17 +23,17 @@ The pages almost coincide: the shared text is identical word for word, and only 
 
 All other lines (2–123 and 126–158 in the numbering of `elbow`) match character for character. There are no sections that appear only in `Elbow — winding and viewpoint`. There are also no textual discrepancies within the shared sections.
 
-The thematic files `01`–`08` are therefore consecutive pieces of the page `elbow` (the more complete of the two), translated into technical English. In the original Russian, concatenating them in the order `01` → `08` reproduced the page `elbow` byte for byte. The page `Elbow — winding and viewpoint` was reconstructed from the same pieces: take its title, drop the two blank lines before `## Quasiholes and the Moore–Read Pfaffian`, and leave out `08_ripples_schlieren.md`.
+The thematic files `01`–`08` are therefore consecutive pieces of the page `elbow` (the more complete of the two). In the source text, concatenating them in the order `01` → `08` reproduced the page `elbow` byte for byte. The page `Elbow — winding and viewpoint` was reconstructed from the same pieces: take its title, drop the two blank lines before `## Quasiholes and the Moore–Read Pfaffian`, and leave out `08_ripples_schlieren.md`.
 
 ## Files
 
 ### Thematic files of the two elbow pages
 
-Line numbers refer to the original Russian page `elbow`; for `Elbow — winding and viewpoint` the numbers coincide up to line 123 and are shifted by 2 after that.
+Line numbers refer to the original page `elbow`; for `Elbow — winding and viewpoint` the numbers coincide up to line 123 and are shifted by 2 after that.
 
 | File | Lines in `elbow` | Sections | Source |
 | --- | --- | --- | --- |
-| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for the authors)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
+| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for this work)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
 | [02_critique_and_literature.md](02_critique_and_literature.md) | 13–37 | `## Critique`: what is correct, what is not established, the main numerical error, real works, the rigorous version of the note | both pages |
 | [03_horn_sphere.md](03_horn_sphere.md) | 38–55 | `## Horn sphere`, `## Horn sphere (mathematical object)` | both pages |
 | [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orientable double cover`, `## Minimal surfaces and holomorphic functions` | both pages |
@@ -42,7 +42,7 @@ Line numbers refer to the original Russian page `elbow`; for `Elbow — winding 
 | [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
 | [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
 
-The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
+The text inside the files is complete: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
 
 ### Literature on the chiral bobber
 

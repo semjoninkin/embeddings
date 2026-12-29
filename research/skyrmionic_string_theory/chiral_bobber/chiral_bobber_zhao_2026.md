@@ -1,14 +1,14 @@
 # Chiral Bobber: Zhao–Yan–Dong (2026)
 
-## Summary and Relevance to the Authors’ Framework
+## Summary and Relevance to the Framework of This Work
 
 The paper is real and posted on arXiv: **“Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase”**, Haijun Zhao, Tingting Yan, and Shuai Dong (Southeast University, Nanjing, July 2026).
 
-Key points for the authors’ picture:
+Key points for the picture of this work:
 
-- A **chiral bobber** is a truncated segment of a skyrmion string anchored at one surface of the film and terminating at a **Bloch point** inside the bulk. The shortest stable bobber has a length of roughly half a helical period ($L_D / 2$). The authors of the paper themselves describe it as a natural intermediate state during the nucleation and annihilation of skyrmion strings. In the authors’ terminology, the bobber corresponds literally to the **elbow**: the place where the string terminates and turns back.
+- A **chiral bobber** is a truncated segment of a skyrmion string anchored at one surface of the film and terminating at a **Bloch point** inside the bulk. The shortest stable bobber has a length of roughly half a helical period ($L_D / 2$). The authors of the paper themselves describe it as a natural intermediate state during the nucleation and annihilation of skyrmion strings. In the terminology of this work, the bobber corresponds literally to the **elbow**: the place where the string terminates and turns back.
 - Its interaction with a skyrmion string is controlled by the phase factor $\phi_0$ — the in-plane direction of the conical magnetization at the reference surface. $\phi_0$ changes both the strength and the character of the interaction: repulsion, attraction, and bonding through a bridge of distortions. This cannot be reduced to a pairwise central potential — the phase is not a decorative detail, but a control parameter.
-- **Honest scope caveat:** the word *monodromy* does not appear in the paper, and there are zero Majorana modes and zero non-Abelian statistics. It is purely classical micromagnetics. Connecting the chiral bobber to the authors’ construction is therefore a bridge that has to be built, not a pre-existing result in the paper.
+- **Honest scope caveat:** the word *monodromy* does not appear in the paper, and there are zero Majorana modes and zero non-Abelian statistics. It is purely classical micromagnetics. Connecting the chiral bobber to the construction of this work is therefore a bridge that has to be built, not a pre-existing result in the paper.
 
 ## Bibliographic Details
 

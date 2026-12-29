@@ -19,4 +19,4 @@ Synthesis working hypothesis: return to the original setup of [Bridge GG1](../GG
 
 ## 2. Status
 
-Stub / reserved, not run yet. No scripts or calculations have been created so far; any run is possible only after separate confirmation by the user.
+Stub / reserved, not run yet. No scripts or calculations have been created so far; any run remains disabled until it is explicitly started.

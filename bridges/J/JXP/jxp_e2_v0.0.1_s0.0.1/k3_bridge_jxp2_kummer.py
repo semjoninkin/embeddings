@@ -4,7 +4,7 @@
 Targets the JXY2 asymmetry between the gapped nu = +1 state and the ungapped nu = +3 state.
 
 Status: STUB / NOT YET RUN. Scaffolding only; no numerical calculation is implemented
-or executed. The numerical entry point (--run) is locked until an explicit user green light.
+or executed. The numerical entry point (--run) is locked.
 
 Specification: bridge_jxp2_page.md (same folder).
 
@@ -120,14 +120,14 @@ def dry_check():
         state = "present" if os.path.isfile(os.path.join(HERE, mod)) else "MISSING"
         print(f"  {mod}: {state}")
     print()
-    print("Numerical run: locked until an explicit user green light (--run raises NotImplementedError).")
+    print("Numerical run: locked stub (--run raises NotImplementedError).")
     return 0
 
 
 def run_experiment():
-    """Numerical entry point. Intentionally not implemented: awaiting explicit user green light."""
+    """Numerical entry point. Intentionally not implemented: locked stub."""
     raise NotImplementedError(
-        "Bridge jxp_e2 (v0.0.1, s0.0.1) numerical run is a stub and awaits an explicit user green light. "
+        "Bridge jxp_e2 (v0.0.1, s0.0.1) numerical run is a locked stub. "
         "No calculation has been performed."
     )
 
@@ -143,7 +143,7 @@ def main(argv=None):
     group.add_argument("--dry-check", action="store_true",
                        help="print the 16 Kummer fixed points, orbit decomposition and planned observables (default)")
     group.add_argument("--run", action="store_true",
-                       help="numerical run (locked stub: raises NotImplementedError until green light)")
+                       help="numerical run (locked stub: raises NotImplementedError)")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment()

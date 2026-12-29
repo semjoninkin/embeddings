@@ -2,7 +2,7 @@
 """Bridge JXP1: 2D Pillowcase T^2/Z_2 (C_2 orbifold, 4 TRIM conical points) on J1 / JX1 / JXY1.
 
 Status: STUB / SVD symmetry check implemented. The full numerical calculation (--run) is locked
-until an explicit user green light.
+against execution.
 
 --svd-check runs ONLY the symmetry check:
   * matrix-free Lanczos SVD of the intertwiner map L(U) = [U A_j - sign * B_j U]_(j=1..3),
@@ -136,12 +136,12 @@ def dry_check():
         print(f"  {mod}: {state}")
     print()
     print("Symmetry check: --svd-check (matrix-free Lanczos SVD; does not run the full experiment).")
-    print("Numerical run: locked until an explicit user green light (--run raises NotImplementedError).")
+    print("Numerical run: locked stub (--run raises NotImplementedError).")
     return 0
 
 
 def run_experiment():
-    """Full numerical run, authorized by explicit user green light.
+    """Full numerical run, executed only via --run.
 
     Uses permutation-with-phase C_2 / C_2T operators only. No dense Kronecker SVD.
     """
@@ -470,7 +470,7 @@ def main(argv=None):
     group.add_argument("--svd-check", action="store_true",
                        help="matrix-free Lanczos SVD symmetry check for C_2 / C_2T / P / PT (does not run the experiment)")
     group.add_argument("--run", action="store_true",
-                       help="numerical run (locked stub: raises NotImplementedError until green light)")
+                       help="numerical run (locked stub: raises NotImplementedError)")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment()

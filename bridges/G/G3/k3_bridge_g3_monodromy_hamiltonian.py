@@ -29,7 +29,7 @@ Zero-parameter tests implemented:
          symmetry properties against the U(1)_4 / 24-fiber expectation at the 6 F1/F2/F3
          moduli (including 0.3i and tau = exp(2*pi*i/3)).
 
-NOTE: Prepared for user review; do NOT execute until explicitly approved.
+NOTE: Prepared for review; do NOT execute until this script has been reviewed.
 """
 
 import cmath

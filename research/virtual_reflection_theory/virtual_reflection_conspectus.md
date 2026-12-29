@@ -1,17 +1,17 @@
 # Virtual Reflection — Conspectus
 
 >
-> **Origin.** The conspectus originates from pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten reMarkable sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
+> **Origin.** The conspectus originates from pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >
 > **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
 >
-> **How the two versions are combined.** The main body below is the complete translation of v2 (`[019]`). A full comparison of the two sources shows that v2 differs from v1 (`[018]`) only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1 (`[018]`)](#appendix-differences-from-v1-018), so that no content of either version is lost.
+> **How the two versions are combined.** The main body below is the complete text of v2 (`[019]`). A full comparison of the two sources shows that v2 differs from v1 (`[018]`) only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1 (`[018]`)](#appendix-differences-from-v1-018), so that no content of either version is lost.
 
-> 🚧 **Work in progress.** Draft assembled from 17 handwritten reMarkable sheets dated 16 December 2026.
+> 🚧 **Work in progress.** Draft assembled from 17 handwritten sheets dated 16 December 2026.
 
 Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.
 
-Assembled from 17 handwritten reMarkable sheets dated 16 December 2026. Axioms 4 and 5 and the Σ-lang pipeline were added from a photograph of the board dated 17 December 2026. The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where the handwriting was read with uncertainty.
+Assembled from 17 handwritten sheets dated 16 December 2026. Axioms 4 and 5 and the Σ-lang pipeline were added from a photograph of the board dated 17 December 2026. The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where the handwriting was read with uncertainty.
 
 ## 1. The main idea
 
@@ -95,7 +95,7 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 1. `reify(seed) → lattice.rig`**.** rig is “ring without the letter n”, that is, a semiring.
 2. `fold(lattice) → loops.warp`**.**
 3. `unfold(loops) → knots.weft`**.** Σ-suspension happens during unfolding. This is the insertion of knots and handles into the lattice. What was said sounded like “cast and handles”; probably these are Casson handles — the reading is probable and should be confirmed (?).
-4. `embed(knots) → slice.frame`**.** After the Σ-suspensions have been made, the knots are embedded (embed) into the slice frame. The torus is cut into slices, and the frames are cut out one by one. As the authors understand it (“the authors understand it this way”), these are the very frames that are at the Planck distance from each other.
+4. `embed(knots) → slice.frame`**.** After the Σ-suspensions have been made, the knots are embedded (embed) into the slice frame. The torus is cut into slices, and the frames are cut out one by one. As this work understands it (“this is how it is understood in this work”), these are the very frames that are at the Planck distance from each other.
 5. `project(slice) → token.foam`**.** “The most interesting part”: project slice into token foam is “literally semantic gravity”. What was said was “LKG”, probably LQG (loop quantum gravity) (?). Earlier LQG had been left outside the scope of the conspectus; here it appears only as part of this informal explanation.
 
 **Axiom Count as a Compactification metric** → **Intermediary Representation**, which “compresses objects without semantic meaning”. Next to it: “terms in the IR are residual defects”, “Khovanov Homology”, “Yang–Mills”, **(unproven Lemma)**.
@@ -127,7 +127,7 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 A line-by-line comparison of the two sources (`[018]`, 78 lines; `[019]`, 86 lines) found exactly three differences. v2 (`[019]`) is v1 (`[018]`) plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Editorial remarks”).
 
 1. **Title.** v1 is titled `[018] Virtual Reflection — conspectus`. v2 is titled `[019] Virtual Reflection — conspectus v2`. The only difference in the title is the version marker “v2” (apart from the page number).
-2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten reMarkable sheets…” follows the “Work in progress” line directly.
+2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten sheets…” follows the “Work in progress” line directly.
 3. **Subsection “Explanation of the pipeline (17.12.2026)” (present only in v2).** v2 inserts this subsection, with its five numbered steps, in section 7, between the end of “Σ-lang pipeline (photograph of the board dated 17 December 2026)” (the line “Below the line: **WARP** … **WEFT** …”) and the line “**Axiom Count as a Compactification metric** → …”. v1 does not contain this subsection.
 
 Consequently, the whole text of v1 is contained in the main body above, and v1 has no passage, formula or wording that is absent from v2. In v1, section 7 passes directly from the WARP/WEFT line to “**Axiom Count as a Compactification metric**”.

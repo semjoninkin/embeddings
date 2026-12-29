@@ -1,6 +1,6 @@
 # Bridge GG2 — Topological Defect as a 2D Horizon and Holographic Entropy
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL.
+**Status:** Run completed (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL.
 
 **Bridge page:** [[044] Bridge GG2](bridge_gg2_page.md)
 
@@ -10,7 +10,7 @@ The Bloch point of the verified GG1 3D chiral bobber is the tip of a 2D horizon,
 
 ## Files
 
-- [bridge_gg2_page.md](./bridge_gg2_page.md) — full English hypothesis page (clean Unicode math, no LaTeX).
+- [bridge_gg2_page.md](./bridge_gg2_page.md) — full hypothesis page (clean Unicode math, no LaTeX).
 - [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
 - [bridge_gg2_run.txt](./bridge_gg2_run.txt) — full run log.
 - [bridge_gg2_horizon_2d.png](./bridge_gg2_horizon_2d.png) — skyrmion slice with horizon ring, `S_ent(R)` vs perimeter, `ΔS_H(R)`, modular vs ring spectrum.

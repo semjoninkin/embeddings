@@ -121,11 +121,11 @@ All geometric and minimal-model parameters are fixed from first principles (`t =
 - Autonomous skeleton script: [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py)
 - Folder overview: [README.md](./README.md)
 - Outputs of the run: [bridge_gg7_run.txt](./bridge_gg7_run.txt), [bridge_gg7_bobber_lattice_3d.png](./bridge_gg7_bobber_lattice_3d.png), [bridge_gg7_rainbow.png](./bridge_gg7_rainbow.png), [bridge_gg7_eht_beta2.png](./bridge_gg7_eht_beta2.png).
-- Verified only by `py_compile`, `--help`, `--dry-check` and dry import (`IMPORT OK`); the read-only parse of the `GG6` log was checked (`0` mismatches, `γ_EHT = −72.5°`). After the user's green light, `--run` was executed once, unedited (exit code 0, empty stderr); results in Section 6.
+- Verified only by `py_compile`, `--help`, `--dry-check` and dry import (`IMPORT OK`); the read-only parse of the `GG6` log was checked (`0` mismatches, `γ_EHT = −72.5°`). `--run` was executed once, unedited (exit code 0, empty stderr); results in Section 6.
 
 ---
 
-## 6. Results (single unedited run after the user's green light)
+## 6. Results (single unedited run)
 
 **Run:** `python3 G/GG/GG7_FAIL/k3_bridge_gg7_bobber_lattice_3d.py --run`, executed once without edits; exit code `0`, empty stderr; script SHA-256 unchanged (`38690a8b…caf5e6c1`); [bridge_gg7_run.txt](./bridge_gg7_run.txt) identical to stdout. Full numbers: [bridge_gg7_run.txt](./bridge_gg7_run.txt).
 

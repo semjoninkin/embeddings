@@ -2,7 +2,7 @@
 
 `[038] Frobenius Traces and Lefschetz Formula on K3`
 
-*The embedded script and the attached console output had Russian comments and printed text; these are translated into English, with the logic unchanged.*
+*The embedded script and the attached console output are kept as separate files.*
 
 ## 1. Motivation
 This page moves beyond the toy model in «Experiment (d): Galois Representations Comparison» on [\[032\] K3 Surface Analysis](./k3_surface_analysis.md), where the Frobenius action was modeled by a hand-picked 22 × 22 diagonal matrix of 24th roots of unity (modulus 1 instead of Weil modulus p).

@@ -15,7 +15,7 @@ Working research notes on **KMS states** (Kubo–Martin–Schwinger states): KMS
 
 Scripts of `[039]`, kept as separate files and linked from the note: [`k3_twisted_frobenius_z8.py`](./k3_twisted_frobenius_z8.py) (Experiment 1), [`k3_braid_monodromy_24.py`](./k3_braid_monodromy_24.py) (Experiment 2), [`k3_hasse_weil_kms.py`](./k3_hasse_weil_kms.py) (Experiment 3) and [`k3_thom_picard_gram.py`](./k3_thom_picard_gram.py) (Experiment 4).
 
-Each source page is kept as a single file. The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+Each source page is kept as a single file. The text is complete: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
 ## Subsections
 

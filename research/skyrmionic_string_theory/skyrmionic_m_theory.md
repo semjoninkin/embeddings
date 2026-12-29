@@ -41,7 +41,7 @@
 
 ### Minkowski space, light cones and the no-communication theorem
 - What is meant is that all of this must be on the light cones of Minkowski space.
-- At the same time, when the authors fold all the spaces into folds, the no-communication theorem must not be violated, that is, the theorem on the impossibility of transmitting information by means of quantum entanglement.
+- At the same time, when this work folds all the spaces into folds, the no-communication theorem must not be violated, that is, the theorem on the impossibility of transmitting information by means of quantum entanglement.
 
 ### K3 as a Calabi–Yau manifold, the 4D Lorentz factor, Minkowski space-time and the Plebański complex
 - K3 must be a Calabi–Yau manifold.
@@ -49,15 +49,15 @@
 - All of this is Minkowski space-time.
 - All of this is through the Plebański complex.
 - Connection with what was recorded earlier: above, in the section “The star-shaped projection and its connection with this draft”, K3 is called a special case of Calabi–Yau, and it is also said there that the projection that was discussed is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
-- The authors will return to this later.
+- This work will return to this later.
 
 ### Thought experiment
-- **Status.** This is a thought experiment recorded in the draft. The authors will return to it later.
+- **Status.** This is a thought experiment recorded in the draft. This work will return to it later.
 - **K3.** K3 must be a Calabi–Yau manifold.
 - **4D Lorentz factor.** The thought experiment involves the 4D Lorentz factor.
 - **Minkowski space-time.** All of this is Minkowski space-time.
 - **Light cones.** What is meant is that all of this must be on the light cones of Minkowski space.
-- **Folds and the no-communication theorem.** When the authors fold all the spaces into folds, the no-communication theorem must not be violated, that is, the theorem on the impossibility of transmitting information by means of quantum entanglement.
+- **Folds and the no-communication theorem.** When this work folds all the spaces into folds, the no-communication theorem must not be violated, that is, the theorem on the impossibility of transmitting information by means of quantum entanglement.
 - **Plebański complex.** All of this is through the Plebański complex.
 - **Open question.** Above, in the section “The star-shaped projection and its connection with this draft”, it is said that the projection that was discussed is not constructed through the Plebański complex. This item is left unchanged. How this agrees with the statement that all of this goes through the Plebański complex still remains to be sorted out.
 - **Star-shaped projection.** The picture that was sent shows a star-shaped surface: along the edge there are many sharp protrusions, and inside, coloured regions converge at several points. The source and the equation of the picture are unknown. The explanation through folds of the projection, in which the surface turns edge-on to the direction of view and cusps can appear on the visible contour, remains plausible, but has not been checked for this picture.

@@ -1,6 +1,6 @@
 # Landau levels
 
-This subsection of [`../`](../README.md) collects research notes on **Landau levels**, translated into technical English. It holds the note on Hofstadter, Wannier and Landau levels, moved here from [`../`](../README.md), the Landau-level blocks extracted from the note on the monodromy of Casson handles and Galois representations in [`../../low_dimensional_topology/casson_handles/`](../../low_dimensional_topology/casson_handles/README.md): the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, and [`hofstadter_butterfly.md`](./hofstadter_butterfly.md), `[023]` Hofstadter butterfly.
+This subsection of [`../`](../README.md) collects research notes on **Landau levels**. It holds the note on Hofstadter, Wannier and Landau levels, moved here from [`../`](../README.md), the Landau-level blocks extracted from the note on the monodromy of Casson handles and Galois representations in [`../../low_dimensional_topology/casson_handles/`](../../low_dimensional_topology/casson_handles/README.md): the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, and [`hofstadter_butterfly.md`](./hofstadter_butterfly.md), `[023]` Hofstadter butterfly.
 
 ## Files
 

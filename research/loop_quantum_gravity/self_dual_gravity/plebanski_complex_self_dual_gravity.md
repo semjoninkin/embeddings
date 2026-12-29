@@ -2,7 +2,7 @@
 
 `[037] Plebanski Complex and Self-Dual Gravity`
 
-*The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder, with Russian printed strings and plot labels translated into English without altering the mathematics or the numerical values; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
 This page records what was discussed on the call about the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
 ## 1. The Formalism
@@ -25,7 +25,7 @@ The ladder is 26 → 24 → 22, with a step of two at each stage.
 - Where are the Ashtekar variables? See the page [\[036\] Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md).
 - Does the idea of sections of a connection survive when one passes from K3 to a full four-dimensional Calabi–Yau manifold?
 ## 6. Elliptic Fibration Numerical Probe
-**Note: this result is a model calculation, and the authors were not satisfied with it. The splitting looks like an artifact of the parametrization, not like the physics of sections.**
+**Note: this result is a model calculation, and this work did not consider it satisfactory. The splitting looks like an artifact of the parametrization, not like the physics of sections.**
 The script [`plebanski_connection_section_k3.py`](./plebanski_connection_section_k3.py) is a model calculation. It does not solve the Plebański equations.
 The elliptic K3 in the script is given by the equation
 `y^2 = x^3 + (t^8 - 1) x + t^12`

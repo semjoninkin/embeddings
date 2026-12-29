@@ -2,7 +2,7 @@
 
 *(unverified note)*
 
-**Working note. This is an unverified hypothesis of the authors, not established mathematics.**
+**Working note. This is an unverified hypothesis of this work, not established mathematics.**
 
 ## 1. One strong connection: theta function ↔ lattice ↔ handles
 

@@ -53,7 +53,7 @@ All parameters are fixed geometric or minimal-model definitions, **with zero par
 - If `|Q_BP| ≠ 1` or there is no jump in `Q_sk(z)`, the constructed field is not a bobber.
 - No parameters are changed in order to obtain a desired result.
 
-**Planned figures (only after a green light to run):**
+**Planned figures (generated when the experiment is run):**
 - Main four-panel `bridge_gg1_bobber_3d.png`: (a) `{7, 3, 3}` patch in the Poincaré ball; (b) 3D bobber field with the Bloch point; (c) `Q_sk(z)` and `Q_BP` together with the winding of the 2D projection; (d) `‖[U_1, U_2]‖_F` for 1, 2 and 3 defects and the `ρ(β)` diagnostic.
 - Diagnostic four-panel `bridge_gg1_rainbow.png`: 2D/3D "rainbow" of the direction `n` (hue — azimuth `φ`, brightness — `n_z`) in slices around the Bloch point and in the 2D projection.
 

@@ -6,7 +6,7 @@ This folder sits at the top level of [`research/`](../README.md), alongside [`..
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string. The notes on the elbow are collected in [`chiral_bobber/`](./chiral_bobber/README.md).
 
-This folder (formerly named elbow) collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings, translated into technical English. The term **elbow** is kept untranslated inside the files.
+This folder (formerly named elbow) collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings. The term **elbow** is used consistently inside the files.
 
 ## The two elbow pages
 
@@ -31,7 +31,7 @@ The two legacy pages on the elbow from `[002] research`, `elbow` and `Elbow — 
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
 | [winding_chain.md](winding_chain.md) | Winding chain | One and the same winding seen in different materials: the fractional quantum Hall effect, skyrmions (Zhao bobbers, hopfions), the Kitaev code, and the grammar of words |
 
-The text inside the files is a complete translation: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
+The text inside the files is complete: no paragraph, list item, link, quotation, equation, or note has been omitted or shortened.
 
 The notes on the sheath and on helicity and twisted Seifert surfaces have been moved to [`../minimal_surfaces/`](../minimal_surfaces/README.md).
 

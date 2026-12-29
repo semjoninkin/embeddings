@@ -48,7 +48,7 @@ Reference: Zhao-Yan-Dong, arXiv:2607.04266 (chiral bobber).
 Status: SKELETON. Importing this module performs NO computation. Running the
 file without flags (or with --dry-check) only prints the configuration and plan.
 Numerical blocks execute ONLY with the explicit --run flag, which must NOT be
-used before a green light from the user.
+used unless a numerical run is intentionally started.
 
 All parameters are fixed geometric / minimal-model definitions (zero fitting).
 Self-contained: standard library, numpy, scipy, and matplotlib only.
@@ -1593,12 +1593,12 @@ def describe_plan(cfg: GG7Config = GG7Config()) -> str:
         "    4. Emergent KMS excess entropy dS_KMS, Peschel mutual info I_F(A:B), modular-flow commutator",
         "    4b. EHT-linked collective beta_2 diagnostic (unfitted external GG6 input: gamma_EHT = midpoint of the GG6 M87* helicity window; controls gamma = 0 and alternating +/- gamma_EHT patterns)",
         f"    5. Figures: {cfg.fig_main_name}, {cfg.fig_rainbow_name}, {cfg.fig_eht_name}; log: {cfg.log_name}",
-        "  Calculations run ONLY when invoked with --run after explicit user approval.",
+        "  Calculations run ONLY when invoked with --run.",
     ])
 
 
 def run_experiment(cfg: GG7Config = GG7Config()) -> None:
-    """Execute all numerical blocks (call ONLY after explicit green light)."""
+    """Execute all numerical blocks (call ONLY via --run)."""
     lines: List[str] = ["Bridge GG7 run"]
 
     lat = build_honeycomb_733_lattice(cfg)
@@ -1673,7 +1673,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG7 skeleton (reserved, not run yet).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute numerical blocks (only after green light)")
+    group.add_argument("--run", action="store_true", help="execute numerical blocks")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG7Config())

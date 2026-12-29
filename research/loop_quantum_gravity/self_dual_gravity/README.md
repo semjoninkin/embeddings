@@ -32,7 +32,7 @@ The figures attached to the source pages are kept in this folder and shown as in
 - [`plebanski_chiral_check_su3.py`](./plebanski_chiral_check_su3.py) and [`plebanski_chiral_check_su3_table.txt`](./plebanski_chiral_check_su3_table.txt) — the chirality check for su(3) and its full console table (`[037]`).
 - [`plebanski_chiral_check_su3_su2_u1.py`](./plebanski_chiral_check_su3_su2_u1.py) and [`plebanski_chiral_check_su3_su2_u1_table.txt`](./plebanski_chiral_check_su3_su2_u1_table.txt) — the chirality check for su(3) ⊕ su(2) ⊕ u(1) and its full console table (`[037]`).
 
-The attached scripts and tables originally had Russian comments, printed strings and plot labels; these were translated into English without altering the mathematics or the numerical values. Each attached script is identical to the full version kept on the workspace, so none of them was a truncated excerpt. The scripts are kept for reference and are linked from the notes instead of being duplicated there. The numerical results recorded in the notes are kept in the notes as reported.
+Each attached script is identical to the full version kept on the workspace, so none of them was a truncated excerpt. The scripts are kept for reference and are linked from the notes instead of being duplicated there. The numerical results recorded in the notes are kept in the notes as reported.
 
 ## Related sections
 

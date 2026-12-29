@@ -1,6 +1,6 @@
 # Brane structure
 
-This subsection of [`../`](../README.md) collects research notes on **brane structure**: how branes combine with one another. It currently holds the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory, translated into technical English.
+This subsection of [`../`](../README.md) collects research notes on **brane structure**: how branes combine with one another. It currently holds the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory.
 
 The hypothesis treats a configuration of D4-branes and NS5-branes as a lattice of topological defects, with minimal surfaces stretched between the branes as “virtual reflections”, and holonomy as the rotation accumulated on going around a defect. It connects the sum of these minimal surfaces with Kan extensions and knot invariants (concordance, slice knots), proposes a testable step (the Jones polynomial of the figure-eight knot, computed directly and through a sequence of Kan extensions), and records the connection with Eskin–Okounkov and the pillowcase. The note itself states that it is a hypothesis, not an established result.
 
@@ -10,7 +10,7 @@ The hypothesis treats a configuration of D4-branes and NS5-branes as a lattice o
 | --- | --- | --- |
 | [`d4_ns5_brane_configuration.md`](./d4_ns5_brane_configuration.md) | Unverified hypothesis: configuration of D4–NS5 branes | The hypothesis and its status; search results of 29 October 2026 (Witten, Ooguri–Vafa, Gukov–Schwarz–Vafa; D4-branes between NS5-branes lift to an M5-brane on the Seiberg–Witten curve); the testable step with the Jones polynomial of the figure-eight knot and the open question about the categories and the functor of the Kan extensions; the real as an invariant common to both sheets of the double covering; Eskin–Okounkov and the pillowcase; references |
 
-The text is a complete translation: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
+The text is complete: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
 ## Related sections
 

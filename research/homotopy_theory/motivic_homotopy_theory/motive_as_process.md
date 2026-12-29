@@ -12,7 +12,7 @@ A motive is understood here not as an object in a category, but as a transfer be
 - ✅ Bost–Connes system: KMS states, partition function $\zeta(\beta)$. [DOI 10.1007/BF01589495](https://doi.org/10.1007/BF01589495).
 - 🌀 L-function as the speed of transfer between layers.
 - 🌀 Almost-KMS: polynomial growth = almost-KMS, exponential = divergence.
-- 🌀 “Grothendieck threshold” (the authors’ term) — the boundary where the remainder stops converging.
+- 🌀 “Grothendieck threshold” (a term introduced in this work) — the boundary where the remainder stops converging.
 ## Motive through exceptional points
 - ✅ In the action of $\mathrm{SL}(2,\mathbb{Z})$ on the upper half-plane, the elliptic points $i$ and $\rho=e^{2\pi i/3}$ have non-trivial stabilizers (of order 2 and 3 in $\mathrm{PSL}(2,\mathbb{Z})$): the action is not free there.
 - 🌀 The motive passes through them without destroying the structure. Indestructibility = the ability to go around holes, not the absence of holes.

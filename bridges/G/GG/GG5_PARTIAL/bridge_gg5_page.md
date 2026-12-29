@@ -1,6 +1,6 @@
 # [044] Bridge GG5: Topological Defect as a Rotating Kerr Black Hole
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
+**Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
 
 ---
 
@@ -79,13 +79,13 @@ Block verdict: `PASS` if all checks of the block pass, `FAIL` if none passes, ot
 
 ## 5. Status
 
-Run completed after the user's explicit green light (exit code 0, single run, script unchanged, stderr empty). Overall verdict: **PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS). GG1–GG4 and GG6–GG8 were not modified.
+Run completed (exit code 0, single run, script unchanged, stderr empty). Overall verdict: **PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS). GG1–GG4 and GG6–GG8 were not modified.
 
 ---
 
 ## 6. Results
 
-**Run:** `python3 G/GG/GG5_PARTIAL/k3_bridge_gg5_kerr.py --run`, executed once after the user's explicit green light, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
+**Run:** `python3 G/GG/GG5_PARTIAL/k3_bridge_gg5_kerr.py --run`, executed once, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
 
 **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); all 13 pre-registered checks are `True`.
 

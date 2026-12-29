@@ -8,7 +8,7 @@
 
 ## Files
 
-- [bridge_gg6_page.md](./bridge_gg6_page.md) — full English hypothesis page with the verified EHT citations and values (links-not-copies, clean Unicode math, no LaTeX).
+- [bridge_gg6_page.md](./bridge_gg6_page.md) — full hypothesis page with the verified EHT citations and values (links-not-copies, clean Unicode math, no LaTeX).
 - [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) — autonomous benchmark script (stdlib + `numpy`, `matplotlib` only); reads [../GG4_PARTIAL/bridge_gg4_run.txt](../GG4_PARTIAL/bridge_gg4_run.txt) and [../GG5_PARTIAL/bridge_gg5_run.txt](../GG5_PARTIAL/bridge_gg5_run.txt).
 - [bridge_gg6_run.txt](./bridge_gg6_run.txt) — run log.
 - [bridge_gg6_eht.png](./bridge_gg6_eht.png) — block summary figure.
@@ -26,7 +26,7 @@ Details: [bridge_gg6_page.md](./bridge_gg6_page.md), Section 5.
 ## Usage
 
 - Default / dry check (prints plan only): `python3 k3_bridge_gg6_eht_benchmark.py`
-- Full benchmark (already executed once after the user's green light): `python3 k3_bridge_gg6_eht_benchmark.py --run`
+- Full benchmark (already executed once): `python3 k3_bridge_gg6_eht_benchmark.py --run`
 
 ## Related
 

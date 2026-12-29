@@ -7,7 +7,7 @@ the link to the product of two pillowcases T^2/Z_2 x T^2/Z_2 and to the Eskin-Ok
 Gamma_0(2) quasi-modular forms; prepare the bridge to Strominger-Vafa / DMVV 1/Phi_10.
 
 Status: STUB / NOT YET RUN. Scaffolding only; no series expansion or numerical calculation
-is implemented or executed. The entry point (--run) is locked until an explicit user green light.
+is implemented or executed. The entry point (--run) is locked.
 
 Specification: bridge_jxp3_page.md (same folder).
 
@@ -66,14 +66,14 @@ def dry_check():
     for i, c in enumerate(PLANNED_CHECKS, 1):
         print(f"  {i}. {c}")
     print()
-    print("Run: locked until an explicit user green light (--run raises NotImplementedError).")
+    print("Run: locked stub (--run raises NotImplementedError).")
     return 0
 
 
 def run_experiment():
-    """Entry point. Intentionally not implemented: awaiting explicit user green light."""
+    """Entry point. Intentionally not implemented: locked stub."""
     raise NotImplementedError(
-        "Bridge jxp_e3 (v0.0.1, s0.0.1) run is a stub and awaits an explicit user green light. "
+        "Bridge jxp_e3 (v0.0.1, s0.0.1) run is a locked stub. "
         "No calculation has been performed."
     )
 
@@ -89,7 +89,7 @@ def main(argv=None):
     group.add_argument("--dry-check", action="store_true",
                        help="print planned q-series, sector decomposition and Gamma_0(2) checks (default)")
     group.add_argument("--run", action="store_true",
-                       help="run (locked stub: raises NotImplementedError until green light)")
+                       help="run (locked stub: raises NotImplementedError)")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment()

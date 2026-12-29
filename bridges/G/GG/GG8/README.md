@@ -6,7 +6,7 @@
 
 ## Files
 
-- [bridge_gg8_page.md](./bridge_gg8_page.md) — English stub page (clean Unicode math, no LaTeX).
+- [bridge_gg8_page.md](./bridge_gg8_page.md) — stub page (clean Unicode math, no LaTeX).
 - [README.md](./README.md) — this overview.
 
 ## Related

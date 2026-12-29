@@ -26,7 +26,7 @@ From our verified, parameter-free calculations across the bridge spine:
 
 ---
 
-## 3. Planned Clean Verification Tests (Zero Free Parameters, Awaiting Go-Ahead)
+## 3. Planned Clean Verification Tests (Zero Free Parameters, Not Yet Run)
 
 1. <b>Test 1 — Open-Boundary Hofstadter Cylinder (</b><b><code>Φ = 1/4</code></b><b> and </b><b><code>Φ = 1/8</code></b><b>):</b><br />Diagonalize the exact cylinder Hamiltonian <code>H_cyl(k_y)</code> (<code>t_x = t_y = 1</code>, zero free parameters), explicitly separate bulk states from localized left/right edge states by boundary weight, verify exact bulk–edge mode counting <code>N_R − N_L = ∑ C_n</code>, and extract the chiral edge Fermi velocity <code>v_F</code>.
 2. <b>Test 2 — Edge Thermal Entropy vs. Chiral </b><b><code>SL(2, ℤ)</code></b><b> KMS (</b><b><code>c = 1</code></b><b>):</b><br />Compute the canonical thermal entropy and free energy of the isolated chiral edge branch on the cylinder vs. the exact <code>U(1)₄</code> <code>SL(2, ℤ)</code> KMS character <code>χ_0(i β / 2π)</code>, mapping the exact temperature window where Cardy <code>c = 1</code> scaling holds and where the bulk gap / UV cutoff breaks it.

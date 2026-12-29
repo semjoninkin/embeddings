@@ -18,7 +18,7 @@ parametrization is reproduced here verbatim.
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
 parameters. Numerical blocks execute only with the explicit --run flag, which
-must not be used before a green light from the user.
+must be invoked only when a numerical run is intended.
 """
 
 from __future__ import annotations
@@ -633,7 +633,7 @@ def describe_plan(cfg: GG2Config = GG2Config()) -> str:
         "Block 1: 3D chiral bobber, Q_BP, Q_sk(z), horizon ring n_z = 0, R_H(z), L_H(z), A_H.",
         "Block 2: 2D-material H_2D(z), Peschel S_ent(R) in 4 regimes, Delta S_H, area- vs volume-law fits.",
         "Block 3: modular spectrum xi_k at R_H, horizon-ring LDOS, ring KMS entropy S_KMS(beta).",
-        "Numerical blocks run only with --run (only after an explicit user green light).",
+        "Numerical blocks run only with --run.",
     ])
 
 
@@ -693,7 +693,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG2 skeleton (prepared, not run).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print the plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute the numerical blocks (only after a green light)")
+    group.add_argument("--run", action="store_true", help="execute the numerical blocks")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG2Config())

@@ -32,4 +32,4 @@
 
 ## 5. Files
 
-- [`k3_bridge_jxp3_k3_elliptic_genus.py`](./k3_bridge_jxp3_k3_elliptic_genus.py) — stub script. Default / `--dry-check` prints the planned q-series, the orbifold sector decomposition and the `Γ₀(2)` checks and exits 0; `--run` is a locked stub (`NotImplementedError`) awaiting an explicit user green light.
+- [`k3_bridge_jxp3_k3_elliptic_genus.py`](./k3_bridge_jxp3_k3_elliptic_genus.py) — stub script. Default / `--dry-check` prints the planned q-series, the orbifold sector decomposition and the `Γ₀(2)` checks and exits 0; `--run` is a locked stub (`NotImplementedError`)

@@ -17,7 +17,7 @@
 ## 3. Casson handle
 
 - ✅ An infinite tower of handles (disks with self-intersections; at each level — new handles). Freedman: topologically it is homeomorphic to an open 2-handle; smoothly — in general not.
-- 🌀 For the authors this is a recursive loop; infinity is its native form.
+- 🌀 In this work this is a recursive loop; infinity is its native form.
 
 ## 4. The bridge “handles ↔ smoothness”
 

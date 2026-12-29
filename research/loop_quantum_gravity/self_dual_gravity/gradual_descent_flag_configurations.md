@@ -2,7 +2,7 @@
 
 `[035] Flag Configurations`
 
-*The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage), with its Russian comments and printed strings translated into English without altering the mathematics; the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same translated script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
+*The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage); the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
 
 A thought expressed on the call of December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.
@@ -28,8 +28,8 @@ Related page: [Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_s
 For the Fourier expansion to be without overshoot, one needs a more global picture of the local minimum.
 If one possesses a larger part of the information, one can substitute the configuration so that the difference between the configurations will not be visible, and the overshoot will be visible only to the one who possesses the larger part of the information, but not to those who work inside the space that has already been substituted by the mask.
 This continues the theme of negative temperature and the infinite hierarchy of flag configurations recorded at the beginning of this page.
-**Remark.** All of this bears on the question of the leakage of energy discussed earlier: the energy that the authors do not know where it goes, yet it goes somewhere, and one cannot even speak about this, because the authors do not even know whether anything goes anywhere or not.
-Taking this remark into account, one can suppose that negative temperature is not negative temperature, but an even more global minimum than what the authors can see from their local frame.
+**Remark.** All of this bears on the question of the leakage of energy discussed earlier: the energy whose destination is unknown in this work, yet it goes somewhere, and one cannot even speak about this, because it is not even known in this work whether anything goes anywhere or not.
+Taking this remark into account, one can suppose that negative temperature is not negative temperature, but an even more global minimum than what this study can see from its local frame.
 ## Working hypothesis: substitution of the configuration, the mask and relational thermodynamics
 **Status: working hypothesis, awaiting verification.**
 The substitution of the configuration must preserve the framework of descents (gradient descent); otherwise the gradient itself will give it away, but the semantics inside may be completely different.

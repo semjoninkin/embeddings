@@ -2,7 +2,7 @@
 # What is checked: whether the coefficient B of the next-order correction in the
 # late-time asymptotics of the Darboux–Halphen flow Ω_i(T) ≈ A/T + B/T² + C/T³
 # coincides with the anomalous term 3/(π Im τ) from Zagier: E2*(τ) = E2(τ) − 3/(π Im τ).
-# Note: the source query used the Russian spelling of the name — correctly Darboux–Halphen.
+# Note: the source query used a variant spelling of the name — correctly Darboux–Halphen.
 # System (Petropoulos–Vanhove, arXiv:1206.0571, eqs. 3.14, 5.8, 5.13, 5.20):
 #   dΩ1/dT = Ω2Ω3 − Ω1(Ω2+Ω3)  (and cyclically) — Ricci flow on S³ (Bianchi IX).
 # Halphen solution: Ω_H(T) via E2, θ⁴ at q = exp(−2πT), i.e. τ = iT;

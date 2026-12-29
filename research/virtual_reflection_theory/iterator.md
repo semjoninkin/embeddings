@@ -9,7 +9,7 @@
 - No single work was found that combines an RTD with Chern numbers, the Berry phase, or a topological laser.
 - The closest: an RTD with a vortex beam, but this is the topological charge of the radiation, not Chern bands.
 - Conclusion: the combination “resonant tunneling + phase synchronization + topology” is a real gap; there is no single work on it.
-## Idea (the authors’ hypothesis, not verified)
+## Idea (the hypothesis of this work, not verified)
 - Iterator: the condition “tunneling frequency = shutter frequency” as a single object uniting the RTD, the PLL and the phased array.
 - Winding of the phase along the cusps, a dynamic lattice (a comb filter of harmonics), virtual Landau levels as supports of the winding.
 - Self-similarity: the spectrum is preserved as the energy is lowered, and the winding continues without going beyond the limits of the devices.
@@ -82,7 +82,7 @@
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined translation of the Virtual Reflection conspectus pages `[018]` and `[019]`.
+- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined text of the Virtual Reflection conspectus pages `[018]` and `[019]`.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../group_theory/thompson_group/README.md`](../group_theory/thompson_group/README.md) — Thompson’s group, including Thompson’s group V and the Hofstadter butterfly, and the Minkowski question-mark function.
 - [`../skyrmionic_string_theory/chiral_bobber/README.md`](../skyrmionic_string_theory/chiral_bobber/README.md) — the chiral bobber.

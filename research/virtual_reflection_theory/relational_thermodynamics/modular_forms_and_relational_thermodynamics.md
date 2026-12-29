@@ -8,7 +8,7 @@ Here $k$ is the weight — an integer telling how fast the form “grows” unde
 
 What is most striking is that almost everything follows from this law: analyticity on the upper half-plane, behavior at infinity via $q = e^{2\pi i \tau}$, and the fact that the coefficients of the $q$-expansion are integers. Ramanujan saw this and built an entire theory of identities that later turned out to be deeper than he had imagined.
 
-And here is the bridge to the authors’ framework: the authors’ $\theta$ — the holonomy angle — is precisely what a modular form encodes as its value at a point, and $D$, the defect counter, corresponds to the coefficients that tell how many excitations occur at each weight.
+And here is the bridge to the framework of this work: the angle $\theta$ — the holonomy angle of this work — is precisely what a modular form encodes as its value at a point, and $D$, the defect counter, corresponds to the coefficients that tell how many excitations occur at each weight.
 
 ## Cross-References
 

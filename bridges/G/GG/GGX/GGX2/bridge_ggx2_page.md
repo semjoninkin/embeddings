@@ -2,7 +2,7 @@
 
 **Location note:** this folder is `Bridge GGX2` (formerly `G/GG/GG7.1/`), inside the [`GGX/`](../README.md) sub-branch next to [`GGX1_FAIL/`](../GGX1_FAIL/) (formerly `GG7_FAIL/`). The Python script keeps its internal file name; the page file is now `bridge_ggx2_page.md`. The default read-only `GG6` log path in the skeleton is now `../../GG6_PARTIAL/bridge_gg6_run.txt`.
 
-**Status:** Skeleton prepared — **NOT run yet** (only `py_compile`, `--help`, and `--dry-check` verified; `--run` awaits explicit green light).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor (preserved untouched):** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX1_FAIL/bridge_ggx1_page.md) (commit `9e81e09`, Block 1 geometry gate FAIL)<br>**Next step (preserved untouched):** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../../GG8/bridge_gg8_page.md)<br>**Empirical input (read-only):** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Skeleton script:** [k3_bridge_gg7_1_bobber_lattice_3d.py](./k3_bridge_gg7_1_bobber_lattice_3d.py) · [README.md](./README.md)
+**Status:** Skeleton prepared — **NOT run yet** (only `py_compile`, `--help`, and `--dry-check` verified; `--run` remains pending).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor (preserved untouched):** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX1_FAIL/bridge_ggx1_page.md) (commit `9e81e09`, Block 1 geometry gate FAIL)<br>**Next step (preserved untouched):** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../../GG8/bridge_gg8_page.md)<br>**Empirical input (read-only):** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Skeleton script:** [k3_bridge_gg7_1_bobber_lattice_3d.py](./k3_bridge_gg7_1_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
@@ -73,13 +73,13 @@ All physical constants remain fixed and identical to `GG7`: `schlafli = (7, 3, 3
 - `python3 -m py_compile G/GG/GG7.1/k3_bridge_gg7_1_bobber_lattice_3d.py` — **PASS** (exit 0).
 - `python3 G/GG/GG7.1/k3_bridge_gg7_1_bobber_lattice_3d.py --help` — **PASS** (exit 0).
 - `python3 G/GG/GG7.1/k3_bridge_gg7_1_bobber_lattice_3d.py --dry-check` — **PASS** (exit 0; plan-only).
-- `--run` was **NOT** executed; awaits explicit green light.
+- `--run` was **NOT** executed; remains pending.
 
 ---
 
 ## 4. Planned Outputs (Created Only Under `--run`)
 
-Once `--run` is approved and completed, the three figures below will be embedded inline using `![alt](./file.png)`:
+Once `--run` is completed, the three figures below will be embedded inline using `![alt](./file.png)`:
 
 - Run log (planned): `./bridge_gg7_1_run.txt`
 - Main 4-panel figure (planned): `./bridge_gg7_1_bobber_lattice_3d.png`

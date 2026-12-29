@@ -2,13 +2,13 @@
 
 **Location note:** this folder is `Bridge GGX1` (formerly `G/GG/GG7_FAIL/`), inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run (commit `9e81e09`) is preserved: the Python script, run log, and PNG figures are byte-identical; only relative Markdown links were adjusted for the new depth.
 
-**Status:** Completed — run once, unedited after the user's green light (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`; `bfs_vs_dist_edge_mismatch = 6`, while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e-14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4: numerical signals present but not accepted as evidence because the geometry gate failed. Block 4b DIAGNOSTIC: `lattice rows inside an EHT |beta_2| band: 4 of 24 defined`; isolated reference `|beta_2| = 1.00000`.
+**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`; `bfs_vs_dist_edge_mismatch = 6`, while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e-14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4: numerical signals present but not accepted as evidence because the geometry gate failed. Block 4b DIAGNOSTIC: `lattice rows inside an EHT |beta_2| band: 4 of 24 defined`; isolated reference `|beta_2| = 1.00000`.
 
 **Bridge page:** [[044] Bridge GG7](bridge_ggx1_page.md)
 
 ## Files
 
-- [bridge_ggx1_page.md](./bridge_ggx1_page.md) — full English hypothesis page (links-not-copies, clean Unicode math, no LaTeX).
+- [bridge_ggx1_page.md](./bridge_ggx1_page.md) — full hypothesis page (links-not-copies, clean Unicode math, no LaTeX).
 - Empirical input: [Bridge GG6 page](../../GG6_PARTIAL/bridge_gg6_page.md) and [Bridge GG6 run log](../../GG6_PARTIAL/bridge_gg6_run.txt).
 - [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) — autonomous, self-contained Python skeleton (stdlib + `numpy`, `scipy`, `matplotlib` only).
 - [bridge_gg7_run.txt](./bridge_gg7_run.txt) — run log.
@@ -29,7 +29,7 @@
 ## Usage
 
 - Default / dry check (prints plan only): `python3 k3_bridge_gg7_bobber_lattice_3d.py --dry-check`
-- Full experiment (only after approval): `python3 k3_bridge_gg7_bobber_lattice_3d.py --run`
+- Full experiment (via --run): `python3 k3_bridge_gg7_bobber_lattice_3d.py --run`
 
 ## Figures
 

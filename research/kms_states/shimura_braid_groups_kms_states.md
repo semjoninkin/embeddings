@@ -1,10 +1,10 @@
 # [039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
 
-*The page is already in English; the docstrings of the embedded scripts `k3_twisted_frobenius_z8.py` and `k3_braid_monodromy_24.py` were in Russian and are translated into English, with the code logic unchanged. The four embedded scripts are kept as separate files in this folder. The four linked scripts are the full versions, replacing the truncated excerpts embedded in the legacy page; the Russian docstrings, comments, and `print(...)` strings of `k3_twisted_frobenius_z8.py` and `k3_braid_monodromy_24.py` are translated into English, with the code logic unchanged.*
+*The four embedded scripts are kept as separate files in this folder. The four linked scripts are the full versions, replacing the truncated excerpts embedded in the legacy page.*
 
 **Status: working hypothesis, awaiting verification.**
 ## 1. Core Working Hypothesis
-Replacing the informal summer note "braid cobordism" with **braid groups**, the working hypothesis connecting the authors’ elliptic K3 surface `y² = x³ + (t⁸ − 1)x + t¹²` to Galois representations and KMS states consists of three parts:
+Replacing the informal summer note "braid cobordism" with **braid groups**, the working hypothesis connecting the elliptic K3 surface of this work `y² = x³ + (t⁸ − 1)x + t¹²` to Galois representations and KMS states consists of three parts:
 1. **K3 ↔ Shimura Varieties ↔ Galois Representations ↔ KMS States.**
     - The moduli space of lattice-polarized K3 surfaces (with Picard sublattice containing `⟨F, S⟩`) is an orthogonal Shimura variety `Sh(SO(2, n))`.
     - Through the Kuga–Satake construction, the Galois representation on `H²_ét(K3)` embeds into the `H¹` Galois representation of an abelian variety on a spin Shimura variety.
@@ -76,7 +76,7 @@ The script `k3_thom_picard_gram.py` verified Working Hypothesis 4 using exact ra
 ### Key Results
 - **Infinite order of** `P(t) = (0, t⁶)` **(Nagell–Lutz proof):** On the smooth specialized fiber `E₂: y² = x³ + 255x + 4096` (`disc = −8308965312 ≠ 0`), `P(2) = (0, 64)` doubles to `[2]P(2) = (65025/16384, −150799103/2097152)`. Because `[2]P(2)` has non-integer rational coordinates, Nagell–Lutz proves `P(2)` has **infinite order** in `E₂(ℚ)`, hence `P(t)` has **infinite order** in `MW(K3 / ℚ)`.
 - **Exact intersection and 3×3 Picard Gram matrix:** `P(t)` meets the zero section `S` nowhere (`S · P = 0`, including at `t = ∞` where `P(∞) = (0, 1)` on `Y² = X³ + X + 1`). The Gram matrix of `⟨F, S, P⟩` is `[[0, 1, 1], [1, −2, 0], [1, 0, −2]]` with `det(G) = 4` and signature `(1, 2)` (matching the Hodge index theorem).
-- **Exact Kudla–Millson Thom class index:** The orthogonal projection of `P` into `⟨F, S⟩^⊥ = T₂₀` is the exact integral vector `v = P − S − 2F` with `v² = −4` and Shioda–Tate height `⟨P, P⟩ = 4`. Thus the authors’ K3 surface lies on the **Noether–Lefschetz special divisor** `Z(2) ⊂ Sh(SO(2, 18))` (`d = −v²/2 = 2`), whose Poincaré dual is the **Kudla–Millson Thom class** `[Z(2)]` (the `q²` Fourier term of the Kudla–Millson modular form).
+- **Exact Kudla–Millson Thom class index:** The orthogonal projection of `P` into `⟨F, S⟩^⊥ = T₂₀` is the exact integral vector `v = P − S − 2F` with `v² = −4` and Shioda–Tate height `⟨P, P⟩ = 4`. Thus the K3 surface of this work lies on the **Noether–Lefschetz special divisor** `Z(2) ⊂ Sh(SO(2, 18))` (`d = −v²/2 = 2`), whose Poincaré dual is the **Kudla–Millson Thom class** `[Z(2)]` (the `q²` Fourier term of the Kudla–Millson modular form).
 - **Cross-check with Experiment 1 (**`V₄ / p = +1` **explained!):** Under `σ: (t, x, y) ↦ (ζ₈ t, −x, i y)`, the exact factor is `i / ζ₈⁶ = −1`, so `σ(P) = −P` and `σ*(v) = −v`. Therefore `v` sits inside the `V₄` **eigenspace** (eigenvalue `−1` of `σ`) — **explaining why Experiment 1 found** `V₄ / p = +1` **identically at every single prime** `p ≡ 1 (mod 8)`**!**
 ### Script Source Code (`k3_thom_picard_gram.py`)
 [`k3_thom_picard_gram.py`](./k3_thom_picard_gram.py)

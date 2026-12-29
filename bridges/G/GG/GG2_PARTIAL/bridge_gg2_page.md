@@ -1,6 +1,6 @@
 # [044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1_PARTIAL/bridge_gg1_page.md)<br>**Next step (effective metric / Hawking bridge):** [[044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H) — Stub](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Black-hole analogues:** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4_PARTIAL/bridge_gg4_page.md) · [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5_PARTIAL/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
+**Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg2_2d_horizon.py](./k3_bridge_gg2_2d_horizon.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1_PARTIAL/bridge_gg1_page.md)<br>**Next step (effective metric / Hawking bridge):** [[044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H) — Stub](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Black-hole analogues:** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4_PARTIAL/bridge_gg4_page.md) · [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5_PARTIAL/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
 
 ---
 
@@ -112,19 +112,19 @@ Fixed in advance: `seed = 20261224`, `L = 20`, `t = 1.0`, `J_H = 2.0`, `λ_SO = 
 - `bridge_gg2_horizon_2d.png`: (1) skyrmion slice `n_z(x, y)` with the ring `n_z = 0`; (2) `S_ent(R)` vs perimeter `2π R` for all four regimes; (3) excess entropy `ΔS_H(R)`; (4) modular spectrum `|ξ_k|` vs horizon-ring spectrum `|ε_k|`.
 - `bridge_gg2_rainbow.png`: (1) charge density `q(x, y)` on the slice just below `z_BP`; (2) mid-gap LDOS with the ring `n_z = 0`; (3) `z`-profile of `Q_sk(z)`, `R_H(z)`, `ΔS_H(z)`; (4) `S_KMS(β)` vs `S_ent(R_H)`.
 
-Running the script without flags only prints the plan and the fixed parameters. The numerical blocks run only with `--run`, after an explicit green light from the user.
+Running the script without flags only prints the plan and the fixed parameters. The numerical blocks run only with `--run`.
 
 ---
 
 ## 5. Status
 
-Run completed after the user's explicit green light (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL). GG1 and GG3–GG7 were not modified.
+Run completed (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL). GG1 and GG3–GG7 were not modified.
 
 ---
 
 ## 6. Results
 
-**Run:** `python3 G/GG/GG2_PARTIAL/k3_bridge_gg2_2d_horizon.py --run`, executed once after the user's explicit green light, exit code 0, script not modified. Fixed parameters as in section 3 (`t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `L = 20`).
+**Run:** `python3 G/GG/GG2_PARTIAL/k3_bridge_gg2_2d_horizon.py --run`, executed once, exit code 0, script not modified. Fixed parameters as in section 3 (`t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `L = 20`).
 
 **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PARTIAL).
 

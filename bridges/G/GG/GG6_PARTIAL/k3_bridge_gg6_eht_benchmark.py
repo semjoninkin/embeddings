@@ -33,7 +33,7 @@ is imported from GG1-GG5, GG7 or GG8.
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
 parameters. Numerical blocks execute only with the explicit --run flag, which
-must not be used before a green light from the user.
+must be invoked only when a numerical run is intended.
 """
 
 from __future__ import annotations
@@ -530,7 +530,7 @@ def describe_plan(cfg: GG6Config) -> str:
     L.append(f"  M87* beta_2: |beta_2| in {cfg.m87_beta2_abs}, angle in {cfg.m87_beta2_angle} deg")
     L.append(f"  Sgr A* beta_2: |beta_2| in {cfg.sgra_beta2_abs}, observed {cfg.sgra_beta2_angle_observed} deg, RM derotated {cfg.sgra_beta2_angle_derotated} deg")
     L.append(f"Planned outputs (only with --run): {cfg.log_name}, {cfg.fig_main_name}, {cfg.fig_rainbow_name}")
-    L.append("Calculations run ONLY when invoked with --run after explicit user approval.")
+    L.append("Calculations run ONLY when invoked with --run.")
     return "\n".join(L)
 
 
@@ -587,7 +587,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG6 skeleton (EHT benchmark, prepared, not run).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print the plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute the benchmark (only after a green light)")
+    group.add_argument("--run", action="store_true", help="execute the benchmark")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG6Config())

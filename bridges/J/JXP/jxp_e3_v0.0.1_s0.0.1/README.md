@@ -2,7 +2,7 @@
 
 Further horizon of the [`Bridge JXP`](../bridge_jxp_page.md) ladder: orbifold sector decomposition of `χ(K3) = 24`, the Yau–Zaslow series `1/η(τ)²⁴` and the `K3` elliptic genus, and the link to the product of two pillowcases and the Eskin–Okounkov `Γ₀(2)` quasi-modular forms. Zero fitting parameters.
 
-- **Status:** Stub / Not yet run. No series expansion or numerical calculation has been executed; `--run` is locked until an explicit user green light.
+- **Status:** Stub / Not yet run. No series expansion or numerical calculation has been executed; `--run` is locked.
 
 Dry check from the repository root:
 

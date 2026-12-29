@@ -3,7 +3,7 @@
 Bridge jxp_e4 (v0.0.1, s0.0.1, stub): Phase-Space Kummer Orbifold (T^2_real x T^2_BZ) / Z_2.
 
 Zero fitting parameters, B_ext = 0.
-Status: Stub / Not yet run. `--run` is locked until an explicit user green light.
+Status: Stub / Not yet run. `--run` is locked.
 """
 
 import argparse
@@ -72,12 +72,12 @@ def main() -> int:
     parser.add_argument(
         "--run",
         action="store_true",
-        help="Run numerical calculation (LOCKED until explicit user green light).",
+        help="Run numerical calculation (LOCKED).",
     )
     args = parser.parse_args()
     if args.run:
         raise NotImplementedError(
-            "Bridge jxp_e4 (v0.0.1, s0.0.1) numerical run is locked until explicit user green light."
+            "Bridge jxp_e4 (v0.0.1, s0.0.1) numerical run is locked."
         )
     return dry_check()
 

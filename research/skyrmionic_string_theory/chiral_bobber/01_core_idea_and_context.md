@@ -2,7 +2,7 @@
 
 ## Core idea
 The winding passes through the elbow. At that moment the viewpoint changes, and it seems as if there is infinity there. But this is not chaos — there is too much chaos, and that is why it seems like infinity. In fact, it is simply a view from the other side of the same winding: from one side one sees outflow, from the other — inflow, and both views are correct.
-## Context (for the authors)
+## Context (for this work)
 The idea arose in a night conversation about the geometry of the winding, the defect cone, skyrmions, and the critical line of the zeros of the Riemann zeta function.
 Related concepts: winding, Berry phase, defect cone (angle greater than 2π), modular inversion, critical line of zeta.
 

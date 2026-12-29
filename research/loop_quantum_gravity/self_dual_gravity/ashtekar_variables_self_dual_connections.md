@@ -2,7 +2,7 @@
 
 `[036] Ashtekar Variables and Self-Dual Connections`
 
-*The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on `[035]`) are kept as separate files in this folder, with Russian comments, printed strings and plot labels translated into English without altering the mathematics; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on `[035]`) are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
 Recorded from the call on December 20, 2026.
 The standard name is **Ashtekar variables** (also Ashtekar's variables). They are canonical variables, not varieties.
@@ -54,7 +54,7 @@ Related page: [K3 Surface](../../minimal_surfaces/k3/k3_surface.md)
 **Status: working hypothesis, awaiting verification.**
 The Python script [`hofstadter_butterfly.py`](./hofstadter_butterfly.py) computes the spectrum of the Harper operator on a square lattice for magnetic fluxes φ = p/q, with q from 1 to 50. For each such flux it builds a q × q Harper matrix and computes its energy eigenvalues over a grid of quasimomenta. The diagram of energy against flux is saved as `hofstadter_butterfly.png` with matplotlib.
 The levels at φ = 1/2, φ = 1/3 and φ = 2/5 are highlighted in orange as “masks”. The other spectral points are dark blue.
-The comments in the script, in Russian, describe three interpretations:
+The comments in the script describe three interpretations:
 1. The Harper operator is treated as a discrete analogue of a self-dual connection: the magnetic flux through a lattice cell enters the hopping phase, which acts as a discrete connection.
 2. The spectrum is treated as a data package: for each flux φ = p/q there is a set of energy eigenvalues.
 3. The highlighted levels represent “masks”: selected sections of the spectrum among the other fluxes.
@@ -138,8 +138,8 @@ The image was saved with a reduced colour palette so that the file stayed within
 Script with higher vertical resolution. The attached file was saved as `leech_harper_bridge_q60_vertical.py.txt`:
 [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py)
 ### Observation on the higher vertical resolution result
-During the call, the result with higher vertical resolution was described, in Russian, as follows: “Well, okay, I see that this is of course not a butterfly, here I agree with you, this pattern is more clearly visible, but now it does not look like a butterfly, whereas here it looks more like it. Unclear. Well, that is, it resembles some kind of...”
-In English: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; the part indicated as “here” looks more like it. The remark was left unfinished.
+During the call, the result with higher vertical resolution was described, as follows: “Well, okay, I see that this is of course not a butterfly, here I agree with you, this pattern is more clearly visible, but now it does not look like a butterfly, whereas here it looks more like it. Unclear. Well, that is, it resembles some kind of...”
+In summary: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; the part indicated as “here” looks more like it. The remark was left unfinished.
 The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py.txt` are attached in the subsection «Higher vertical resolution: q up to 60» above. The earlier versions remain on the page.
 The figure with higher vertical resolution is shown here again:
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)

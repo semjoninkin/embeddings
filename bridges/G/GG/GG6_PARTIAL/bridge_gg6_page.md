@@ -2,7 +2,7 @@
 
 **Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL: expected bare `\|β_2\|` magnitude gap).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static Schwarzschild analogue:** [[044] Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Rotating Kerr analogue:** [[044] Bridge GG5](../GG5_PARTIAL/bridge_gg5_page.md)<br>**3D defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis of the GG chain:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Script:** [k3_bridge_gg6_eht_benchmark.py](./k3_bridge_gg6_eht_benchmark.py) · **Run log:** [bridge_gg6_run.txt](./bridge_gg6_run.txt) · **Figures:** [bridge_gg6_eht.png](./bridge_gg6_eht.png) · [bridge_gg6_rainbow.png](./bridge_gg6_rainbow.png) · [README.md](./README.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
 
-**Numbering note:** at the user's request the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (this EHT benchmark) became `GG6`, the former `GG6` (3D bobber lattice) became `GG7`, and the former `GG7` (synthesis) became `GG8`.
+**Numbering note:** the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (this EHT benchmark) became `GG6`, the former `GG6` (3D bobber lattice) became `GG7`, and the former `GG7` (synthesis) became `GG8`.
 
 ---
 
@@ -94,7 +94,7 @@ EHT convention (M87* Paper VIII): `∠β_2 = 0°` is a radial EVPA pattern, `∠
 - **Magnitude gap:** the bare `\|β_2\| = 1` of the vacuum texture is expected to exceed the observed `\|β_2\|`, because EHT images include plasma Faraday scrambling and finite (`≈ 20 μas`) VLBI beam dilution that `GG5` does not model.
 - **Circularity definitions:** the `GG5` D-shape asymmetry, the axis ratio and the EHT fractional diameter spread are related but not identical measures; comparisons are made with the published axial-ratio and `≲ 10%` bounds.
 
-## 5. Results (single unedited run after the user's green light)
+## 5. Results (single unedited run)
 
 **Run:** `python3 G/GG/GG6_PARTIAL/k3_bridge_gg6_eht_benchmark.py --run`, executed once without edits; exit code `0`, empty stderr; script SHA-256 unchanged (`eacf9491…97f66`); [bridge_gg6_run.txt](./bridge_gg6_run.txt) identical to stdout. Inputs: GG4 and GG5 logs parsed, parsed-vs-fallback mismatches (`> 5e-06`): `0`. Full numbers: [bridge_gg6_run.txt](./bridge_gg6_run.txt).
 
