@@ -2,10 +2,9 @@
 # Base OS matches the local Debian 13 (trixie) host and mamba 2.10.0 toolchain.
 FROM mambaorg/micromamba:2.10.0-debian13-slim
 
-LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment)" \
+LABEL org.opencontainers.image.title="embeddings (environment)" \
       org.opencontainers.image.description="Reproducible CPU scientific environment (Python 3.12.16, mpmath/gmpy2, SageMath 10.10)" \
-      org.opencontainers.image.licenses="CC0-1.0" \
-      org.opencontainers.image.source="https://github.com/semjoninkin/embeddings"
+      org.opencontainers.image.licenses="CC0-1.0"
 
 ENV DEBIAN_FRONTEND=noninteractive \
     ENV_NAME="environment" \

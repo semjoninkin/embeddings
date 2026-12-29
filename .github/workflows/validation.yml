@@ -157,6 +157,7 @@ jobs:
           context: .
           file: bootstrap/environment/environment/Dockerfile
           tags: embeddings-env:ci
+          labels: org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
           load: true
           push: false
           provenance: false
@@ -195,7 +196,7 @@ jobs:
         if: github.event_name == 'push'
         run: |
           set -euo pipefail
-          image="ghcr.io/semjoninkin/embeddings"
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
           docker tag embeddings-env:ci "${image}:${GITHUB_SHA}"
           docker tag embeddings-env:ci "${image}:latest"
           docker push "${image}:${GITHUB_SHA}"
