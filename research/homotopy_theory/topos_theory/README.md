@@ -8,7 +8,7 @@ The note [`fully_faithful_embedding.md`](./fully_faithful_embedding.md) was move
 
 | File | Source (private `Notion` archive) | Description |
 | --- | --- | --- |
-| [`fully_faithful_embedding.md`](./fully_faithful_embedding.md) | `[004] Fully faithful embedding` (`3fd90e85`) | Literature review on fully faithful embeddings versus reification/realization (Shulman, the HoTT Book, Baez–Stay, Lawvere, dense functors, geometric embeddings), closely related to the Eskin–Okounkov pillowcase-cover framework. The concept of fully faithful embedding originates in Semjon Inkin’s 2021 notebook. |
+| [`fully_faithful_embedding.md`](./fully_faithful_embedding.md) | `[004] Fully faithful embedding` (`3fd90e85`) | Literature review on fully faithful embeddings versus reification/realization (Shulman, the HoTT Book, Baez–Stay, Lawvere, dense functors, geometric embeddings), closely related to the Eskin–Okounkov pillowcase-cover framework. The concept of fully faithful embedding originates in a 2021 notebook. |
 
 ## Related sections
 
