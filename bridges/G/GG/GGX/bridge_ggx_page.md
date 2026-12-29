@@ -1,6 +1,6 @@
-# [044] Bridge GGX: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb
+# Bridge GGX: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb
 
-**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**GitHub folder:** `G/GG/GGX/`
+**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**GitHub folder:** `G/GG/GGX/`
 
 ---
 

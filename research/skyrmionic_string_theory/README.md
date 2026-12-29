@@ -10,7 +10,7 @@ This folder (formerly named elbow) collects the research notes on the **elbow**,
 
 ## The two elbow pages
 
-The two legacy pages on the elbow from `[002] research`, `elbow` and `Elbow — winding and viewpoint`, are split into the thematic files `01`–`08`. These files, together with the explanation of how the two pages are related, now live in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
+The two pages on the elbow from “research”, `elbow` and `Elbow — winding and viewpoint`, are split into the thematic files `01`–`08`. These files, together with the explanation of how the two pages are related, now live in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
 
 - [`chiral_bobber/01_core_idea_and_context.md`](chiral_bobber/01_core_idea_and_context.md)
 - [`chiral_bobber/02_critique_and_literature.md`](chiral_bobber/02_critique_and_literature.md)
@@ -39,11 +39,11 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 | File | Source | Description |
 | --- | --- | --- |
-| [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | `[033] Skyrmionic M-theory — draft` + `[034] Skyrmionic M-theory analysis`, combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
+| [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | “Skyrmionic M-theory — draft” + “Skyrmionic M-theory analysis”, combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
 
 ## Subsections
 
-- [`chiral_bobber/`](./chiral_bobber/README.md) — the **elbow** (skyrmionic strings + chiral bobber): holds the thematic files `01`–`08` of the two legacy elbow pages, and [`chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md), a detailed analysis of Zhao–Yan–Dong (`arXiv:2607.04266`) on phase-factor-controlled ($\phi_0$) bobber–string interaction, bonding, hysteresis, and scope caveats.
+- [`chiral_bobber/`](./chiral_bobber/README.md) — the **elbow** (skyrmionic strings + chiral bobber): holds the thematic files `01`–`08` of the two elbow pages, and [`chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md), a detailed analysis of Zhao–Yan–Dong (`arXiv:2607.04266`) on phase-factor-controlled ($\phi_0$) bobber–string interaction, bonding, hysteresis, and scope caveats.
 - [`brane_structure/`](./brane_structure/README.md) — brane structure: how branes combine with one another. Currently holds [`brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md), the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory (minimal surfaces stretched between the branes, holonomy, Kan extensions and knot concordance, the testable step with the Jones polynomial of the figure-eight knot, Eskin–Okounkov and the pillowcase).
 
 ## Connection to Casson handles

@@ -1,8 +1,8 @@
 # Penrose Tessellation and Whitney Stratification
 
-`[008] Penrose Tessellation and Whitney Stratification` + `[009] Tiling`
+Penrose Tessellation and Whitney Stratification + Tiling
 
-## Part I — Penrose Tessellation and Whitney Stratification ([008])
+## Part I — Penrose Tessellation and Whitney Stratification
 
 ## Penrose Tessellation → Whitney Stratification
 ### Idea
@@ -32,7 +32,7 @@ Which force exactly is responsible for the energy of the lift — Yang–Mills, 
 
 Date: 2026-10-31
 
-## Part II — Tiling ([009])
+## Part II — Tiling
 
 ## Idea
 🌀 A non-periodic tiling inside the hopfion tubes may give rise to the fractional quantum Hall effect; with a periodic tiling this effect is absent.

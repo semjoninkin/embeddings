@@ -1,6 +1,6 @@
 # Flag Configurations
 
-`[035] Flag Configurations`
+Flag Configurations
 
 *The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage); the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
 
@@ -11,7 +11,7 @@ This is connected with the concept of negative temperature: in systems with spec
 Question: who said that absolute zero is an absolute quantity rather than an extrapolation?
 Negative temperature may be a mask for the existence of further levels that are not yet known.
 Idea: the hierarchy of flag configurations may be infinite rather than closed.
-Related page: [\[033\] Skyrmionic M-theory — draft](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
+Related page: [Skyrmionic M-theory — draft](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
 ## Working hypothesis: sequences of flag configurations, OEIS and Monstrous Moonshine
 **Status: working hypothesis, awaiting verification.**
 Each flag configuration is essentially a sequence, and all such sequences should be recorded on the OEIS website (The On-Line Encyclopedia of Integer Sequences).

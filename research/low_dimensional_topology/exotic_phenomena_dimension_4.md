@@ -1,6 +1,6 @@
 # Exotic phenomena in dimension 4
 
-`[025] Exotic Phenomena dimension 4`
+Exotic Phenomena dimension 4
 
 ## Starting context
 1. **Exotic spheres and 4D:** the first exotic Milnor spheres live in dimension 7 (Θ₇ ≅ ℤ/28ℤ); the existence of exotic 4-spheres is an open question (the smooth Poincaré conjecture in 4D is unsolved).
@@ -79,7 +79,7 @@
 ## Cross-References
 
 - [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces, reserved for future work on K3; K3 is the common denominator of this note (exotic ℝ⁴ from K3, symmetries of K3 and Co₀).
-- [`../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md`](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈ (`[026]`): the detailed numerical check summarized in the section “Result: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k” above.
+- [`../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md`](../minimal_surfaces/k3/k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈: the detailed numerical check summarized in the section “Result: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k” above.
 - [`../low_dimensional_topology/casson_handles/README.md`](casson_handles/README.md) — Casson handles and everything about handles.
 - [`../low_dimensional_topology/casson_handles/casson_tower_exotic_r4.md`](casson_handles/casson_tower_exotic_r4.md) — the Casson tower and exotic R⁴.
 - [`../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures; sections 10–11 cover the Whitney trick, slice knots and monodromy, and Gompf, exotic R⁴ and concordance.

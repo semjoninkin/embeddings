@@ -7,7 +7,7 @@ Parent folder: [`../`](../).
 No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_f3_page.md` — legacy page text
+- `bridge_f3_page.md` — page text
 - `bridge_f3_shimura_b24.png` — diagram
 - `bridge_f3_shimura_b24_run.txt` — run log
 - `k3_bridge_f3_shimura_b24.py` — script

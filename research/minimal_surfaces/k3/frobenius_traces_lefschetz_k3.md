@@ -1,16 +1,16 @@
 # Frobenius Traces and Lefschetz Formula on K3
 
-`[038] Frobenius Traces and Lefschetz Formula on K3`
+Frobenius Traces and Lefschetz Formula on K3
 
 *The embedded script and the attached console output are kept as separate files.*
 
 ## 1. Motivation
-This page moves beyond the toy model in «Experiment (d): Galois Representations Comparison» on [\[032\] K3 Surface Analysis](./k3_surface_analysis.md), where the Frobenius action was modeled by a hand-picked 22 × 22 diagonal matrix of 24th roots of unity (modulus 1 instead of Weil modulus p).
+This page moves beyond the toy model in «Experiment (d): Galois Representations Comparison» on [K3 Surface Analysis](./k3_surface_analysis.md), where the Frobenius action was modeled by a hand-picked 22 × 22 diagonal matrix of 24th roots of unity (modulus 1 instead of Weil modulus p).
 Here we compute the actual arithmetic Frobenius traces on the étale cohomology H²\_ét of the elliptic K3 surface
 ```
 y^2 = x^3 + (t^8 - 1) x + t^12
 ```
-over finite fields 𝔽\_p. These real Frobenius traces are the starting point for studying the Galois representation on H²\_ét, its local Euler factors, and the bridge to KMS states noted in section «4. Dark energy, KMS states and solitons» on [\[036\] Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md).
+over finite fields 𝔽\_p. These real Frobenius traces are the starting point for studying the Galois representation on H²\_ét, its local Euler factors, and the bridge to KMS states noted in section «4. Dark energy, KMS states and solitons» on [Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md).
 ## 2. Two Theorems of Lefschetz
 Two distinct theorems of Lefschetz enter this calculation:
 - **Grothendieck–Lefschetz Trace Formula** (the formula used directly in the script). For a smooth projective variety X over 𝔽\_p, the number of 𝔽\_p-points equals the alternating sum of Frobenius traces on étale cohomology. For a K3 surface, with Betti numbers \[1, 0, 22, 0, 1\], this gives:
@@ -79,10 +79,10 @@ Console output `k3_frobenius_traces_output.txt`:
 
 ## Cross-References
 
-- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis (`[032]`), whose experiment (d) used the model Frobenius action replaced here by the computed traces.
-- [`./k3_surface.md`](./k3_surface.md) — K3 surface (`[030]`), including the p-adic arithmetic of K3: supersingularity and the Tate conjecture.
-- [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈ (`[026]`).
+- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis, whose experiment (d) used the model Frobenius action replaced here by the computed traces.
+- [`./k3_surface.md`](./k3_surface.md) — K3 surface, including the p-adic arithmetic of K3: supersingularity and the Tate conjecture.
+- [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈.
 - [`./README.md`](./README.md) — K3 surfaces.
 - [`../../group_theory/galois_representations/README.md`](../../group_theory/galois_representations/README.md) — Galois representations.
 - [`../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system.
-- [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4 (`[025]`), including the braid tower.
+- [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4, including the braid tower.

@@ -1,4 +1,4 @@
-# [044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking
+# Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking
 
 Status: hypothesis, not run, no scripts.<br>Format: clean Unicode, no LaTeX.<br>Cross-references: [Bridge I3: 2D Multi-Defect Configuration — KMS Dynamics](../I3/bridge_i3_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md) · [Bridge I](../bridge_i_page.md) · [Bridge I4 (reserved)](../I4/bridge_i4_page.md)
 

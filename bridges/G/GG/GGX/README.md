@@ -2,7 +2,7 @@
 
 Sub-branch of [`Bridge GG`](../README.md) that groups the 3D bobber-lattice experiments.
 
-- **Bridge page:** [\[044\] Bridge GGX: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb](bridge_ggx_page.md)
+- **Bridge page:** [Bridge GGX: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb](bridge_ggx_page.md)
 - **Thesis page:** [`bridge_ggx_page.md`](bridge_ggx_page.md)
 - **Parent:** [`../`](../README.md) (Bridge GG hub) · [`../bridge_gg_page.md`](../bridge_gg_page.md)
 

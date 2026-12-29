@@ -17,7 +17,7 @@ Working research notes on **Casson handles** and everything about handles: the b
 
 Each source page is kept as a single file. The text is complete: no paragraph, list item, quotation, equation, or note has been omitted or shortened.
 
-The two elbow pages of `[002] research` also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already included in [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) and are not duplicated here.
+The two elbow pages of “research” also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already included in [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) and are not duplicated here.
 
 ## Skyrmions
 
@@ -33,9 +33,9 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 
 ## Related pages (migrated)
 
-- Other legacy pages explicitly mentioning `Semantic Tension`, now transferred together as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
-  - `[018] Virtual Reflection` — conspectus (2 mentions)
-  - `[019] Virtual Reflection` — conspectus v2 (2 mentions)
+- Other pages explicitly mentioning `Semantic Tension`, now transferred together as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
+  - “Virtual Reflection” — conspectus (2 mentions)
+  - “Virtual Reflection” — conspectus v2 (2 mentions)
 
 ## KMS states
 
@@ -43,9 +43,9 @@ The page “KMS states and p-adic structures” has been moved to [`../kms_state
 
 ## Virtual reflections and perfectoid spaces
 
-- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The legacy conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
+- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The two Virtual Reflection conspectus pages listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
 - [`../README.md`](../../number_theory/perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
 
 ## Low-dimensional topology
 
-Exotic phenomena in dimension 4 (exotic ℝ⁴, slice and ribbon knots, braid groups, the Jones polynomial and Chern–Simons theory) are collected in [`../../low_dimensional_topology/`](../README.md): see [exotic phenomena in dimension 4](../exotic_phenomena_dimension_4.md) (`[025]`), connected with the Casson tower and exotic R⁴ in [`casson_tower_exotic_r4.md`](./casson_tower_exotic_r4.md).
+Exotic phenomena in dimension 4 (exotic ℝ⁴, slice and ribbon knots, braid groups, the Jones polynomial and Chern–Simons theory) are collected in [`../../low_dimensional_topology/`](../README.md): see [exotic phenomena in dimension 4](../exotic_phenomena_dimension_4.md), connected with the Casson tower and exotic R⁴ in [`casson_tower_exotic_r4.md`](./casson_tower_exotic_r4.md).

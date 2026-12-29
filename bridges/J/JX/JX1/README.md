@@ -9,7 +9,7 @@ Parent folder: [`../`](../).
 No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_jx1_page.md` — legacy page text
+- `bridge_jx1_page.md` — page text
 - `bridge_jx1_rainbow.png` — diagram
 - `bridge_jx1_real_graphene.png` — diagram
 - `bridge_jx1_real_graphene_run.txt` — run log

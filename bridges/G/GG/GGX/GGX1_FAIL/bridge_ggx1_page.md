@@ -1,8 +1,8 @@
-# [044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State
+# Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State
 
 **Location note:** this folder is `Bridge GGX1` (formerly `G/GG/GG7_FAIL/`), inside the [`GGX/`](../README.md) sub-branch. The `FAIL` flag is kept. The original run (commit `9e81e09`) is preserved: the Python script, run log, and PNG figures are byte-identical; only relative Markdown links were adjusted for the new depth.
 
-**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`, `bfs_vs_dist_edge_mismatch = 6`; the other three Block 1 gates pass). Block 2 PASS; Blocks 3–4 show numerical signals but are not accepted as evidence because the geometry gate failed; Block 4b DIAGNOSTIC (4 of 24 lattice rows inside an EHT `|β_2|` band). See Section 6.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Empirical input:** [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
+**Status:** Completed — run once, unedited (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`, `bfs_vs_dist_edge_mismatch = 6`; the other three Block 1 gates pass). Block 2 PASS; Blocks 3–4 show numerical signals but are not accepted as evidence because the geometry gate failed; Block 4b DIAGNOSTIC (4 of 24 lattice rows inside an EHT `|β_2|` band). See Section 6.<br>**Format:** Clean Unicode math, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)<br>**Predecessor:** [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Empirical input:** [Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md) (completed, commit `99a971b`; run log [bridge_gg6_run.txt](../../GG6_PARTIAL/bridge_gg6_run.txt))<br>**Skeleton script:** [k3_bridge_gg7_bobber_lattice_3d.py](./k3_bridge_gg7_bobber_lattice_3d.py) · [README.md](./README.md)
 
 ---
 
@@ -237,12 +237,12 @@ The `{7, 3, 3}` builder now produces a 53-vertex lattice with uniform edges, deg
 
 ## 5. Related Pages (Cross-References)
 
-- [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)
-- [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)
-- [[044] Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md)
-- [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../../GG8/bridge_gg8_page.md)
-- [[044] Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../../G3/bridge_g3_page.md)
-- [[044] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../../G2/bridge_g2_page.md)
-- [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../../F/F2/bridge_f2_page.md)
-- [[044] Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../../../I/bridge_i_page.md)
+- [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../bridge_gg_page.md)
+- [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../../GG1_PARTIAL/bridge_gg1_page.md)
+- [Bridge GG6: Empirical Benchmark Against Published EHT Data (M87* and Sgr A*)](../../GG6_PARTIAL/bridge_gg6_page.md)
+- [Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../../GG8/bridge_gg8_page.md)
+- [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../../G3/bridge_g3_page.md)
+- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../../G2/bridge_g2_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../../F/F2/bridge_f2_page.md)
+- [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../../../I/bridge_i_page.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../../bootstrap/seed/seed.md)

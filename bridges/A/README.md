@@ -1,6 +1,6 @@
 # A/ — Bridge A: Borcherds Products and Kudla-Millson Theta on K3
 
-Bridge page: [\[044\] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](bridge_a_page.md)
+Bridge page: [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](bridge_a_page.md)
 
 The Bridge A page combines three directions (Direction 1–3), all with the status Verified, zero free parameters:
 
@@ -19,4 +19,4 @@ The scripts were copied unchanged from the source files on disk (these are the s
 - `k3_categorical_commutativity.py` — script
 - `k3_categorical_diagram.png` — diagram
 - `k3_frobenius_vodd_high.py` — script
-- `bridge_a_page.md` — exported legacy page text (hypothesis and results).
+- `bridge_a_page.md` — page text (hypothesis and results).

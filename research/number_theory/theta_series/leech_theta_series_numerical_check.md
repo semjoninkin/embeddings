@@ -1,8 +1,8 @@
 # Leech theta series: numerical check
 
-`[024] Leech theta series: numerical check`
+Leech theta series: numerical check
 
-*The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)” (`[023]`).*
+*The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”.*
 
 ## Context
 A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (separate from the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”, devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).

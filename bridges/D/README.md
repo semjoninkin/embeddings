@@ -1,10 +1,10 @@
 # D/ — Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones
 
 Bridge pages:
-- [\[044\] Bridge D (hub)](bridge_d_page.md) — all three tests completed
-- [\[044\] Bridge D1: Cylinder Edge Test](D1/bridge_d1_page.md)
-- [\[044\] Bridge D2: Edge Entropy vs SL(2, Z) KMS](D2/bridge_d2_page.md)
-- [\[044\] Bridge D3: Lee-Haldane Entanglement Spectrum](D3/bridge_d3_page.md)
+- [Bridge D (hub)](bridge_d_page.md) — all three tests completed
+- [Bridge D1: Cylinder Edge Test](D1/bridge_d1_page.md)
+- [Bridge D2: Edge Entropy vs SL(2, Z) KMS](D2/bridge_d2_page.md)
+- [Bridge D3: Lee-Haldane Entanglement Spectrum](D3/bridge_d3_page.md)
 
 Results (zero free parameters):
 - **D1** (`k3_bridge_d_cylinder_edge.py`, Experiment 13): open Hofstadter cylinder, Φ = 1/4 and 1/8; edge chirality ±1 = |C₀| (exact bulk–edge correspondence); IR SL(2, ℤ) S-duality of the chiral edge down to ~10⁻¹⁵.
@@ -15,7 +15,7 @@ Results (zero free parameters):
 The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_d_page.md` — legacy page text
+- `bridge_d_page.md` — page text
 
 ## Subfolders
 

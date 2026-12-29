@@ -1,6 +1,6 @@
 # Plebanski Complex and Self-Dual Gravity
 
-`[037] Plebanski Complex and Self-Dual Gravity`
+Plebanski Complex and Self-Dual Gravity
 
 *The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
@@ -21,8 +21,8 @@ In bosonic string theory, the full space has 26 dimensions. After the light-cone
 K3 takes 22, because 2 dimensions go into the elliptic fibration: the Kähler class and the holomorphic volume form.
 The ladder is 26 → 24 → 22, with a step of two at each stage.
 ## 5. Open Questions
-- Where is the Plebański complex on the page [\[030\] K3 Surface](../../minimal_surfaces/k3/k3_surface.md)?
-- Where are the Ashtekar variables? See the page [\[036\] Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md).
+- Where is the Plebański complex on the page [K3 Surface](../../minimal_surfaces/k3/k3_surface.md)?
+- Where are the Ashtekar variables? See the page [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md).
 - Does the idea of sections of a connection survive when one passes from K3 to a full four-dimensional Calabi–Yau manifold?
 ## 6. Elliptic Fibration Numerical Probe
 **Note: this result is a model calculation, and this work did not consider it satisfactory. The splitting looks like an artifact of the parametrization, not like the physics of sections.**

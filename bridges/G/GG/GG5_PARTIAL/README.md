@@ -2,7 +2,7 @@
 
 **Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS).
 
-**Bridge page:** [[044] Bridge GG5](bridge_gg5_page.md)
+**Bridge page:** [Bridge GG5](bridge_gg5_page.md)
 
 ## Files
 

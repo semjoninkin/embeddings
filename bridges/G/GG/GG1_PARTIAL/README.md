@@ -1,6 +1,6 @@
 # Bridge GG1 — 3D Chiral Bobber in {7, 3, 3} Honeycomb (2D Vortex Projection and Multi-Defect Non-Abelian Monodromy)
 
-- **Bridge page:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](bridge_gg1_page.md)
+- **Bridge page:** [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](bridge_gg1_page.md)
 - **Parent:** [Bridge GG](../bridge_gg_page.md)
 - **Status:** Run completed (exit code 0). Verdict: **partial / null**. The single-bobber Bloch point and the 2D projection control pass, but the `{7, 3, 3}` patch was not built correctly (only 5 vertices, 2 edges, 1 face), the 3-defect configuration was not computed, and the holonomy commutator is at round-off level (≈ 10⁻¹⁶) for 1 and 2 defects — **Abelian / null**. Results in [`bridge_gg1_run.txt`](./bridge_gg1_run.txt).
 - **Reference:** Zhao–Yan–Dong, `arXiv:2607.04266` (chiral bobber).

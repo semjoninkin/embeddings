@@ -2,7 +2,7 @@
 
 **Status:** Completed — run once, unedited (exit code 0, empty stderr). **Overall verdict: PARTIAL** — Block 1 PASS, Block 2 PASS, Block 3 PARTIAL (expected bare `\|β_2\|` magnitude gap).
 
-**Bridge page:** [[044] Bridge GG6](bridge_gg6_page.md)
+**Bridge page:** [Bridge GG6](bridge_gg6_page.md)
 
 **Numbering note:** formerly `GG8`; renumbered to `GG6` so that the EHT benchmark follows the Kerr analogue `GG5`.
 

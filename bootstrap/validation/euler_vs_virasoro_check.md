@@ -1,6 +1,6 @@
 # Second check: Euler versus Virasoro
 
-`[028] Second check: Euler versus Virasoro`
+Second check: Euler versus Virasoro
 
 ## Starting context
 

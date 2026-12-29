@@ -1,10 +1,10 @@
 # E/ — Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry
 
 Bridge pages:
-- [\[044\] Bridge E (hub)](bridge_e_page.md)
-- [\[044\] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder](E1/bridge_e1_page.md)
-- [\[044\] Bridge E2: Right-Edge Majorana Mode](E2/bridge_e2_page.md)
-- [\[044\] Bridge E3 (E1 + E2): Majorana Braiding](E3/bridge_e3_page.md)
+- [Bridge E (hub)](bridge_e_page.md)
+- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder](E1/bridge_e1_page.md)
+- [Bridge E2: Right-Edge Majorana Mode](E2/bridge_e2_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding](E3/bridge_e3_page.md)
 
 Results (zero free parameters):
 - **E1** (Experiment 16): class D, Δ = 1, Φ = 1/4, μ = −1.85 — spectral ℤ₂ Pfaffian ν_1D(0) = ν_1D(π) = −1 (topological), zero modes E₀ ≈ 10⁻¹⁵; the Δ = 0 control is trivial (+1).
@@ -15,7 +15,7 @@ Results (zero free parameters):
 The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_e_page.md` — legacy page text
+- `bridge_e_page.md` — page text
 
 ## Subfolders
 

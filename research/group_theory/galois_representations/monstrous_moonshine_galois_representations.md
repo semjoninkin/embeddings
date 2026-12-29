@@ -1,10 +1,10 @@
-# [040] Monstrous Moonshine to Galois Representations
+# Monstrous Moonshine to Galois Representations
 
 *The embedded script is kept as a separate file in this folder: [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py). The full 282-line script (including `main()` and Part B `j`-invariant / theta-series calculations) replaces the truncated 66-line excerpt.*
 
 **Status: working hypothesis, awaiting verification (next experimental line, continuing from Experiments 1–4).**
 ## 1. Purpose and Context
-This page continues the investigation from [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md) on the elliptic K3 surface
+This page continues the investigation from [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md) on the elliptic K3 surface
 $$y^2 = x^3 + (t^8 - 1)x + t^{12}$$
 with order-8 non-symplectic automorphism $\sigma: (t, x, y) \mapsto (\zeta_8 t, -x, i y)$ ($\sigma^*(\omega) = \zeta_8^3 \omega$) and bad reduction only at $p = 2, 3, 31$.
 Experiments 1–4 established four verified facts:
@@ -50,7 +50,7 @@ The script `k3_moonshine_galois_modularity.py` computed exact `Tr(σ^k ∘ Frob_
 [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py)
 ## 4. Related Pages
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../bootstrap/seed/seed.md) — Root for Bridges, continuation page (careful working hypothesis: Harper–Hofstadter Chern flat bands, FQH $\nu = 1/4$ modular data, and KMS thermodynamics)
-- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md)
-- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
-- [\[032\] K3 Surface Analysis](../../minimal_surfaces/k3/k3_surface_analysis.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
+- [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../kms_states/shimura_braid_groups_kms_states.md)
+- [Frobenius Traces and Lefschetz Formula on K3](../../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
+- [K3 Surface Analysis](../../minimal_surfaces/k3/k3_surface_analysis.md)
+- [Ashtekar Variables and Self-Dual Connections](../../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)

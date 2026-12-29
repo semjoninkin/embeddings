@@ -9,5 +9,5 @@ No calculations were rerun during the transfer.
 ## Files
 - `bridge_f1_jacobi_theta.png` — diagram
 - `bridge_f1_jacobi_theta_run.txt` — run log
-- `bridge_f1_page.md` — legacy page text
+- `bridge_f1_page.md` — page text
 - `k3_bridge_f1_jacobi_theta.py` — script

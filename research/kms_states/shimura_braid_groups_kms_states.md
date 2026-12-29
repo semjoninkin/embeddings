@@ -1,6 +1,6 @@
-# [039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
+# Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
 
-*The four embedded scripts are kept as separate files in this folder. The four linked scripts are the full versions, replacing the truncated excerpts embedded in the legacy page.*
+*The four embedded scripts are kept as separate files in this folder. The four linked scripts are the full versions, replacing the truncated excerpts embedded in the page.*
 
 **Status: working hypothesis, awaiting verification.**
 ## 1. Core Working Hypothesis
@@ -19,7 +19,7 @@ Replacing the informal summer note "braid cobordism" with **braid groups**, the 
 ## 2. Planned Verification Scripts
 1. **Twisted Frobenius traces under the order-8 automorphism.** For primes `p ≡ 1 (mod 8)` (where `ζ₈, i ∈ 𝔽_p`), compute the Lefschetz trace `Tr(σ^k ∘ Frob_p | H²_ét)` of the symmetry `σ: (t, x, y) ↦ (ζ₈ t, −x, i y)` to decompose the 20-dimensional complement `T₂₀` into character eigenspaces and isolate the transcendental motive.
 2. **Geometry of the 24 branch points and** `B₂₄` **monodromy.** Compute the 24 roots of `D(t) = 31 t²⁴ − 12 t¹⁶ + 12 t⁸ − 4` in `ℂ`, verify their 8-fold symmetry, and track the monodromy matrices around the singular fibers.
-3. **Partial Hasse–Weil zeta / L-function and KMS critical temperature.** Use the real Frobenius traces `Tr(Frob_p | H²_ét)` (from [\[038\] Frobenius Traces and Lefschetz Formula on K3](../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)) to build partial local Euler factors and check the abscissa of convergence (candidate critical inverse temperature `β_c` for a Bost–Connes-type KMS phase transition).
+3. **Partial Hasse–Weil zeta / L-function and KMS critical temperature.** Use the real Frobenius traces `Tr(Frob_p | H²_ét)` (from [Frobenius Traces and Lefschetz Formula on K3](../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)) to build partial local Euler factors and check the abscissa of convergence (candidate critical inverse temperature `β_c` for a Bost–Connes-type KMS phase transition).
 ## 3. Experiment 1: Twisted Frobenius Traces Under ℤ/8ℤ — Positive Result
 **Status: completed (real arithmetic calculation, not a toy model).**
 The script `k3_twisted_frobenius_z8.py` computed the twisted Lefschetz traces `Tr(σ^k ∘ Frob_p | H²_ét)` for the order-8 automorphism `σ: (t, x, y) ↦ (ζ₈ t, −x, i y)` across all 8 primes `p ≡ 1 (mod 8)` up to 200 (`p = 17, 41, 73, 89, 97, 113, 137, 193`), and decomposed `H²_ét` into the rational character blocks of `ℤ/8ℤ`: `V_0` (trivial), `V_4` (sign), `V_{2,6} = V_2 ⊕ V_6` (order 4), and `V_{odd} = V_1 ⊕ V_3 ⊕ V_5 ⊕ V_7` (faithful order-8 characters).
@@ -81,7 +81,7 @@ The script `k3_thom_picard_gram.py` verified Working Hypothesis 4 using exact ra
 ### Script Source Code (`k3_thom_picard_gram.py`)
 [`k3_thom_picard_gram.py`](./k3_thom_picard_gram.py)
 ## 7. Related Pages
-- [Monstrous Moonshine to Galois Representations](../group_theory/galois_representations/monstrous_moonshine_galois_representations.md) — continuation page (Working Hypothesis 5: Borcherds products, Kudla–Millson modular forms, and weight-3 modularity of $V_{\text{odd}}$) — `[040]`.
-- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
-- [\[032\] K3 Surface Analysis](../minimal_surfaces/k3/k3_surface_analysis.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
+- [Monstrous Moonshine to Galois Representations](../group_theory/galois_representations/monstrous_moonshine_galois_representations.md) — continuation page (Working Hypothesis 5: Borcherds products, Kudla–Millson modular forms, and weight-3 modularity of $V_{\text{odd}}$).
+- [Frobenius Traces and Lefschetz Formula on K3](../minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
+- [K3 Surface Analysis](../minimal_surfaces/k3/k3_surface_analysis.md)
+- [Ashtekar Variables and Self-Dual Connections](../loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)

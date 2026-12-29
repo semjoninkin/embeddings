@@ -7,8 +7,8 @@ Parent folder: [`../`](../).
 No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_d3_analysis_page.md` — legacy page text
+- `bridge_d3_analysis_page.md` — page text
 - `bridge_d3_li_haldane_es.png` — diagram
 - `bridge_d3_li_haldane_es_run.txt` — run log
-- `bridge_d3_page.md` — legacy page text
+- `bridge_d3_page.md` — page text
 - `k3_bridge_d3_li_haldane_es.py` — script

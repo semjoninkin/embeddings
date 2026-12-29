@@ -1,11 +1,11 @@
 # I/ — Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics
 
 Bridge pages:
-- [\[044\] Bridge I (hub)](bridge_i_page.md)
-- [\[044\] Bridge I1: Berry Braiding and Direct Level-4 KMS Test](I1/bridge_i1_page.md)
-- [\[044\] Bridge I2: 2D Lattice of Defects](I2/bridge_i2_page.md)
-- [\[044\] Bridge I3: KMS Dynamics](I3/bridge_i3_page.md)
-- [\[044\] Bridge I4: Landau Levels from Vacuum Symmetry Breaking](I4/bridge_i4_page.md)
+- [Bridge I (hub)](bridge_i_page.md)
+- [Bridge I1: Berry Braiding and Direct Level-4 KMS Test](I1/bridge_i1_page.md)
+- [Bridge I2: 2D Lattice of Defects](I2/bridge_i2_page.md)
+- [Bridge I3: KMS Dynamics](I3/bridge_i3_page.md)
+- [Bridge I4: Landau Levels from Vacuum Symmetry Breaking](I4/bridge_i4_page.md)
 
 Results (zero free parameters):
 - **I1**: 4 unit defects in 2D give non-Abelian rank-2 Wilczek–Zee Berry matrices (‖[U₁, U₂]‖_F = 1.414214); at ν = 1/4 — exact 4-fold U(1)₄ degeneracy (d_gs = 4), W₁W₂ = (−i)W₂W₁.
@@ -19,7 +19,7 @@ Dependencies within the folder: I2 imports I1; I3 imports I1 and I2; I4 imports 
 The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_i_page.md` — legacy page text
+- `bridge_i_page.md` — page text
 
 ## Subfolders
 

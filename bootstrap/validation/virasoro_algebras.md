@@ -1,6 +1,6 @@
 # Virasoro algebras
 
-`[022] Virasoro algebras`
+Virasoro algebras
 
 ## The central charge c as a topological charge
 

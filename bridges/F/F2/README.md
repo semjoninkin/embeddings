@@ -9,5 +9,5 @@ No calculations were rerun during the transfer.
 ## Files
 - `bridge_f2_odd_sector.png` — diagram
 - `bridge_f2_odd_sector_run.txt` — run log
-- `bridge_f2_page.md` — legacy page text
+- `bridge_f2_page.md` — page text
 - `k3_bridge_f2_odd_sector.py` — script

@@ -9,5 +9,5 @@ No calculations were rerun during the transfer.
 ## Files
 - `bridge_d2_edge_entropy_kms.png` — diagram
 - `bridge_d2_edge_entropy_kms_run.txt` — run log
-- `bridge_d2_page.md` — legacy page text
+- `bridge_d2_page.md` — page text
 - `k3_bridge_d2_edge_entropy_kms.py` — script

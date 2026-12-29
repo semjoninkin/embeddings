@@ -1,8 +1,8 @@
 # JXZ_FAIL/ — Bridge JXZ [Failed]: Coupling Realistic Magic-Angle Graphene (JX1) with the Riemann Zeta Function
 
 Bridge pages:
-- [\[044\] Bridge JXZ \[Failed\] (hypothesis)](bridge_jxz_page.md)
-- [\[044\] Bridge JXZ1 \[Failed\]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests](JXZ1_FAIL/bridge_jxz1_page.md)
+- [Bridge JXZ \[Failed\] (hypothesis)](bridge_jxz_page.md)
+- [Bridge JXZ1 \[Failed\]: Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests](JXZ1_FAIL/bridge_jxz1_page.md)
 
 **Status: [Failed]** — the connection of realistic magic-angle graphene (JX1) with the zeros of the Riemann zeta function is not confirmed.
 
@@ -17,7 +17,7 @@ Dependencies: JXZ1 imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx
 The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_jxz_page.md` — legacy page text
+- `bridge_jxz_page.md` — page text
 
 ## Subfolders
 

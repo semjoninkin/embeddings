@@ -9,5 +9,5 @@ No calculations were rerun during the transfer.
 ## Files
 - `bridge_g2_edge_theta3.png` — diagram
 - `bridge_g2_edge_theta3_run.txt` — run log
-- `bridge_g2_page.md` — legacy page text
+- `bridge_g2_page.md` — page text
 - `k3_bridge_g2_edge_theta3.py` — script

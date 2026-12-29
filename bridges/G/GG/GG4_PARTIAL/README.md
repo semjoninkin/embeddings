@@ -2,7 +2,7 @@
 
 **Status:** Run completed (exit code 0, single run, script unchanged; later a plotting-only fix of rainbow panel (1) was made and the script was rerun once, with the log unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS).
 
-**Bridge page:** [[044] Bridge GG4](bridge_gg4_page.md)
+**Bridge page:** [Bridge GG4](bridge_gg4_page.md)
 
 ## Files
 

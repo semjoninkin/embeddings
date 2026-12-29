@@ -1,6 +1,6 @@
-# [044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange
+# Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange
 
-> <b>Status: Completed — Experiment 18 (Bridge E3 = E1 + E2, Zero Free Parameters: </b><b><code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code></b><b>)</b><br />Adiabatic braiding of the Left Majorana zero mode <code>γ_L</code> ([[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)) and the Right Majorana zero mode <code>γ_R</code> ([[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)) across the gapped Class D Harper–Hofstadter bulk via the canonical 3-step T-junction domain-wall exchange (<code>D_x = +Δ, D_y = +i Δ</code>).
+> <b>Status: Completed — Experiment 18 (Bridge E3 = E1 + E2, Zero Free Parameters: </b><b><code>Φ = 1/4, μ = −1.85, t_x = t_y = Δ = 1</code></b><b>)</b><br />Adiabatic braiding of the Left Majorana zero mode <code>γ_L</code> ([Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)) and the Right Majorana zero mode <code>γ_R</code> ([Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)) across the gapped Class D Harper–Hofstadter bulk via the canonical 3-step T-junction domain-wall exchange (<code>D_x = +Δ, D_y = +i Δ</code>).
 
 ---
 
@@ -39,13 +39,13 @@ Full source code: [`k3_bridge_e3_majorana_braiding.py`](./k3_bridge_e3_majorana_
 
 ## 5. Related Pages
 
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
-- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
-- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)
-- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](../E1/bridge_e1_analysis_page.md)
-- [[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)
-- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../E2/bridge_e2_analysis_page.md)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../../F/bridge_f_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
+- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](../E1/bridge_e1_page.md)
+- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](../E1/bridge_e1_analysis_page.md)
+- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)
+- [Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../E2/bridge_e2_analysis_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
 
-- [\[044\] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](bridge_e3_analysis_page.md)

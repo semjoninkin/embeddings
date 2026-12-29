@@ -1,6 +1,6 @@
-# [044] Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis
+# Bridge JXY: [Pre-Zeta] From Magic-Angle Graphene to Topological Insulators and QAHE — Hypothesis
 
-Status: the hypothesis was confirmed in the experiment [Bridge JXY1: Topological Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG (B\_ext = 0)](JXY1/bridge_jxy1_page.md) (<code>B_ext = 0</code>, zero fitting).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [[044] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](../JX/JX1/bridge_jx1_page.md) · [[044] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](../JX/bridge_jx_page.md) · [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](../J1/bridge_j1_page.md) · [[044] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](../bridge_j_page.md) · [[044] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../../I/I4/bridge_i4_analysis_page.md) · [Bridge G3](../../G/G3/bridge_g3_page.md)
+Status: the hypothesis was confirmed in the experiment [Bridge JXY1: Topological Insulator and Integer Quantum Anomalous Hall Effect in Realistic TBG (B\_ext = 0)](JXY1/bridge_jxy1_page.md) (<code>B_ext = 0</code>, zero fitting).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](../JX/JX1/bridge_jx1_page.md) · [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](../JX/bridge_jx_page.md) · [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](../J1/bridge_j1_page.md) · [Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](../bridge_j_page.md) · [Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../../I/I4/bridge_i4_analysis_page.md) · [Bridge G3](../../G/G3/bridge_g3_page.md)
 
 ---
 
@@ -27,4 +27,4 @@ Hypothesis of <code>Bridge JXY</code>: using the whole model already built, with
   - Wilson loop / Wannier charge center flow (<code>36×36</code>): <code>W_WCC(E_−) = +1.000000</code>, <code>W_WCC(E_+) = −1.000000</code>, sum <code>0.000000</code> ⇒ strictly <code>|C| = 1</code> chiral edge mode.
   - Physical caveat: the quantized net QAHE (<code>σ_xy = ±e²/h</code>) is realized under spontaneous valley-spin polarization (odd fillings <code>ν = +3, +1</code>, as in Sharpe et al. Science 2019 and Serlin et al. Science 2020); with equal population of both valleys <code>K</code> and <code>K'</code>, the system is a valley Hall insulator (<code>C(K) + C(K') = 0</code>).
 
-- [[044] Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](JXY1/bridge_jxy1_page.md)
+- [Bridge JXY1: [Pre-Zeta] Topological Insulator and Integer QAHE in Realistic TBG (B_ext = 0)](JXY1/bridge_jxy1_page.md)

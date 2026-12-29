@@ -2,7 +2,7 @@
 
 **Status:** Stub / reserved, not run yet. No scripts or calculations exist.
 
-**Bridge page:** [[044] Bridge GG8](bridge_gg8_page.md)
+**Bridge page:** [Bridge GG8](bridge_gg8_page.md)
 
 ## Files
 

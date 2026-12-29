@@ -1,6 +1,6 @@
-# [044] Bridge H: Jacobi Identities and Theta Functions
+# Bridge H: Jacobi Identities and Theta Functions
 
-Status: Reference page (Reference section — not a bridge).<br>Format: Clean Unicode math, no LaTeX.<br>Related: [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md) · [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md) · [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+Status: Reference page (Reference section — not a bridge).<br>Format: Clean Unicode math, no LaTeX.<br>Related: [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md) · [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md) · [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
 
 ---
 
@@ -33,8 +33,8 @@ That is, the numerator of the vacuum character <code>χ₀(τ) = Θ_{⟨v⟩}(q)
 ## 3. The role of <code>ϑ₁</code>: point topological defects, Majorana quasiparticles, and K3
 
 - Point topological defects on the torus: any quasi-periodic wave function on the torus that is required to vanish at a defect point <code>z = z₀</code> with a vortex phase winding of <code>2π</code> is built from <code>ϑ₁(z − z₀ | τ)</code>. In the fractional quantum Hall effect on the torus, the flat factor <code>∏_{i < j} (z_i − z_j)</code> is replaced by <code>∏_{i < j} ϑ₁(z_i − z_j | τ)</code> — each zero of <code>ϑ₁</code> defines a localized defect / quasiparticle.
-- Majorana zero modes in the Ramond–Ramond sector (<code>R–R</code>): for a free fermion with periodic boundary conditions along both cycles of the torus, <code>Tr_R((−1)^F q^{L₀ − c/24}) = ϑ₁(0 | τ) / η(τ) = 0</code>. The vanishing at <code>z = 0</code> is caused precisely by the Majorana zero mode (<code>E = 0</code>, as in [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E/E3/bridge_e3_page.md)): the paired states <code>+1</code> and <code>−1</code> cancel until a defect/twist <code>z ≠ 0</code> or a derivative with respect to <code>z</code> is added.
-- K3 surfaces ([[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)): for K3, it is precisely <code>ϑ₁(z | τ)</code> that enters the basic weak Jacobi form <code>ϕ_{−2,1}(τ, z) = −ϑ₁(z | τ)² / η(τ)⁶</code> (the generator of the elliptic genus of K3 and of the Borcherds denominator), where the zeros of <code>ϑ₁</code> define the divisors of special cycles.
+- Majorana zero modes in the Ramond–Ramond sector (<code>R–R</code>): for a free fermion with periodic boundary conditions along both cycles of the torus, <code>Tr_R((−1)^F q^{L₀ − c/24}) = ϑ₁(0 | τ) / η(τ) = 0</code>. The vanishing at <code>z = 0</code> is caused precisely by the Majorana zero mode (<code>E = 0</code>, as in [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E/E3/bridge_e3_page.md)): the paired states <code>+1</code> and <code>−1</code> cancel until a defect/twist <code>z ≠ 0</code> or a derivative with respect to <code>z</code> is added.
+- K3 surfaces ([Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)): for K3, it is precisely <code>ϑ₁(z | τ)</code> that enters the basic weak Jacobi form <code>ϕ_{−2,1}(τ, z) = −ϑ₁(z | τ)² / η(τ)⁶</code> (the generator of the elliptic genus of K3 and of the Borcherds denominator), where the zeros of <code>ϑ₁</code> define the divisors of special cycles.
 
 ---
 
@@ -64,20 +64,20 @@ These identities directly express the decomposition of the lattice theta series 
 
 ## 6. Related Pages (Full Bridge Spine)
 
-- [[044] Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../F/F3/bridge_f3_page.md)
-- [[044] Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F/F2/bridge_f2_page.md)
-- [[044] Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../G/bridge_g_page.md)
-- [[044] Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](../G/G1/bridge_g1_analysis_page.md)
-- [[044] Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G/G1/bridge_g1_page.md)
-- [[044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md)
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- [Bridge F3: KMS Lift on Shimura Varieties and K3 — From Odd Sector Theta 1 to 24 Parabolic Matrices and B24](../F/F3/bridge_f3_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F/F2/bridge_f2_page.md)
+- [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../G/bridge_g_page.md)
+- [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](../G/G1/bridge_g1_analysis_page.md)
+- [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../G/G1/bridge_g1_page.md)
+- [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F/F1/bridge_f1_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
 - [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md)
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
-- [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
-- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E/E3/bridge_e3_page.md)
-- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E/E3/bridge_e3_analysis_page.md)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
+- [Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E/E3/bridge_e3_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E/E3/bridge_e3_analysis_page.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../bootstrap/seed/seed.md)
 - [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../bootstrap/seed/hofstadter/hofstadter_kms.md)

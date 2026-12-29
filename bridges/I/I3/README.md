@@ -11,7 +11,7 @@ No calculations were rerun during the transfer.
 ## Files
 - `bridge_i3_kms_dynamics.png` — diagram
 - `bridge_i3_kms_dynamics_run.txt` — run log
-- `bridge_i3_page.md` — legacy page text
+- `bridge_i3_page.md` — page text
 - `bridge_i3_rainbow_dynamics.png` — diagram
 - `k3_bridge_i1_defect_configuration.py` — script
 - `k3_bridge_i2_defect_lattice.py` — script

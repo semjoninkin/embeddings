@@ -2,7 +2,7 @@
 
 **Status:** Run completed (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PASS, Block 2 PARTIAL, Block 3 PASS.
 
-**Bridge page:** [[044] Bridge GG3](bridge_gg3_page.md)
+**Bridge page:** [Bridge GG3](bridge_gg3_page.md)
 
 ## Idea
 

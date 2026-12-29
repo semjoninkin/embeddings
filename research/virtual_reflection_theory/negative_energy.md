@@ -166,7 +166,7 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined text of the Virtual Reflection conspectus pages `[018]` and `[019]`.
+- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined text of the first and second versions of the Virtual Reflection conspectus.
 - [`./empirical_benchmarks.md`](./empirical_benchmarks.md) — external physical benchmarks, including controlled chaos (OGY).
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../kms_states/kms_energy_states.md`](../kms_states/kms_energy_states.md) — KMS energy states: KMS states at negative temperature (β < 0) and the interpretation “negative energy as a resource”.

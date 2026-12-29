@@ -5,7 +5,7 @@
 >
 > **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
 >
-> **How the two versions are combined.** The main body below is the complete text of v2 (`[019]`). A full comparison of the two sources shows that v2 differs from v1 (`[018]`) only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1 (`[018]`)](#appendix-differences-from-v1-018), so that no content of either version is lost.
+> **How the two versions are combined.** The main body below is the complete text of v2. A full comparison of the two sources shows that v2 differs from v1 only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1](#appendix-differences-from-v1), so that no content of either version is lost.
 
 > 🚧 **Work in progress.** Draft assembled from 17 handwritten sheets dated 16 December 2026.
 
@@ -122,11 +122,11 @@ The pipeline and axioms 4–5 are not yet fully formalized.
 6. **“Σ — suspension” and “Σ-suspension”.** The entry “Σ — suspension” at the bottom of the sheet “Axioms” coincides with “Σ-suspension”, which on the board stands next to the unfold step.
 7. **slice and slice knots.** In axiom 4 on the board there is “slice.frame”, and in axiom 5 “project(slice)”. The word slice may refer to the slice knots of section 4 (“not slice 4₁”, “topologically slice but not smoothly slice”), but on the board and on the sheets this connection is not labelled.
 
-## Appendix: Differences from v1 (`[018]`)
+## Appendix: Differences from v1
 
-A line-by-line comparison of the two sources (`[018]`, 78 lines; `[019]`, 86 lines) found exactly three differences. v2 (`[019]`) is v1 (`[018]`) plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Editorial remarks”).
+A line-by-line comparison of the two sources (v1, 78 lines; v2, 86 lines) found exactly three differences. v2 is v1 plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Editorial remarks”).
 
-1. **Title.** v1 is titled `[018] Virtual Reflection — conspectus`. v2 is titled `[019] Virtual Reflection — conspectus v2`. The only difference in the title is the version marker “v2” (apart from the page number).
+1. **Title.** v1 is titled “Virtual Reflection — conspectus”. v2 is titled “Virtual Reflection — conspectus v2”. The only difference in the title is the version marker “v2”.
 2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten sheets…” follows the “Work in progress” line directly.
 3. **Subsection “Explanation of the pipeline (17.12.2026)” (present only in v2).** v2 inserts this subsection, with its five numbered steps, in section 7, between the end of “Σ-lang pipeline (photograph of the board dated 17 December 2026)” (the line “Below the line: **WARP** … **WEFT** …”) and the line “**Axiom Count as a Compactification metric** → …”. v1 does not contain this subsection.
 

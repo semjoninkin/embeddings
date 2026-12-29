@@ -7,8 +7,8 @@ Parent folder: [`../`](../).
 No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_e2_analysis_page.md` — legacy page text
-- `bridge_e2_page.md` — legacy page text
+- `bridge_e2_analysis_page.md` — page text
+- `bridge_e2_page.md` — page text
 - `bridge_e2_right_majorana.png` — diagram
 - `bridge_e2_right_majorana_run.txt` — run log
 - `k3_bridge_e2_right_majorana.py` — script

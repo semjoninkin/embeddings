@@ -1,6 +1,6 @@
 # KMS states: Landau levels and Virasoro
 
-`[027] KMS states: Landau levels and Virasoro`
+KMS states: Landau levels and Virasoro
 
 ## Starting context
 

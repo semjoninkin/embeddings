@@ -1,10 +1,10 @@
 # Skyrmionic M-theory (Draft and Analysis)
 
-`[033] Skyrmionic M-theory — draft` + `[034] Skyrmionic M-theory analysis`
+Skyrmionic M-theory — draft + Skyrmionic M-theory analysis
 
 *This note is kept under `skyrmionic_string_theory/`: the working umbrella is **skyrmionic string theory**. The name *M-theory* is preserved from the title of the original draft.*
 
-## Part I — Draft ([033])
+## Part I — Draft
 
 **Status: draft**
 
@@ -26,8 +26,8 @@
 - **Critical dimension 26.** The critical dimension 26 of bosonic string theory arises from the vanishing of the conformal anomaly: the central charge of the Virasoro algebra equals 26.
 - **Transition to 24.** To pass to 24, first remove 1 time dimension, which leaves 25 spatial dimensions. Then remove the longitudinal mode — a standing wave along the axis of the string that lengthens and shortens it. This mode is unphysical, because it can be eliminated by a reparametrization (a shift of the origin along the string). After this, 24 transverse modes remain.
 - **Cross-references to yesterday’s pages:**
-    - [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md)
-    - [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md)
+    - [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md)
+    - [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md)
 - **Open check.** It still remains to check whether yesterday’s computation to 30 decimal places was carried out in the transverse sector after gauge fixing.
 
 ### The star-shaped projection and its connection with this draft
@@ -106,7 +106,7 @@
 - Further, the potential difference dictates how the path lies on the surface. The path passes through local minima, saddle points and global minima.
 - This concept was discussed in the context of Roger Penrose’s work on holomorphic functions, not twistor theory.
 - A specific source of this concept in Penrose’s published works was not found in the search. Penrose and Rindler’s null flags, which geometrically depict a spinor, were found, but the description of a flag as a unit with a unique identifier and as a homotopy path under the action of a potential difference did not occur in the sources found.
-- Two pictures with potential surfaces were sent to the chat as possible illustrations of this concept. The first shows a coloured mesh surface along which a black path with an arrow descends from the upper, red part to the lower, blue region. The second shows a surface with hills and depressions, on which Local Minima, Saddle Point and Global Minima are labelled and a point A is marked. The labels on the pictures do not name Penrose and do not mention flags.
+- Two pictures with potential surfaces serve as possible illustrations of this concept. The first shows a coloured mesh surface along which a black path with an arrow descends from the upper, red part to the lower, blue region. The second shows a surface with hills and depressions, on which Local Minima, Saddle Point and Global Minima are labelled and a point A is marked. The labels on the pictures do not name Penrose and do not mention flags.
 
 ### Sequence of flags, gradual descent and the Calabi–Yau manifold
 - The configuration of flags gives nonlinear dynamics. It will appear nonlinear, but since this is about gradual descent, in this way the whole space of possible configurations that there is gets described.
@@ -115,7 +115,7 @@
 - The space of all possible configurations obtained in this way is a Calabi–Yau manifold.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the configuration of flags determines how the space is arranged, and the potential difference dictates how the path lies on the surface.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- Connection with Bousfield localization: there is no separate section on Bousfield localization on this page. It is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
+- Connection with Bousfield localization: there is no separate section on Bousfield localization on this page. It is described on the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
 - Connection with the section “K3 as a Calabi–Yau manifold, the 4D Lorentz factor, Minkowski space-time and the Plebański complex” on this page: K3 is recorded there as a Calabi–Yau manifold.
 
 ### Chain of flags, saddle points and a single surface
@@ -125,7 +125,7 @@
 - Continuation of the section “Sequence of flags, gradual descent and the Calabi–Yau manifold” on this page: it is recorded there that Bousfield localization declares the morphisms of flags to be equivalences, and the Kuramoto model closes the chain as dynamics on the resulting local objects.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the path on the surface passes through local minima, saddle points and global minima.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- Bousfield localization is described on the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
+- Bousfield localization is described on the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).
 
 ### Gradual descent, the Ricci tensor and the Plebański complex
 - The section begins with the open discrepancy about the Plebański complex. Earlier on this page it is recorded that the projection is not constructed through the Plebański complex, and it is also recorded that all of this goes through the Plebański complex. This discrepancy remains open, and the earlier records are kept unchanged.
@@ -157,7 +157,7 @@
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag is a unit with a unique identifier that marks a descent path under the action of a potential difference.
 - Connection with the section “Working hypothesis: the sequence of flags and the winding of chiral bobbers onto skyrmionic strings” on this page: the hypothesis is recorded there that the phase of each flag from the Kuramoto model sets the increment of the winding.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
-- The Hofstadter butterfly had not been mentioned on this page before this. Cross-reference to a separate page: [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
+- The Hofstadter butterfly had not been mentioned on this page before this. Cross-reference to a separate page: [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
 
 ### Working hypothesis: semantic flags and the Harper operator
 **Status: a working hypothesis that is still awaiting verification. This is not an established result.**
@@ -166,23 +166,23 @@
 - Semantic flags are connected with Harper operators. The Harper operator describes hopping between neighbouring lattice nodes with a phase accumulated from the flux. If the flags sit on the nodes and carry phases, then the Harper operator formally becomes the matrix of transitions between semantic flags.
 - There is no direct connection between semantic flags and the Harper operator in the literature.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that each flag is a unit with a unique identifier that marks a descent path under the action of a potential difference.
-- Connection with the section “Working hypothesis: flags and the Hofstadter butterfly in reciprocal space” on this page: the hypothesis is recorded there that the phase increments of the flags would work as flux quanta, and rational ratios between the phases of neighbouring flags would give gaps and the butterfly by analogy with the Harper–Hofstadter model. Cross-reference: [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
+- Connection with the section “Working hypothesis: flags and the Hofstadter butterfly in reciprocal space” on this page: the hypothesis is recorded there that the phase increments of the flags would work as flux quanta, and rational ratios between the phases of neighbouring flags would give gaps and the butterfly by analogy with the Harper–Hofstadter model. Cross-reference: [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md).
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
 
-## Part II — Analysis ([034])
+## Part II — Analysis
 
-A review of the sections of the page [\[033\] Skyrmionic M-theory — draft](#part-i--draft-033). The draft itself was not changed during this review. One section can simultaneously rely on a source in one part and contain a working hypothesis in another, so for such sections it is indicated below which part relates to what.
+A review of the sections of the page [Skyrmionic M-theory — draft](#part-i--draft). The draft itself was not changed during this review. One section can simultaneously rely on a source in one part and contain a working hypothesis in another, so for such sections it is indicated below which part relates to what.
 
 ### 1. Sections that rely on published sources
 - **Skyrme’s original idea.** Skyrme’s idea of obtaining baryons as solitons of a meson field.
-- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) and [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md). An open check about the computation to 30 decimal places remains in the section.
+- **From 26 to 24.** The critical dimension 26 of bosonic string theory from the vanishing of the conformal anomaly, and the transition to 24 transverse modes. There are references to the pages [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) and [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md). An open check about the computation to 30 decimal places remains in the section.
 - **Connection of the skyrmionic string with the chiral bobber.** The description of the chiral bobber relies on the work of Zhao, Yan, Dong, arXiv:2607.04266. The matching of the phase factor φ₀ with the Kuramoto phase shift in this same section is recorded as a working connection.
 - **Self-duality in the context of the Plebański complex.** The Plebański complex according to the work of Krasnov–Shaw, arXiv:2502.19027, and the hyperkähler triple of self-dual 2-forms on K3.
 - **The star-shaped projection and its connection with this draft.** Partially: the description of K3 as a special case of Calabi–Yau and of the intersections of D4- and NS5-branes in the Hanany–Witten configuration. The source of the star-shaped picture itself is unknown, and the explanation of its shape has not been checked for this picture.
 - **Gradual descent, the Ricci tensor and the Plebański complex.** Partially: Yau’s theorem on a Ricci-flat Kähler metric when the first Chern class vanishes. The statement that gradual descent flattens the Ricci tensor to zero remains a working hypothesis.
 - **Working hypothesis: flags and the Hofstadter butterfly in reciprocal space.** Partially: the Harper–Hofstadter model itself is known in the literature, but transferring it to the phases of flags is a hypothesis.
 
-The Eskin–Okounkov double branched coverings are not mentioned on the draft page. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md), but its application to the morphisms of flags is part of the working hypothesis.
+The Eskin–Okounkov double branched coverings are not mentioned on the draft page. Bousfield localization is mentioned in the sections on the sequence of flags and on the chain of flags, with a reference to the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md), but its application to the morphisms of flags is part of the working hypothesis.
 
 ### 2. Working hypotheses that have not yet been checked
 - **Proposal.** Promote the topological texture on K3 to a fundamental variable.
@@ -214,13 +214,13 @@ These are only candidates for merging. Nothing has been merged or deleted in the
 
 - [`./README.md`](./README.md) — index of `skyrmionic_string_theory/`.
 - [`./chiral_bobber/README.md`](./chiral_bobber/README.md) — the elbow (skyrmionic strings + chiral bobber), including the page “Elbow — winding and viewpoint”.
-- [`./chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md) — bobber (`[003]`): analysis of Zhao–Yan–Dong (`arXiv:2607.04266`).
+- [`./chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md) — bobber: analysis of Zhao–Yan–Dong (`arXiv:2607.04266`).
 - [`./winding_chain.md`](./winding_chain.md) — winding chain.
 - [`./brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md) — unverified hypothesis: configuration of D4–NS5 branes.
-- [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces; [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface (`[030]`), section 8 on the Plebański complex.
-- [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton (`[029]`).
+- [`../minimal_surfaces/k3/README.md`](../minimal_surfaces/k3/README.md) — K3 surfaces; [`../minimal_surfaces/k3/k3_surface.md`](../minimal_surfaces/k3/k3_surface.md) — K3 Surface, section 8 on the Plebański complex.
+- [`../kuramoto_model/kuramoto_theory_skeleton.md`](../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton.
 - [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels.
-- [\[028\] Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
-- [\[027\] KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
-- [\[023\] Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
-- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).
+- [Second check: Euler versus Virasoro](../../bootstrap/validation/euler_vs_virasoro_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
+- [KMS states: Landau levels and Virasoro](../../bootstrap/validation/kms_character_check.md) — migrated to [`../../bootstrap/validation/README.md`](../../bootstrap/validation/README.md).
+- [Hofstadter butterfly](../kms_states/landau_levels/hofstadter_butterfly.md) — migrated to [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md).
+- [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md) — migrated to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md).

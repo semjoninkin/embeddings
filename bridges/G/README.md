@@ -1,10 +1,10 @@
 # G/ — Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure
 
 Bridge pages:
-- [\[044\] Bridge G (hub)](bridge_g_page.md)
-- [\[044\] Bridge G1: Twisted Bilayer Hexagonal Lattice](G1/bridge_g1_page.md)
-- [\[044\] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](G2/bridge_g2_page.md)
-- [\[044\] Bridge G3: Direct Hamiltonian Monodromy](G3/bridge_g3_page.md)
+- [Bridge G (hub)](bridge_g_page.md)
+- [Bridge G1: Twisted Bilayer Hexagonal Lattice](G1/bridge_g1_page.md)
+- [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](G2/bridge_g2_page.md)
+- [Bridge G3: Direct Hamiltonian Monodromy](G3/bridge_g3_page.md)
 
 Results (zero free parameters, apart from the physical twist angle θ):
 - **G1** (`k3_bridge_g_twisted_bilayer.py`, Experiment 20): first magic angle α₁ = 0.58566356 (θ₁ = 1.06326°), flat band max E₀(k) = 2.968 × 10⁻⁸; winding of ψ₂ around AB = +1; KMS entropy of the flat band = ln 2.
@@ -15,7 +15,7 @@ Results (zero free parameters, apart from the physical twist angle θ):
 The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_g_page.md` — legacy page text
+- `bridge_g_page.md` — page text
 
 ## Subfolders
 

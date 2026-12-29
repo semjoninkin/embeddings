@@ -1,6 +1,6 @@
 # B/ — Bridge B: V_odd Galois Motive and Automorphic Form
 
-Bridge page: [\[044\] Bridge B: V_odd Galois Motive and Automorphic Form](bridge_b_page.md)
+Bridge page: [Bridge B: V_odd Galois Motive and Automorphic Form](bridge_b_page.md)
 
 Status: verified (Verified), zero free parameters.
 - `k3_bridge_b_vodd_euler.py` (Experiment 10): exact field a_p(V₁) in ℤ[ζ₈] and local Euler factors; a test over 𝔽_(p²) ruled out dim(V₁) = 2 and proved dim(V₁) = 3 (dim(V_odd) = 12) and the exact 22-dimensional decomposition of H²(K3).
@@ -12,7 +12,7 @@ The scripts were copied unchanged from the source files on disk (these are the s
 
 ## Files
 - `bridge_b_kuga_satake_check_run.txt` — run log
-- `bridge_b_page.md` — legacy page text
+- `bridge_b_page.md` — page text
 - `bridge_b_vodd_euler_run.txt` — run log
 - `k3_bridge_b_kuga_satake_check.py` — script
 - `k3_bridge_b_vodd_euler.py` — script

@@ -1,18 +1,18 @@
-# [044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry
+# Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry
 
-> Status: Bridge E — Experiment 16 (Bridge E1) Completed; Majorana Zero Modes & Spectral <code>ℤ₂ = −1</code> Pfaffian Verified at <code>Φ = 1/4, Δ = 1</code> (Zero Free Parameters)<br>Source of Hypothesis: [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md) and [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md).<br>This page opens Bridge E: testing whether adding particle–hole symmetry (Altland–Zirnbauer class A → class D) on the open-boundary Harper–Hofstadter cylinder edge together with the KMS state yields genuine Majorana zero modes.
+> Status: Bridge E — Experiment 16 (Bridge E1) Completed; Majorana Zero Modes & Spectral <code>ℤ₂ = −1</code> Pfaffian Verified at <code>Φ = 1/4, Δ = 1</code> (Zero Free Parameters)<br>Source of Hypothesis: [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md) and [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md).<br>This page opens Bridge E: testing whether adding particle–hole symmetry (Altland–Zirnbauer class A → class D) on the open-boundary Harper–Hofstadter cylinder edge together with the KMS state yields genuine Majorana zero modes.
 
 ---
 
 ## 1. Unverified Working Hypothesis (Class A → Class D Majorana Edge Modes via KMS)
 
-> Core Working Hypothesis (Not Yet Tested or Proved):<br>On the open-boundary Harper–Hofstadter cylinder studied in [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md), the gapless edge modes inside the first Chern gap (<code>|C₀| = 1</code>) are complex fermionic chiral modes belonging to symmetry class A, with the chiral branch wrapping the cylinder circumference acting as an embryonic open Wilson contour along the edge (see [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)).<br><br>It is hypothesized that introducing particle–hole symmetry (<code>Ξ H_BdG(k_y) Ξ⁻¹ = −H_BdG(−k_y)</code>, <code>Ξ² = +1</code>) — i.e., transitioning from symmetry class A to symmetry class D (Bogoliubov–de Gennes pairing on the Hofstadter cylinder) — together with the KMS state structure studied across [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md) and [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md), splits / converts the fermionic chiral edge state into Majorana zero modes on the edge (with <code>c = 1/2</code> chiral Majorana / Ising CFT edge structure and <code>ℤ₂</code> fermion-parity invariant). (Unverified working hypothesis — awaiting clean parameter-free numerical tests.)
+> Core Working Hypothesis (Not Yet Tested or Proved):<br>On the open-boundary Harper–Hofstadter cylinder studied in [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md), the gapless edge modes inside the first Chern gap (<code>|C₀| = 1</code>) are complex fermionic chiral modes belonging to symmetry class A, with the chiral branch wrapping the cylinder circumference acting as an embryonic open Wilson contour along the edge (see [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)).<br><br>It is hypothesized that introducing particle–hole symmetry (<code>Ξ H_BdG(k_y) Ξ⁻¹ = −H_BdG(−k_y)</code>, <code>Ξ² = +1</code>) — i.e., transitioning from symmetry class A to symmetry class D (Bogoliubov–de Gennes pairing on the Hofstadter cylinder) — together with the KMS state structure studied across [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md) and [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md), splits / converts the fermionic chiral edge state into Majorana zero modes on the edge (with <code>c = 1/2</code> chiral Majorana / Ising CFT edge structure and <code>ℤ₂</code> fermion-parity invariant). (Unverified working hypothesis — awaiting clean parameter-free numerical tests.)
 
 ---
 
 ## 2. Experimental Setup (Unverified Working Hypothesis — Pre-Script Specification)
 
-> Status: Experimental Design Recorded Before Execution (Zero Scripts Run Yet)<br>Grounded in [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md) and [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md).
+> Status: Experimental Design Recorded Before Execution (Zero Scripts Run Yet)<br>Grounded in [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md) and [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md).
 
 ### 1. Charge-Conjugation (Particle–Hole) Operation: Class A → Class D
 
@@ -41,28 +41,28 @@
 
 ## 3. Related Pages (Full Bridge Spine)
 
-- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](E1/bridge_e1_page.md)
-- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](E1/bridge_e1_analysis_page.md)
-- [[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](E2/bridge_e2_page.md)
-- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](E2/bridge_e2_analysis_page.md)
-- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](E3/bridge_e3_page.md)
-- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](E3/bridge_e3_analysis_page.md)
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md)
-- [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
-- [[044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](../D/D2/bridge_d2_page.md)
-- [[044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](../D/D3/bridge_d3_page.md)
-- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../D/D3/bridge_d3_analysis_page.md)
-- [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
-- [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
+- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](E1/bridge_e1_page.md)
+- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](E1/bridge_e1_analysis_page.md)
+- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](E2/bridge_e2_page.md)
+- [Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](E2/bridge_e2_analysis_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](E3/bridge_e3_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](E3/bridge_e3_analysis_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md)
+- [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+- [Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](../D/D2/bridge_d2_page.md)
+- [Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](../D/D3/bridge_d3_page.md)
+- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../D/D3/bridge_d3_analysis_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../C/bridge_c_page.md)
+- [Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
 - [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../bootstrap/seed/seed.md)
 - [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../bootstrap/seed/hofstadter/hofstadter_kms.md)
 
-- [[044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](E1/bridge_e1_page.md)
+- [Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search](E1/bridge_e1_page.md)
 
-- [[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](E2/bridge_e2_page.md)
+- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](E2/bridge_e2_page.md)
 
-- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](E3/bridge_e3_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](E3/bridge_e3_page.md)
