@@ -11,7 +11,7 @@ This is connected with the concept of negative temperature: in systems with spec
 Question: who said that absolute zero is an absolute quantity rather than an extrapolation?
 Negative temperature may be a mask for the existence of further levels that are not yet known.
 Idea: the hierarchy of flag configurations may be infinite rather than closed.
-Related page: [\[033\] Skyrmionic M-theory — draft](../skyrmionic_string_theory/skyrmionic_m_theory.md)
+Related page: [\[033\] Skyrmionic M-theory — draft](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
 ## Working hypothesis: sequences of flag configurations, OEIS and Monstrous Moonshine
 **Status: working hypothesis, awaiting verification.**
 Each flag configuration is essentially a sequence, and all such sequences should be recorded on the OEIS website (The On-Line Encyclopedia of Integer Sequences).

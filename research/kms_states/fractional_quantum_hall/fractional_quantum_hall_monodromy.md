@@ -4,7 +4,7 @@
 
 *The page has no attachments, embedded scripts or figures.*
 
-Moved from the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of the page [\[005\] Eskin–Okounkov quasi-modular counts of flat surfaces](../../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md).
+Moved from the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of the page [\[005\] Eskin–Okounkov quasi-modular counts of flat surfaces](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md).
 
 ---
 
