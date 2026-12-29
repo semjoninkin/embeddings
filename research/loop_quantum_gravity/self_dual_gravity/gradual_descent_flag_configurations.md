@@ -25,7 +25,7 @@ Related page: [Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_s
 ## Working hypothesis: a Fourier expansion without overshoot, substitution of the configuration and the mask
 **Status: working hypothesis, awaiting verification.**
 For the Fourier expansion to be without overshoot, one needs a more global picture of the local minimum.
-If one possesses a larger part of the information, one can substitute the configuration so that the difference between the configurations will not be visible, and the overshoot will be visible only to the one who possesses the larger part of the information, but not to those who work inside the space that has already been substituted by the mask.
+If one possesses a larger part of the information, one can substitute the configuration so that the difference between the configurations will not be visible, and the overshoot will be visible only to the one who possesses the larger part of the information, but not to those inside the space that has already been substituted by the mask.
 This continues the theme of negative temperature and the infinite hierarchy of flag configurations recorded at the beginning of this page.
 **Remark.** All of this bears on the question of the leakage of energy discussed earlier: the energy whose destination is unknown in this work, yet it goes somewhere, and one cannot even speak about this, because it is not even known in this work whether anything goes anywhere or not.
 Taking this remark into account, one can suppose that negative temperature is not negative temperature, but an even more global minimum than what this study can see from its local frame.
