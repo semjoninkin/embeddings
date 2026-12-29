@@ -2,13 +2,11 @@
 
 The note “KMS states and p-adic structures” has been moved to [`../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md), in [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md), together with [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md).
 
-Working research notes on **KMS states** (Kubo–Martin–Schwinger states) from the Notion folder `[002] research`: KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), and the literature check on the Hawking flux, KMS states and Landau levels. “Schottky: two bridges”, formerly kept in this folder, has been moved to [`../group_theory/schottky_two_bridges.md`](../group_theory/schottky_two_bridges.md). The notes on Landau levels are kept in the subsection [`landau_levels/`](./landau_levels/README.md). The note on the fractional quantum Hall effect and monodromy is kept in the subsection [`fractional_quantum_hall/`](./fractional_quantum_hall/README.md).
-
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+Working research notes on **KMS states** (Kubo–Martin–Schwinger states): KMS states and p-adic structures (the Bost–Connes system, the Bruhat–Tits tree, arithmetic topology, Witt vectors), KMS energy states (the KMS condition, the generator of the dynamics, the “cost of an operation”, negative energy and passivity, Landau levels, pairwise connections of the Hawking flux, KMS and Landau levels, surface gravity and minimal surfaces, Wilson loops and thermal states), and the literature check on the Hawking flux, KMS states and Landau levels. “Schottky: two bridges”, formerly kept in this folder, has been moved to [`../group_theory/schottky_two_bridges.md`](../group_theory/schottky_two_bridges.md). The notes on Landau levels are kept in the subsection [`landau_levels/`](./landau_levels/README.md). The note on the fractional quantum Hall effect and monodromy is kept in the subsection [`fractional_quantum_hall/`](./fractional_quantum_hall/README.md).
 
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`kms_states_p_adic_structures.md`](../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) (moved to [`../number_theory/perfectoid_spaces/`](../number_theory/perfectoid_spaces/README.md)) | KMS states and p-adic structures (`40990e85`), moved here from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md) | Bost–Connes KMS states, Bruhat–Tits tree, dihedral groups as kaleidoscopes, Bourdon’s formula, arithmetic topology, Witt vectors, own scheme, Ricci flow on Coxeter complexes; section 10 (Whitney trick, slice knots, monodromy; Freedman’s Casson handles) and section 11 (Gompf summary) |
 | [`kms_energy_states.md`](./kms_energy_states.md) | KMS energy states (`40a90e85`) | Check of claims about KMS states and the energy of operations (31.10.2026): definition and formula of the KMS condition, generator of the dynamics, “cost of an operation”, negative energy and passivity, connection with Landau levels, sources; pairwise connections of the Hawking flux, KMS and Landau levels; surface gravity, minimal surfaces and dynamics; Wilson loops, Landau levels and thermal states |
@@ -40,9 +38,9 @@ The notes on the Virasoro algebra and on KMS states of Landau levels and the Vir
 
 KMS states also appear in the bridge experiments; see the [bridges table of contents](../../bridges/TABLE_OF_CONTENTS.md).
 
-## Related Notion pages (not transferred)
+## Related pages (originally separate)
 
-Other Notion pages outside `[002] research` concern KMS states and have not yet been transferred:
+Other pages outside the research notes concern KMS states and have not yet been transferred:
 
 - `[027]` KMS states: Landau levels and Virasoro — migrated to [`../../bootstrap/validation/kms_character_check.md`](../../bootstrap/validation/kms_character_check.md)
 - `[039]` Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis — migrated to [`shimura_braid_groups_kms_states.md`](./shimura_braid_groups_kms_states.md)

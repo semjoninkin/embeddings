@@ -1,7 +1,5 @@
 # Kuramoto thread map
 
-*Translated from the “[002] research” hub page of the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 Project: spectral physics, topology, and synchronization. Code link: [https://github.com/kairiarvusepp/research](https://github.com/kairiarvusepp/research)
 
 ## Thread map

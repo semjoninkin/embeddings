@@ -2,7 +2,7 @@
 
 `[037] Plebanski Complex and Self-Dual Gravity` (`43e90e85`)
 
-*Translated from `[037] Plebanski Complex and Self-Dual Gravity` (`43e90e85`) in the private `semjoninkin/Notion` archive. The original page, already in English, remains archived there and was not modified. The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder, with Russian printed strings and plot labels translated into English without altering the mathematics or the numerical values; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder, with Russian printed strings and plot labels translated into English without altering the mathematics or the numerical values; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
 This page records what was discussed on the call about the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
 ## 1. The Formalism
@@ -44,7 +44,7 @@ Spectrum against the section angle θ, without the addition and for several valu
 ![plebanski_connection_section_k3.png](./plebanski_connection_section_k3.png)
 Spectrum against the parameter ε at θ = π/3 and φ = π/5, `plebanski_connection_section_k3_eps.png`:
 ![plebanski_connection_section_k3_eps.png](./plebanski_connection_section_k3_eps.png)
-Script `plebanski_connection_section_k3.py`. Notion saves the attached file as `plebanski_connection_section_k3.py.txt`:
+Script `plebanski_connection_section_k3.py`. The attached file was saved as `plebanski_connection_section_k3.py.txt`:
 [`plebanski_connection_section_k3.py`](./plebanski_connection_section_k3.py)
 ## 7. Working Hypothesis: Yang-Mills Spectrum from Connection Sections
 **Working hypothesis, not verified numerically.**
@@ -66,7 +66,7 @@ Plot of the number of left and right modes against the angle, `plebanski_chiral_
 ![plebanski_chiral_check.png](./plebanski_chiral_check.png)
 Full table, printed by the script to the console, `plebanski_chiral_check_table.txt`:
 [`plebanski_chiral_check_table.txt`](./plebanski_chiral_check_table.txt)
-Script `plebanski_chiral_check.py`. Notion saves the attached file as `plebanski_chiral_check.py.txt`:
+Script `plebanski_chiral_check.py`. The attached file was saved as `plebanski_chiral_check.py.txt`:
 [`plebanski_chiral_check.py`](./plebanski_chiral_check.py)
 ## 9. Working Hypothesis: Different Algebra for Chirality
 **Working hypothesis. This is an open question and has not been verified numerically.**
@@ -95,12 +95,12 @@ Plot `plebanski_chiral_check_su3.png`:
 ![plebanski_chiral_check_su3.png](./plebanski_chiral_check_su3.png)
 Full table `plebanski_chiral_check_su3_table.txt`:
 [`plebanski_chiral_check_su3_table.txt`](./plebanski_chiral_check_su3_table.txt)
-Script `plebanski_chiral_check_su3.py`. Notion saves the attached file as `plebanski_chiral_check_su3.py.txt`:
+Script `plebanski_chiral_check_su3.py`. The attached file was saved as `plebanski_chiral_check_su3.py.txt`:
 [`plebanski_chiral_check_su3.py`](./plebanski_chiral_check_su3.py)
 ### su(3) ⊕ su(2) ⊕ u(1): plot, table and script
 Plot `plebanski_chiral_check_su3_su2_u1.png`:
 ![plebanski_chiral_check_su3_su2_u1.png](./plebanski_chiral_check_su3_su2_u1.png)
 Full table `plebanski_chiral_check_su3_su2_u1_table.txt`:
 [`plebanski_chiral_check_su3_su2_u1_table.txt`](./plebanski_chiral_check_su3_su2_u1_table.txt)
-Script `plebanski_chiral_check_su3_su2_u1.py`. Notion saves the attached file as `plebanski_chiral_check_su3_su2_u1.py.txt`:
+Script `plebanski_chiral_check_su3_su2_u1.py`. The attached file was saved as `plebanski_chiral_check_su3_su2_u1.py.txt`:
 [`plebanski_chiral_check_su3_su2_u1.py`](./plebanski_chiral_check_su3_su2_u1.py)

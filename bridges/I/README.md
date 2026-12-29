@@ -1,6 +1,6 @@
 # I/ — Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics
 
-Notion:
+Bridge pages:
 - [\[044\] Bridge I (hub)](bridge_i_page.md)
 - [\[044\] Bridge I1: Berry Braiding and Direct Level-4 KMS Test](I1/bridge_i1_page.md)
 - [\[044\] Bridge I2: 2D Lattice of Defects](I2/bridge_i2_page.md)
@@ -16,10 +16,10 @@ Results (zero free parameters):
 
 Dependencies within the folder: I2 imports I1; I3 imports I1 and I2; I4 imports I1, I2, and I3 — all lie locally here. Only the `sys.path` line was changed (to the directory of this file).
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_i_page.md` — Notion page text
+- `bridge_i_page.md` — legacy page text
 
 ## Subfolders
 

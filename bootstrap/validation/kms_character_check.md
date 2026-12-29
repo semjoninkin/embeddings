@@ -2,8 +2,6 @@
 
 `[027] KMS states: Landau levels and Virasoro` (`43b90e85`)
 
-*Translated from `[027] KMS states: Landau levels and Virasoro` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## Starting context
 
 1. **Landau levels:** the physical spectrum $E_n = \hbar\omega_c\left(n + \frac{1}{2}\right)$ ($n = 0, 1, 2, \dots$) with real energies (in joules).

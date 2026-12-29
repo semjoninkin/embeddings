@@ -2,7 +2,7 @@
 
 `[024] Leech theta series: numerical check` (`43b90e85`)
 
-*Translated from `[024]` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py), with its three Russian comments translated into English without altering the code; the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)” (`[023]`).*
+*The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py), with its three Russian comments translated into English without altering the code; the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)” (`[023]`).*
 
 ## Context
 A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (separate from the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”, devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).

@@ -1,6 +1,6 @@
 # F/ — Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series
 
-Notion:
+Bridge pages:
 - [\[044\] Bridge F (hub)](bridge_f_page.md)
 - [\[044\] Bridge F1: Theta Series from Jacobi Identities](F1/bridge_f1_page.md)
 - [\[044\] Bridge F2: Odd Sector Theta 2 and Theta 1](F2/bridge_f2_page.md)
@@ -12,10 +12,10 @@ Results (zero free parameters):
 - **F3** (`k3_bridge_f3_shimura_b24.py`, Experiment 22): the algebraic part is complete — 24 parabolic matrices, the action of B₂₄ (Artin relations ~10⁻¹⁵); the physical transition to 24 layers of a 2D material is left as an untested hypothesis.
 
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_f_page.md` — Notion page text
+- `bridge_f_page.md` — legacy page text
 
 ## Subfolders
 

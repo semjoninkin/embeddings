@@ -4,11 +4,9 @@ This folder collects research notes on **group theory**. It has two subsections:
 
 Through group theory, this section is connected with **hexagonal numbers** and **Galois representations**: Thompson’s group works as a **generator** for the hexagonal numbers and their Galois representations. Thompson’s group `T` is in turn linked to the modular group `PSL(2,ℤ)` through **Minkowski’s question-mark function** `?(x)`, and the open check in [`thompson_group/`](./thompson_group/README.md) asks whether the trace of the Euler class of the central extension of `T` and the `E₂` cocycle coincide. The Galois representations themselves, with the exceptional Lie algebras and the theta correspondence, are collected in [`galois_representations/`](./galois_representations/README.md), which records their connection with hexagonal numbers, Landau levels and KMS states.
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges (`40890e85`), moved here from [`../kms_states/`](../kms_states/README.md) (previously moved there from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md)) | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
 

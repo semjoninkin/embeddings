@@ -2,8 +2,6 @@
 
 Algebraic and numerical validation layer of the bootstrap pipeline (`bootstrap/validation`). Before moving to the K3 Hofstadter and monodromy seed (`bootstrap/seed`) and the bridge programme (`bridges/A–J`), this folder establishes and cross-checks the core `c = 1/2` free-fermion KMS / Virasoro character identity.
 
-The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Validation chain
 
 1. **Theory — [`virasoro_algebras.md`](./virasoro_algebras.md):** lays out the Virasoro algebra, central charge `c`, modular group `SL(2, ℤ)` and `j`-invariant, minimal surfaces, Casson handles, and the link from Landau levels to theta series and Monstrous Moonshine.
@@ -48,7 +46,7 @@ python3 bootstrap/validation/artifacts/euler_vs_virasoro_check.py
 
 ## Files
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`virasoro_algebras.md`](./virasoro_algebras.md) | `[022]` Virasoro algebras (`43b90e85`) | The central charge `c` as a topological charge, the modular group and the `j`-invariant, the Virasoro formula, minimal surfaces and soap films, nested endomorphisms and inner automorphisms, sheaves on a minimal surface, Casson handles, the holographic principle, three theses on inverted `SL(2, ℤ)` cusps, the unverified hypothesis “central singularity = zeroth Landau level”, the Poincaré disk, `SL(2, ℤ)` as a holographic screen, twistronics and the magic angle, the Hofstadter butterfly as an `SL(2, ℤ)` inversion, the bridge to Monstrous Moonshine, theta series as the missing link |
 | [`kms_character_check.md`](./kms_character_check.md) | `[027]` KMS states: Landau levels and Virasoro (`43b90e85`) | The KMS partition function of Landau levels as the Virasoro character of the free NS fermion at `c = 1/2` (breakthrough, `S`-invariance to `10⁻³¹`), the Tomita–Takesaki modular flow and the modular operator `Δ_n`, the Pauli principle and 24 fermions → `c = 12`, the chain from Conway Moonshine (`Co₀`) to the Monster (Monstrous Moonshine); the embedded script is kept as [`artifacts/kms_landau_check.py`](./artifacts/kms_landau_check.py) |

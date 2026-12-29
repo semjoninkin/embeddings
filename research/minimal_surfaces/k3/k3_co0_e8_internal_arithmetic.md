@@ -2,8 +2,6 @@
 
 `[026] Internal arithmetic of the K3 / Co_0 / E_8 chain` (`43b90e85`)
 
-*Translated from `[026] Internal arithmetic of the K3 / Co_0 / E_8 chain` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified.*
-
 ## Verdict: the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce k
 *(Numerical check: `mpmath`, 30 digits, `/workspace/k3_co0_e8_arithmetic_check.py`.)*
 - **Task:** check whether the chain K3 / Co₀ / E₈ produces a specific discrete value of the parameter k (an analogue of the level of SU(2)ₖ Chern–Simons) through its own internal arithmetic, without an external condition.

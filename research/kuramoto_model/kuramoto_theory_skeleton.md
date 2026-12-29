@@ -1,7 +1,5 @@
 # Kuramoto: Theory Skeleton
 
-*Translated from `[029] Kuramoto: theory skeleton` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## 1. Winfree Reduction (1975)
 
 System of $N$ oscillators:

@@ -2,8 +2,6 @@
 
 `[028] Second check: Euler versus Virasoro` (`43b90e85`)
 
-*Translated from `[028] Second check: Euler versus Virasoro` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified.*
-
 ## Starting context
 
 1. **Hypothesis:** the character of the free Virasoro fermion at $c = 1/2$ can be computed in two independent ways:

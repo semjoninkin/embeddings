@@ -1,12 +1,12 @@
 **Status:** Completed — Algebraic Part Executed (Zero Free Parameters; `k3_bridge_f3_shimura_b24.py`); Physical 2D-Material Transition to 24 Layers Explicitly Left as Unverified Hypothesis.  
 **Format:** Clean Unicode math, no LaTeX.  
-**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F2/bridge_f2_page.md) · [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../../bootstrap/seed/monodromy/k3_monodromy.md)
+**Parent / Reference:** [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F2/bridge_f2_page.md) · [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../../bootstrap/seed/monodromy/k3_monodromy.md)
 
 ---
 
 ## 1. Clarification of terminology: Shimura varieties
 
-The “Shamuro / Shamura varieties” mentioned in conversation are **Shimura varieties**, as fixed on our base page [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098):
+The “Shamuro / Shamura varieties” mentioned in conversation are **Shimura varieties**, as fixed on our base page [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md):
 
 - The moduli space of lattice-polarized K3 surfaces is an orthogonal Shimura variety `Sh(SO(2, n))` (and, via the Kuga–Satake construction, a spinor Shimura variety into which the Galois representation on `H²_ét(K3)` embeds).
 - According to Connes–Marcolli, the Bost–Connes quantum statistical system is generalized on Shimura varieties: **KMS states** are governed by zeta and `L`-functions (`β_c = 1` for `H⁰`, `β_c = 2` of order `ρ(ℚ) = 3` for `H²_alg`, `β_c = 3` for `H⁴`), and the Galois group `Gal(ℚ̄/ℚ)` acts on the low-temperature KMS states.
@@ -69,7 +69,7 @@ Full source code: [`k3_bridge_f3_shimura_b24.py`](./k3_bridge_f3_shimura_b24.py)
 - [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md)
 - [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../F1/bridge_f1_page.md)
 - [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../F2/bridge_f2_page.md)
-- [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098)
+- [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md)
 - [Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure](../../G/bridge_g_page.md)
 - [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone and Theta One Vortex](../../G/G1/bridge_g1_page.md)
 - [Bridge G1 Analysis: Theta One in 2D Bulk vs Theta Three on 1D Edge — Path to B24](../../G/G1/bridge_g1_analysis_page.md)

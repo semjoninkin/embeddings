@@ -6,11 +6,9 @@ The folder holds the open check on the trace of the Euler class of the central e
 
 Through group theory, Thompson’s group is connected with **hexagonal numbers** and **Galois representations**: Thompson’s group works as a **generator** for the hexagonal numbers and their Galois representations. The Galois representations themselves, with the exceptional Lie algebras and the theta correspondence, are collected in [`../galois_representations/`](../galois_representations/README.md).
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`thompson_group_and_minkowski_function.md`](./thompson_group_and_minkowski_function.md) | Motive as a process (`41490e85`), extracted from [`../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md) | The subsection “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” under “Open checks”: the question whether the trace of the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle coincide; the chain $T \cong$ piecewise $\mathrm{PSL}(2,\mathbb{Z})$ via Minkowski’s question-mark function $?(x)$, Funar–Sergiescu (extension class $= 12 \times$ Euler class) and Connes–Moscovici (a cocycle related to $E_2$); the connection between them is a hypothesis not found in the literature |
 | [`thompson_group_v_hofstadter_butterfly.md`](./thompson_group_v_hofstadter_butterfly.md) | Hofstadter, Wannier, Landau levels (`41490e85`), extracted from [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) | The section “Connection to Thompson’s group V”: the action of `V` on the Cantor set, the fractal self-similarity of the Hofstadter butterfly built from rational fluxes $p/q$, the working hypothesis that the butterfly and `V` are two languages of one self-similarity, and the open question of a “Thompson butterfly” |

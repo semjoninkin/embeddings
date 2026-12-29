@@ -1,6 +1,6 @@
 # [040] Monstrous Moonshine to Galois Representations
 
-*Translated from `[040] Monstrous Moonshine to Galois Representations` (`43e90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified. The page is already in English. The embedded script is kept as a separate file in this folder: [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py). The full 282-line script (including `main()` and Part B `j`-invariant / theta-series calculations) replaces the truncated 66-line Notion excerpt.*
+*The page is already in English. The embedded script is kept as a separate file in this folder: [`k3_moonshine_galois_modularity.py`](./k3_moonshine_galois_modularity.py). The full 282-line script (including `main()` and Part B `j`-invariant / theta-series calculations) replaces the truncated 66-line excerpt.*
 
 **Status: working hypothesis, awaiting verification (next experimental line, continuing from Experiments 1–4).**
 ## 1. Purpose and Context

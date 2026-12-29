@@ -93,6 +93,6 @@ Full source code: [`k3_bridge_b_kuga_satake_check.py`](./k3_bridge_b_kuga_satake
 ## 5. Related Pages
 
 - [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [[040] Monstrous Moonshine to Galois Representations](https://app.notion.com/p/43e90e851bce81029865e6d78240aa53)
-- [[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098)
-- [[038] Frobenius Traces and Lefschetz Formula on K3](https://app.notion.com/p/43e90e851bce81dca7dbc26f63eadb03)
+- [[040] Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
+- [[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)
+- [[038] Frobenius Traces and Lefschetz Formula on K3](../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)

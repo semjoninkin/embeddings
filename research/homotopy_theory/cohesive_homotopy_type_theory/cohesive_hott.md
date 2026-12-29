@@ -1,7 +1,5 @@
 # Cohesive Homotopy Type Theory (Cohesive HoTT)
 
-*Consolidated from `[000] Data References` (`3f690e85`) in the private `semjoninkin/Notion` archive. The original archive page remains there and was not modified.*
-
 ## Core References (Urs Schreiber & Michael Shulman)
 
 - [Quantum Gauge Field Theory in Cohesive Homotopy Type Theory](https://arxiv.org/abs/1408.0054) — `arXiv:1408.0054`, 1 Aug 2014. **Urs Schreiber, Michael Shulman.** Implements cohesion axioms in HoTT; cohesive HoTT as a formal foundation for central concepts of quantum gauge field theory. Survey of work developed in detail elsewhere. Published in *EPTCS* 158 (QPL 2012), pp. 109–126.

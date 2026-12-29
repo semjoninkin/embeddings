@@ -4,11 +4,9 @@ This subfolder of [`skyrmionic_string_theory/`](../README.md) is the home of the
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** is kept untranslated.
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## The two elbow pages
 
-This subfolder collects the two Notion pages on the elbow from `[002] research`:
+This subfolder collects the two legacy pages on the elbow from `[002] research`:
 
 - `elbow` (52,502 bytes, 167 lines)
 - `Elbow — winding and viewpoint` (49,055 bytes, 156 lines)
@@ -48,7 +46,7 @@ The text inside the files is a complete translation: no paragraph, list item, li
 
 ### Literature on the chiral bobber
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`chiral_bobber_zhao_2026.md`](./chiral_bobber_zhao_2026.md) | `[003] bobber` (`3fd90e85`) | Analysis of Zhao–Yan–Dong (`arXiv:2607.04266`, July 2026): chiral bobber geometry ($L_D/2$, Bloch point), phase-factor-controlled ($\phi_0$) interaction and bonding with a skyrmion string in the conical phase, hysteresis, and honest scope caveats (purely classical micromagnetics; no monodromy, Majorana modes, or non-Abelian statistics in the paper) |
 

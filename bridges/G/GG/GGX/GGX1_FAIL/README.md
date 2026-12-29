@@ -4,7 +4,7 @@
 
 **Status:** Completed — run once, unedited after the user's green light (`--run`, exit code 0, empty stderr). **Overall verdict: FAIL on the Block 1 geometry gate** (`geometry_pass = 0`; `bfs_vs_dist_edge_mismatch = 6`, while `interior_degree4_fraction = 1`, `face7_fraction = 1`, `edge_length_spread = 1.298960939e-14`). Block 2 PASS (`Q_BP = 1.000000`, `winding_W = 1`). Blocks 3–4: numerical signals present but not accepted as evidence because the geometry gate failed. Block 4b DIAGNOSTIC: `lattice rows inside an EHT |beta_2| band: 4 of 24 defined`; isolated reference `|beta_2| = 1.00000`.
 
-**Russian Notion page:** [[044] Bridge GG7](https://app.notion.com/p/44090e851bce81158296dd78a4bb2eb6)
+**Bridge page:** [[044] Bridge GG7](bridge_ggx1_page.md)
 
 ## Files
 

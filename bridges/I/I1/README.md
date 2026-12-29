@@ -4,10 +4,10 @@
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
+No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_i1_defect_configuration.png` — diagram
 - `bridge_i1_defect_configuration_run.txt` — run log
-- `bridge_i1_page.md` — Notion page text
+- `bridge_i1_page.md` — legacy page text
 - `k3_bridge_i1_defect_configuration.py` — script

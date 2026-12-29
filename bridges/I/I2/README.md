@@ -6,11 +6,11 @@ Dependencies: imports `k3_bridge_i1_defect_configuration` — a local copy lies 
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
+No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_i2_defect_lattice.png` — diagram
 - `bridge_i2_defect_lattice_run.txt` — run log
-- `bridge_i2_page.md` — Notion page text
+- `bridge_i2_page.md` — legacy page text
 - `k3_bridge_i1_defect_configuration.py` — script
 - `k3_bridge_i2_defect_lattice.py` — script

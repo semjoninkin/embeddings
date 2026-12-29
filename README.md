@@ -2,11 +2,11 @@
 
 Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat Bands and Fractional Hall States via KMS](./bootstrap/seed/seed.md)): bridges from the arithmetic of the K3 surface (Borcherds products, the V_odd motive, KMS states) to Hofstadter flat bands, the fractional quantum Hall effect, Majorana modes, and twisted bilayer graphene (TBG). All calculations are performed with zero fitting parameters.
 
-Division of roles: **GitHub** stores everything — code, run logs, diagrams, and page texts; **Notion** is the showcase with hypotheses and results.
+**GitHub** stores everything — code, run logs, diagrams, and page texts.
 
 ## Structure rule
 
-- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes copied from Notion, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). Apart from `bridges/`, `research/`, and `bootstrap/`, the root contains `README.md`, `ACKNOWLEDGEMENTS.md`, `LICENSE`, `.gitignore`, `.dockerignore`, `.github/`, and `experiments/`.
+- The repository root contains the folder **`bridges/`**, which holds the **10 single-letter bridge folders**: `bridges/A`, `bridges/B`, `bridges/C`, `bridges/D`, `bridges/E`, `bridges/F`, `bridges/G`, `bridges/H`, `bridges/I`, `bridges/J`. The root also contains the folder **`research/`** ([research/README.md](research/README.md)), which holds research notes, starting with [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md). Apart from `bridges/`, `research/`, and `bootstrap/`, the root contains `README.md`, `ACKNOWLEDGEMENTS.md`, `LICENSE`, `.gitignore`, `.dockerignore`, `.github/`, and `experiments/`.
 - Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ` are nested in `bridges/J/`; `GG` — in `bridges/G/`, `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
@@ -133,9 +133,9 @@ embeddings/
     └── number_theory/
 ```
 
-Each folder contains a `README.md` and text copies of the corresponding Notion pages.
+Each folder contains a `README.md` and text copies of the corresponding legacy pages.
 
-- [research/README.md](research/README.md) — index of research notes; [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, in `research/homotopy_theory/topos_theory/`; [research/skyrmionic_string_theory/README.md](research/skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), with the subsection `brane_structure/` (the D4–NS5 brane configuration): the two Notion elbow pages, split into thematic files with no loss of text.
+- [research/README.md](research/README.md) — index of research notes; [research/homotopy_theory/topos_theory/fully_faithful_embedding.md](research/homotopy_theory/topos_theory/fully_faithful_embedding.md) — fully faithful embedding, in `research/homotopy_theory/topos_theory/`; [research/skyrmionic_string_theory/README.md](research/skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), with the subsection `brane_structure/` (the D4–NS5 brane configuration): the two legacy elbow pages, split into thematic files with no loss of text.
 
 ## Installation and running
 

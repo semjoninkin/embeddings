@@ -1,7 +1,5 @@
 # Chiral Bobber: Zhao–Yan–Dong (2026)
 
-*Translated from `[003] bobber` (`3fd90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## Summary and Relevance to the Authors’ Framework
 
 The paper is real and posted on arXiv: **“Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase”**, Haijun Zhao, Tingting Yan, and Shuai Dong (Southeast University, Nanjing, July 2026).

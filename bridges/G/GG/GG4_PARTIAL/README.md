@@ -2,7 +2,7 @@
 
 **Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged; later a plotting-only fix of rainbow panel (1) was approved and the script was rerun once, with the log unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS).
 
-**Russian Notion page:** [[044] Bridge GG4](https://app.notion.com/p/44090e851bce81588fc8dd974f5da42b)
+**Bridge page:** [[044] Bridge GG4](bridge_gg4_page.md)
 
 ## Files
 

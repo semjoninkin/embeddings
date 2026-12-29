@@ -2,7 +2,7 @@
 
 `[036] Ashtekar Variables and Self-Dual Connections` (`43c90e85`)
 
-*Translated from `[036] Ashtekar Variables and Self-Dual Connections` (`43c90e85`) in the private `semjoninkin/Notion` archive. The original page, already in English, remains archived there and was not modified. The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on `[035]`) are kept as separate files in this folder, with Russian comments, printed strings and plot labels translated into English without altering the mathematics; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on `[035]`) are kept as separate files in this folder, with Russian comments, printed strings and plot labels translated into English without altering the mathematics; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
 Recorded from the call on December 20, 2026.
 The standard name is **Ashtekar variables** (also Ashtekar's variables). They are canonical variables, not varieties.
@@ -34,7 +34,7 @@ The scripts and the full SageMath code are on [\[035\] Flag Configurations](../.
 ## Related pages
 - [\[035\] Flag Configurations](../../gradual_descent/flag_configurations.md)
 - [\[030\] K3 Surface](../../minimal_surfaces/k3/k3_surface.md)
-- [\[031\] K3 Surface — English version](https://app.notion.com/p/43c90e851bce81bc8838eaf17d28ceae) (kept only in the private `semjoninkin/Notion` archive and not migrated separately; see [\[030\] K3 Surface](../../minimal_surfaces/k3/k3_surface.md))
+- [\[030\] K3 Surface](../../minimal_surfaces/k3/k3_surface.md)
 ## Galois Representations and Étale Cohomology
 **Status: working hypothesis, awaiting verification.**
 1. Galois representations arise from étale cohomology. The absolute Galois group of a field acts linearly on the étale cohomologies of a variety defined over that field, and this action is a linear representation.
@@ -64,7 +64,7 @@ The script was run successfully. It used 775 distinct fluxes and plotted 3,747,1
 - φ = 2/5, with q = 5: from −2.618034 to 2.618034.
 **Limitations.** The comparison of the Harper operator with a self-dual connection is an analogy used for visualization. The script does not compute the Penrose twistor transform or an action of a Galois group. The highlighting marks the chosen fluxes and does not by itself verify the interpretation of the mask as a choice of gauge section.
 ![hofstadter_butterfly.png](./hofstadter_butterfly.png)
-Python script `hofstadter_butterfly.py`. Notion saved the attached file with the added extension `.txt`:
+Python script `hofstadter_butterfly.py`. The attached file was saved with the added extension `.txt`:
 [`hofstadter_butterfly.py`](./hofstadter_butterfly.py)
 Related pages: [Hofstadter, Wannier and Landau levels](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) and [K3 Surface](../../minimal_surfaces/k3/k3_surface.md).
 ## Butterfly from Galois and Twistors
@@ -81,7 +81,7 @@ As an additional comparison, which is outside the requested rule, the script als
 ![hofstadter_from_twistors.png](./hofstadter_from_twistors.png)
 Side-by-side comparison: the Hofstadter butterfly from the Harper operator is on the left, and the model from Frobenius eigenvalues is on the right.
 ![hofstadter_comparison.png](./hofstadter_comparison.png)
-Python script `hofstadter_from_twistors.py`. Notion saved the attached file with the added extension `.txt`:
+Python script `hofstadter_from_twistors.py`. The attached file was saved with the added extension `.txt`:
 [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py)
 ### Note: rerun with 22nd roots of unity
 The second Betti number of a K3 surface is b₂ = 22. The number 24 is the degree of the discriminant of the elliptic K3 surface used earlier. These are two different numbers, and they do not have to coincide.
@@ -90,7 +90,7 @@ The script [`hofstadter_from_twistors.py`](./hofstadter_from_twistors_order24.py
 ![hofstadter_from_twistors_b22.png](./hofstadter_from_twistors_b22.png)
 Comparison: the result with order 24 is on the left, and the result with order 22 is on the right.
 ![hofstadter_comparison_24_22.png](./hofstadter_comparison_24_22.png)
-Updated script with 22nd roots of unity. Notion saved the attached file as `hofstadter_from_twistors_b22.py.txt`:
+Updated script with 22nd roots of unity. The attached file was saved as `hofstadter_from_twistors_b22.py.txt`:
 [`hofstadter_from_twistors_b22.py`](./hofstadter_from_twistors_b22.py)
 ## Leech Lattice Bridge to Harper Spectrum
 **Status: model analogy, not a proof.**
@@ -107,14 +107,14 @@ The script ran without errors. It used 279 fluxes and plotted 589248 spectral po
 The picture is neither a set of horizontal lines nor the Hofstadter butterfly. The points form dense vertical bands that extend across most of the energy range from −4 to 4, with some gaps and horizontal bands of different density. The self-similar gaps characteristic of the Hofstadter butterfly are not visible in this picture. This model therefore did not reproduce the fractal structure of the Hofstadter butterfly.
 **Caveat.** This is a model analogy. The rule that turns coordinates of slice vectors into phases was chosen for this model. The result does not establish a connection between the Leech lattice and the Harper spectrum.
 ![leech_harper_bridge.png](./leech_harper_bridge.png)
-Python script `leech_harper_bridge.py`. Notion saved the attached file with the added extension `.txt`:
+Python script `leech_harper_bridge.py`. The attached file was saved with the added extension `.txt`:
 [`leech_harper_bridge.py`](./leech_harper_bridge.py)
 ### Observation on the vertical bands
 **Requires further verification.**
 The vertical bands at rational φ may be a hint of a fractal. In the actual Hofstadter butterfly, a gap appears at every rational flux, and the bands become denser near the fluxes p/q with small q.
 Image `leech_harper_bridge.png`, added again so that it is present in this section:
 ![leech_harper_bridge.png](./leech_harper_bridge.png)
-Script `leech_harper_bridge.py`, added again. Notion saved the attached file as `leech_harper_bridge.py.txt`:
+Script `leech_harper_bridge.py`, added again. The attached file was saved as `leech_harper_bridge.py.txt`:
 [`leech_harper_bridge.py`](./leech_harper_bridge.py)
 ### Higher-resolution run: q up to 60
 The updated script [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py) (an updated `leech_harper_bridge.py`) was run with q up to 60 instead of 30. The grid was made denser: 32 values of k instead of 8, and 24 vectors from the 22-dimensional slice instead of 12. The image was saved at 3080 × 2200 pixels as `leech_harper_bridge_q60.png`.
@@ -122,7 +122,7 @@ The run used 1103 fluxes and produced 18,636,288 spectral points. The energies r
 **Result.** At higher resolution the picture still consists of dense vertical stripes extending across almost the whole energy range from −4 to 4. Narrow white vertical gaps separate groups of stripes. Near the upper and lower edges, around E = ±3 to ±4, faint horizontal bands are visible. The nested gaps and wing-like shapes of the Hofstadter butterfly do not appear. The higher resolution therefore did not reveal a fractal structure like that of the Hofstadter butterfly.
 The previous image with q up to 30 is kept on the page, so that the old version remains available for comparison.
 ![leech_harper_bridge_q60.png](./leech_harper_bridge_q60.png)
-Updated script with q up to 60. Notion saved the attached file as `leech_harper_bridge_q60.py.txt`:
+Updated script with q up to 60. The attached file was saved as `leech_harper_bridge_q60.py.txt`:
 [`leech_harper_bridge_q60.py`](./leech_harper_bridge_q60.py)
 ### Higher vertical resolution: q up to 60
 The script [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py) (a rerun of `leech_harper_bridge.py`) was rerun with q up to 60. The number of values of k was increased from 32 to 96, so that the points are denser along the energy axis. The phases used 12 vectors from the 22-dimensional slice.
@@ -133,9 +133,9 @@ The new figure `leech_harper_bridge_q60_vertical.png` has a size of 3520 × 5280
 The run used 1103 fluxes and produced 27,954,432 spectral points. The energies range from −4 to 4.
 **Result.** In the full range, the dense vertical stripes and the narrow white vertical gaps remain. In the two enlarged panels, many fine horizontal lines and curved bands become visible, separated by narrow gaps. The curves bend as the flux changes, and the upper and lower enlarged panels are mirror images of each other. The vertical stripes cross these curved bands. The picture shows a finer structure than the previous version, but the nested gaps and wing-like shapes of the Hofstadter butterfly are still not visible. Whether this structure is fractal requires further verification.
 The earlier images with q up to 30 and q up to 60 are kept above on this page.
-For Notion, the image was saved with a reduced colour palette so that the file stayed within the upload size limit. The pixel dimensions are unchanged.
+The image was saved with a reduced colour palette so that the file stayed within the upload size limit. The pixel dimensions are unchanged.
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)
-Script with higher vertical resolution. Notion saved the attached file as `leech_harper_bridge_q60_vertical.py.txt`:
+Script with higher vertical resolution. The attached file was saved as `leech_harper_bridge_q60_vertical.py.txt`:
 [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py)
 ### Observation on the higher vertical resolution result
 During the call, the result with higher vertical resolution was described, in Russian, as follows: “Well, okay, I see that this is of course not a butterfly, here I agree with you, this pattern is more clearly visible, but now it does not look like a butterfly, whereas here it looks more like it. Unclear. Well, that is, it resembles some kind of...”

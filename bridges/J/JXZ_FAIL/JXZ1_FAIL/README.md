@@ -6,11 +6,11 @@ Dependencies: imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_rea
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
+No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_jxz1_analysis_page.md` — Notion page text
-- `bridge_jxz1_page.md` — Notion page text
+- `bridge_jxz1_analysis_page.md` — legacy page text
+- `bridge_jxz1_page.md` — legacy page text
 - `bridge_jxz1_rainbow.png` — diagram
 - `bridge_jxz1_run.txt` — run log
 - `bridge_jxz1_zeta_graphene.png` — diagram

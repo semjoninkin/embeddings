@@ -1,7 +1,5 @@
 # Kuramoto: Compilation
 
-*Translated from `[001] Kuramoto: compilation` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 Theory skeleton + route to K-theory. 15 October 2026.
 
 ---

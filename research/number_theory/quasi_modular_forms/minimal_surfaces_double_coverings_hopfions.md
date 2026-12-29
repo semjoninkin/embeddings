@@ -1,8 +1,6 @@
 # Minimal Surfaces, Double Coverings, and Hopfions
 
-*Translated from `[010]` Minimal surfaces, double coverings, and hopfions (`40b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
-*Related Notion pages noted in source: [Helicity and twisted Seifert surfaces](../../minimal_surfaces/helicity_twisted_seifert_surfaces.md) · [KMS energy states](../../kms_states/kms_energy_states.md)*
+*Related pages: [Helicity and twisted Seifert surfaces](../../minimal_surfaces/helicity_twisted_seifert_surfaces.md) · [KMS energy states](../../kms_states/kms_energy_states.md)*
 
 ## 1. Hopfion as a Tube
 

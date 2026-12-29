@@ -2,7 +2,7 @@
 
 `[035] Flag Configurations` (`43c90e85`)
 
-*Translated from `[035] Flag Configurations` (`43c90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage), with its Russian comments and printed strings translated into English without altering the mathematics; the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same translated script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
+*The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage), with its Russian comments and printed strings translated into English without altering the mathematics; the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same translated script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
 
 A thought expressed on the call of December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.
@@ -71,5 +71,5 @@ The script [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage) builds the ellip
 **Note.** SageMath is required to run it: `sage sage_k3_mask_check.sage`. At the time of addition, the script had not been run in SageMath. The Python version [`k3_mask_check.py`](k3_mask_check.py), which performs the same computations without SageMath, was run.
 **SageMath file:** [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)
 
-Sage script file `sage_k3_mask_check.sage` (Notion saved it with an added `.txt` extension; before running it in SageMath it can be renamed back to `.sage`):
+Sage script file `sage_k3_mask_check.sage` (saved with an added `.txt` extension; before running it in SageMath it can be renamed back to `.sage`):
 [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)

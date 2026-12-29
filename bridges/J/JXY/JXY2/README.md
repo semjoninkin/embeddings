@@ -1,6 +1,6 @@
 # Bridge JXY2 — Spin–Valley Polarization and Net Observable QAHE
 
-- **Notion:** [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](https://app.notion.com/p/43f90e851bce8178acf0f33a39c8f532)
+- **Bridge page:** [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](bridge_jxy2_page.md)
 - **Status:** Executed. Run log: [`bridge_jxy2_run.txt`](./bridge_jxy2_run.txt). Figures: [`bridge_jxy2_spin_valley_qahe.png`](./bridge_jxy2_spin_valley_qahe.png), [`bridge_jxy2_rainbow.png`](./bridge_jxy2_rainbow.png).
 
 ## Summary

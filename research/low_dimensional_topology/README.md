@@ -2,11 +2,9 @@
 
 Low-dimensional topology: four-dimensional topology (exotic ℝ⁴, Casson handles, the Whitney trick) together with knot, link and braid theory (slice and ribbon knots, braid groups, the Jones polynomial, Chern–Simons theory), Penrose tessellations and Whitney stratification, and percolation and the transitivity of monodromy.
 
-The original Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`exotic_phenomena_dimension_4.md`](./exotic_phenomena_dimension_4.md) | `[025] Exotic Phenomena dimension 4` (`43b90e85`) | Exotic phenomena in dimension 4: exotic spheres and exotic ℝ⁴, the unverified hypothesis on N₄ = 196 560 and the Conway group Co₀, K3 as the common denominator, slice and ribbon knots and Piccirillo’s Conway knot 11n34, the braid group as a process, the unconfirmed hypothesis “braids → c through Chern–Simons”, the derivation of the discreteness of k from the infinite braid tower, the internal arithmetic of the chain K3 / Co₀ / E₈, and the numerical and experimental confirmation of Chern–Simons and the Jones polynomial |
 | [`braid_tower_k_test.py`](./braid_tower_k_test.py) | embedded script of `[025]` | Script of step 2: derivation of the discreteness of k from the tower of braid groups (Burau representation from the Fox calculus, Squier Hermitian form, Jones index / Wenzl positivity) |

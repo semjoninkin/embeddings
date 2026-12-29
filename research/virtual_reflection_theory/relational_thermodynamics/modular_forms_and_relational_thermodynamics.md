@@ -1,7 +1,5 @@
 # Modular Forms and Relational Thermodynamics
 
-*Translated from `[007] Modular forms and Relational Thermodynamics` (`40490e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 Modular forms are functions on the upper half-plane that obey a rigid transformation law under $\mathrm{SL}(2,\mathbb{Z})$. Take $\tau$, a complex number with positive imaginary part. Any matrix element $\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}(2,\mathbb{Z})$ acts by sending $\tau \mapsto \frac{a\tau + b}{c\tau + d}$, and the function $f$ must transform as
 
 $$f\!\left(\frac{a\tau + b}{c\tau + d}\right) = (c\tau + d)^k f(\tau).$$

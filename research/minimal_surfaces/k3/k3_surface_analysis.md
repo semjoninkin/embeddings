@@ -2,7 +2,7 @@
 
 `[032] K3 Surface Analysis` (`43c90e85`)
 
-*Translated from `[032] K3 Surface Analysis` (`43c90e85`) in the private `semjoninkin/Notion` archive. The original page, already written in English, remains archived there and was not modified. Its attached scripts and console outputs were in Russian; they are kept here as separate files with their Russian comments and printed text translated into English and their logic unchanged.*
+*Its attached scripts and console outputs were in Russian; they are kept here as separate files with their Russian comments and printed text translated into English and their logic unchanged.*
 
 ## 1. Motivation
 The line of work on connection sections, the Hofstadter butterfly, and chirality has run into a wall. Neither a fractal structure, nor stable chirality, nor three generations was obtained in any of the algebras: su(2), su(3), and su(3) ⊕ su(2) ⊕ u(1). All of these calculations are model calculations.
@@ -29,7 +29,7 @@ Both moving sectors, the right-moving supersymmetric sector and the left-moving 
 - The number of massless vector bosons of the internal sector came out to be 24. All of them are oscillator states, corresponding to u(1)^24.
 - E8 × E8 with 480 roots was not obtained, because the roots of E8 live in the bosonic left-moving sector through conformal blocks, and not in the lattice itself.
 - The geometry of compactification on K3 was not included in the calculation.
-Script `heterotic_spectrum_leech.py`. Notion saves the attached file as `heterotic_spectrum_leech.py.txt`:
+Script `heterotic_spectrum_leech.py`. The attached file was saved as `heterotic_spectrum_leech.py.txt`:
 [`heterotic_spectrum_leech.py`](./heterotic_spectrum_leech.py)
 Console output `heterotic_spectrum_leech_output.txt`:
 [`heterotic_spectrum_leech_output.txt`](./heterotic_spectrum_leech_output.txt)
@@ -49,7 +49,7 @@ The left-moving sector was written as `L0_L = N_L + p^2 / 2 - 1 + delta_K3`. The
 - When the shift −1 is set by hand, all 196560 states fall on the mass shell, rather than 240 or 480.
 - There is no splitting into E8 × E8.
 **Conclusion.** K3 moduli in this form are not the mechanism through which E8 arises. This is a negative result, but it narrows the search space.
-Script `heterotic_spectrum_leech_k3.py`. Notion saves the attached file as `heterotic_spectrum_leech_k3.py.txt`:
+Script `heterotic_spectrum_leech_k3.py`. The attached file was saved as `heterotic_spectrum_leech_k3.py.txt`:
 [`heterotic_spectrum_leech_k3.py`](./heterotic_spectrum_leech_k3.py)
 Console output `heterotic_spectrum_leech_k3_output.txt`:
 [`heterotic_spectrum_leech_k3_output.txt`](./heterotic_spectrum_leech_k3_output.txt)
@@ -63,7 +63,7 @@ The script `k3_dirac_index_chirality.py` checked whether a chiral spectrum of fe
 - The script does not check whether the asymmetry passes into the chiral spectrum of fermions after compactification. This is an open next step.
 - Unlike the algebraic checks for su(2), su(3), and su(3) ⊕ su(2) ⊕ u(1), where chirality did not arise, here chirality arose from the geometry of K3.
 - This is the first positive result in the line of work on chirality.
-Script `k3_dirac_index_chirality.py`. Notion saves the attached file as `k3_dirac_index_chirality.py.txt`:
+Script `k3_dirac_index_chirality.py`. The attached file was saved as `k3_dirac_index_chirality.py.txt`:
 [`k3_dirac_index_chirality.py`](./k3_dirac_index_chirality.py)
 Console output `k3_dirac_index_chirality_output.txt`:
 [`k3_dirac_index_chirality_output.txt`](./k3_dirac_index_chirality_output.txt)
@@ -85,7 +85,7 @@ Results by representation:
 | su(3) | fundamental 3 | 6 | 0 | 6 | 2 | chiral |
 | su(3) | antifundamental 3\* | 6 | 0 | 6 | 2 | chiral |
 | su(3) | adjoint 8 | 16 | 0 | 16 | 2 | chiral |
-Script `k3_fermion_spectrum_external_groups.py`. Notion saves the attached file as `k3_fermion_spectrum_external_groups.py.txt`:
+Script `k3_fermion_spectrum_external_groups.py`. The attached file was saved as `k3_fermion_spectrum_external_groups.py.txt`:
 [`k3_fermion_spectrum_external_groups.py`](./k3_fermion_spectrum_external_groups.py)
 Console output `k3_fermion_spectrum_external_groups_output.txt`:
 [`k3_fermion_spectrum_external_groups_output.txt`](./k3_fermion_spectrum_external_groups_output.txt)
@@ -98,7 +98,7 @@ The monad bundle was defined as the kernel of the map `O(a) ⊕ O(b) → O(c) �
 - In the enumeration, sets with index 3 occur numerically, but their kernel also has rank zero.
 - The separate values of h^0 and h^1 are not determined by the Chern classes, so the number of generations cannot be recovered through them.
 **Conclusion.** Index 3 is reachable in Pic(K3), but a monad on K3 does not encode generations. This is a negative result, which narrows the search for the mechanism of three generations.
-Script `k3_monad_generations.py`. Notion saves the attached file as `k3_monad_generations.py.txt`:
+Script `k3_monad_generations.py`. The attached file was saved as `k3_monad_generations.py.txt`:
 [`k3_monad_generations.py`](./k3_monad_generations.py)
 Console output `k3_monad_generations_output.txt`:
 [`k3_monad_generations_output.txt`](./k3_monad_generations_output.txt)
@@ -113,7 +113,7 @@ The script `k3_galois_comparison.py` compared the results of the section «Galoi
 - Experiment (b) gave 2 left zero modes and 0 right zero modes. The number of orbits, 8, equals neither the 2 left modes nor 3 generations.
 - The model action permutes roots within orbits of the same order and does not divide the space into left and right modes. In terms of the Galois action, the result is **non-chiral**.
 **Conclusion.** In this model, the number of Galois orbits does not coincide with the 2 left zero modes or with 3 generations, and the Galois action does not reproduce the chirality from experiment (b). This is a negative result.
-Script `k3_galois_comparison.py`. Notion saves the attached file as `k3_galois_comparison.py.txt`:
+Script `k3_galois_comparison.py`. The attached file was saved as `k3_galois_comparison.py.txt`:
 [`k3_galois_comparison.py`](./k3_galois_comparison.py)
 Console output `k3_galois_comparison_output.txt`:
 [`k3_galois_comparison_output.txt`](./k3_galois_comparison_output.txt)

@@ -2,8 +2,6 @@
 
 `[033] Skyrmionic M-theory — draft` (`43c90e85`) + `[034] Skyrmionic M-theory analysis` (`43c90e85`)
 
-*Translated from `[033] Skyrmionic M-theory — draft` (`43c90e85`) and `[034] Skyrmionic M-theory analysis` (`43c90e85`) in the private `semjoninkin/Notion` archive. The original Russian pages remain archived there and were not modified.*
-
 *This note is kept under `skyrmionic_string_theory/`: the working umbrella is **skyrmionic string theory**. The name *M-theory* is preserved from the title of the original draft.*
 
 ## Part I — Draft ([033])

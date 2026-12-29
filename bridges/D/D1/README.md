@@ -4,11 +4,11 @@ Open Hofstadter cylinder (Experiment 13): edge chirality ±1 = |C₀| — exact 
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
+No calculations were rerun during the transfer.
 
 ## Files
-- `bridge_d1_analysis_page.md` — Notion page text
-- `bridge_d1_page.md` — Notion page text
+- `bridge_d1_analysis_page.md` — legacy page text
+- `bridge_d1_page.md` — legacy page text
 - `bridge_d_cylinder_edge.png` — diagram
 - `bridge_d_cylinder_edge_run.txt` — run log
 - `k3_bridge_d_cylinder_edge.py` — script

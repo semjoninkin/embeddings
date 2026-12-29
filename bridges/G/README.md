@@ -1,6 +1,6 @@
 # G/ — Bridge G: Twisted Bilayer Hexagonal Lattices and KMS Theta Structure
 
-Notion:
+Bridge pages:
 - [\[044\] Bridge G (hub)](bridge_g_page.md)
 - [\[044\] Bridge G1: Twisted Bilayer Hexagonal Lattice](G1/bridge_g1_page.md)
 - [\[044\] Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer](G2/bridge_g2_page.md)
@@ -12,10 +12,10 @@ Results (zero free parameters, apart from the physical twist angle θ):
 - **G3** (`k3_bridge_g3_monodromy_hamiltonian.py`, Experiment 24): C = +1 and the unit AB defect +1 are confirmed; honest negative result: a single H_TBG gives an Abelian rank-1 holonomy — without additional structure there is no non-Abelian B₂₄ and no 4-fold U(1)₄ splitting.
 - **GG**: a thesis bridge, untested working hypotheses (3D bulk, chiral bobber, {7, 3, 3} honeycomb); no scripts or diagrams.
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
-- `bridge_g_page.md` — Notion page text
+- `bridge_g_page.md` — legacy page text
 
 ## Subfolders
 

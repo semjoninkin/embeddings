@@ -2,7 +2,7 @@
 
 `[021] Diagram of Homomorphisms (Endo / Mono / Epi) and p-adic Numbers` (`43a90e85`)
 
-*Translated from `[021] Diagram of Homomorphisms (Endo / Mono / Epi) and p-adic Numbers` (`43a90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures.*
+*The page has no attachments, embedded scripts or figures.*
 
 ## Venn diagram of homomorphisms
 Three main circles inside the class of all homomorphisms — **Endo** (endomorphisms), **Mono** (monomorphisms) and **Epi** (epimorphisms) — form the following regions:

@@ -4,11 +4,9 @@ This folder collects research notes on the **holographic principle**: Ryu–Taka
 
 The first file here is the summary on Ryu–Takayanagi surfaces (items 1–9, October 21, 2026), extracted from the Grothendieck threshold note in [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md).
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`ryu_takayanagi.md`](./ryu_takayanagi.md) | Grothendieck threshold (`40090e85`), items 1–9, extracted from [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) | *(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026: the Ryu–Takayanagi formula, the covariant (extremal) version, the FLM quantum correction, islands and the Page curve, Kaplan–Marolf, Held–Kaplan–Marolf–Wu, Hartman, Faulkner and Schottky uniformization, and the main finding that no bridge to quasi-modular forms or Masur–Veech strata has been built |
 

@@ -4,7 +4,7 @@ This subsection of [`../`](../README.md) collects work on **K3 surfaces**.
 
 ## Files
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) | `[026] Internal arithmetic of the K3 / Co_0 / E_8 chain` (`43b90e85`) | Numerical check that the internal arithmetic of the chain K3 / Co₀ / E₈ does not produce a specific discrete level k: unimodularity of the basic lattices, discriminants of the invariant sublattices Λ₂₄^G, and the factorization of N₄ = 196 560 |
 | [`k3_surface.md`](./k3_surface.md) | `[030] K3 Surface` (`43b90e85`) | The holomorphic 2-form and Ricci-flat metric of K3, the Kummer limit and Eguchi–Hanson metrics, the parallel with Eskin–Okounkov, the Yau–Zaslow formula and 24, the 2026 explicit Kummer metric (Fu–Xiao–Yau), Mathieu moonshine M₂₄ and the elliptic genus, K3 in AdS₃/CFT₂, the bridge through Kuramoto and the dimensional ladder 1D → 2D → 3D → 4D, sources, the bridge to loop quantum gravity (Plebański–Ashtekar), the p-adic layer, and the final geometric intuition; its embedded script is kept as [`k3_yau_zaslow_m24_check.py`](./k3_yau_zaslow_m24_check.py) |

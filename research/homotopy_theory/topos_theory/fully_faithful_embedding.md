@@ -1,7 +1,5 @@
 # Fully Faithful Embedding
 
-*Translated from `[004] Fully faithful embedding` (`3fd90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 *Origin note: the concept of **fully faithful embedding** originates in a 2021 notebook (closely connected to the Eskin–Okounkov pillowcase-cover framework). This document records the literature review checking whether an equivalent formalization already exists in category theory or homotopy type theory.*
 
 ## Overview

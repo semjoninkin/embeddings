@@ -1,7 +1,5 @@
 # Empirical Benchmarks
 
-*Translated from `[006] Experimental results` (`40290e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## Summary Benchmarks
 
 1. **Quantum skyrmions on a photonic chip:** the topological number survives noise that fully destroys entanglement, up to a critical threshold of `0.5` where quantum discord vanishes. Evidence that topology is more fundamental than quantum correlations.

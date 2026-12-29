@@ -4,11 +4,9 @@ This folder collects research notes on **Relational Thermodynamics**: the unveri
 
 The first file here holds the section “Relational Thermodynamics”, extracted from the bubble counter note in [`../../low_dimensional_topology/casson_handles/`](../../low_dimensional_topology/casson_handles/README.md). Its plan is to develop the idea starting from E7 and then move toward SL(2,Z), and it connects the idea with percolation and transitivity of monodromy, now in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../../low_dimensional_topology/percolation_and_transitivity.md).
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`relational_thermodynamics.md`](./relational_thermodynamics.md) | Bubble counter (`40090e85`), extracted from [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md) | *(unverified note)* Entropy as a property of comparison rather than of a system; the plan to develop this starting from E7 and then move toward SL(2,Z); the connection with percolation and transitivity of monodromy, tubes in the holes, and Kuramoto on random lifts near the transitivity threshold |
 | [`modular_forms_and_relational_thermodynamics.md`](./modular_forms_and_relational_thermodynamics.md) | `[007] Modular forms and Relational Thermodynamics` (`40490e85`) | Modular forms under $\mathrm{SL}(2,\mathbb{Z})$ ($q$-expansion, weight $k$, Ramanujan identities) bridged to the holonomy angle $\theta$ and defect counter $D$ |

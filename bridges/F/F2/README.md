@@ -4,10 +4,10 @@ Behavior of θ₂/θ₁ near the boundary and the defect; winding +1 (Experiment
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
+No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_f2_odd_sector.png` — diagram
 - `bridge_f2_odd_sector_run.txt` — run log
-- `bridge_f2_page.md` — Notion page text
+- `bridge_f2_page.md` — legacy page text
 - `k3_bridge_f2_odd_sector.py` — script

@@ -2,8 +2,6 @@
 
 `[022] Virasoro algebras` (`43b90e85`)
 
-*Translated from `[022] Virasoro algebras` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## The central charge c as a topological charge
 
 The central charge $c$ does not change under continuous deformations that preserve conformal symmetry — it is constant within a phase and jumps only at phase transitions. In Chern–Simons theory $c$ is directly equal to the number of levels, that is, to a topological invariant. Therefore $c$ behaves like a charge that cannot be decreased gradually, only jumped over.

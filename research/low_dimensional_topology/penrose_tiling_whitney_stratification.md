@@ -2,8 +2,6 @@
 
 `[008] Penrose Tessellation and Whitney Stratification` (`40a90e85`) + `[009] Tiling` (`40c90e85`)
 
-*Translated from `[008] Penrose Tessellation and Whitney Stratification` (`40a90e85`) and `[009] Tiling` (`40c90e85`) in the private `semjoninkin/Notion` archive, combined into one file. The original Russian pages remain archived there and were not modified.*
-
 ## Part I — Penrose Tessellation and Whitney Stratification ([008])
 
 ## Penrose Tessellation → Whitney Stratification

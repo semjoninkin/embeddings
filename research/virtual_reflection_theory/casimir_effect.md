@@ -1,7 +1,5 @@
 # Casimir Effect
 
-*Translated from `[013] Casimir Effect` (`40c90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 Casimir and vortices are linked in only one work, where the Casimir interaction really generates vortices. This is a theoretical proposal, there is no monodromy in it, and the authors did not find a confirming experiment. There are also no works in which Casimir is explicitly linked with monodromy. Therefore the authors’ idea of nonlocal control of vortices through the geometry of the covering looks like a gap in the literature. The authors did not read the full texts; the search was by abstracts.
 **Casimir and vortices directly**
 - [Impens et al., EPL 2010](https://arxiv.org/abs/1007.1657). A rotating corrugated plate, through a contactless Casimir–Polder torque, generates quantized vortices in a BEC. Vortices: yes, this is genuine dynamics. Monodromy: no.

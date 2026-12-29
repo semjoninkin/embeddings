@@ -1,12 +1,10 @@
 # Casson handles
 
-Working research notes on **Casson handles** and everything about handles in the Notion folder `[002] research`: the bubble counter, the handle and angle (including *Virtual crossing as a defect trace*), the Casson tower and exotic R⁴, the symbolic dynamics and grammar of handles, the monodromy of Casson handles and Galois representations, and the Grothendieck threshold with **semantic tension**.
-
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+Working research notes on **Casson handles** and everything about handles: the bubble counter, the handle and angle (including *Virtual crossing as a defect trace*), the Casson tower and exotic R⁴, the symbolic dynamics and grammar of handles, the monodromy of Casson handles and Galois representations, and the Grothendieck threshold with **semantic tension**.
 
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`bubble_counter.md`](./bubble_counter.md) | Bubble counter (`40090e85`) | Bubble counter vs. Bianchi’s polymer-conformation counter; tessellation on the other side of the fiber; the sections “Erdős–Rényi and transitivity of monodromy” and “Percolation and transitivity” have been moved to [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md), and “Relational Thermodynamics” has been moved to [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md) |
 | [`handle_and_angle.md`](./handle_and_angle.md) | Handle and angle (`40890e85`) | Virtual crossing as a defect trace (section 1); the angle as a projection of what passed through the handle; the break of continuity as an artifact of the viewpoint; the horn sphere; context (its passing mention of anyons is kept, with a cross-link to [`../../majorana_particles/`](../../majorana_particles/README.md)) |
@@ -33,9 +31,9 @@ The two elbow pages of `[002] research` also mention handles, but only as “a s
 
 **Semantic tension** and the **Grothendieck threshold** ([`grothendieck_threshold.md`](./grothendieck_threshold.md)) are linked to the emergence of a **soliton** that subsequently transitions into **Casson handles**. The bubble counter is also discussed in [`grothendieck_threshold.md`](./grothendieck_threshold.md) (section “Bubble counter and incompressible region”). See also [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) (winding and viewpoint).
 
-## Related Notion pages (migrated)
+## Related pages (migrated)
 
-- Other Notion pages explicitly mentioning `Semantic Tension`, now transferred together as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
+- Other legacy pages explicitly mentioning `Semantic Tension`, now transferred together as [`virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md):
   - `[018] Virtual Reflection` — conspectus (2 mentions)
   - `[019] Virtual Reflection` — conspectus v2 (2 mentions)
 
@@ -45,7 +43,7 @@ The page “KMS states and p-adic structures” has been moved to [`../kms_state
 
 ## Virtual reflections and perfectoid spaces
 
-- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The Notion conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
+- [`../../virtual_reflection_theory/README.md`](../../virtual_reflection_theory/README.md) — Virtual Reflection Theory: *virtual reflection* is a working term that is not yet formally defined; it will be developed and formally defined through Casson handles, semantic tension (tracked through this folder) and $p$-adic / perfectoid spaces. The legacy conspectus pages `[018] Virtual Reflection` and `[019] Virtual Reflection` listed above are indexed there and are now transferred together as [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md).
 - [`../README.md`](../../number_theory/perfectoid_spaces/README.md) — perfectoid spaces and $p$-adic structures (Peter Scholze) and $p$-adic numbers, connected with Virtual Reflection Theory.
 
 ## Low-dimensional topology

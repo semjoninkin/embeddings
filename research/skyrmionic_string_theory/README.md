@@ -6,13 +6,11 @@ This folder sits at the top level of [`research/`](../README.md), alongside [`..
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string. The notes on the elbow are collected in [`chiral_bobber/`](./chiral_bobber/README.md).
 
-This folder (formerly named elbow) collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings, from the Notion folder `[002] research`, translated into technical English. The term **elbow** is kept untranslated inside the files.
-
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
+This folder (formerly named elbow) collects the research notes on the **elbow**, windings and skyrmions, and skyrmionic strings, translated into technical English. The term **elbow** is kept untranslated inside the files.
 
 ## The two elbow pages
 
-The two Notion pages on the elbow from `[002] research`, `elbow` and `Elbow — winding and viewpoint`, are split into the thematic files `01`–`08`. These files, together with the explanation of how the two pages are related, now live in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
+The two legacy pages on the elbow from `[002] research`, `elbow` and `Elbow — winding and viewpoint`, are split into the thematic files `01`–`08`. These files, together with the explanation of how the two pages are related, now live in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
 
 - [`chiral_bobber/01_core_idea_and_context.md`](chiral_bobber/01_core_idea_and_context.md)
 - [`chiral_bobber/02_critique_and_literature.md`](chiral_bobber/02_critique_and_literature.md)
@@ -27,7 +25,7 @@ The two Notion pages on the elbow from `[002] research`, `elbow` and `Elbow — 
 
 ### Skyrmions and windings
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles (`40890e85`), moved here from [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md) | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles (`40890e85`) | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
@@ -39,13 +37,13 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ### Skyrmionic M-theory
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | `[033] Skyrmionic M-theory — draft` (`43c90e85`) + `[034] Skyrmionic M-theory analysis` (`43c90e85`), combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
 
 ## Subsections
 
-- [`chiral_bobber/`](./chiral_bobber/README.md) — the **elbow** (skyrmionic strings + chiral bobber): holds the thematic files `01`–`08` of the two Notion elbow pages, and [`chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md), a detailed analysis of Zhao–Yan–Dong (`arXiv:2607.04266`) on phase-factor-controlled ($\phi_0$) bobber–string interaction, bonding, hysteresis, and scope caveats.
+- [`chiral_bobber/`](./chiral_bobber/README.md) — the **elbow** (skyrmionic strings + chiral bobber): holds the thematic files `01`–`08` of the two legacy elbow pages, and [`chiral_bobber/chiral_bobber_zhao_2026.md`](./chiral_bobber/chiral_bobber_zhao_2026.md), a detailed analysis of Zhao–Yan–Dong (`arXiv:2607.04266`) on phase-factor-controlled ($\phi_0$) bobber–string interaction, bonding, hysteresis, and scope caveats.
 - [`brane_structure/`](./brane_structure/README.md) — brane structure: how branes combine with one another. Currently holds [`brane_structure/d4_ns5_brane_configuration.md`](./brane_structure/d4_ns5_brane_configuration.md), the unverified hypothesis on the configuration of D4–NS5 branes in Type IIA string theory (minimal surfaces stretched between the branes, holonomy, Kan extensions and knot concordance, the testable step with the Jones polynomial of the figure-eight knot, Eskin–Okounkov and the pillowcase).
 
 ## Connection to Casson handles

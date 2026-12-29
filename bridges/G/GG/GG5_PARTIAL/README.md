@@ -2,7 +2,7 @@
 
 **Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS).
 
-**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)
+**Bridge page:** [[044] Bridge GG5](bridge_gg5_page.md)
 
 ## Files
 

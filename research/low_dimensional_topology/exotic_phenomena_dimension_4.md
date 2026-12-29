@@ -2,8 +2,6 @@
 
 `[025] Exotic Phenomena dimension 4` (`43b90e85`)
 
-*Translated from `[025] Exotic Phenomena dimension 4` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original page remains archived there and was not modified.*
-
 ## Starting context
 1. **Exotic spheres and 4D:** the first exotic Milnor spheres live in dimension 7 (Θ₇ ≅ ℤ/28ℤ); the existence of exotic 4-spheres is an open question (the smooth Poincaré conjecture in 4D is unsolved).
 2. **Exotic ℝ⁴:** in dimension 4 there exist exotic smooth structures on ℝ⁴ (an uncountable family), directly connected with **Casson handles** (Freedman, Donaldson).

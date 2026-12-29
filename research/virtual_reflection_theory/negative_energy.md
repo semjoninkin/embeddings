@@ -1,7 +1,5 @@
 # Negative Energy
 
-*Translated from `[012] negative energy` (`40c90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 - ✅ Negative temperature was obtained experimentally: Munich, 2013 (Braun et al., Science 339, 52), potassium-39 atoms in an optical lattice, starting from a Bose–Einstein condensate; inversion of the population of energy levels.
 - ⚠️ “Below absolute zero” is a press formulation. Physically, a negative temperature is “hotter” than any positive one: the scale runs +0 → +∞ = −∞ → −0 (the system passes “through infinity”, not through zero).
 - ⚠️ There are no vortices in the 2013 work. Stable vortex clusters at negative temperature (Onsager vortices) were observed later in 2D condensates: Gauthier et al. and Johnstone et al., Science 364 (2019), Australia.

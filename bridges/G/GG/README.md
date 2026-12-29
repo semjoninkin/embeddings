@@ -1,6 +1,6 @@
 # Bridge GG — 3D Bulk Defect Geometry (Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy)
 
-- **Notion:** `[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy`
+- **Bridge page:** [\[044\] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](bridge_gg_page.md)
 - **Status:** Parent hypothesis hub indexing Bridges `GG1–GG8` (including the `GGX/` sub-branch).
 
 ## Files

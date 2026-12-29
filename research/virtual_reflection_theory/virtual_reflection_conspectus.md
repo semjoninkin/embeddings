@@ -1,6 +1,5 @@
 # Virtual Reflection — Conspectus
 
-> **Provenance.** Combined technical English translation of `[018] Virtual Reflection — conspectus` (`43990e85`) and `[019] Virtual Reflection — conspectus v2` (`43990e85`) from the private `semjoninkin/Notion` archive. The Russian originals remain archived there, untouched.
 >
 > **Origin.** The conspectus originates from pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten reMarkable sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >

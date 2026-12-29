@@ -4,15 +4,13 @@ This folder collects research notes on **exceptional points** (EP). An exception
 
 As noted by the authors, exceptional points are connected with **topological braiding** and with **theta-rays** (theta-series / theta-threads).
 
-**Reference.** [Topologically Protected Learning from Exceptional Point Braiding: Toward Braid Programming](https://arxiv.org/abs/2608.15829) — M. N. Jipdi, C. Avomo Mba, A. B. Moubissi, L. C. Fai, M. E. Ateuafack, arXiv:2608.15829 [quant-ph]. The paper is dated August 18, 2026 (arXiv submission 16 Aug 2026), and its authors are affiliated with institutions in Cameroon (University of Bamenda, University of Dschang, University of Buea) and Gabon. It studies exceptional point braiding in a non-Hermitian Bogoliubov–de Gennes Hamiltonian and reformulates learning as braid programming, a discrete search over the braid group. The reference is recorded in the Notion page `[000] Data References`, where it is listed with the arXiv date 16 Aug 2026.
+**Reference.** [Topologically Protected Learning from Exceptional Point Braiding: Toward Braid Programming](https://arxiv.org/abs/2608.15829) — M. N. Jipdi, C. Avomo Mba, A. B. Moubissi, L. C. Fai, M. E. Ateuafack, arXiv:2608.15829 [quant-ph]. The paper is dated August 18, 2026 (arXiv submission 16 Aug 2026), and its authors are affiliated with institutions in Cameroon (University of Bamenda, University of Dschang, University of Buea) and Gabon. It studies exceptional point braiding in a non-Hermitian Bogoliubov–de Gennes Hamiltonian and reformulates learning as braid programming, a discrete search over the braid group. The reference is recorded in the page [\[000\] Data References](../../homotopy_theory/cohesive_homotopy_type_theory/cohesive_hott.md), where it is listed with the arXiv date 16 Aug 2026.
 
 The first files here are the section “Exceptional points and fractal awareness”, extracted from the note on Hofstadter, Wannier and Landau levels in [`../../kms_states/landau_levels/`](../../kms_states/landau_levels/README.md), and the EP detector findings and the caveat on the EP and synchronization scales, extracted from the Kuramoto thread map in [`../../kuramoto_model/`](../../kuramoto_model/README.md).
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive, `[002] research`) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`exceptional_points_fractal_awareness.md`](./exceptional_points_fractal_awareness.md) | Hofstadter, Wannier, Landau levels (`41490e85`), extracted from [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) | The definition of exceptional points in non-Hermitian spectral theory; the unverified working hypothesis on fractal awareness and resonance between layers; the overlay on the spectrum and the fractional quantum Hall effect; the open question on saturation and destructive interference |
 | [`ep_detector_and_scales.md`](./ep_detector_and_scales.md) | `[002] research` hub page (`3f890e85`), the “Thread map” block, extracted from [`../../kuramoto_model/kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md) | The EP detector findings of the Spectral thread (Research Runner #1): no EP in the full chain, a clean EP only in isolated 2×2 blocks, `g\* = 0.350`, minimum score `0.2`; the honest caveat that the EP and the synchronization threshold live on different scales |

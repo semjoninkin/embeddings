@@ -2,7 +2,7 @@
 
 **Status:** Run completed after the user's explicit green light (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PASS, Block 2 PARTIAL, Block 3 PASS.
 
-**Russian Notion page:** [[044] Bridge GG3](https://app.notion.com/p/44090e851bce81bab5f0f4ca79c03b74)
+**Bridge page:** [[044] Bridge GG3](bridge_gg3_page.md)
 
 ## Idea
 

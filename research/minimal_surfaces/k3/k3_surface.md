@@ -2,9 +2,6 @@
 
 `[030] K3 Surface` (`43b90e85`)
 
-*Translated from `[030] K3 Surface` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-English version of the original page: [K3 Surface — English version](https://app.notion.com/p/43c90e851bce81bc8838eaf17d28ceae) (`[031]`, kept only in the private `semjoninkin/Notion` archive and not migrated separately).
-
 ## Holomorphic 2-form and Ricci-flat metric on K3
 - **Geometry of K3:** a compact Calabi–Yau manifold of complex dimension $2$ (real dimension $4$) with holonomy group $\mathrm{SU}(2) = \mathrm{Sp}(1)$ (hyperkähler structure).
 - **Holomorphic 2-form** $\Omega$**:** on K3 there exists a unique (up to a nonzero constant) nowhere-vanishing holomorphic 2-form $\Omega \in H^{2,0}(\mathrm{K3}, \mathbb{C})$.
@@ -60,7 +57,7 @@ English version of the original page: [K3 Surface — English version](https://a
 ### Honest boundary: proven vs. working hypothesis
 - **Proven in the literature:** each level separately is mathematically rigorous — the $\mathrm{PSL}(2,\mathbb{R})$ geometry of Kuramoto on $\mathbb{H}^2$, 2D flat bands / Hofstadter butterfly and edge modes, $\mathrm{AdS}_3/\mathrm{CFT}_2$ holography and 3D Chern–Simons, the 4D topology of K3, and the D1–D5 system on $\mathrm{AdS}_3 \times S^3 \times \mathrm{K3}$.
 - **Working hypothesis (not yet formalized):** there is no rigorous holographic duality $\mathrm{AdS}_2/\mathrm{CFT}_1$ for the Kuramoto model in the literature (unlike the SYK model / JT gravity). The full connection of all four levels, 1D → 2D (flat bands / Kuramoto) → 3D ($\mathrm{AdS}_3/\mathrm{CFT}_2$) → 4D (K3 / exotic phenomena), through a single phase-winding, is recorded here as a working unifying hypothesis.
-## 7. Sources (arXiv / journals) and cross-links in Notion
+## 7. Sources (arXiv / journals) and cross-links
 ### Geometry of K3, the Kummer limit, and curve counting
 - J. Fu, Y. Xiao, S.-T. Yau, *Explicit Ricci-flat Metrics on Kummer K3 Surfaces* (2026) — [arXiv:2610.11077](https://arxiv.org/abs/2610.11077)
 - B. Shackleton, *A Calabi-Yau Metric on the Kummer Surface* (2026) — [arXiv:2605.02046](https://arxiv.org/abs/2605.02046)
@@ -82,7 +79,7 @@ English version of the original page: [K3 Surface — English version](https://a
 - S. Watanabe, S. H. Strogatz, *Constants of motion for superconducting Josephson arrays*, Physica D 74 (1994) 197–253 — [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/0167278994901961)
 - E. Ott, T. M. Antonsen, *Low Dimensional Behavior of Large Systems of Globally Coupled Oscillators*, Chaos 18 (2008) 037113 — [arXiv:0806.0004](https://arxiv.org/abs/0806.0004)
 - S. A. Marvel, R. E. Mirollo, S. H. Strogatz, *Identical phase oscillators with global sinusoidal coupling evolve by Möbius group action*, Chaos 19 (2009) 043104 — [arXiv:0904.1680](https://arxiv.org/abs/0904.1680)
-### Cross-links to related pages in Notion
+### Cross-links to related pages
 - [\[029\] Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_skeleton.md)
 - [\[023\] Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)
 - [\[022\] Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md)

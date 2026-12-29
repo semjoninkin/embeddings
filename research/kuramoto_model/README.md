@@ -4,11 +4,9 @@ This folder collects research notes on **Kuramoto oscillators**, synchronization
 
 The first file here is the Kuramoto thread map extracted from the parent `[002] research` hub page and moved from `quasi_modular_forms/`: the project scope (spectral physics, topology, and synchronization; code at [https://github.com/kairiarvusepp/research](https://github.com/kairiarvusepp/research)), the Spectral, Lattice, Cork-Kuramoto and finite-size scaling threads, the honest caveats, the orchestration, and the historical next-steps checklist.
 
-The original Russian Notion pages remain archived in the private `semjoninkin/Notion` repository and were not modified.
-
 ## Files
 
-| File | Source (private `Notion` archive) | Description |
+| File | Source | Description |
 | --- | --- | --- |
 | [`kuramoto_compilation.md`](./kuramoto_compilation.md) | `[001] Kuramoto: compilation` (`3fa90e85`) | Theory skeleton (Winfree → Kuramoto, Lorentzian/Gaussian closure, Ott–Antonsen ansatz, finite $N$), algebraic & topological literature (Harrington–Schenck–Stillman, Chen–Davis–Mehta, Bacić–Schaub–Kurths–Witthaut, Delabays–Coletta–Jacquod, Bastidas), route to K-theory and Bott periodicity, and open questions |
 | [`kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) | `[029] Kuramoto: theory skeleton` (`3fa90e85`) | Standalone Kuramoto equations (Winfree reduction, self-consistent closure, Ott–Antonsen ansatz, finite $N$), numerical test checklist, and cross-reference on space twisting, phase shifts, and chimera states |

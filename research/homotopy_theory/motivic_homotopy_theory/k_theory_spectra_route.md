@@ -1,7 +1,5 @@
 # K-theory and spectra — route (15 October)
 
-*Translated from the “[002] research” hub page of the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## Why a spectrum
 
 The KU spectrum is not an instrument but a sequence of spaces BU×Z with arrows that are multiplications by the Bott class. K-groups = the homotopy groups of this chain. A spectrum compresses homotopies into a single structure, just as an automaton compresses transitions into states — but from the other side: not a machine, but a trajectory.

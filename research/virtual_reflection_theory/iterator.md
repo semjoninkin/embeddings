@@ -1,7 +1,5 @@
 # Iterator
 
-*Translated from `[016]` Iterator (`41090e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## What was found (existing physics, already working)
 - Resonant tunneling diode (RTD) with phase synchronization: injection locking of RTD oscillators is an existing field.
 - A PLL on a varactor near 600 GHz with a linewidth below one hertz.
