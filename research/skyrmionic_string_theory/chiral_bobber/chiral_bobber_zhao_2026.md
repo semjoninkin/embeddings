@@ -14,7 +14,7 @@ Key points for the authors’ picture:
 
 - **Title:** *Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase*
 - **Authors:** Haijun Zhao, Tingting Yan, Shuai Dong (Southeast University, Nanjing)
-- **Preprint:** [arXiv:2607.04266](https://arxiv.org/abs/2607.04266) (`cond-mat.mes-hall`), submitted 5 July 2026, 15:26 Tallinn time (UTC+3)
+- **Preprint:** [arXiv:2607.04266](https://arxiv.org/abs/2607.04266) (`cond-mat.mes-hall`), submitted 5 July 2026
 - **DOI:** [10.48550/arXiv.2607.04266](https://doi.org/10.48550/arXiv.2607.04266) (automatic arXiv DOI; preprint, not a journal publication)
 
 ## Detailed Breakdown

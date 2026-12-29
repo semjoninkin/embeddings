@@ -61,4 +61,4 @@ The notes on the sheath and on helicity and twisted Seifert surfaces have been m
 
 ## Names
 
-Both elbow pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov), plus one mention of a time zone: “15:26 Tallinn time (UTC+3)” in the section `## Chiral bobber`. Everything is kept as in the original.
+Both elbow pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov). Everything is kept as in the original.
