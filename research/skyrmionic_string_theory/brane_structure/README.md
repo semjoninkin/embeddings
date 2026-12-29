@@ -6,7 +6,7 @@ The hypothesis treats a configuration of D4-branes and NS5-branes as a lattice o
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`d4_ns5_brane_configuration.md`](./d4_ns5_brane_configuration.md) | Unverified hypothesis: configuration of D4–NS5 branes | The hypothesis and its status; search results of 29 October 2026 (Witten, Ooguri–Vafa, Gukov–Schwarz–Vafa; D4-branes between NS5-branes lift to an M5-brane on the Seiberg–Witten curve); the testable step with the Jones polynomial of the figure-eight knot and the open question about the categories and the functor of the Kan extensions; the real as an invariant common to both sheets of the double covering; Eskin–Okounkov and the pillowcase; references |
 

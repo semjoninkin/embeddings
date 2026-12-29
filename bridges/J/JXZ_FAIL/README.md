@@ -12,7 +12,7 @@ Results of JXZ1 (`k3_bridge_jxz1_zeta_graphene.py`, B_ext = 0, zero free paramet
 - level-spacing statistics ⟨r⟩ versus GUE/Riemann 0.5996 — NO (honest null result);
 - critical line s = 1/2 + i·t: correlation of D_BM with |ζ| = −0.1239 (all bands) and −0.1902 (flat bands) — NO (honest null result).
 
-Dependencies: JXZ1 imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_real_graphene`; both lie locally in `JXZ1_FAIL/` (the JX1 copy is the same verified version as in `../JX/JX1/`).
+Dependencies: JXZ1 imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_real_graphene`; both lie locally in `JXZ1_FAIL/` (see also `../JX/JX1/`).
 
 Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed.
 

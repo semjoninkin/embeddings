@@ -4,47 +4,28 @@ This subfolder of [`skyrmionic_string_theory/`](../README.md) is the home of the
 
 > **Unified concept: skyrmionic strings + chiral bobber = elbow.** The elbow is the unified concept that combines a skyrmionic string with a chiral bobber: the chiral bobber is the termination, or turnback, of the skyrmionic string (a truncated skyrmion string anchored at one film surface and terminating at a Bloch point in the bulk). The term **elbow** is used consistently throughout.
 
-## The two elbow pages
+## The elbow
 
-This subfolder collects the two pages on the elbow from “research”:
-
-- `elbow` (52,502 bytes, 167 lines)
-- `Elbow — winding and viewpoint` (49,055 bytes, 156 lines)
-
-### How the two pages are related
-
-The pages almost coincide: the shared text is identical word for word, and only three places differ.
-
-| What | Page `elbow` | Page `Elbow — winding and viewpoint` |
-| --- | --- | --- |
-| Line 1, title | `# elbow` | `# Elbow — winding and viewpoint` |
-| Before `## Quasiholes and the Moore–Read Pfaffian` | two blank lines (lines 124–125) | no blank lines |
-| End of the page | two more sections: `## Ripples` and `## Schlieren optics and ripples` (lines 159–167) | the page ends with the section `## Distortion sheath` |
-
-All other lines (2–123 and 126–158 in the numbering of `elbow`) match character for character. There are no sections that appear only in `Elbow — winding and viewpoint`. There are also no textual discrepancies within the shared sections.
-
-The thematic files `01`–`08` are therefore consecutive pieces of the page `elbow` (the more complete of the two). In the source text, concatenating them in the order `01` → `08` reproduced the page `elbow` byte for byte. The page `Elbow — winding and viewpoint` was reconstructed from the same pieces: take its title, drop the two blank lines before `## Quasiholes and the Moore–Read Pfaffian`, and leave out `08_ripples_schlieren.md`.
+This subfolder contains the notes on the elbow.
 
 ## Files
 
-### Thematic files of the two elbow pages
+### Thematic files on the elbow
 
-Line numbers refer to the original page `elbow`; for `Elbow — winding and viewpoint` the numbers coincide up to line 123 and are shifted by 2 after that.
-
-| File | Lines in `elbow` | Sections | Source |
-| --- | --- | --- | --- |
-| [01_core_idea_and_context.md](01_core_idea_and_context.md) | 1–12 | `# elbow`, `## Core idea`, `## Context (for this work)` and the expanded statement of the core idea | both pages (only the title on line 1 differs) |
-| [02_critique_and_literature.md](02_critique_and_literature.md) | 13–37 | `## Critique`: what is correct, what is not established, the main numerical error, real works, the rigorous version of the note | both pages |
-| [03_horn_sphere.md](03_horn_sphere.md) | 38–55 | `## Horn sphere`, `## Horn sphere (mathematical object)` | both pages |
-| [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | 56–72 | `## Möbius and folds`, `## Orientable double cover`, `## Minimal surfaces and holomorphic functions` | both pages |
-| [05_worldsheet_strings_monodromy.md](05_worldsheet_strings_monodromy.md) | 73–89 | `## Worldsheet and Feynman diagrams`, `## String theory`, `## Monodromy` | both pages |
-| [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | 90–135 | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point` | both pages (in `elbow` there are two extra blank lines before `## Quasiholes…`); these sections are in [`../../majorana_particles/majorana_knot_quasiholes.md`](../../majorana_particles/majorana_knot_quasiholes.md), and the file keeps a cross-link there |
-| [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | 136–158 | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` | both pages |
-| [08_ripples_schlieren.md](08_ripples_schlieren.md) | 159–167 | `## Ripples`, `## Schlieren optics and ripples` | only `elbow` |
+| File | Sections |
+| --- | --- |
+| [01_core_idea_and_context.md](01_core_idea_and_context.md) | `# elbow`, `## Core idea`, `## Context (for this work)` and the expanded statement of the core idea |
+| [02_critique_and_literature.md](02_critique_and_literature.md) | `## Critique`: what is correct, what is not established, the main numerical error, real works, the rigorous version of the note |
+| [03_horn_sphere.md](03_horn_sphere.md) | `## Horn sphere`, `## Horn sphere (mathematical object)` |
+| [04_mobius_covering_minimal_surfaces.md](04_mobius_covering_minimal_surfaces.md) | `## Möbius and folds`, `## Orientable double cover`, `## Minimal surfaces and holomorphic functions` |
+| [05_worldsheet_strings_monodromy.md](05_worldsheet_strings_monodromy.md) | `## Worldsheet and Feynman diagrams`, `## String theory`, `## Monodromy` |
+| [06_majorana_knot_quasiholes.md](06_majorana_knot_quasiholes.md) | `## Majorana particles`, `## Majorana knot`, `## Quasiholes and the Moore–Read Pfaffian`, `## Phase and amplitude at the elbow point`; see also [`../../majorana_particles/majorana_knot_quasiholes.md`](../../majorana_particles/majorana_knot_quasiholes.md) |
+| [07_chiral_bobber_bloch_point_sheath.md](07_chiral_bobber_bloch_point_sheath.md) | `## Chiral bobber`, `## Chiral bobber as a geometric prototype of the elbow`, `## Bloch point`, `## Distortion sheath` |
+| [08_ripples_schlieren.md](08_ripples_schlieren.md) | `## Ripples`, `## Schlieren optics and ripples` |
 
 ### Literature on the chiral bobber
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`chiral_bobber_zhao_2026.md`](./chiral_bobber_zhao_2026.md) | “bobber” | Analysis of Zhao–Yan–Dong (`arXiv:2607.04266`, July 2026): chiral bobber geometry ($L_D/2$, Bloch point), phase-factor-controlled ($\phi_0$) interaction and bonding with a skyrmion string in the conical phase, hysteresis, and honest scope caveats (purely classical micromagnetics; no monodromy, Majorana modes, or non-Abelian statistics in the paper) |
 

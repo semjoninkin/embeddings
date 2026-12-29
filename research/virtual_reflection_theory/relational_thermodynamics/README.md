@@ -6,14 +6,14 @@ The first file here holds the section “Relational Thermodynamics”, related t
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`relational_thermodynamics.md`](./relational_thermodynamics.md) | Bubble counter (see also [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md)) | *(unverified note)* Entropy as a property of comparison rather than of a system; the plan to develop this starting from E7 and then move toward SL(2,Z); the connection with percolation and transitivity of monodromy, tubes in the holes, and Kuramoto on random lifts near the transitivity threshold |
 | [`modular_forms_and_relational_thermodynamics.md`](./modular_forms_and_relational_thermodynamics.md) | “Modular forms and Relational Thermodynamics” | Modular forms under $\mathrm{SL}(2,\mathbb{Z})$ ($q$-expansion, weight $k$, Ramanujan identities) bridged to the holonomy angle $\theta$ and defect counter $D$ |
 
 ## Related sections
 
-- [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md) — the bubble counter, from which the Relational Thermodynamics section was extracted; it keeps a cross-link here.
+- [`../../low_dimensional_topology/casson_handles/bubble_counter.md`](../../low_dimensional_topology/casson_handles/bubble_counter.md) — the bubble counter (see also the related notes in this folder).
 - [`../../low_dimensional_topology/percolation_and_transitivity.md`](../../low_dimensional_topology/percolation_and_transitivity.md) — percolation and transitivity of monodromy (semantic spin foam), which Relational Thermodynamics names among the sections it connects with.
 - [`../../kms_states/README.md`](../../kms_states/README.md) — KMS states, the thermodynamic setting of the research notes.
 - [`../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md) — the monodromy of Casson handles and Galois representations, including E7 and SL(2,ℤ), the route of the Relational Thermodynamics plan (E7 → SL(2,ℤ)). The exceptional Lie blocks on E7, E₇½, E₈ and the theta correspondence from that note are in [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md).

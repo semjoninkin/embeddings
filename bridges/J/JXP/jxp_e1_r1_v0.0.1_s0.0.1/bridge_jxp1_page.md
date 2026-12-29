@@ -58,7 +58,7 @@ The fixed points of `C₂` inversion on the moiré torus `T²` are the four time
 
 - [`k3_bridge_jxp1_pillowcase.py`](./k3_bridge_jxp1_pillowcase.py) — stub script. Default / `--dry-check` prints the fixed inputs, the 4 TRIM points and the planned observables and exits 0; `--svd-check` runs only the matrix-free Lanczos symmetry check; `--run` executes the full pillowcase calculation.
 - [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt) — full stdout of `--svd-check`.
-- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper copies from [`../../JXY/JXY1/`](../../JXY/JXY1/) (stand-alone folder).
+- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper modules (stand-alone folder; see also [`../../JXY/JXY1/`](../../JXY/JXY1/)).
 
 ## 7. Dense Kronecker SVD Bottleneck & Matrix-Free Lanczos Resolution
 

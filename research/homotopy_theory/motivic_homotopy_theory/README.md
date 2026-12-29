@@ -8,7 +8,7 @@ The folder also holds the K-theory and spectra route (15 October): the KU spectr
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`motive_as_process.md`](./motive_as_process.md) | Motive as a process | Motive as a transfer between cohomologies; reference as a sediment; L-function as the speed of transfer between layers (Bost–Connes, almost-KMS, the Grothendieck threshold); motive through exceptional points; consolidation instead of a repeated run; context window as a horizon of visibility; open checks (a)–(c); check (a), on the Euler class of the central extension of Thompson’s group $T$ and the $E_2$ cocycle, is in [`../group_theory/thompson_group/thompson_group_and_minkowski_function.md`](../../group_theory/thompson_group/thompson_group_and_minkowski_function.md) |
 | [`k_theory_spectra_route.md`](./k_theory_spectra_route.md) | “K-theory and spectra — route (15 October)” block | Why a spectrum (KU, BU×Z, the Bott class); four-step route: winding numbers on cell complexes, the Dirac operator and Atiyah–Singer, K-groups of bundles over the torus → Chern numbers (Bastidas 2024, Floquet phases), Bott periodicity and motives; open question; reference to “Data References” |

@@ -3,7 +3,7 @@
 >
 > **Version.** Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >
-> **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
+> **Status.** Unverified working conspectus awaiting further verification and review. *Virtual reflection* is not formally defined here.
 >
 > **How the two versions are combined.** The main body below is the complete text of v2. A full comparison of the two sources shows that v2 differs from v1 only by additions: the title, one version line, and the subsection “Explanation of the pipeline”. No passage of v1 was modified or removed in v2. Everything specific to v1 is recorded in the [Appendix: Differences from v1](#appendix-differences-from-v1), so that no content of either version is lost.
 

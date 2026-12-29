@@ -2,8 +2,6 @@
 
 Formal Statement: Jarek Duda
 
-*The page has no attachments, embedded scripts or figures.*
-
 ## Context
 Jarek Duda, autocrystals v16. Two look-alike patterns: the same diffraction, the same 2×2 statistics, but one conducts and the other does not. One is extendable indefinitely; the other runs into a dead end that is invisible from the outside.
 ## Formal statement

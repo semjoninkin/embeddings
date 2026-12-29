@@ -1,6 +1,6 @@
 # EP detector and scales
 
-*See also [`kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md), the EP detector findings under “Spectral (Research Runner #1)” and the honest caveat on the EP and synchronization scales.. The related note links back here.*
+*See also [`kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md), the EP detector findings under “Spectral (Research Runner #1)” and the honest caveat on the EP and synchronization scales.*
 
 ### Spectral (Research Runner #1)
 

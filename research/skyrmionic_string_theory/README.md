@@ -10,7 +10,7 @@ This folder collects the research notes on the **elbow**, windings and skyrmions
 
 ## The two elbow pages
 
-The two pages on the elbow from “research”, `elbow` and `Elbow — winding and viewpoint`, are split into the thematic files `01`–`08`. These files, together with the explanation of how the two pages are related, are in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
+The thematic files `01`–`08` on the elbow are in [`chiral_bobber/`](./chiral_bobber/README.md), because the elbow is the skyrmionic string together with its chiral bobber termination:
 
 - [`chiral_bobber/01_core_idea_and_context.md`](chiral_bobber/01_core_idea_and_context.md)
 - [`chiral_bobber/02_critique_and_literature.md`](chiral_bobber/02_critique_and_literature.md)
@@ -25,7 +25,7 @@ The two pages on the elbow from “research”, `elbow` and `Elbow — winding a
 
 ### Skyrmions and windings
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [skyrmions_grammar_of_handles.md](skyrmions_grammar_of_handles.md) | Skyrmions as a physical realization of the grammar of handles | The skyrmion as a topological defect; Zhao’s bobber as a skyrmion on a lattice; fractional angle; open question |
 | [skyrmions_and_fractional_angles.md](skyrmions_and_fractional_angles.md) | Skyrmions and fractional angles | Bobbers (Zhao’s work): the phase of the helix on the bobber surface controls repulsion, a local minimum or bonding with the string; a testable prediction (a 180° phase shift); fractional angle; open question |
@@ -35,7 +35,7 @@ The notes on the sheath and on helicity and twisted Seifert surfaces are in [`..
 
 ### Skyrmionic M-theory
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [skyrmionic_m_theory.md](skyrmionic_m_theory.md) | “Skyrmionic M-theory — draft” + “Skyrmionic M-theory analysis”, combined into one file | Draft: Skyrme’s idea of baryons as solitons, the proposal to promote the topological texture on K3 to a fundamental variable, 24 transverse modes and M₂₄, the star-shaped projection, Minkowski space and light cones, the A4-sheet thought experiment, the Kuramoto phase shift, the chiral bobber (Zhao–Yan–Dong), the Plebański complex, chimeras, flags on potential surfaces, gradual descent and the Ricci tensor, and working hypotheses on the winding of bobbers, the Hofstadter butterfly and semantic flags. Analysis: sections relying on published sources, unchecked working hypotheses, and overlapping sections that are candidates for merging. The name *M-theory* is preserved from the original draft title; the working umbrella is skyrmionic string theory. |
 
@@ -59,4 +59,4 @@ The notes on the sheath and on helicity and twisted Seifert surfaces are in [`..
 
 ## Names
 
-Both elbow pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov). Everything is kept as in the original.
+Both elbow pages were checked. There are no personal or non-academic names. Only the surnames of authors of scientific works appear (for example, Nayak, Simon, Stern, Freedman, Das Sarma; Zhao–Yan–Dong; Eskin–Okounkov).

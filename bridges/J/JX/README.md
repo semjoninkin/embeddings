@@ -26,8 +26,6 @@ Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses its own local modu
 - [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](bridge_jx_page.md) — thesis page of the hypothesis: `bridge_jx_page.md`
 - [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) — experiment page: `bridge_jx1_page.md`
 
-The previously verified files of this folder were not modified; only these two page texts were added.
-
 ## Subfolders
 
 - [`JX1/`](JX1/) — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018).

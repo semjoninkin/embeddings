@@ -68,4 +68,4 @@ The same coordinate caveat as in `jxp_e1 (v0.0.1, s0.0.1)` applies: inversion in
 ## 6. Files
 
 - [`k3_bridge_jxp2_kummer.py`](./k3_bridge_jxp2_kummer.py) — stub script. Default / `--dry-check` prints the 16 Kummer fixed points, the orbit decomposition and the planned observables and exits 0; `--run` is a locked stub (`NotImplementedError`)
-- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py`, `k3_bridge_jxy2_spin_valley_qahe.py` — local helper copies from [`../../JXY/JXY2/`](../../JXY/JXY2/) (stand-alone folder).
+- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py`, `k3_bridge_jxy2_spin_valley_qahe.py` — local helper modules (stand-alone folder; see also [`../../JXY/JXY2/`](../../JXY/JXY2/)).

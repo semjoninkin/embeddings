@@ -6,13 +6,13 @@ The first file here is the summary on Ryu–Takayanagi surfaces (items 1–9, Oc
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`ryu_takayanagi.md`](./ryu_takayanagi.md) | Grothendieck threshold, items 1–9 (see also [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md)) | *(unverified note)* Summary on Ryu–Takayanagi surfaces, October 21, 2026: the Ryu–Takayanagi formula, the covariant (extremal) version, the FLM quantum correction, islands and the Page curve, Kaplan–Marolf, Held–Kaplan–Marolf–Wu, Hartman, Faulkner and Schottky uniformization, and the main finding that no bridge to quasi-modular forms or Masur–Veech strata has been built |
 
 ## Related sections
 
-- [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) — the Grothendieck threshold, from which the Ryu–Takayanagi summary was extracted; it keeps item 10 (semantic tension as a channel between two minimal surfaces).
+- [`../low_dimensional_topology/casson_handles/grothendieck_threshold.md`](../low_dimensional_topology/casson_handles/grothendieck_threshold.md) — the Grothendieck threshold; it includes item 10 (semantic tension as a channel between two minimal surfaces).
 - [`../minimal_surfaces/README.md`](../minimal_surfaces/README.md) — minimal surfaces and the sheath.
 - [`../minimal_surfaces/hitchin_section_and_spectral_covers.md`](../minimal_surfaces/hitchin_section_and_spectral_covers.md) — the Hitchin section and spectral covers, including de Sitter vs anti-de Sitter and AdS/CFT with Ryu–Takayanagi.
 - [`../kms_states/hawking_flux_kms_landau_levels.md`](../kms_states/hawking_flux_kms_landau_levels.md) — the Hawking flux, KMS states and Landau levels.

@@ -17,7 +17,7 @@ Parent folder: [`../`](../).
 ## Files
 - [`bridge_jxp2_page.md`](./bridge_jxp2_page.md) — experiment specification (stub)
 - [`k3_bridge_jxp2_kummer.py`](./k3_bridge_jxp2_kummer.py) — stub script (`--help`, `--dry-check`, locked `--run`)
-- `k3_bridge_i1_defect_configuration.py` — local helper copy
-- `k3_bridge_jx1_real_graphene.py` — local helper copy
-- `k3_bridge_jxy1_topological_insulator.py` — local helper copy
-- `k3_bridge_jxy2_spin_valley_qahe.py` — local helper copy
+- `k3_bridge_i1_defect_configuration.py` — local helper module
+- `k3_bridge_jx1_real_graphene.py` — local helper module
+- `k3_bridge_jxy1_topological_insulator.py` — local helper module
+- `k3_bridge_jxy2_spin_valley_qahe.py` — local helper module

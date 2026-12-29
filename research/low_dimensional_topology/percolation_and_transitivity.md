@@ -1,6 +1,6 @@
 # Percolation and transitivity of monodromy
 
-*See also [`bubble_counter.md`](casson_handles/bubble_counter.md), the sections “Erdős–Rényi and transitivity of monodromy” and “Percolation and transitivity” of the page “Bubble counter”. The related note links back here.*
+*See also [`bubble_counter.md`](casson_handles/bubble_counter.md), the sections “Erdős–Rényi and transitivity of monodromy” and “Percolation and transitivity” of the page “Bubble counter”.*
 
 ## Erdős–Rényi and transitivity of monodromy
 

@@ -27,8 +27,8 @@ Two twisted layers of the hexagonal lattice of a topological two-dimensional mat
 ### Reserved future experiments
 
 - Thesis on concrete 2D materials and laboratory verification (reserved future experiments, related to bridge <code>H</code>): transfer of the KMS / Jacobi theta function structure, verified with zero free parameters, from the ideal chiral bilayer to real two-dimensional materials and signatures measurable in the laboratory:
-  - G4 (reserved — former reserve <code>H2</code>): non-chiral twisted bilayer graphene (TBG, <code>w₀ > 0</code>, <code>w₀ / w₁ ≈ 0.7–0.8</code>) — check of the topological robustness of the unit defect (<code>unit defect</code>, vortex <code>+1</code> at the AB-stacking point) when real AA tunneling is switched on, and simulation of an STM map of the zero at the AB point.
-  - G5 (reserved — former reserve <code>H3</code>): twisted molybdenum ditelluride (<code>tMoTe₂</code>) with fractional Chern insulators (FCI) without an external magnetic field and the thermal Hall effect (<code>κ_xy</code>) on the 1D chiral boundary (check of the central charge <code>c = 1</code>, responsible for the factor <code>e^{−2πi/24}</code> in the KMS character <code>χ_a = θ_a / η</code>).
+  - G4 (reserved): non-chiral twisted bilayer graphene (TBG, <code>w₀ > 0</code>, <code>w₀ / w₁ ≈ 0.7–0.8</code>) — check of the topological robustness of the unit defect (<code>unit defect</code>, vortex <code>+1</code> at the AB-stacking point) when real AA tunneling is switched on, and simulation of an STM map of the zero at the AB point.
+  - G5 (reserved): twisted molybdenum ditelluride (<code>tMoTe₂</code>) with fractional Chern insulators (FCI) without an external magnetic field and the thermal Hall effect (<code>κ_xy</code>) on the 1D chiral boundary (check of the central charge <code>c = 1</code>, responsible for the factor <code>e^{−2πi/24}</code> in the KMS character <code>χ_a = θ_a / η</code>).
 
 ---
 

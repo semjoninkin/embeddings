@@ -1,6 +1,6 @@
 # Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis
 
-*The four embedded scripts are available as separate files in this folder. The four linked scripts are the full versions.*
+*The four linked scripts in this folder are the full versions.*
 
 **Status: working hypothesis, awaiting verification.**
 ## 1. Core Working Hypothesis

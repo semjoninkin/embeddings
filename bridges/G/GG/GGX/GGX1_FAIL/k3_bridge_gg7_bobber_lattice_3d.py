@@ -41,8 +41,6 @@ isolated helical defect versus the observed |beta_2| = 0.04-0.07 (M87*) and
 whether a 3D lattice of interacting chiral bobbers moves the collective beta_2
 amplitude from the bare value 1 toward those EHT bands.
 
-Numbering note: the GG chain was cyclically renumbered (former GG8 EHT benchmark
--> GG6, former GG6 3D bobber lattice -> GG7, former GG7 synthesis -> GG8).
 Reference: Zhao-Yan-Dong, arXiv:2607.04266 (chiral bobber).
 
 Status: SKELETON. Importing this module performs NO computation. Running the

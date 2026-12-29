@@ -15,8 +15,6 @@ Synthesis working hypothesis: return to the original setup of [Bridge GG1](../GG
 - [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md) — the empirical benchmark of the dimensionless `GG4` / `GG5` outputs against published Event Horizon Telescope data for `M87*` and `Sgr A*` (shadow diameter, circularity, polarization mode `β_2`);
 - [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md) — the 3D lattice of interacting chiral bobbers with non-Abelian monodromy and an emergent KMS state.
 
-**Numbering note:** the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (EHT benchmark) became `GG6`, the former `GG6` (3D bobber lattice) became `GG7`, and the former `GG7` (this synthesis) became `GG8`.
-
 ## 2. Status
 
 Stub / reserved, not run yet. No scripts or calculations have been created so far; any run remains disabled until it is explicitly started.

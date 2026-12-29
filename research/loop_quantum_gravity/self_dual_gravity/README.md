@@ -4,7 +4,7 @@ This folder collects research notes on **self-dual gravity**, the gauge formulat
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`ashtekar_variables_self_dual_connections.md`](./ashtekar_variables_self_dual_connections.md) | Ashtekar Variables and Self-Dual Connections | Ashtekar variables as the canonical variables of loop quantum gravity; Plebański as a classical theory of self-dual gravity on SL(2) and the elliptic Plebański complex of Krasnov and Shaw; working hypotheses on the mask on K3 as a choice of gauge section, on dark energy, KMS states and solitons as sections of one connection, and on Grothendieck gradual descent; the relation to AdS/CFT; K3 in string compactifications; the monodromy check on an elliptic K3; Galois representations and étale cohomology; twistor theory and Betti numbers; the Hofstadter butterfly as a visualization of the mask; the butterfly from Galois and twistors (orders 24 and 22); the Leech lattice bridge to the Harper spectrum, with the higher-resolution runs |
 | [`plebanski_complex_self_dual_gravity.md`](./plebanski_complex_self_dual_gravity.md) | Plebanski Complex and Self-Dual Gravity | The Plebański formalism; holonomy SU(2) on K3 and the signature (3, 19); the connection to Ashtekar variables; the ladder of dimensions 26 → 24 → 22; open questions; the elliptic fibration numerical probe of connection sections; the working hypothesis on the Yang–Mills spectrum from connection sections; the chirality checks for su(2), su(3) and su(3) ⊕ su(2) ⊕ u(1) (non-chiral results); the working hypothesis on a different algebra for chirality |
@@ -18,7 +18,7 @@ The figures for these notes are in this folder and shown as inline images in the
 
 ## Scripts and tables
 
-- [`k3_mask_check.py`](./k3_mask_check.py) and [`sage_k3_mask_check.sage`](./sage_k3_mask_check.sage) — the Python and SageMath monodromy checks on the elliptic K3 described in [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md); the SageMath file is attached on [Flag Configurations](./gradual_descent_flag_configurations.md).
+- [`k3_mask_check.py`](./k3_mask_check.py) and [`sage_k3_mask_check.sage`](./sage_k3_mask_check.sage) — the Python and SageMath monodromy checks on the elliptic K3 described in [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md); see also [Flag Configurations](./gradual_descent_flag_configurations.md) for the SageMath file.
 - [`hofstadter_butterfly.py`](./hofstadter_butterfly.py) — the Hofstadter butterfly from the Harper operator.
 - [`hofstadter_from_twistors_order24.py`](./hofstadter_from_twistors_order24.py) — the model from 24th roots of unity (attached as `hofstadter_from_twistors.py`).
 - [`hofstadter_from_twistors_b22.py`](./hofstadter_from_twistors_b22.py) — the rerun with 22nd roots of unity.

@@ -5,7 +5,7 @@
 
 ## Files
 
-- `bridge_gg_page.md` — full exported text of the Bridge GG hypothesis page plus the `GG1–GG8` chain index.
+- `bridge_gg_page.md` — full text of the Bridge GG hypothesis page plus the `GG1–GG8` chain index.
 
 ## Sub-bridges
 

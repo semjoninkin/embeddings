@@ -6,7 +6,7 @@ The first file here is the Kuramoto thread map: the project scope (spectral phys
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`kuramoto_compilation.md`](./kuramoto_compilation.md) | “Kuramoto: compilation” | Theory skeleton (Winfree → Kuramoto, Lorentzian/Gaussian closure, Ott–Antonsen ansatz, finite $N$), algebraic & topological literature (Harrington–Schenck–Stillman, Chen–Davis–Mehta, Bacić–Schaub–Kurths–Witthaut, Delabays–Coletta–Jacquod, Bastidas), route to K-theory and Bott periodicity, and open questions |
 | [`kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) | “Kuramoto: theory skeleton” | Standalone Kuramoto equations (Winfree reduction, self-consistent closure, Ott–Antonsen ansatz, finite $N$), numerical test checklist, and cross-reference on space twisting, phase shifts, and chimera states |

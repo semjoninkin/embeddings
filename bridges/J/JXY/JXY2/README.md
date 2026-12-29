@@ -46,5 +46,5 @@ Caveat: HF is restricted to the 8 flat bands on a 6×6 mesh; the `ν = +3` concl
 
 - [`k3_bridge_jxy2_spin_valley_qahe.py`](./k3_bridge_jxy2_spin_valley_qahe.py) — experiment script.
 - [`bridge_jxy2_run.txt`](./bridge_jxy2_run.txt) — run log.
-- [`bridge_jxy2_page.md`](./bridge_jxy2_page.md) — exported text of the Bridge JXY2 page.
-- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper copies (stand-alone folder).
+- [`bridge_jxy2_page.md`](./bridge_jxy2_page.md) — text of the Bridge JXY2 page.
+- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper modules (stand-alone folder).

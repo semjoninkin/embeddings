@@ -24,8 +24,6 @@ Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) uses α₁ of this stage as the ch
 - [Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence](bridge_j_page.md) — thesis page of the hypothesis: `bridge_j_page.md`
 - [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) — experiment page: `bridge_j1_page.md`
 
-The previously verified files of this folder were not modified; only these two page texts were added.
-
 ## Subfolders
 
 - [`J1/`](J1/) — Bridge J1: Magic Angle — Emergent α_n Sequence.

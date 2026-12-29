@@ -6,7 +6,7 @@ The two notes below are related to skyrmionic string theory ([`../skyrmionic_str
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`sheath.md`](./sheath.md) | Sheath | October 21, 2026: a thick-walled dynamic sheath tiled with rhombs or hexagons, light, branched coverings, Kuramoto oscillators, a torus slice and Eskin–Okounkov, open questions, Kuramoto locking on a covering space. Distinct from the distortion sheath of the bobber in [`../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md`](../skyrmionic_string_theory/chiral_bobber/07_chiral_bobber_bloch_point_sheath.md) |
 | [`helicity_twisted_seifert_surfaces.md`](./helicity_twisted_seifert_surfaces.md) | Helicity and twisted Seifert surfaces | References: twisted Seifert surfaces and helicity of vortices (Salman), vortex reconnection as a saddle on the worldsheet (Kauffman), irreversibility of vortex reconnection (Stasiak, Galantucci, Krstulovic), renders of a vortex tangle (Baggaley & Barenghi) |

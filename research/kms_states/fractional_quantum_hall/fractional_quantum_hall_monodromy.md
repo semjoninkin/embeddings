@@ -2,8 +2,6 @@
 
 Fractional Quantum Hall Effect and Monodromy
 
-*The page has no attachments, embedded scripts or figures.*
-
 See the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of the page [Eskin–Okounkov quasi-modular counts of flat surfaces](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md).
 
 ---

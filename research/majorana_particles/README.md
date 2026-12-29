@@ -4,7 +4,7 @@ This folder collects research notes on **Majorana particles**. Majorana particle
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`majorana_knot_quasiholes.md`](./majorana_knot_quasiholes.md) | `elbow` and “Elbow — winding and viewpoint” (see also [`../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md)) | “Majorana particles” (a Majorana particle as its own antiparticle, non-Abelian statistics, the connection with the elbow and with worldsheet Majorana fermions); “Majorana knot” (the braid group and the Arf invariant, Kauffman smoothings, the Majorana sign flip as Z₂ monodromy, genons, the Moore–Read Pfaffian, literature lists B–E on CFT and anyons, worldsheet monodromy, mapping class groups and TQFT, and the elbow / orientation flip picture); “Quasiholes and the Moore–Read Pfaffian”; “Phase and amplitude at the elbow point” |
 | [`kitaev_and_the_braid_group.md`](./kitaev_and_the_braid_group.md) | Monodromy of Casson handles and Galois representations (see also [`../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../low_dimensional_topology/casson_handles/casson_handle_monodromy.md)) | “Kitaev and the braid group”: worldlines of anyons as braids, abelian and non-abelian statistics, the toric code and the quantum double, modular tensor categories, Fibonacci anyons and topological quantum computation (BQP), boundary monodromy, unitary TQFTs and 4-manifolds, the Galois symmetry of the SL(2,ℤ) representation of a modular category; the subsection “Comparison with the chain of this work” |
@@ -24,7 +24,7 @@ Majorana particles, the Majorana sign, anyons and the Kitaev code are also menti
 
 ## Related sections
 
-- [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), from which the Majorana, Majorana knot and quasihole sections were extracted; the elbow pages connect the Majorana sign with the elbow, the double covering and the horn sphere.
+- [`../skyrmionic_string_theory/`](../skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions); the elbow pages connect the Majorana sign with the elbow, the double covering and the horn sphere.
 - [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md) — Casson handles; the section “Kitaev and the braid group” is related to [`../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../low_dimensional_topology/casson_handles/casson_handle_monodromy.md), which keeps a cross-link here.
 - [`../knot_theory/topological_braiding/`](../knot_theory/topological_braiding/README.md) — exceptional points, connected with topological braiding.
 - [`../group_theory/galois_representations/`](../group_theory/galois_representations/README.md) — Galois representations, the exceptional Lie algebras and the theta correspondence, related to the same monodromy note; the Kitaev section here records that the SL(2,ℤ) representation of a modular category has Galois symmetry (Ng–Schauenburg, Dong–Lin–Ng).

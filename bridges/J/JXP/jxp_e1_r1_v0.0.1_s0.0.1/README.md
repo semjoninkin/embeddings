@@ -18,9 +18,9 @@ Parent folder: [`../`](../).
 - [`bridge_jxp1_page.md`](./bridge_jxp1_page.md) — experiment specification (stub)
 - [`k3_bridge_jxp1_pillowcase.py`](./k3_bridge_jxp1_pillowcase.py) — stub script (`--help`, `--dry-check`, `--svd-check`, locked `--run`)
 - [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt) — full stdout of the matrix-free Lanczos symmetry check
-- `k3_bridge_i1_defect_configuration.py` — local helper copy
-- `k3_bridge_jx1_real_graphene.py` — local helper copy
-- `k3_bridge_jxy1_topological_insulator.py` — local helper copy
+- `k3_bridge_i1_defect_configuration.py` — local helper module
+- `k3_bridge_jx1_real_graphene.py` — local helper module
+- `k3_bridge_jxy1_topological_insulator.py` — local helper module
 
 ## Dense Kronecker SVD Bottleneck & Matrix-Free Lanczos Resolution
 

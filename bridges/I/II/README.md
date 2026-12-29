@@ -5,4 +5,4 @@
 
 ## Files
 
-- `bridge_ii_page.md` — full exported text of the Bridge II hypothesis page.
+- `bridge_ii_page.md` — full text of the Bridge II hypothesis page.

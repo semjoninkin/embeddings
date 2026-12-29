@@ -64,6 +64,6 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 ## 7. Cross-References
 
 - [`./kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) — standalone equations and numerical test checklist.
-- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (“research”).
-- [`../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md`](../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route from “research”.
+- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map.
+- [`../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md`](../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route.
 - [Data References](../homotopy_theory/cohesive_homotopy_type_theory/cohesive_hott.md) — consolidated in `../cohesive_homotopy_type_theory/cohesive_hott.md`.

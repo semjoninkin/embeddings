@@ -4,7 +4,7 @@ Working research notes on **Casson handles** and everything about handles: the b
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`bubble_counter.md`](./bubble_counter.md) | Bubble counter | Bubble counter vs. Bianchi’s polymer-conformation counter; tessellation on the other side of the fiber; the sections “Erdős–Rényi and transitivity of monodromy” and “Percolation and transitivity” are in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md), and “Relational Thermodynamics” is in [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md) |
 | [`handle_and_angle.md`](./handle_and_angle.md) | Handle and angle | Virtual crossing as a defect trace (section 1); the angle as a projection of what passed through the handle; the break of continuity as an artifact of the viewpoint; the horn sphere; context (its passing mention of anyons is kept, with a cross-link to [`../../majorana_particles/`](../../majorana_particles/README.md)) |
@@ -15,7 +15,7 @@ Working research notes on **Casson handles** and everything about handles: the b
 | [`theta_function_and_grammar_of_handles.md`](./theta_function_and_grammar_of_handles.md) | Theta function and the grammar of handles | Theta function, lattice, and handles; transfer operator and Perron–Frobenius; symbolic dynamics as the language of handles; Schottky and the cone field |
 | [`grothendieck_threshold.md`](./grothendieck_threshold.md) | Grothendieck threshold | Grothendieck threshold & semantic tension (item 10, the connection to our own framework); the Ryu–Takayanagi surfaces summary (items 1–9) is in [`../../holographic_principle/ryu_takayanagi.md`](../../holographic_principle/ryu_takayanagi.md); Riemann spectrum as phase oscillations, bubble counter & incompressible region, and Bianchi (2011) verbatim quotes |
 
-The two elbow pages of “research” also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already included in [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) and are not duplicated here.
+The two elbow pages also mention handles, but only as “a sphere with handles” in the horn-sphere section; they are already included in [`../../skyrmionic_string_theory/`](../../skyrmionic_string_theory/README.md) (see also those notes).
 
 ## Skyrmions
 

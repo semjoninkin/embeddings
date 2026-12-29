@@ -2,7 +2,7 @@
 
 Flag Configurations
 
-*The page has no figures. The embedded SageMath script is available as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage); the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
+*The SageMath script is [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage).*
 
 A thought recorded on December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.

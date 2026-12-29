@@ -6,7 +6,7 @@ Through group theory, this section is connected with **hexagonal numbers** and *
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`schottky_two_bridges.md`](./schottky_two_bridges.md) | Schottky: two bridges | Symbolic dynamics (Selberg zeta, modular knots); holography (Euclidean AdS₃ solutions with handles); the OGY niche; context |
 
@@ -15,7 +15,7 @@ Through group theory, this section is connected with **hexagonal numbers** and *
 | Subsection | Contents |
 | --- | --- |
 | [`thompson_group/`](./thompson_group/README.md) | Thompson’s groups `T`, `V` and `F`. It holds [Thompson’s group $T$ and Minkowski’s question-mark function](./thompson_group/thompson_group_and_minkowski_function.md), the open check “(a) Trace of the Euler class of the extension of $T$ and the $E_2$ cocycle” related to “Motive as a process” in [`../homotopy_theory/motivic_homotopy_theory/`](../homotopy_theory/motivic_homotopy_theory/README.md), and [Thompson’s group V and the Hofstadter butterfly](./thompson_group/thompson_group_v_hofstadter_butterfly.md), the section “Connection to Thompson’s group V” related to Hofstadter, Wannier and Landau levels in [`../kms_states/landau_levels/`](../kms_states/landau_levels/README.md) |
-| [`galois_representations/`](./galois_representations/README.md) | Galois representations, the exceptional Lie algebras `E₇½`, `E₇` and `E₈`, `PGSp₆` and the exceptional theta correspondence, connected with hexagonal numbers, Landau levels and KMS states through Galois representations. It holds [exceptional Lie algebras and the theta correspondence](./galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) (see also the monodromy of Casson handles in [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md). It also holds [Monstrous Moonshine to Galois Representations](./galois_representations/monstrous_moonshine_galois_representations.md), the continuation of [Shimura Varieties, Braid Groups, and KMS States](../kms_states/shimura_braid_groups_kms_states.md) with Experiment 5 on the modularity of the transcendental Galois representation $V_{\text{odd}}$, with its embedded script kept as [`k3_moonshine_galois_modularity.py`](./galois_representations/k3_moonshine_galois_modularity.py)) |
+| [`galois_representations/`](./galois_representations/README.md) | Galois representations, the exceptional Lie algebras `E₇½`, `E₇` and `E₈`, `PGSp₆` and the exceptional theta correspondence, connected with hexagonal numbers, Landau levels and KMS states through Galois representations. It holds [exceptional Lie algebras and the theta correspondence](./galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) (see also the monodromy of Casson handles in [`../low_dimensional_topology/casson_handles/`](../low_dimensional_topology/casson_handles/README.md). It also holds [Monstrous Moonshine to Galois Representations](./galois_representations/monstrous_moonshine_galois_representations.md), the continuation of [Shimura Varieties, Braid Groups, and KMS States](../kms_states/shimura_braid_groups_kms_states.md) with Experiment 5 on the modularity of the transcendental Galois representation $V_{\text{odd}}$, with its script [`k3_moonshine_galois_modularity.py`](./galois_representations/k3_moonshine_galois_modularity.py)) |
 
 ## Passing mentions kept in other sections
 
@@ -28,9 +28,9 @@ The standalone sections on Thompson’s groups and Minkowski’s question-mark f
 
 - [`thompson_group/README.md`](./thompson_group/README.md) — Thompson’s groups `T` and `V`, Minkowski’s question-mark function and the Hofstadter butterfly; Thompson’s group works as a generator for the hexagonal numbers and their Galois representations.
 - [`galois_representations/README.md`](./galois_representations/README.md) — Galois representations, the exceptional Lie algebras and the theta correspondence, connected with hexagonal numbers, Landau levels and KMS states.
-- [`../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md) — the motive as a process, from which the open check on Thompson’s group $T$ and Minkowski’s question-mark function was extracted; it keeps a cross-link to [`thompson_group/`](./thompson_group/README.md).
+- [`../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../homotopy_theory/motivic_homotopy_theory/motive_as_process.md) — the motive as a process (see also [`thompson_group/`](./thompson_group/README.md)).
 - [`../homotopy_theory/motivic_homotopy_theory/README.md`](../homotopy_theory/motivic_homotopy_theory/README.md) — motivic homotopy theory: the motive as a process and the K-theory and spectra route.
-- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, from which the section on Thompson’s group V was extracted; it keeps a cross-link to [`thompson_group/`](./thompson_group/README.md).
+- [`../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels (see also [`thompson_group/`](./thompson_group/README.md)).
 - [`../kms_states/landau_levels/README.md`](../kms_states/landau_levels/README.md) — Landau levels, the Hofstadter butterfly and Wannier centers.
 - [`../kms_states/README.md`](../kms_states/README.md) — KMS states, including the Bost–Connes system; see also [`schottky_two_bridges.md`](./schottky_two_bridges.md), on Schottky groups.
 - [`../low_dimensional_topology/casson_handles/symbolic_dynamics_of_handles.md`](../low_dimensional_topology/casson_handles/symbolic_dynamics_of_handles.md) — symbolic dynamics of handles, including Schottky groups and the Farey diagram.

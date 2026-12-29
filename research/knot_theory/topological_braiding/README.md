@@ -10,15 +10,15 @@ The first files here are the section “Exceptional points and fractal awareness
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`exceptional_points_fractal_awareness.md`](./exceptional_points_fractal_awareness.md) | Hofstadter, Wannier, Landau levels (see also [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md)) | The definition of exceptional points in non-Hermitian spectral theory; the unverified working hypothesis on fractal awareness and resonance between layers; the overlay on the spectrum and the fractional quantum Hall effect; the open question on saturation and destructive interference |
 | [`ep_detector_and_scales.md`](./ep_detector_and_scales.md) | “Thread map” block (see also [`../../kuramoto_model/kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md)) | The EP detector findings of the Spectral thread (Research Runner #1): no EP in the full chain, a clean EP only in isolated 2×2 blocks, `g\* = 0.350`, minimum score `0.2`; the honest caveat that the EP and the synchronization threshold live on different scales |
 
 ## Related sections
 
-- [`../../kuramoto_model/kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md) — the Kuramoto thread map, from which the EP detector findings and the caveat on scales were extracted; it keeps cross-links here.
-- [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels, from which the section “Exceptional points and fractal awareness” was extracted; it keeps a cross-link here.
+- [`../../kuramoto_model/kuramoto_thread_map.md`](../../kuramoto_model/kuramoto_thread_map.md) — the Kuramoto thread map (see also the related notes in this folder).
+- [`../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md`](../../kms_states/landau_levels/hofstadter_wannier_landau_levels.md) — Hofstadter, Wannier and Landau levels (see also the related notes in this folder).
 - [`../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md`](../../homotopy_theory/motivic_homotopy_theory/motive_as_process.md) — the motive as a process, with the section “Motive through exceptional points”.
 - [`../../low_dimensional_topology/casson_handles/theta_function_and_grammar_of_handles.md`](../../low_dimensional_topology/casson_handles/theta_function_and_grammar_of_handles.md) — the theta function and the grammar of handles.
 - [`../../majorana_particles/`](../../majorana_particles/README.md) — Majorana particles and anyons, linked to topology and topological braiding, with which exceptional points are connected.

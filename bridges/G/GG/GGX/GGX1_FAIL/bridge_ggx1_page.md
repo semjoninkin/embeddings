@@ -21,8 +21,6 @@
 
 ---
 
-**Numbering note:** the GG chain was cyclically renumbered so that the EHT benchmark follows the Kerr analogue `GG5` directly: the former `GG8` (EHT benchmark) became `GG6`, the former `GG6` (this 3D bobber lattice) became `GG7`, and the former `GG7` (synthesis) became `GG8`.
-
 ### 1.1 Completed Empirical EHT Findings of Bridge GG6 (commit `99a971b`)
 
 `Bridge GG6` compared the already computed `GG4` / `GG5` outputs with the published EHT data, with zero fitted parameters. Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PASS, Block 3 PARTIAL).

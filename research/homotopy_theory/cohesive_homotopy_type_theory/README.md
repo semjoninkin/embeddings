@@ -4,7 +4,7 @@ This folder collects research notes and references on **cohesive Homotopy Type T
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`cohesive_hott.md`](./cohesive_hott.md) | “Data References” | Core references on cohesive Homotopy Type Theory, differential cohomology in cohesive $\infty$-toposes, and higher Chern–Weil theory (Schreiber, Shulman) |
 

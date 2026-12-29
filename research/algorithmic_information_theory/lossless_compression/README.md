@@ -4,6 +4,6 @@ This folder collects research notes on **lossless compression**, including asymm
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`jarek_duda_autocrystals_formal_statement.md`](./jarek_duda_autocrystals_formal_statement.md) | “Formal Statement: Jarek Duda” | Jarek Duda’s autocrystals v16: two look-alike patterns with the same diffraction and the same 2×2 statistics, one extendable and one non-extendable; trapping distinguishes them, and the non-extendable pattern remains a ghost. The note connects this with DeltaLang, ANS and the shape-modality, and leaves open what happens to ghost B after the threshold. Recorded 2026-11-04. |

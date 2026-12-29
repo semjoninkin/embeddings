@@ -6,7 +6,7 @@ The pillowcase note is the part of the diary entry of 29 October 2026 that conce
 
 ## Files
 
-| File | Source | Description |
+| File | Title | Description |
 | --- | --- | --- |
 | [`pillowcases_and_quasi_modular_forms.md`](./pillowcases_and_quasi_modular_forms.md) | Diary, the part about pillowcases and quasi-modular forms | 29 October 2026: the real as an invariant common to both sheets of the double covering; the pillowcase as a torus folded in half, the double covering obtained by gluing two copies along the cuts; the monodromy of a branched covering of the torus generates quasi-modular forms |
 | [`automorphic_forms.md`](./automorphic_forms.md) | Automorphic forms | Automorphic forms on stacks of cobordisms: the definition of bordism, where automorphic objects live in geometric Langlands (Ben-Zvi–Nadler, Betti version), what is not claimed as an established fact, the working formulation, an open question, references |
