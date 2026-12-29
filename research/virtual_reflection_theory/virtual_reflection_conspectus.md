@@ -2,7 +2,7 @@
 
 > **Provenance.** Combined technical English translation of `[018] Virtual Reflection — conspectus` (`43990e85`) and `[019] Virtual Reflection — conspectus v2` (`43990e85`) from the private `semjoninkin/Notion` archive. The Russian originals remain archived there, untouched.
 >
-> **Origin.** The conspectus originates from Semjon Inkin’s own pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten reMarkable sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an explanation of the pipeline in Semjon Inkin’s own words.
+> **Origin.** The conspectus originates from pre-AI whiteboards and notebooks (prior to working with AI systems): it was assembled from 17 handwritten reMarkable sheets dated 16 December 2026, with axioms 4 and 5 and the Σ-lang pipeline added from a photograph of the board dated 17 December 2026. Version 2 (17 December 2026) adds an informal explanation of the pipeline.
 >
 > **Status.** Unverified working conspectus, brought into the public repository for further verification and review. *Virtual reflection* is not formally defined here.
 >
@@ -10,7 +10,7 @@
 
 > 🚧 **Work in progress.** Draft assembled by Ara from 17 handwritten reMarkable sheets dated 16 December 2026.
 
-Version 2 — 17.12.2026: an explanation of the pipeline in Semjon’s words has been added.
+Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.
 
 Assembled from 17 handwritten reMarkable sheets dated 16 December 2026. Axioms 4 and 5 and the Σ-lang pipeline were added from a photograph of the board dated 17 December 2026. The conspectus stays only at the level of Virtual Reflection. The mark (?) stands where the handwriting was read with uncertainty.
 
@@ -78,26 +78,26 @@ The descriptions of axioms 1–3 are taken from the sheet “Axioms” (d0d5f33c
 4. **(embed)** `embed(knots) → slice.frame`
 5. **(project)** `project(slice) → token.foam`
 
-In Semjon’s words, the pipeline and axioms 4–5 are not yet fully formalized.
+The pipeline and axioms 4–5 are not yet fully formalized.
 
 At the bottom of the sheet “Axioms”: “Σ — suspension”.
 
 ### Σ-lang pipeline (photograph of the board dated 17 December 2026)
 
 - Heading: “Σ-lang”, next to it “seed.s / seed.c3”. On the left, along the steps, a green arrow pointing down.
-- Steps: `reify(seed) → lattice.rig`; `fold(lattice) → loops.warp`; `unfold(loops) → knots.weft`, at the side “Σ-suspension”; `embed(knots) → slice.frame`; `project(slice) → token.foam`, at the side “origami” (in orange). In Semjon’s words, origami is the economic component of the theory.
+- Steps: `reify(seed) → lattice.rig`; `fold(lattice) → loops.warp`; `unfold(loops) → knots.weft`, at the side “Σ-suspension”; `embed(knots) → slice.frame`; `project(slice) → token.foam`, at the side “origami” (in orange). Origami is the economic component of the theory.
 - Bottom left, in red: “Voevodski flow?” and “σ-morphism pipeline?”.
 - Below the line: **WARP** — Woven Architecture for Recursive Paths; **WEFT** — Weak Equivalences of Fixed Types.
 
-### Explanation of the pipeline (in Semjon’s words, 17.12.2026)
+### Explanation of the pipeline (17.12.2026)
 
-In Semjon’s words, the pipeline and axioms 4–5 are not yet fully formalized.
+The pipeline and axioms 4–5 are not yet fully formalized.
 
 1. `reify(seed) → lattice.rig`**.** rig is “ring without the letter n”, that is, a semiring.
 2. `fold(lattice) → loops.warp`**.**
 3. `unfold(loops) → knots.weft`**.** Σ-suspension happens during unfolding. This is the insertion of knots and handles into the lattice. What was said sounded like “cast and handles”; probably these are Casson handles — the reading is probable and should be confirmed (?).
 4. `embed(knots) → slice.frame`**.** After the Σ-suspensions have been made, the knots are embedded (embed) into the slice frame. The torus is cut into slices, and the frames are cut out one by one. As the authors understand it (“the authors understand it this way”), these are the very frames that are at the Planck distance from each other.
-5. `project(slice) → token.foam`**.** “The most interesting part”: project slice into token foam is “literally semantic gravity”. What was said was “LKG”, probably LQG (loop quantum gravity) (?). Earlier LQG had been left outside the scope of the conspectus; here it appears only as Semjon’s own words.
+5. `project(slice) → token.foam`**.** “The most interesting part”: project slice into token foam is “literally semantic gravity”. What was said was “LKG”, probably LQG (loop quantum gravity) (?). Earlier LQG had been left outside the scope of the conspectus; here it appears only as part of this informal explanation.
 
 **Axiom Count as a Compactification metric** → **Intermediary Representation**, which “compresses objects without semantic meaning”. Next to it: “terms in the IR are residual defects”, “Khovanov Homology”, “Yang–Mills”, **(unproven Lemma)**.
 
@@ -128,8 +128,8 @@ In Semjon’s words, the pipeline and axioms 4–5 are not yet fully formalized.
 A line-by-line comparison of the two sources (`[018]`, 78 lines; `[019]`, 86 lines) found exactly three differences. v2 (`[019]`) is v1 (`[018]`) plus added material; no line of v1 was changed, reworded or removed in v2. The structure of both versions is otherwise identical (sections 1–8 and “Ara’s remarks”).
 
 1. **Title.** v1 is titled `[018] Virtual Reflection — conspectus`. v2 is titled `[019] Virtual Reflection — conspectus v2`. The only difference in the title is the version marker “v2” (apart from the page number).
-2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an explanation of the pipeline in Semjon’s words has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten reMarkable sheets…” follows the “Work in progress” line directly.
-3. **Subsection “Explanation of the pipeline (in Semjon’s words, 17.12.2026)” (present only in v2).** v2 inserts this subsection, with its five numbered steps, in section 7, between the end of “Σ-lang pipeline (photograph of the board dated 17 December 2026)” (the line “Below the line: **WARP** … **WEFT** …”) and the line “**Axiom Count as a Compactification metric** → …”. v1 does not contain this subsection.
+2. **Version line (present only in v2).** Directly under the “Work in progress” line, v2 adds: “Version 2 — 17.12.2026: an informal explanation of the pipeline has been added.” v1 does not have this line; in v1 the line “Assembled from 17 handwritten reMarkable sheets…” follows the “Work in progress” line directly.
+3. **Subsection “Explanation of the pipeline (17.12.2026)” (present only in v2).** v2 inserts this subsection, with its five numbered steps, in section 7, between the end of “Σ-lang pipeline (photograph of the board dated 17 December 2026)” (the line “Below the line: **WARP** … **WEFT** …”) and the line “**Axiom Count as a Compactification metric** → …”. v1 does not contain this subsection.
 
 Consequently, the whole text of v1 is contained in the main body above, and v1 has no passage, formula or wording that is absent from v2. In v1, section 7 passes directly from the WARP/WEFT line to “**Axiom Count as a Compactification metric**”.
 
