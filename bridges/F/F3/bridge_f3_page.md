@@ -6,7 +6,7 @@
 
 ## 1. Clarification of terminology: Shimura varieties
 
-The “Shamuro / Shamura varieties” mentioned in conversation are **Shimura varieties**, as fixed on our base page [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md):
+The terms “Shamuro / Shamura varieties” refer to **Shimura varieties**, as fixed on our base page [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md):
 
 - The moduli space of lattice-polarized K3 surfaces is an orthogonal Shimura variety `Sh(SO(2, n))` (and, via the Kuga–Satake construction, a spinor Shimura variety into which the Galois representation on `H²_ét(K3)` embeds).
 - According to Connes–Marcolli, the Bost–Connes quantum statistical system is generalized on Shimura varieties: **KMS states** are governed by zeta and `L`-functions (`β_c = 1` for `H⁰`, `β_c = 2` of order `ρ(ℚ) = 3` for `H²_alg`, `β_c = 3` for `H⁴`), and the Galois group `Gal(ℚ̄/ℚ)` acts on the low-temperature KMS states.

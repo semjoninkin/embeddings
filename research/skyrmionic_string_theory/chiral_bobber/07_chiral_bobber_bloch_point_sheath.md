@@ -11,17 +11,17 @@ About:
 4. **Monodromy/phase/topology:** the word “monodromy” does not appear in the paper. “Phase” everywhere means the phase of the conical background (φ0), not a geometric or topological phase of the bobber. “Topological” — only in a general sense. Termination at a Bloch point is mentioned, but the topological invariant of the bobber is not analyzed.
 **Majorana / non-Abelian statistics:** none at all. A full-text search for “Majorana”, “non-Abelian”, “monodromy”, “braid” gave zero matches. The work is purely classical, micromagnetics.
 ## Chiral bobber as a geometric prototype of the elbow
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 A chiral bobber is literally an elbow: a shortened piece of a skyrmion string that is held at the surface of the film and terminates at a Bloch point inside.
 A skyrmion string is a tube: the magnetization is twisted around the axis, and the bobber is a piece of the same tube that terminates and flips over. The Bloch point is the place where the tube collapses into a point: the orientation passes through itself, like an arrow on a Möbius strip.
 Around the core there is an outer distortion sheath — it is also tubular, and in the paper it is precisely this sheath that connects the bobber to the string by a bridge.
 The bobber lives exactly at the phase-transition point — between “the string exists” and “there is no string”, which confirms the idea of the elbow as a phase-transition point, but now by simulations rather than by intuition.
 (See Zhao, Yan, Dong, arXiv:2607.04266 — “Phase-Factor-Controlled Interaction and Bonding between a Chiral Bobber and a Skyrmion String in the Conical Phase”. The paper itself contains neither the word “monodromy”, nor Majoranas, nor non-Abelian statistics — it is classical micromagnetics; “phase” there is the phase of the conical background φ0, and the connection with the elbow is our interpretation.)
 ## Bloch point
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 A Bloch point is not a defect and not a hole, but the place where the tube flips over: the magnetization passes through itself, like an arrow on a Möbius strip. In the bobber it is the end of the tube: the string terminates not into emptiness but into a point where the orientation collapses. This is exactly what the elbow does: a point where two ropes meet and the orientation flips over.
 ## Distortion sheath
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 In the work of Zhao–Yan–Dong (arXiv:2607.04266), the bobber and the skyrmion string are held at a fixed distance R, and around both objects there are non-axisymmetric outer distortion sheaths. Bonding occurs not when the cores themselves attract, but when these two sheaths join into a bridge.
 That is, one tube goes around another tube — this is additional geometry around the core, also tubular. This is exactly what is seen in the elbow picture: two ropes, one of which winds around the other.
 

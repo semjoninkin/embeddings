@@ -1,6 +1,6 @@
 # Hitchin section and spectral covers
 
-(unverified note) Late-night session, October 21, 2026.
+(unverified note) October 21, 2026.
 ---
 - **1. Minimal surface = Hitchin section.** The minimal surface in Eskin–Okounkov's work is the Hitchin section: the moduli space of Higgs bundles, a Lagrangian subvariety inside the bigger moduli space, hence "small" in that sense.
 - **2. Branched covers = spectral curves.** The branched covers seen in the picture are the spectral curves: the cover of the base Riemann surface whose sheets are the eigenvalues of the Higgs field.

@@ -3,7 +3,7 @@
 *Extracted verbatim from [`06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md), the sections “Majorana particles”, “Majorana knot”, “Quasiholes and the Moore–Read Pfaffian” and “Phase and amplitude at the elbow point” of the pages `elbow` and “Elbow — winding and viewpoint”. The source file keeps a cross-link here: [`../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md`](../skyrmionic_string_theory/chiral_bobber/06_majorana_knot_quasiholes.md).*
 
 ## Majorana particles
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 A Majorana particle is a particle that is its own antiparticle.
 In two-dimensional systems, the exchange of two Majorana particles is not simply a permutation but an operation that changes the phase of the state. This is non-Abelian statistics: exchanging the particles in one order gives one state, in the other order — another, and the difference cannot be erased by any local operation.
 Non-Abelian statistics lives on surfaces with nodes and holes — the topology determines the monodromy group, and the exchange of particles is a loop around a node. That is, Majorana particles are a physical realization of what is seen in the “elbow”: two “ropes” that flip over upon exchange, like a Möbius strip.
@@ -39,12 +39,12 @@ The picture of an “elbow bringing two strands together into a knot with a Möb
 
 
 ## Quasiholes and the Moore–Read Pfaffian
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 The Moore–Read Pfaffian state: the electron is the Majorana field ψ, the quasiparticle is the Ising spin field σ; this gives non-Abelian statistics (Nucl. Phys. B360 (1991)).
 A quasiparticle is not a particle but a hole in the filled sea, yet it carries the same topological charge as the electron — two views of one and the same topology.
 The exchange of two quasiparticles changes the phase non-Abelianly, exactly like the exchange of Majoranas.
 ## Phase and amplitude at the elbow point
-*(unverified note — intuition from a conversation, not a verified mathematical statement)*
+*(unverified note — intuitive idea, not a verified mathematical statement)*
 In the Moore–Read Pfaffian, the wave function is the Pfaffian of the pairing matrix, and it is completely determined by the topology: phase and modulus do not separate, as they do for an ordinary wave function.
 In non-Abelian statistics, braiding does not multiply the state by a phase — it takes it to another state; the braiding operator is not a phase factor but a projection.
 At the elbow point, the phase ceases to be a number that can be separated from the state — it becomes the state itself. Monodromy does not add a phase; it changes the basis.

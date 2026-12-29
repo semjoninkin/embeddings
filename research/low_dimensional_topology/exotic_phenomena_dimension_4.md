@@ -20,7 +20,7 @@ Exotic Phenomena dimension 4
     - A **ribbon knot** bounds a disk in B⁴ with no local maxima (in S³, a disk with only ribbon self-intersections, which can be “cut without remainder”).
     - A **slice knot** bounds a smoothly embedded disk in B⁴ (equivalently: its 0-framed 4-dimensional trace smoothly embeds in S⁴).
 - **Connection with 4-dimensional exotic phenomena:** if all smoothly slice knots are ribbon, smooth 4-structures are more rigid; the gap between topological sliceness, smooth sliceness and the ribbon property is precisely the region where exotic smooth structures and Casson handles live.
-- **Role of Lisa Piccirillo’s work (the Conway knot 11n34, not the group Co₀):** in the discussion it is recorded as a working connecting link between the slice/ribbon question and the construction of exotic ℝ⁴ — the 4-dimensional trace of the Conway knot does not collapse smoothly and metaphorically winds around handles/cones (as in K3).
+- **Role of Lisa Piccirillo’s work (the Conway knot 11n34, not the group Co₀):** here it is recorded as a working connecting link between the slice/ribbon question and the construction of exotic ℝ⁴ — the 4-dimensional trace of the Conway knot does not collapse smoothly and metaphorically winds around handles/cones (as in K3).
 *(Technical clarification: the Conway knot is topologically slice by Freedman’s theorem, since its Alexander polynomial equals 1, but Piccirillo proved that it is **not smoothly slice** — thus it sits in the gap between **topologically slice** and **smoothly slice**, directly connected with small exotic ℝ⁴ and Casson handles, and is not a counterexample to the Slice–Ribbon conjecture itself.)*
 ## The braid group as a process
 - **Shift of focus from the knot group to the braid group (Bₙ):** instead of knots as already finished static structures, it is more convenient to regard braiding as a process.
@@ -70,7 +70,7 @@ Exotic Phenomena dimension 4
     - As k grows, the central charge c = 3k/(k+2) tends monotonically to 3 = dim 𝔰𝔲(2).
 - **Experimental side:**
     - Fractional (anyonic) statistics of excitations in the integer and fractional quantum Hall effects — a physical realization of Chern–Simons dynamics.
-    - In 2023 a group in China on superconducting circuits directly computed the Jones polynomial for small knots *(noted from the discussion; the reference to a specific paper was not checked in this session)*.
+    - In 2023 a group in China on superconducting circuits directly computed the Jones polynomial for small knots *(tentative note; the reference to a specific paper has not been checked)*.
 - **Conclusion and status of the hypothesis “braids → c through Chern–Simons”:** the bridge between the braid algebra, the central charge c and experiment is not only theoretical. **Step 1** (check of what already exists) is confirmed both numerically and experimentally; **step 2** (derivation of the level k itself from the endomorphic action Bₙ ↪ Aut(Fₙ) without external input) remains open.
 ### Verification script: Jones polynomial vs Chern–Simons (Temperley–Lieb)
 

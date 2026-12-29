@@ -2,7 +2,7 @@
 
 Hofstadter butterfly
 
-*The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a spoken summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
+*The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
 
 ## Check of the hypothesis: the S-transformation and the zeros of the Riemann zeta function
 Check of the hypothesis: whether the S-transformation ($z \to -1/z$) is an automorphism of the set of nontrivial zeros of the Riemann zeta function.

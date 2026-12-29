@@ -4,7 +4,7 @@ Ashtekar Variables and Self-Dual Connections
 
 *The attached figures are kept as inline images, and the attached scripts and the scripts of the monodromy check (attached on [Flag Configurations](./gradual_descent_flag_configurations.md)) are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
-Recorded from the call on December 20, 2026.
+Recorded on December 20, 2026.
 The standard name is **Ashtekar variables** (also Ashtekar's variables). They are canonical variables, not varieties.
 ## 1. Ashtekar variables
 Ashtekar variables are the canonical variables used in loop quantum gravity. They are built on self-dual connections: the gravitational connection is taken in its self-dual form, with values in the Lie algebra of SL(2, ℂ), and the conjugate variable is a densitized triad. This is the same language as the Plebański formalism, which also expresses gravity through self-dual 2-forms and a self-dual connection.
@@ -138,8 +138,8 @@ The image was saved with a reduced colour palette so that the file stayed within
 Script with higher vertical resolution. The attached file was saved as `leech_harper_bridge_q60_vertical.py.txt`:
 [`leech_harper_bridge_q60_vertical.py`](./leech_harper_bridge_q60_vertical.py)
 ### Observation on the higher vertical resolution result
-During the call, the result with higher vertical resolution was described, as follows: “Well, okay, I see that this is of course not a butterfly, here I agree with you, this pattern is more clearly visible, but now it does not look like a butterfly, whereas here it looks more like it. Unclear. Well, that is, it resembles some kind of...”
-In summary: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; the part indicated as “here” looks more like it. The remark was left unfinished.
+The result with higher vertical resolution shows the pattern more clearly, but this result is of course not a butterfly: as a whole it does not look like a butterfly, although one part looks more like one. The interpretation is unclear.
+In summary: the pattern is more clearly visible, but it does not look like the Hofstadter butterfly; part of it looks more like one. The observation is incomplete.
 The figure with higher vertical resolution, `leech_harper_bridge_q60_vertical.png`, and the script `leech_harper_bridge_q60_vertical.py.txt` are attached in the subsection «Higher vertical resolution: q up to 60» above. The earlier versions remain on the page.
 The figure with higher vertical resolution is shown here again:
 ![leech_harper_bridge_q60_vertical.png](./leech_harper_bridge_q60_vertical.png)

@@ -10,7 +10,7 @@
 
 ### self-organized criticality
 
-- 🌀 The hypothesis of this work (discussion of 02.11.2026), not an established result.
+- 🌀 The hypothesis of this work (02.11.2026), not an established result.
 - 🌀 In Munich the lattice was tilted and released, and the system relaxed. The idea: not to let the system relax, but to capture the negative energy and return it to the system — a recursive loop (loopback), self-referential feedback.
 - 🌀 The vortices are then built not from external chaos, but from controlled chaos: tuning of the system + recursive feedback. This is negative feedback with the sign reversed.
 - 🌀 In the language of dynamical systems: recursive feedback generates attractors; the attractor as a branch point around which monodromy lives (connection with helicity and branched coverings above).

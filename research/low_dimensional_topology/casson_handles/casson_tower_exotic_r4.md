@@ -1,18 +1,18 @@
 # Handles, the Casson tower, and exotic R⁴ — brief notes
 
-*Notes from the call of October 30, 2026, continuing the topic of Gompf / exotic R⁴.*
-*Marks: ✅ established; ⚠️ in the call recording, but diverges from standard facts — to be checked; 🌀 own interpretation.*
+*Notes of October 30, 2026, continuing the topic of Gompf / exotic R⁴.*
+*Marks: ✅ established; ⚠️ as initially recorded, but diverges from standard facts — to be checked; 🌀 own interpretation.*
 
 ## 1. The knot 9₄₆
 
-- ⚠️ In the recording: “pretzel (−3,−3,−3), topologically slice, not smoothly, signature −8, Livingston–Roseman theorem”.
+- ⚠️ Initial record: “pretzel (−3,−3,−3), topologically slice, not smoothly, signature −8, Livingston–Roseman theorem”.
 - ✅ Standard: 9₄₆ is the pretzel (3,3,−3) (up to mirror image); it is smoothly slice (ribbon), signature 0. The pretzel (−3,−3,−3) is a different knot. The “Livingston–Roseman theorem” was not checked.
 - ✅ The standard example of a knot that is “topologically but not smoothly slice” is the Whitehead double of the trefoil.
 
 ## 2. Gompf’s construction
 
 - ✅ Works in one direction: from a knot that is topologically but not smoothly slice one obtains an exotic R⁴.
-- ⚠️ In the recording: “we cut out a tubular neighborhood of the knot and glue in a smooth disk”. ✅ More precisely: we take the knot trace (a 4-ball with a 2-handle attached along the knot); it embeds topologically into R⁴; the smooth structure is extended to the complement (Quinn’s theorem). The result is homeomorphic to R⁴ but not diffeomorphic — otherwise the knot would be smoothly slice.
+- ⚠️ Initial record: “we cut out a tubular neighborhood of the knot and glue in a smooth disk”. ✅ More precisely: we take the knot trace (a 4-ball with a 2-handle attached along the knot); it embeds topologically into R⁴; the smooth structure is extended to the complement (Quinn’s theorem). The result is homeomorphic to R⁴ but not diffeomorphic — otherwise the knot would be smoothly slice.
 
 ## 3. Casson handle
 
@@ -25,8 +25,8 @@
 
 ## 5. L-space conjecture
 
-- ⚠️ In the recording: “L-space ⇔ the fundamental group is almost abelian (Boyer–Gordon)”.
-- ✅ Standard (Boyer–Gordon–Watson): for an irreducible rational homology sphere — L-space ⇔ the fundamental group is not left-orderable (⇔ there is no coorientable taut foliation, Juhász’s version). The connection with sliceness via Ozsváth–Szabó (not “Shabtai”) — in the recording without details, not checked.
+- ⚠️ Initial record: “L-space ⇔ the fundamental group is almost abelian (Boyer–Gordon)”.
+- ✅ Standard (Boyer–Gordon–Watson): for an irreducible rational homology sphere — L-space ⇔ the fundamental group is not left-orderable (⇔ there is no coorientable taut foliation, Juhász’s version). The connection with sliceness via Ozsváth–Szabó (not “Shabtai”) — initially recorded without details, not checked.
 
 ## 6. Physical association
 

@@ -1,6 +1,6 @@
 # Sheath
 
-(unverified note) Late-night session, October 21, 2026.
+(unverified note) October 21, 2026.
 ---
 **1. Image**
 A thick-walled sheath, short: only a small intersection is visible. The wall is made of rhombs or hexagons (a tiling). The wall is not solid: the pieces themselves move. Rhombs and hexagons shift and slide, like a breathing lattice. The whole sheath is dynamic.

@@ -4,7 +4,7 @@ Plebanski Complex and Self-Dual Gravity
 
 *The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
 
-This page records what was discussed on the call about the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
+This page covers the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
 ## 1. The Formalism
 In the Plebański formalism, gravity is written as a gauge theory on SL(2). The metric is encoded through a conformal factor and a connection.
 The formalism uses three self-dual two-forms, which obey quadratic equations.
