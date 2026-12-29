@@ -29,8 +29,8 @@ What this script fixes relative to Bridge GG1 (commit 22bd601):
      information, and KMS modular-flow non-commutativity.
 
 Parent hypothesis: Bridge GG (G/GG/bridge_gg_page.md).
-Predecessor: Bridge GG1 (G/GG/GG1/bridge_gg1_page.md).
-Empirical input: Bridge GG6 (G/GG/GG6/bridge_gg6_run.txt, commit 99a971b), the
+Predecessor: Bridge GG1 (G/GG/GG1_PARTIAL/bridge_gg1_page.md).
+Empirical input: Bridge GG6 (G/GG/GG6_PARTIAL/bridge_gg6_run.txt, commit 99a971b), the
 completed EHT benchmark for M87* and Sgr A*. GG6 ruled out the static GG4
 polarization angle (angle(beta_2) = 0 deg, 85-127 deg away from every EHT band),
 found that the helical GG5 defect covers all EHT angle bands with implied
@@ -112,8 +112,8 @@ class GG7Config:
     tol_commutator: float = 1e-6
     tol_kms_excess: float = 1e-4
     # Block 4b: EHT-linked collective beta_2 diagnostic (unfitted external input from GG6).
-    gg6_log_relpath: str = os.path.join("..", "GG6", "bridge_gg6_run.txt")
-    # Verified fallback constants transcribed from G/GG/GG6/bridge_gg6_run.txt (commit 99a971b).
+    gg6_log_relpath: str = os.path.join("..", "..", "GG6_PARTIAL", "bridge_gg6_run.txt")
+    # Verified fallback constants transcribed from G/GG/GG6_PARTIAL/bridge_gg6_run.txt (commit 99a971b).
     gg6_bare_beta2_abs: float = 1.0000000
     gg6_m87_gamma_window_deg: Tuple[float, float] = (-81.5, -63.5)
     gg6_sgra_derot_gamma_window_deg: Tuple[float, float] = (-84.0, -42.5)
@@ -1131,7 +1131,7 @@ def load_gg6_eht_inputs(cfg: GG7Config) -> Dict[str, object]:
     if text is None:
         notes.append("GG6 log not found; verified fallback constants from GG6 (commit 99a971b) used")
     else:
-        notes.append("GG6 log parsed (read-only): ../GG6/bridge_gg6_run.txt")
+        notes.append("GG6 log parsed (read-only): ../../GG6_PARTIAL/bridge_gg6_run.txt")
         num = r"([-+]?\d+(?:\.\d+)?)"
         parsed: Dict[str, object] = {}
         m = re.search(r"bare GG5 \|beta_2\| = " + num, text)

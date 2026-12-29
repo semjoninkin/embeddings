@@ -24,7 +24,7 @@ Block 3: linear-polarization azimuthal mode beta_2. Static GG4 radial monopole
 (angle(beta_2) = 2 gamma_hel) against the published EHT angle(beta_2) and
 |beta_2| ranges of M87* and Sgr A*.
 
-Inputs: ../GG4/bridge_gg4_run.txt and ../GG5/bridge_gg5_run.txt are parsed when
+Inputs: ../GG4_PARTIAL/bridge_gg4_run.txt and ../GG5_PARTIAL/bridge_gg5_run.txt are parsed when
 present; otherwise verified fallback constants from those logs are used.
 
 Autonomous: imports only the standard library, numpy and matplotlib. Nothing
@@ -156,7 +156,7 @@ def _read(path: str) -> Optional[str]:
 def load_inputs(cfg: GG6Config) -> Dict[str, object]:
     out: Dict[str, object] = {}
     notes: List[str] = []
-    gg4 = _read(os.path.join(HERE, "..", "GG4", "bridge_gg4_run.txt"))
+    gg4 = _read(os.path.join(HERE, "..", "GG4_PARTIAL", "bridge_gg4_run.txt"))
     gg4_vals = {"d_over_rg": cfg.gg4_d_over_rg, "r_ph_over_r_h": cfg.gg4_r_ph_over_r_h,
                 "circularity": cfg.gg4_circularity, "asymmetry": cfg.gg4_asymmetry}
     if gg4 is not None:
@@ -170,7 +170,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
         if m:
             gg4_vals["circularity"] = float(m.group(1))
             gg4_vals["asymmetry"] = float(m.group(2))
-        notes.append("GG4 log parsed: ../GG4/bridge_gg4_run.txt")
+        notes.append("GG4 log parsed: ../GG4_PARTIAL/bridge_gg4_run.txt")
     else:
         notes.append("GG4 log not found: verified fallback constants used")
     out["gg4"] = gg4_vals
@@ -179,7 +179,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
     tables = {k: {inc: list(dict(getattr(cfg, k))[inc]) for inc in cfg.inclinations_deg}
               for k in ("gg5_d_over_rg", "gg5_asymmetry", "gg5_axis_ratio", "gg5_shift", "gg5_width")}
     beta2_abs = cfg.gg5_beta2_abs
-    gg5 = _read(os.path.join(HERE, "..", "GG5", "bridge_gg5_run.txt"))
+    gg5 = _read(os.path.join(HERE, "..", "GG5_PARTIAL", "bridge_gg5_run.txt"))
     if gg5 is not None:
         pat = re.compile(
             r"Block 2 shadow i = (\d+) deg, a_\* = ([0-9.]+): shift = ([+-][0-9.]+), width = ([0-9.]+), "
@@ -199,7 +199,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
         b = re.findall(r"\|beta_2\| = ([0-9.]+)", gg5)
         if b:
             beta2_abs = min(float(x) for x in b)
-        notes.append(f"GG5 log parsed: ../GG5/bridge_gg5_run.txt ({found} shadow rows)")
+        notes.append(f"GG5 log parsed: ../GG5_PARTIAL/bridge_gg5_run.txt ({found} shadow rows)")
     else:
         notes.append("GG5 log not found: verified fallback constants used")
     # Cross-check parsed values against the verified fallback constants.

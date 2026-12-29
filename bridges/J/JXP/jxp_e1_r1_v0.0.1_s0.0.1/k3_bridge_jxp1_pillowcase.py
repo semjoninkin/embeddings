@@ -13,10 +13,10 @@ against execution.
 Specification and results: bridge_jxp1_page.md (same folder).
 
 Usage (from the repository root):
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py              # dry check (default)
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --dry-check  # dry check
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --svd-check  # symmetry check only
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --run        # locked stub
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py              # dry check (default)
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --dry-check  # dry check
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --svd-check  # symmetry check only
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --run        # locked stub
 """
 
 import argparse
