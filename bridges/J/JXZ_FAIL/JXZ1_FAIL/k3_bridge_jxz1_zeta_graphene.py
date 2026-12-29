@@ -44,6 +44,7 @@ from k3_bridge_jx1_real_graphene import (
     _eval_layer2_real_space_grid,
     _get_sublattice_B_kpoint_state,
 )
+from pathlib import Path
 
 mp.mp.dps = 20
 
@@ -56,7 +57,7 @@ THETA1_DEG = 1.07647                  # realistic magic angle (Bridge JX1)
 B_EXT = 0.0
 JH_WINDOW = (1.05, 1.16)              # Jarillo-Herrero (Nature 2018) window
 
-OUT_DIR = "/workspace/galois_k3"
+OUT_DIR = Path(__file__).resolve().parent  # outputs go next to this script
 LOG_PATH = os.path.join(OUT_DIR, "bridge_jxz1_run.txt")
 PNG_MAIN = os.path.join(OUT_DIR, "bridge_jxz1_zeta_graphene.png")
 PNG_RAINBOW = os.path.join(OUT_DIR, "bridge_jxz1_rainbow.png")

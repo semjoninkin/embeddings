@@ -13,7 +13,7 @@ Chiral Edge Modes, Bulk-Edge Counting, and Exact IR SL(2, Z) KMS Duality
        verifies SL(2, Z) modular S-duality to machine precision (~1e-15) for U(1)_4 characters.
    (b) The honest UV lattice boundary: compares the finite-gap lattice edge branch
        against the continuum chiral CFT to map where the lattice UV cutoff breaks S-duality.
-4. Saves publication-grade cylinder spectrum plot to /workspace/galois_k3/bridge_d_cylinder_edge.png.
+4. Saves publication-grade cylinder spectrum plot to the folder of this script: bridge_d_cylinder_edge.png.
 """
 
 import math
@@ -22,6 +22,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def cylinder_hamiltonian(ky, phi, Lx=80):
@@ -195,7 +196,7 @@ def main():
         ax.legend(loc="upper right", fontsize=8.5, framealpha=0.92)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_d_cylinder_edge.png"
+    out_png = Path(__file__).resolve().parent / "bridge_d_cylinder_edge.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved cylinder spectrum plot to {out_png}")
 

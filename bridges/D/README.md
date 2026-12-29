@@ -12,7 +12,7 @@ Results (zero free parameters):
 - **D3** (`k3_bridge_d3_li_haldane_es.py`, Experiment 15): the chiral Lee–Haldane counting 1, 1, 2, 3, 5, 7, 11 matches 100%; the number of topological sectors honestly differs (1 versus 4 for U(1)₄).
 
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
 - `bridge_d_page.md` — page text

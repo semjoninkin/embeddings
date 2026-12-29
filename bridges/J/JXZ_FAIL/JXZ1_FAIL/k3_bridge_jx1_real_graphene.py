@@ -23,7 +23,7 @@ Implemented blocks (zero free parameters, B_ext = 0):
                                                sublattice polarization <|sigma_z|>, Chern C, Berry uniformity.
   [3] compare_with_jarillo_herrero_2018      — direct parameter-free side-by-side table vs Cao et al.
                                                (Nature 556, 43 & 80, 2018) + fate of second magic angle theta_2.
-  [4] plot_bridge_jx1_diagnostics            — 4-panel PNG at /workspace/galois_k3/bridge_jx1_real_graphene.png.
+  [4] plot_bridge_jx1_diagnostics            — 4-panel PNG at the folder of this script: bridge_jx1_real_graphene.png.
 """
 
 import argparse
@@ -53,6 +53,7 @@ from k3_bridge_i1_defect_configuration import (
     build_chiral_D,
     measure_ab_loop_monodromy,
 )
+from pathlib import Path
 
 # ======================================================================================
 # STANDARD LITERATURE GRAPHENE CONSTANTS (ZERO FITTING, IDENTICAL TO BRIDGE G1 / J1)

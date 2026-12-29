@@ -18,6 +18,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def domain_wall_profile(L_arm, pos_from_C, mu_topo=-1.85, mu_triv=-6.0, width=1.0):
@@ -262,7 +263,7 @@ def main():
     axes[2].legend(loc="center right", fontsize=8.2)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_e3_majorana_braiding.png"
+    out_png = Path(__file__).resolve().parent / "bridge_e3_majorana_braiding.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved Bridge E3 plot to {out_png}")
 

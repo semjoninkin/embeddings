@@ -19,7 +19,7 @@ Implemented blocks (zero free parameters):
                                         uniformity std(Omega)/|mean(Omega)| vs ideal LLL, and KMS U(1)_4 sector
   [3] measure_landau_level_spacing    — exact band centers E_n, bandwidths W_n, gaps Delta_n, flatness
                                         ratios W_n/Delta_n, and honest scaling test vs n and sqrt(n)
-  [4] plot_bridge_i4_diagnostics      — 4-panel diagnostic PNG at /workspace/galois_k3/bridge_i4_landau_levels.png
+  [4] plot_bridge_i4_diagnostics      — 4-panel diagnostic PNG at the folder of this script: bridge_i4_landau_levels.png
 """
 
 import io
@@ -55,8 +55,9 @@ from k3_bridge_i3_kms_dynamics import (
     simulate_kms_dynamics,
     measure_kms_response,
 )
+from pathlib import Path
 
-OUT_DIR = "/workspace/galois_k3"
+OUT_DIR = Path(__file__).resolve().parent  # outputs go next to this script
 LOG_PATH = os.path.join(OUT_DIR, "bridge_i4_landau_levels_run.txt")
 PNG_PATH = os.path.join(OUT_DIR, "bridge_i4_landau_levels.png")
 

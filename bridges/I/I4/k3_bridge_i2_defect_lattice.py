@@ -38,9 +38,10 @@ from k3_bridge_i1_defect_configuration import (
     build_nu_1_4_torus_hamiltonian,
     test_direct_kms_and_level4,
 )
+from pathlib import Path
 
 THETA_1_DEG = 1.06326
-OUT_DIR = "/workspace/galois_k3"
+OUT_DIR = Path(__file__).resolve().parent  # outputs go next to this script
 LOG_PATH = os.path.join(OUT_DIR, "bridge_i2_defect_lattice_run.txt")
 PNG_PATH = os.path.join(OUT_DIR, "bridge_i2_defect_lattice.png")
 

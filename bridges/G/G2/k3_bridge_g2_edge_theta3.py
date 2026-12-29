@@ -31,6 +31,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 TAU_HEX = cmath.exp(2j * math.pi / 3.0)
@@ -191,7 +192,7 @@ def build_chern_ribbon_hamiltonian(k_u, N_y, gap_scale):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -355,7 +356,7 @@ def main():
     out(f"    Boundary v=0 corr(|psi_2(u,0)|, half-period shifted |vartheta_3|):             {corr_v3:+.6f} ({100*corr_v3:.2f}%)")
     out(f"    Max relative diff between covariant |v1| and shifted |v3| on boundary v=0:     {max_v1_v3_bdy_diff:.3e}")
 
-    log_path = "/workspace/galois_k3/bridge_g2_edge_theta3_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_g2_edge_theta3_run.txt"
     with open(log_path, "w") as f:
         f.write("\n".join(log_lines) + "\n")
 
@@ -421,7 +422,7 @@ def main():
     ax.grid(True, which="both", alpha=0.3)
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
-    png_path = "/workspace/galois_k3/bridge_g2_edge_theta3.png"
+    png_path = Path(__file__).resolve().parent / "bridge_g2_edge_theta3.png"
     plt.savefig(png_path, dpi=150)
     plt.close()
     out(f"\nSaved log -> {log_path}")

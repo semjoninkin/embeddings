@@ -72,7 +72,7 @@ find_conda() {
     "${HOME}/mambaforge/bin/conda" \
     "${HOME}/miniconda3/bin/conda" \
     "${HOME}/anaconda3/bin/conda" \
-    "/workspace/miniforge3/bin/conda" \
+    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/conda" \
     "/opt/conda/bin/conda"
   do
     if [ -x "${candidate}" ]; then

@@ -12,7 +12,7 @@ Results (zero free parameters):
 - **E3** (Experiment 18): adiabatic exchange of Majorana modes: U_braid → [[0, −1], [1, 0]], U_braid² → −I (‖U² + I‖ = 1.1 × 10⁻⁸ at L_arm = 36); the unbraiding control gives +I.
 
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
 - `bridge_e_page.md` — page text

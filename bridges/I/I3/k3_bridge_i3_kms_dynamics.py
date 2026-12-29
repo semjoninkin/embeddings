@@ -42,8 +42,9 @@ from k3_bridge_i1_defect_configuration import (
     verify_braid_group_relations,
     test_direct_kms_and_level4,
 )
+from pathlib import Path
 
-OUT_DIR = "/workspace/galois_k3"
+OUT_DIR = Path(__file__).resolve().parent  # outputs go next to this script
 LOG_PATH = os.path.join(OUT_DIR, "bridge_i3_kms_dynamics_run.txt")
 PNG_PATH = os.path.join(OUT_DIR, "bridge_i3_kms_dynamics.png")
 RAINBOW_PNG_PATH = os.path.join(OUT_DIR, "bridge_i3_rainbow_dynamics.png")

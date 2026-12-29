@@ -25,6 +25,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 # Exact hexagonal torus modulus and Bridge G1 verified magic-angle constants (zero fitting)
@@ -146,7 +147,7 @@ def phase_winding_around(func, u0, v0, radius=0.04, n_pts=400):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -298,7 +299,7 @@ def main():
     out(f"  Full 2D moire cell correlation corr(|psi_2|, covariant |v1|) = {corr_2d:+.6f}")
 
     # Save log and 4-panel figure
-    with open("/workspace/galois_k3/bridge_f2_odd_sector_run.txt", "w", encoding="utf-8") as f:
+    with open(Path(__file__).resolve().parent / "bridge_f2_odd_sector_run.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(log_lines) + "\n")
 
     fig, axes = plt.subplots(2, 2, figsize=(12, 9))
@@ -330,8 +331,8 @@ def main():
     fig.colorbar(im2, ax=axes[1, 1], fraction=0.046)
 
     plt.tight_layout()
-    plt.savefig("/workspace/galois_k3/bridge_f2_odd_sector.png", dpi=150)
-    out("\nSaved log and plot to /workspace/galois_k3/bridge_f2_odd_sector.*")
+    plt.savefig(Path(__file__).resolve().parent / "bridge_f2_odd_sector.png", dpi=150)
+    out("\nSaved log and plot to the folder of this script: bridge_f2_odd_sector.*")
 
 
 if __name__ == "__main__":

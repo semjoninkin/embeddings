@@ -98,8 +98,8 @@ find_manager() {
     fi
   done
   for candidate in \
-    "/workspace/miniforge3/bin/mamba" \
-    "/workspace/miniforge3/bin/conda" \
+    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/mamba" \
+    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/conda" \
     "${HOME}/miniforge3/bin/mamba" \
     "${HOME}/miniforge3/bin/conda" \
     "${HOME}/mambaforge/bin/mamba" \
@@ -124,7 +124,7 @@ find_conda() {
     return 0
   fi
   for candidate in \
-    "/workspace/miniforge3/bin/conda" \
+    "${MINIFORGE_ROOT:-/workspace/miniforge3}/bin/conda" \
     "${HOME}/miniforge3/bin/conda" \
     "${HOME}/mambaforge/bin/conda" \
     "${HOME}/miniconda3/bin/conda" \

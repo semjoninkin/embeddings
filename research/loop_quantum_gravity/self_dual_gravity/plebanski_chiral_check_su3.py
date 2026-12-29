@@ -29,6 +29,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 np.set_printoptions(precision=6, suppress=True, linewidth=150)
 
@@ -224,7 +225,7 @@ axes[1].grid(alpha=0.3, axis="y")
 
 fig.suptitle("Chirality check of sections with the algebra su(3)")
 fig.tight_layout()
-out = "/workspace/plebanski_chiral_check_su3.png"
+out = Path(__file__).resolve().parent / "plebanski_chiral_check_su3.png"
 fig.savefig(out, dpi=160)
 
 print()

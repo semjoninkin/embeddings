@@ -23,6 +23,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 np.set_printoptions(precision=6, suppress=True, linewidth=140)
 
@@ -153,7 +154,7 @@ for ax, eps, title in [
 axes[0].set_ylabel("number of modes")
 fig.suptitle("Number of left and right modes of the section as a function of the angle")
 fig.tight_layout()
-out = "/workspace/plebanski_chiral_check.png"
+out = Path(__file__).resolve().parent / "plebanski_chiral_check.png"
 fig.savefig(out, dpi=160)
 
 print()

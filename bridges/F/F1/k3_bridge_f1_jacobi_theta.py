@@ -15,6 +15,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def theta1(z, tau, N=80):
@@ -88,7 +89,7 @@ def u14_theta_a(a, tau, N=80):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -298,12 +299,12 @@ def main():
     ax.grid(alpha=0.25)
 
     plt.tight_layout()
-    png_path = "/workspace/galois_k3/bridge_f1_jacobi_theta.png"
+    png_path = Path(__file__).resolve().parent / "bridge_f1_jacobi_theta.png"
     plt.savefig(png_path, dpi=160)
     plt.close()
     out(f"\nSaved figure: {png_path}")
 
-    log_path = "/workspace/galois_k3/bridge_f1_jacobi_theta_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_f1_jacobi_theta_run.txt"
     with open(log_path, "w", encoding="utf-8") as f:
         f.write("\n".join(log_lines) + "\n")
     out(f"Saved log: {log_path}")

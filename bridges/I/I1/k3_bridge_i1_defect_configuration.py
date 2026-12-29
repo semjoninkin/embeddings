@@ -38,6 +38,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 # ======================================================================================
@@ -436,7 +437,7 @@ def test_direct_kms_and_level4(evals_conf, evecs_conf, T1, T2, moduli=MODULI_F1_
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(s=""):
@@ -506,7 +507,7 @@ def main():
     out("    CAVEAT:    Non-Abelian braiding (d = 2) and level-4 U(1)_4 (d = 4) arise ONLY from")
     out("               defect coupling / interactions — confirming Bridge I vs single-layer Bridge G3.")
 
-    log_path = "/workspace/galois_k3/bridge_i1_defect_configuration_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_i1_defect_configuration_run.txt"
     with open(log_path, "w") as f:
         f.write("\n".join(log_lines) + "\n")
 
@@ -595,7 +596,7 @@ def main():
     ax.grid(True, axis="y", alpha=0.3)
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
-    plot_path = "/workspace/galois_k3/bridge_i1_defect_configuration.png"
+    plot_path = Path(__file__).resolve().parent / "bridge_i1_defect_configuration.png"
     plt.savefig(plot_path, dpi=160)
     plt.close(fig)
     out(f"\nSaved log -> {log_path}")

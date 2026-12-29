@@ -16,7 +16,7 @@ Results (zero free parameters):
 
 Dependencies within the folder: I2 imports I1; I3 imports I1 and I2; I4 imports I1, I2, and I3 — all lie locally here. Only the `sys.path` line was changed (to the directory of this file).
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files (in this folder)
 - `bridge_i_page.md` — page text

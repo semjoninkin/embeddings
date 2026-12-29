@@ -31,6 +31,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 TAU_HEX = cmath.exp(2j * math.pi / 3.0)
@@ -104,7 +105,7 @@ def tuple_max_diff(t1, t2):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -249,7 +250,7 @@ def main():
     dist_fr_I = [float(np.linalg.norm(np.linalg.matrix_power(pair_fr, k) - I4)) for k in ks]
 
     # Save log
-    log_path = "/workspace/galois_k3/bridge_f3_shimura_b24_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_f3_shimura_b24_run.txt"
     with open(log_path, "w") as f:
         f.write("\n".join(log_lines) + "\n")
 
@@ -332,7 +333,7 @@ def main():
     ax.grid(True, which="both", alpha=0.3)
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
-    png_path = "/workspace/galois_k3/bridge_f3_shimura_b24.png"
+    png_path = Path(__file__).resolve().parent / "bridge_f3_shimura_b24.png"
     plt.savefig(png_path, dpi=150)
     plt.close()
     out(f"\nSaved log -> {log_path}")

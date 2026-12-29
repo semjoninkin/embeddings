@@ -7,7 +7,7 @@ Status: Bridge C — Experiment 12 Verified (modular SL(2, ℤ) KMS duality, Kit
 
 There are no PNG diagrams for Bridge C on disk.
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the corresponding bridge pages). Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
 
 ## Files
 - `bridge_c_page.md` — page text

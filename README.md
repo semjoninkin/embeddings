@@ -10,7 +10,7 @@ Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat 
 - Each numbered sub-bridge lies in its own subfolder inside its parent letter folder (`bridges/D/D1/`, `bridges/I/I4/`, `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/`, …). The branches `JX`, `JXY`, `JXZ`, `JXP` are nested in `bridges/J/`; `GG` — in `bridges/G/` (`GGX` — in `bridges/G/GG/`), `II` — in `bridges/I/`.
 - Single-page bridges without sub-bridges (`A`, `B`, `C`, `H`) keep their files directly in their own folder.
 - Each folder is self-contained: helper modules imported by a script are copied locally into the same folder, and `sys.path` points to the directory of the script itself.
-- Output paths in the scripts of bridges A–I and JXZ still point to `/workspace/galois_k3`; the logs and PNG files in the folders are the results of runs already performed.
+- Output paths in the scripts are resolved relative to the folder of the script itself (`Path(__file__).resolve().parent`), so logs and figures are written next to the script; the logs and PNG files in the folders are the results of runs already performed.
 
 ## Bridge index
 

@@ -20,6 +20,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 np.set_printoptions(precision=6, suppress=True, linewidth=140)
 
@@ -236,7 +237,7 @@ axes[1].grid(alpha=0.3)
 
 fig.suptitle("Section of the Plebanski connection on an elliptic K3: model spectrum")
 fig.tight_layout()
-out = "/workspace/plebanski_connection_section_k3.png"
+out = Path(__file__).resolve().parent / "plebanski_connection_section_k3.png"
 fig.savefig(out, dpi=160)
 
 # Dependence of the eigenvalues on eps for a fixed section
@@ -249,7 +250,7 @@ ax.set_xlabel("eps: component along the model Kahler class")
 ax.set_ylabel("imaginary part of the eigenvalue")
 ax.grid(alpha=0.3)
 fig2.tight_layout()
-out2 = "/workspace/plebanski_connection_section_k3_eps.png"
+out2 = Path(__file__).resolve().parent / "plebanski_connection_section_k3_eps.png"
 fig2.savefig(out2, dpi=160)
 
 print()

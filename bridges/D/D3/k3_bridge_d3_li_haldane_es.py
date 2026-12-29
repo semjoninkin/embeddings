@@ -18,7 +18,7 @@ vs. U(1)_4 (nu = 1/4) Fractional Quantum Hall KMS Counting (Zero Free Parameters
    - Exact match of intra-sector chiral oscillator counting: 1, 1, 2, 3, 5, 7, 11 (p(Delta_K)),
    - Honest distinction in topological sector multiplicity: 1 sector (free C=1 Hofstadter)
      vs. 4 topological ground-state sectors (a in Z/4Z, |A_M| = 4, interacting nu=1/4 U(1)_4).
-5. Saves publication-grade 2-panel plot to /workspace/galois_k3/bridge_d3_li_haldane_es.png.
+5. Saves publication-grade 2-panel plot to the folder of this script: bridge_d3_li_haldane_es.png.
 """
 
 import math
@@ -26,6 +26,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def cylinder_hamiltonian(ky, phi, Lx=40):
@@ -280,7 +281,7 @@ def main():
     ax2.grid(True, alpha=0.25)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_d3_li_haldane_es.png"
+    out_png = Path(__file__).resolve().parent / "bridge_d3_li_haldane_es.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved Bridge D3 Li-Haldane entanglement spectrum plot to {out_png}")
 
