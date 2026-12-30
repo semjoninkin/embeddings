@@ -38,7 +38,7 @@ The scripts and the full SageMath code are on [Flag Configurations](./gradual_de
 **Status: working hypothesis, awaiting verification.**
 1. Galois representations arise from étale cohomology. The absolute Galois group of a field acts linearly on the étale cohomologies of a variety defined over that field, and this action is a linear representation.
 2. For a K3 surface, this gives a representation on H², which can be decomposed into torsion and torsion-free parts.
-3. The Grothendieck motive is the object that travels across all realizations at once: Betti, de Rham and étale.
+3. The Grothendieck motive is the entity that travels across all realizations at once: Betti, de Rham and étale.
 4. The Galois action on the étale side is the same framework as holonomy on the geometric side, only in arithmetic instead of differential geometry.
 **Caveat on point 2.** The integral singular cohomology H²(K3, ℤ) of a K3 surface is free, of rank 22, and has no torsion. The decomposition into torsion and torsion-free parts in point 2 therefore remains unverified for K3.
 Related page: [Flag Configurations](./gradual_descent_flag_configurations.md), which contains the section “Grothendieck motives and the substitution of the configuration”.

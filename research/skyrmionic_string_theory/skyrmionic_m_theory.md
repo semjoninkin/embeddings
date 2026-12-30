@@ -109,7 +109,7 @@
 ### Sequence of flags, gradual descent and the Calabi–Yau manifold
 - The configuration of flags gives nonlinear dynamics. It will appear nonlinear, but since this is about gradual descent, in this way the whole space of possible configurations that there is gets described.
 - Bousfield localization declares the morphisms of flags to be equivalences.
-- The Kuramoto model closes the chain as dynamics on the resulting local objects.
+- The Kuramoto model closes the chain as dynamics on the resulting local entities.
 - The space of all possible configurations obtained in this way is a Calabi–Yau manifold.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the configuration of flags determines how the space is arranged, and the potential difference dictates how the path lies on the surface.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
@@ -120,7 +120,7 @@
 - Saddle points serve as relay nodes between local regions of flags. A flag from one region reaches the saddle, where its phase is fixed uniquely, and the next flag takes the same phase as its initial value, as in a relay race.
 - Bousfield localization makes the transition through the saddle a morphism that preserves the coherence of the whole chain.
 - Further, the chain of flags assembles the global picture: each transition through a saddle adds one reliable piece, and when all the pieces are put together, the result is not a sum of local minima but a single surface on which the path from the start to the global minimum is already laid out.
-- Continuation of the section “Sequence of flags, gradual descent and the Calabi–Yau manifold” on this page: it is recorded there that Bousfield localization declares the morphisms of flags to be equivalences, and the Kuramoto model closes the chain as dynamics on the resulting local objects.
+- Continuation of the section “Sequence of flags, gradual descent and the Calabi–Yau manifold” on this page: it is recorded there that Bousfield localization declares the morphisms of flags to be equivalences, and the Kuramoto model closes the chain as dynamics on the resulting local entities.
 - Connection with the section “Flags on potential surfaces” on this page: it is recorded there that the path on the surface passes through local minima, saddle points and global minima.
 - Connection with the section “Twisting of spaces and the phase shift in the Kuramoto model” on this page: it is recorded there that the way spaces are twisted must be dictated by the phase shift set by the Kuramoto model. Cross-reference: [Kuramoto: theory skeleton](../kuramoto_model/kuramoto_theory_skeleton.md).
 - Bousfield localization is described on the page [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md).

@@ -5,7 +5,7 @@ Observation about membranes that pass through each other and produce folds: in s
 The picture of membranes passing through each other and producing folds is not a metaphor but literally how Feynman diagrams work in string theory: the worldsheet picture of string interaction is the string version of Feynman diagrams.
 ## String theory
 *(unverified note — intuitive idea, not a verified mathematical statement)*
-How worldsheets and Feynman diagrams are connected with string theory: the fundamental objects are one-dimensional strings, not point particles. The worldsheet is the two-dimensional surface that a string sweeps out in spacetime, and the Nambu–Goto action requires it to be minimal.
+How worldsheets and Feynman diagrams are connected with string theory: the fundamental entities are one-dimensional strings, not point particles. The worldsheet is the two-dimensional surface that a string sweeps out in spacetime, and the Nambu–Goto action requires it to be minimal.
 In string theory, Feynman diagrams are replaced by worldsheets: the splitting of a string or the joining of two strings corresponds to a worldsheet with a node — this is the string version of a vertex of a Feynman diagram.
 The observation about membranes passing through each other and producing folds connects here: folds and nodes on worldsheets are places where the geometry breaks, and they are mathematically related to the “elbow” (two ropes meeting in a knot).
 Connection with the section on minimal surfaces: minimal surfaces appear as worldsheets and are constructed via complex analysis (graphs of holomorphic functions).
