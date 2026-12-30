@@ -2,7 +2,7 @@
 
 *(unverified note)*
 
-**Working note. This is an unverified hypothesis of the authors, not established mathematics.**
+**Working note. This is an unverified hypothesis of this work, not established mathematics.**
 
 ## 1. One strong connection: theta function ↔ lattice ↔ handles
 
@@ -15,7 +15,7 @@
 
 - The transfer operator is built from the same theta function.
 - Its spectrum is the grammar of words: allowed words are eigenstates, the leading eigenstate is the Perron–Frobenius contraction.
-- That is, Perron–Frobenius is not a separate notion, but a continuation of the theta function.
+- That is, Perron–Frobenius is not a separate concept, but a continuation of the theta function.
 
 ## 3. Symbolic dynamics as the language of handles
 

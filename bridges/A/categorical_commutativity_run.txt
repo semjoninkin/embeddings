@@ -17,4 +17,4 @@ EXPERIMENT 9: CATEGORICAL COMMUTATIVITY & WEYL U(2) HAAR VERIFICATION
   Exact U(2) Haar: E[|Tr|^2]    = 1.000000 (empirical V_1/p: 1.0171)
   Exact U(2) Haar: E[|Tr|^4]    = 2.000000 (empirical V_1/p: 2.0305)
 
-Saved honest categorical diagram PNG to: /workspace/galois_k3/k3_categorical_diagram.png
+Saved honest categorical diagram PNG to: ./k3_categorical_diagram.png

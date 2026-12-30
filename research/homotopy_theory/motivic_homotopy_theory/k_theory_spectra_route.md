@@ -1,6 +1,4 @@
-# K-theory and spectra — route (15 October)
-
-*Translated from the “[002] research” hub page of the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
+# K-theory and spectra — route
 
 ## Why a spectrum
 
@@ -11,7 +9,7 @@ The KU spectrum is not an instrument but a sequence of spaces BU×Z with arrows 
 1. **Winding numbers on cell complexes** (Bačić–Schaub–Kurths–Witthaut) — these are classes in K₁(Tⁿ) = H₁(S¹). Every trapped cycle is an element of the group.
 2. **Dirac operator on the phase configuration space** — index = sum of winding numbers; by Atiyah–Singer, the index = the Chern character in K-theory.
 3. **K-groups of bundles over the torus → Chern numbers** — exactly what Bastidas 2024 has in Floquet phases.
-4. **Bott periodicity**: K₁ → K₀, then spectra and motives; a bridge to the cohesive HoTT of Schreiber–Shulman (already in Data References).
+4. **Bott periodicity**: K₁ → K₀, then spectra and motives; a bridge to the cohesive HoTT of Schreiber–Shulman (listed in [Cohesive Homotopy Type Theory](../cohesive_homotopy_type_theory/cohesive_hott.md)).
 
 ## Open question
 
@@ -19,5 +17,5 @@ There are no direct works “Kuramoto → K-groups” in the literature. The bri
 
 ## References
 
-- Data References: [\[000\] Data References](../cohesive_homotopy_type_theory/cohesive_hott.md)
-- Related: the Kuramoto thread map, [../kuramoto_model/kuramoto_thread_map.md](../../kuramoto_model/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)
+- References: [Cohesive Homotopy Type Theory](../cohesive_homotopy_type_theory/cohesive_hott.md)
+- Related: the Kuramoto thread map, [../../kuramoto_model/kuramoto_thread_map.md](../../kuramoto_model/kuramoto_thread_map.md); [motive as a process](./motive_as_process.md)

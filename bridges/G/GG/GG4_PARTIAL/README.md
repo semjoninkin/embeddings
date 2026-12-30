@@ -1,13 +1,13 @@
 # Bridge GG4 — Topological Defect as a Microscopic Static Schwarzschild Black Hole
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged; later a plotting-only fix of rainbow panel (1) was approved and the script was rerun once, with the log unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS).
+**Status:** Run completed (exit code 0, single run, script unchanged; later a plotting-only fix of rainbow panel (1) was made and the script was rerun once, with the log unchanged). **Overall verdict: PARTIAL** (Block 1 PARTIAL, Block 2 PASS, Block 3 PASS).
 
-**Russian Notion page:** [[044] Bridge GG4](https://app.notion.com/p/44090e851bce81588fc8dd974f5da42b)
+**Bridge page:** [Bridge GG4](bridge_gg4_page.md)
 
 ## Files
 
 - [k3_bridge_gg4_schwarzschild.py](./k3_bridge_gg4_schwarzschild.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
-- [bridge_gg4_page.md](./bridge_gg4_page.md) — English hypothesis page (clean Unicode math, no LaTeX).
+- [bridge_gg4_page.md](./bridge_gg4_page.md) — hypothesis page (clean Unicode math, no LaTeX).
 - [README.md](./README.md) — this overview.
 
 - [bridge_gg4_run.txt](./bridge_gg4_run.txt) — full run log.
@@ -24,7 +24,7 @@ Full numbers and interpretation: [bridge_gg4_page.md, section 6](./bridge_gg4_pa
 | 2 — null geodesics, photon sphere, shadow | PASS | `r_ph / r_H = 1.5000000`; `r_sh / r_H = 2.5980762` (3√3 / 2 = 2.5980762, 44 bisections); `d / r_g = 10.39230`; circularity `1.00000000`, asymmetry `0`; flat control no capture, `\|Δφ\| ≤ 1.00·10⁻⁷`. |
 | 3 — 3D `8³` tight-binding, area vs volume law | PASS | `N_occ = 512` for both; area fit `R² = 0.95525` > volume fit `R² = 0.93092`; `max \|ΔS_3D\| = 1.10323`; shell `β_eff = 2.023314` (residual `2.13·10⁻¹⁰`), `T_KMS = 0.494239` vs `T_H = 0.079578`. |
 
-Caveats: the Block 1 metric check fails only on the strict pre-registered tolerances (the metric agrees with Schwarzschild at the `10⁻⁶` level); the Block 1 panel of the rainbow figure, blank in the first run, now plots the nearest-to-equator lattice slice `z = +0.62` after an approved plotting-only fix and rerun (log unchanged); the numeric lattice check `max ‖\|B_em\| r² − 1\| = 1.23·10⁻⁹` is fine; `ΔS_3D` is negative at `R = 1.0` and `1.5` and non-monotonic; `T_KMS` is about 6.2 times `T_H`; the area-law preference is also present in the uniform control.
+Caveats: the Block 1 metric check fails only on the strict pre-registered tolerances (the metric agrees with Schwarzschild at the `10⁻⁶` level); the Block 1 panel of the rainbow figure, blank in the first run, now plots the nearest-to-equator lattice slice `z = +0.62` after a plotting-only fix and rerun (log unchanged); the numeric lattice check `max ‖\|B_em\| r² − 1\| = 1.23·10⁻⁹` is fine; `ΔS_3D` is negative at `R = 1.0` and `1.5` and non-monotonic; `T_KMS` is about 6.2 times `T_H`; the area-law preference is also present in the uniform control.
 
 ## Blocks
 

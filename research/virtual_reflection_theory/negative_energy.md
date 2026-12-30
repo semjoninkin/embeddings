@@ -1,22 +1,20 @@
 # Negative Energy
 
-*Translated from `[012] negative energy` (`40c90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 - ✅ Negative temperature was obtained experimentally: Munich, 2013 (Braun et al., Science 339, 52), potassium-39 atoms in an optical lattice, starting from a Bose–Einstein condensate; inversion of the population of energy levels.
 - ⚠️ “Below absolute zero” is a press formulation. Physically, a negative temperature is “hotter” than any positive one: the scale runs +0 → +∞ = −∞ → −0 (the system passes “through infinity”, not through zero).
 - ⚠️ There are no vortices in the 2013 work. Stable vortex clusters at negative temperature (Onsager vortices) were observed later in 2D condensates: Gauthier et al. and Johnstone et al., Science 364 (2019), Australia.
-- 🌀 The authors’ connection: negative temperature and vortices from the same laboratory — this resonates with the flow of negative energy and the Casimir effect. ⚠️ Negative temperature does not mean a negative energy density, as in the Casimir effect.
+- 🌀 The connection of this work: negative temperature and vortices from the same laboratory — this resonates with the flow of negative energy and the Casimir effect. ⚠️ Negative temperature does not mean a negative energy density, as in the Casimir effect.
 - ✅ Casimir effect: the plates attract because the vacuum fluctuations between them are suppressed; the energy density is negative. For parallel plates: F/A = −π²ħc/(240 d⁴), where d is the distance.
-- 🌀 The authors’ formula for the wedge: F/L = −π²ħc/(240θ³), where θ is the opening angle. ⚠️ Not found in this form: the standard formula with 240 is for parallel plates (d⁴); for the wedge the energy depends on the distance to the edge and on a different function of the angle (needs to be checked).
+- 🌀 The formula of this work for the wedge: F/L = −π²ħc/(240θ³), where θ is the opening angle. ⚠️ Not found in this form: the standard formula with 240 is for parallel plates (d⁴); for the wedge the energy depends on the distance to the edge and on a different function of the angle (needs to be checked).
 - ⚠️ Zeta regularization: the 240 for the plates comes from ζ(−3) = 1/120. The value ζ(−1) = −1/12 gives the one-dimensional case (string, −π/24).
 
 ### self-organized criticality
 
-- 🌀 The authors’ hypothesis (discussion of 02.11.2026), not an established result.
+- 🌀 The hypothesis of this work, not an established result.
 - 🌀 In Munich the lattice was tilted and released, and the system relaxed. The idea: not to let the system relax, but to capture the negative energy and return it to the system — a recursive loop (loopback), self-referential feedback.
 - 🌀 The vortices are then built not from external chaos, but from controlled chaos: tuning of the system + recursive feedback. This is negative feedback with the sign reversed.
 - 🌀 In the language of dynamical systems: recursive feedback generates attractors; the attractor as a branch point around which monodromy lives (connection with helicity and branched coverings above).
-- ✅ The closest established notion is self-organized criticality (Bak, Tang, Wiesenfeld 1987): the system tunes itself to the critical point. 🌀 The authors’ inversion: not tuning to the critical point, but recursive capture of negative energy for building structure.
+- ✅ The closest established concept is self-organized criticality (Bak, Tang, Wiesenfeld 1987): the system tunes itself to the critical point. 🌀 The inversion of this work: not tuning to the critical point, but recursive capture of negative energy for building structure.
 - ✅ Feedback in a BEC has been studied for cooling and stabilization (Szigeti et al. 2009, 2010; Hush et al. 2013). ❌ No works on feedback for creating vortices, or at negative temperature, were found.
 
 ### References (negative energy)
@@ -39,7 +37,7 @@
 - ⚠️ The anomaly itself is a local expression in the curvature; the effective action that generates it is non-local (the Polyakov action in 2D, Riegert in 4D).
 - 🌀 This is a global, non-impulsive effect: a condition of the background, not an excitation. For descriptions of the Yang–Mills type, which see only local fast modes, it looks like uniform noise.
 
-### Connection with the authors’ framework
+### Connection with the framework of this work
 
 - 🌀 A candidate for the “slow, uniform, non-impulsive” background that standard gauge theory (Yang–Mills) does not see.
 - 🌀 A possible connection with the potential difference, left/right movers and the divergence between geometry and content. ✅ In 2D CFT the anomaly is indeed set by the central charge, common to the left and right movers; the difference c\_L − c\_R gives the gravitational anomaly.
@@ -64,7 +62,7 @@
 
 - ✅ The lemma needs the axiom of choice; over ZF they are equivalent.
 - ✅ The lemma says nothing about where the maximal element is or how to find it.
-- ✅ A standard tool for proving the existence of maximal ideals, bases of vector spaces and ultrafilters.
+- ✅ A standard method for proving the existence of maximal ideals, bases of vector spaces and ultrafilters.
 
 ### Connection with the framework of the page
 
@@ -158,7 +156,7 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 
 ## Casimir Force as Control of Vortices
 
-🌀 **Working hypothesis:** the Casimir force can be used to control vortices.
+🌀 **Working hypothesis:** the Casimir force can control vortices.
 
 - ✅ The Casimir effect is a measurable force between boundaries, not a hypothesis.
 - The vortices, meanwhile, live in the bulk.
@@ -168,7 +166,7 @@ Candidates for the role of the “degrees of freedom” of the system are the di
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined translation of the Virtual Reflection conspectus pages `[018]` and `[019]`.
+- [`./virtual_reflection_notes.md`](./virtual_reflection_notes.md) — the Virtual Reflection notes.
 - [`./empirical_benchmarks.md`](./empirical_benchmarks.md) — external physical benchmarks, including controlled chaos (OGY).
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../kms_states/kms_energy_states.md`](../kms_states/kms_energy_states.md) — KMS energy states: KMS states at negative temperature (β < 0) and the interpretation “negative energy as a resource”.

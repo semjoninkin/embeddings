@@ -1,6 +1,6 @@
 # Bubble counter
 
-*(unverified note)* Working hypothesis: the bubble counter in the authors’ model and the counter of conformations of a polymer chain in Bianchi (“Black Hole Entropy, Loop Gravity, and Polymer Physics”, 2010, `arXiv:1011.5628`) are presumably representations of one and the same mathematical object: both count the shapes of the tessellation, not its contents. The isomorphism is not proved; this is an assumption.
+*(unverified note)* Working hypothesis: the bubble counter in the model of this work and the counter of conformations of a polymer chain in Bianchi (“Black Hole Entropy, Loop Gravity, and Polymer Physics”, 2010, `arXiv:1011.5628`) are presumably representations of one and the same mathematical object: both count the shapes of the tessellation, not its contents. The isomorphism is not proved; this is an assumption.
 
 ## Tessellation on the other side of the fiber
 
@@ -9,12 +9,12 @@ This is the same as trying to reassemble entropy once it has already dissipated:
 
 ## Erdős–Rényi and transitivity of monodromy
 
-The section “Erdős–Rényi and transitivity of monodromy” has been moved to [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
+The section “Erdős–Rényi and transitivity of monodromy” is in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
 
 ## Percolation and transitivity
 
-The section “Percolation and transitivity” has been moved to [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
+The section “Percolation and transitivity” is in [`../../low_dimensional_topology/percolation_and_transitivity.md`](../percolation_and_transitivity.md).
 
 ## Relational Thermodynamics
 
-The section “Relational Thermodynamics” has been moved to [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md).
+The section “Relational Thermodynamics” is in [`../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md`](../../virtual_reflection_theory/relational_thermodynamics/relational_thermodynamics.md).

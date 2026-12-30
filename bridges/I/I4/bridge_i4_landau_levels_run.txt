@@ -66,5 +66,5 @@ Reused chiral TBG baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg
      - The 2D 4x4 pi-flux vortex lattice is gapless Dirac (W = 2*sqrt(2), vHs at E = +/-2), with zero flat bands.
      - The N_y = 24 cylinder has dispersive bulk bands plus chiral edge modes, with zero bulk Landau ladder.
 
-[Block 4] plot_bridge_i4_diagnostics -> /workspace/galois_k3/bridge_i4_landau_levels.png
+[Block 4] plot_bridge_i4_diagnostics -> ./bridge_i4_landau_levels.png
   Saved 4-panel diagnostic PNG successfully.

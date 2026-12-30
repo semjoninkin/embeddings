@@ -1,8 +1,8 @@
 # Hofstadter butterfly
 
-`[023] Hofstadter butterfly` (`43b90e85`)
+Hofstadter butterfly
 
-*Translated from `[023]` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures. The section “Theta series as the missing link”, referred to below, is on [\[022\] Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is kept as in the original: it is a spoken summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
+*See also the section “Theta series as the missing link”, which is on [Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md). The closing block between the `=======` lines is a summary of the section “Bridge Virasoro → L-functions through the Langlands program: a complete analysis”.*
 
 ## Check of the hypothesis: the S-transformation and the zeros of the Riemann zeta function
 Check of the hypothesis: whether the S-transformation ($z \to -1/z$) is an automorphism of the set of nontrivial zeros of the Riemann zeta function.
@@ -11,7 +11,7 @@ The first 10 zeros on the critical line $\mathrm{Re}(s) = 1/2$ were taken (imagi
 - **Functional equation:** the reflection $1 - \rho$ preserves all zeros to an accuracy of $10^{-30}$.
 - **Conclusion:** the inner automorphism of the set of zeros is not $S$, but the functional equation.
 ## Further work
-The work is not finished: it remains to check how the Hofstadter butterfly (Farey fractions, Ford circles) relates to this symmetry, and whether it is connected with the zeroth Landau level through the large-flux limit. The page was created for continuation.
+The work is not finished: it remains to check how the Hofstadter butterfly (Farey fractions, Ford circles) relates to this symmetry, and whether it is connected with the zeroth Landau level through the large-flux limit.
 ## Check of the invariants of the set of zeta zeros under the action of SL(2,Z)
 All 35 non-identity words in the generators S, T of the modular group of length up to 4 were checked on the first 20 nontrivial zeros of the zeta function (via `mpmath.zetazero`).
 - **Result:** no word ($T, S, ST, TS, STS$ and others) preserves any zero — **0 out of 20**. The central inversion $-z$ and the inversion in the unit circle $1/\bar{z}$ — likewise **0 out of 20**.
@@ -27,7 +27,7 @@ $$L(\Theta_{\Lambda_{24}}, s) = \frac{65520}{691}\bigl(\zeta(s)\,\zeta(s-11) - L
 4. **On the numbers:** the coefficients of the Leech theta series — `0`, `196 560`, `16 773 120`, `398 034 000` — do not coincide with the values of zeta on the critical line, but serve as the coefficients of the Dirichlet series of this $L$-function, being assembled exactly from $\sigma_{11}(n)$ (the sum of the divisors raised to the 11th power) and Ramanujan’s $\tau(n)$:
 $$N_{2n} = \frac{65520}{691}\bigl(\sigma_{11}(n) - \tau(n)\bigr).$$
 5. **Caveat:** the passage from the Virasoro algebra itself to $L$-functions works only for the specific Leech lattice model at $c = 24$ through the numerator of the character ($\chi_{V_{\Lambda_{24}}} = \Theta_{\Lambda_{24}}/\Delta$), and not as a universal bridge for arbitrary Virasoro characters.
-**Conclusion for the authors’ construction:** the bridge through Langlands is computable and checkable right now on the numbers — this is a strong argument that the direction is correct, provided one works with the Leech lattice and not with an abstract character.
+**Conclusion for the construction of this work:** the bridge through Langlands is computable and checkable right now on the numbers — this is a strong argument that the direction is correct, provided one works with the Leech lattice and not with an abstract character.
 ## Where the 24 dimensions come from: the bosonic string vs M-theory
 The 24 dimensions do not come from $11 + 1$ (M-theory is a different story). The chain: the bosonic string — the ghosts give the central charge $c = -26$; to cancel the anomaly, 26 dimensions are needed; subtracting time and one longitudinal mode leaves 24 transverse dimensions. This is the critical dimension of the bosonic string. The weight of the theta series of the Leech lattice $= 24 / 2 = 12$.
 **Intersection with M-theory:** not all of M-theory, but the point of intersection — the 24-dimensional Leech lattice as the skeleton on which the bosonic construction ($c = 24$) meets a higher theory. M-theory lives in 11 dimensions, but the 24-dimensional Leech structure is not a direct continuation of 11, but a separate branch through the bosonic string.

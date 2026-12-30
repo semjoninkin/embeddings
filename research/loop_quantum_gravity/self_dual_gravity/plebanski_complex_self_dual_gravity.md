@@ -1,36 +1,36 @@
 # Plebanski Complex and Self-Dual Gravity
 
-`[037] Plebanski Complex and Self-Dual Gravity` (`43e90e85`)
+Plebanski Complex and Self-Dual Gravity
 
-*Translated from `[037] Plebanski Complex and Self-Dual Gravity` (`43e90e85`) in the private `semjoninkin/Notion` archive. The original page, already in English, remains archived there and was not modified. The attached figures are kept as inline images, and the attached scripts and console tables are kept as separate files in this folder, with Russian printed strings and plot labels translated into English without altering the mathematics or the numerical values; the attached scripts matched the full versions kept on the workspace, so none of them was a truncated excerpt.*
+*The figures are shown inline; the scripts and console tables are in this folder.*
 
-This page records what was discussed on the call about the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
+This page covers the Plebański complex, self-dual gravity, K3, Ashtekar variables, and the ladder of dimensions.
 ## 1. The Formalism
 In the Plebański formalism, gravity is written as a gauge theory on SL(2). The metric is encoded through a conformal factor and a connection.
-The formalism uses three self-dual two-forms, which obey quadratic equations.
+The formalism is based on three self-dual two-forms, which obey quadratic equations.
 Plebański does not draw a manifold. Instead, he gives a recipe: how to curve space, starting from a connection, so that the curvature is self-dual.
 Reference: K. Krasnov and A. Shaw, on the Plebański complex, [arXiv:2502.19027](https://arxiv.org/abs/2502.19027), February 2025.
 ## 2. Holonomy SU(2) on K3
 On K3, the holonomy SU(2) acts on the three-dimensional space of self-dual two-forms. There are three generators and three two-forms, with no extra dimensions.
 The signature of the intersection form on H² of K3 is three positive and nineteen negative directions, (3, 19). Plebański lives on the positive part.
 ## 3. Connection to Ashtekar Variables
-Ashtekar variables in loop quantum gravity are built on self-dual connections. They therefore use the same language as the Plebański formalism.
+Ashtekar variables in loop quantum gravity are built on self-dual connections. They are therefore expressed in the same language as the Plebański formalism.
 This is a canonical formalism, unlike the holographic AdS/CFT correspondence. The junction between them has not yet been constructed.
 ## 4. Ladder of Dimensions
 In bosonic string theory, the full space has 26 dimensions. After the light-cone gauge, 24 transverse dimensions remain.
 K3 takes 22, because 2 dimensions go into the elliptic fibration: the Kähler class and the holomorphic volume form.
 The ladder is 26 → 24 → 22, with a step of two at each stage.
 ## 5. Open Questions
-- Where is the Plebański complex on the page [\[030\] K3 Surface](../../minimal_surfaces/k3/k3_surface.md)?
-- Where are the Ashtekar variables? See the page [\[036\] Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md).
+- Where is the Plebański complex on the page [K3 Surface](../../minimal_surfaces/k3/k3_surface.md)?
+- Where are the Ashtekar variables? See the page [Ashtekar Variables and Self-Dual Connections](./ashtekar_variables_self_dual_connections.md).
 - Does the idea of sections of a connection survive when one passes from K3 to a full four-dimensional Calabi–Yau manifold?
 ## 6. Elliptic Fibration Numerical Probe
-**Note: this result is a model calculation, and the authors were not satisfied with it. The splitting looks like an artifact of the parametrization, not like the physics of sections.**
+**Note: this result is a model calculation, and this work did not consider it satisfactory. The splitting looks like an artifact of the parametrization, not like the physics of sections.**
 The script [`plebanski_connection_section_k3.py`](./plebanski_connection_section_k3.py) is a model calculation. It does not solve the Plebański equations.
 The elliptic K3 in the script is given by the equation
 `y^2 = x^3 + (t^8 - 1) x + t^12`
 The discriminant has degree 24. The j-invariant varies and is not zero. At t = 0 it equals 1728, at t = 0.75 it equals 1744.210972, and at t = 1.5 it equals 200.789210.
-The request for this section gave the equation as `y^2 = x^3 + t^8 x + t^12`. The script that produced the results below uses `f(t) = t^8 - 1`, so the equation above is the one actually computed.
+As a comparison, consider the equation `y^2 = x^3 + t^8 x + t^12`. The script that produced the results below sets `f(t) = t^8 - 1`, so the equation above is the one actually computed.
 The period matrix of the holomorphic two-form has size 3 × 2:
 ```
 [  9.358993          -7.132258i ]
@@ -38,13 +38,13 @@ The period matrix of the holomorphic two-form has size 3 × 2:
 [ -2.622607i         -2.164030  ]
 ```
 Without the addition of the hidden class, the eigenvalues of the section are ±i at every holonomy angle. Each of +i and −i appears twice.
-When a component along the model Kähler class is added with parameter ε = 0.5, the eigenvalues split into ±1.5i and ±0.5i. The model Kähler class used is 2F + S, whose square is 2, where F is the class of the fiber and S is the zero section. The added component is a chosen anti-self-dual matrix, so its relation to the Kähler class is a model choice.
-The two plots of the spectrum against the section parameter are attached below.
+When a component along the model Kähler class is added with parameter ε = 0.5, the eigenvalues split into ±1.5i and ±0.5i. The model Kähler class in this calculation is 2F + S, whose square is 2, where F is the class of the fiber and S is the zero section. The added component is a chosen anti-self-dual matrix, so its relation to the Kähler class is a model choice.
+The two plots of the spectrum against the section parameter are shown below.
 Spectrum against the section angle θ, without the addition and for several values of ε, `plebanski_connection_section_k3.png`:
 ![plebanski_connection_section_k3.png](./plebanski_connection_section_k3.png)
 Spectrum against the parameter ε at θ = π/3 and φ = π/5, `plebanski_connection_section_k3_eps.png`:
 ![plebanski_connection_section_k3_eps.png](./plebanski_connection_section_k3_eps.png)
-Script `plebanski_connection_section_k3.py`. Notion saves the attached file as `plebanski_connection_section_k3.py.txt`:
+Script `plebanski_connection_section_k3.py`:
 [`plebanski_connection_section_k3.py`](./plebanski_connection_section_k3.py)
 ## 7. Working Hypothesis: Yang-Mills Spectrum from Connection Sections
 **Working hypothesis, not verified numerically.**
@@ -66,7 +66,7 @@ Plot of the number of left and right modes against the angle, `plebanski_chiral_
 ![plebanski_chiral_check.png](./plebanski_chiral_check.png)
 Full table, printed by the script to the console, `plebanski_chiral_check_table.txt`:
 [`plebanski_chiral_check_table.txt`](./plebanski_chiral_check_table.txt)
-Script `plebanski_chiral_check.py`. Notion saves the attached file as `plebanski_chiral_check.py.txt`:
+Script `plebanski_chiral_check.py`:
 [`plebanski_chiral_check.py`](./plebanski_chiral_check.py)
 ## 9. Working Hypothesis: Different Algebra for Chirality
 **Working hypothesis. This is an open question and has not been verified numerically.**
@@ -95,12 +95,12 @@ Plot `plebanski_chiral_check_su3.png`:
 ![plebanski_chiral_check_su3.png](./plebanski_chiral_check_su3.png)
 Full table `plebanski_chiral_check_su3_table.txt`:
 [`plebanski_chiral_check_su3_table.txt`](./plebanski_chiral_check_su3_table.txt)
-Script `plebanski_chiral_check_su3.py`. Notion saves the attached file as `plebanski_chiral_check_su3.py.txt`:
+Script `plebanski_chiral_check_su3.py`:
 [`plebanski_chiral_check_su3.py`](./plebanski_chiral_check_su3.py)
 ### su(3) ⊕ su(2) ⊕ u(1): plot, table and script
 Plot `plebanski_chiral_check_su3_su2_u1.png`:
 ![plebanski_chiral_check_su3_su2_u1.png](./plebanski_chiral_check_su3_su2_u1.png)
 Full table `plebanski_chiral_check_su3_su2_u1_table.txt`:
 [`plebanski_chiral_check_su3_su2_u1_table.txt`](./plebanski_chiral_check_su3_su2_u1_table.txt)
-Script `plebanski_chiral_check_su3_su2_u1.py`. Notion saves the attached file as `plebanski_chiral_check_su3_su2_u1.py.txt`:
+Script `plebanski_chiral_check_su3_su2_u1.py`:
 [`plebanski_chiral_check_su3_su2_u1.py`](./plebanski_chiral_check_su3_su2_u1.py)

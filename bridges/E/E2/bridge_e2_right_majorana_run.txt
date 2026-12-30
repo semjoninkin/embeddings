@@ -26,4 +26,4 @@ Isolated strictly on Right edge — NO Left+Right Dirac combination formed.
            | E_R = -6.06e-15 | ||H psi_R|| = 8.32e-15 | W_R(8) = 0.999767 | W_L_leak = 7.06e-28 | xi_R = 1.0430
            | ||Im(r_R)|| = 1.06e-14 | ||A r_R|| = 3.31e-15 | sigma_min(A_R) = 1.65e-14 | sigma_gap(A_R) = 0.4207
 
-Saved Bridge E2 plot to /workspace/galois_k3/bridge_e2_right_majorana.png
+Saved Bridge E2 plot to ./bridge_e2_right_majorana.png

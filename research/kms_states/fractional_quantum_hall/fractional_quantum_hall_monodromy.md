@@ -1,10 +1,8 @@
 # Fractional Quantum Hall Effect and Monodromy
 
-`[011] Fractional Quantum Hall Effect and Monodromy` (`3fe90e85`)
+Fractional Quantum Hall Effect and Monodromy
 
-*Translated from `[011] Fractional Quantum Hall Effect and Monodromy` (`3fe90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures.*
-
-Moved from the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of the page [\[005\] Eskin–Okounkov quasi-modular counts of flat surfaces](../../quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md).
+See the section “Term: “A commutative covering specifies the deviation vector of elliptic curves”” of the page [Eskin–Okounkov quasi-modular counts of flat surfaces](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md).
 
 ---
 

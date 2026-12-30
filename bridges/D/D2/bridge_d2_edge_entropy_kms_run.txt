@@ -47,4 +47,4 @@ Honest Kitaev-Preskill TEE Test: gamma_free = 0 vs. gamma_{U(1)_4} = ln(2)
     U(1)_1 (free chiral fermion, D = 1): Cardy - S = -0.000000 (exact ln 1 = 0.000000)
     U(1)_4 (FQH nu=1/4, |A_M| = 4, D=2): Cardy - S = +0.693167 (exact ln 2 = 0.693147, err = 1.97e-05)
 
-Saved Bridge D2 comparison plot to /workspace/galois_k3/bridge_d2_edge_entropy_kms.png
+Saved Bridge D2 comparison plot to ./bridge_d2_edge_entropy_kms.png

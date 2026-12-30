@@ -1,6 +1,6 @@
 # Bridge JXY2 — Spin–Valley Polarization and Net Observable QAHE
 
-- **Notion:** [[044] Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](https://app.notion.com/p/43f90e851bce8178acf0f33a39c8f532)
+- **Bridge page:** [Bridge JXY2: [Pre-Zeta] Spin–Valley Polarization and Net Observable QAHE — Stub](bridge_jxy2_page.md)
 - **Status:** Executed. Run log: [`bridge_jxy2_run.txt`](./bridge_jxy2_run.txt). Figures: [`bridge_jxy2_spin_valley_qahe.png`](./bridge_jxy2_spin_valley_qahe.png), [`bridge_jxy2_rainbow.png`](./bridge_jxy2_rainbow.png).
 
 ## Summary
@@ -14,7 +14,7 @@ Fixed parameters (from `JX1` / `JXY1`, zero fitting): `a₀ = 2.46 Å`, `ℏv_F 
 1. **Spin-conserving form factors.** The two spins of one valley carry identical plane-wave Bloch states, so the plane-wave overlap alone produced spurious spin-flip matrix elements `⟨↑| e^{iGr} |↓⟩ = O(1)`. The Coulomb density is spin-diagonal, so form factors are now masked to the same valley **and** the same spin.
 2. **Convergence.** `LINEAR_MIX = 0.3` (with `0.5` the constrained symmetric `ν = +3` iteration oscillated and did not converge); `MAX_ITER = 400`.
 3. **Third candidate state `svp`.** Besides the constrained symmetric state (`sym`) and the tiny valley-seeded unrestricted state (`pol`), the script converges unrestricted HF from spin–valley-polarized projected Slater determinants (all distinct flavor-occupation patterns) and keeps the lowest-energy converged one.
-4. **Topology.** Chern numbers are computed per spin–valley flavor with non-abelian FHS on the occupied flavor bands, using one spin copy of the plane-wave states. A Chern number and a Kubo plateau are reported only when the state is a uniform-filling insulator (same number of occupied states at every `k`, positive gap between the `n`-th and `(n+1)`-th sorted bands); otherwise the state is reported as not gapped (`C_total = nan`) and the Kubo curve is shown without a plateau claim.
+4. **Topology.** Chern numbers are computed per spin–valley flavor with non-abelian FHS on the occupied flavor bands, on one spin copy of the plane-wave states. A Chern number and a Kubo plateau are reported only when the state is a uniform-filling insulator (same number of occupied states at every `k`, positive gap between the `n`-th and `(n+1)`-th sorted bands); otherwise the state is reported as not gapped (`C_total = nan`) and the Kubo curve is shown without a plateau claim.
 
 ## Results (ε_r = 10, Δ_hBN = 15 meV, B_ext = 0)
 
@@ -46,5 +46,5 @@ Caveat: HF is restricted to the 8 flat bands on a 6×6 mesh; the `ν = +3` concl
 
 - [`k3_bridge_jxy2_spin_valley_qahe.py`](./k3_bridge_jxy2_spin_valley_qahe.py) — experiment script.
 - [`bridge_jxy2_run.txt`](./bridge_jxy2_run.txt) — run log.
-- [`bridge_jxy2_page.md`](./bridge_jxy2_page.md) — exported text of the Bridge JXY2 page.
-- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper copies (stand-alone folder).
+- [`bridge_jxy2_page.md`](./bridge_jxy2_page.md) — text of the Bridge JXY2 page.
+- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py` — local helper modules (stand-alone folder).

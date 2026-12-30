@@ -1,10 +1,10 @@
 # F/ — Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series
 
-Notion:
-- [\[044\] Bridge F (hub)](bridge_f_page.md)
-- [\[044\] Bridge F1: Theta Series from Jacobi Identities](F1/bridge_f1_page.md)
-- [\[044\] Bridge F2: Odd Sector Theta 2 and Theta 1](F2/bridge_f2_page.md)
-- [\[044\] Bridge F3: KMS Lift on Shimura Varieties and K3](F3/bridge_f3_page.md)
+Bridge pages:
+- [Bridge F (hub)](bridge_f_page.md)
+- [Bridge F1: Theta Series from Jacobi Identities](F1/bridge_f1_page.md)
+- [Bridge F2: Odd Sector Theta 2 and Theta 1](F2/bridge_f2_page.md)
+- [Bridge F3: KMS Lift on Shimura Varieties and K3](F3/bridge_f3_page.md)
 
 Results (zero free parameters):
 - **F1** (`k3_bridge_f1_jacobi_theta.py`, Experiment 19): Jacobi identities and the even→odd sector transition, max. rel. error 1.443 × 10⁻¹⁵; S-duality ~10⁻¹⁶; the winding of θ₁ around z = 0 is +1.
@@ -12,10 +12,10 @@ Results (zero free parameters):
 - **F3** (`k3_bridge_f3_shimura_b24.py`, Experiment 22): the algebraic part is complete — 24 parabolic matrices, the action of B₂₄ (Artin relations ~10⁻¹⁵); the physical transition to 24 layers of a 2D material is left as an untested hypothesis.
 
 
-The scripts were copied unchanged from the source files on disk (these are the same scripts that appear on the Notion pages). Output paths inside the scripts still point to `/workspace/galois_k3`; the logs and PNG files stored here are the results of runs already performed. No calculations were rerun during the transfer.
+Output paths inside the scripts are resolved relative to the folder of the script itself, so logs and figures are written next to the script; the logs and PNG files stored here are the results of runs already performed.
 
 ## Files (in this folder)
-- `bridge_f_page.md` — Notion page text
+- `bridge_f_page.md` — page text
 
 ## Subfolders
 
@@ -23,4 +23,4 @@ The scripts were copied unchanged from the source files on disk (these are the s
 - [`F2/`](F2/) — Bridge F2: Odd Sector Theta 2 and Theta 1.
 - [`F3/`](F3/) — Bridge F3: KMS Lift on Shimura Varieties and K3.
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

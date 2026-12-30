@@ -1,6 +1,6 @@
-# [044] Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition
+# Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition
 
-<b>Status:</b> Completed — Zero Free Parameters (<code>k3_bridge_f1_jacobi_theta.py</code>, precision <code>10⁻¹⁶</code>–<code>10⁻¹⁵</code>).<br /><b>Format:</b> Clean Unicode math, no LaTeX.<br /><b>Parent / Reference:</b> [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [[044] Bridge H: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../../bootstrap/seed/monodromy/k3_monodromy.md)
+<b>Status:</b> Completed — Zero Free Parameters (<code>k3_bridge_f1_jacobi_theta.py</code>, precision <code>10⁻¹⁶</code>–<code>10⁻¹⁵</code>).<br /><b>Format:</b> Clean Unicode math, no LaTeX.<br /><b>Parent / Reference:</b> [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../bridge_f_page.md) · [Bridge H: Jacobi Identities and Theta Functions](../../H/bridge_h_page.md) · [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../../bootstrap/seed/monodromy/k3_monodromy.md)
 
 ---
 

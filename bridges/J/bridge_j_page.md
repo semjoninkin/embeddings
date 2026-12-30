@@ -1,6 +1,6 @@
-# [044] Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence
+# Bridge J: Magic Angle — Hypothesis on Emergent α_n Sequence
 
-Status: thesis page of the hypothesis (the experiment is placed separately on the page <code>Bridge J1</code>).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) · [Bridge I4](../I/I4/bridge_i4_page.md) · [[044] Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../I/I4/bridge_i4_analysis_page.md) · [Bridge I](../I/bridge_i_page.md) · [[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../I/II/bridge_ii_page.md) · [Bridge G3](../G/G3/bridge_g3_page.md)
+Status: thesis page of the hypothesis (the experiment is placed separately on the page <code>Bridge J1</code>).<br>Format: clean Unicode, no LaTeX.<br>Related pages: [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) · [Bridge I4](../I/I4/bridge_i4_page.md) · [Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../I/I4/bridge_i4_analysis_page.md) · [Bridge I](../I/bridge_i_page.md) · [Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../I/II/bridge_ii_page.md) · [Bridge G3](../G/G3/bridge_g3_page.md)
 
 ---
 
@@ -16,9 +16,9 @@ In <code>Bridge I4</code> the first magic angle (<code>α₁ = 0.58566356</code>
 
 ## 2. Experiment and continuation of the series
 
-- Completed mathematical experiment: [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) — confirmed the sequence <code>α₁ = 0.5856635584</code> (agreement with <code>0.58566356</code> to within <code>1.61 × 10⁻⁹</code>), <code>α₂ = 2.2211821738</code>, <code>α₃ = 3.7514055591</code>, steps <code>Δα₁₂ = 1.6355</code>, <code>Δα₂₃ = 1.5302</code>, preservation of the vortex <code>+1</code> and <code>C = +1</code>, as well as a twofold flattening of the Berry curvature (<code>0.374 → 0.198 → 0.174</code>).
+- Completed mathematical experiment: [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md) — confirmed the sequence <code>α₁ = 0.5856635584</code> (agreement with <code>0.58566356</code> to within <code>1.61 × 10⁻⁹</code>), <code>α₂ = 2.2211821738</code>, <code>α₃ = 3.7514055591</code>, steps <code>Δα₁₂ = 1.6355</code>, <code>Δα₂₃ = 1.5302</code>, preservation of the vortex <code>+1</code> and <code>C = +1</code>, as well as a twofold flattening of the Berry curvature (<code>0.374 → 0.198 → 0.174</code>).
 - Next physical hypothesis (transition to real graphene): <code>Bridge JX</code> (the work of Pablo Jarillo-Herrero, concrete magic angles in twisted bilayer graphene; future experiment — <code>Bridge JX1</code>).
 
-- [[044] Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md)
+- [Bridge J1: Magic Angle — Emergent α_n Sequence from Zero-Band Collapse](J1/bridge_j1_page.md)
 
-- [[044] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](JX/bridge_jx_page.md)
+- [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](JX/bridge_jx_page.md)

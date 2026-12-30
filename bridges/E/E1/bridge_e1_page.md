@@ -1,6 +1,6 @@
-# [044] Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search
+# Bridge E1: Particle-Hole Symmetry on Hofstadter Cylinder — Zero Mode Search
 
-> Status: Completed — Experiment 16 (Bridge E1, Zero Free Parameters: <code>t_x = t_y = Δ = 1</code>, <code>μ = E_F</code> from Bridge D1)<br>First experimental test under [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md), built directly on the open-boundary Harper–Hofstadter cylinder of [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md) and [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../../D/D1/bridge_d1_analysis_page.md).
+> Status: Completed — Experiment 16 (Bridge E1, Zero Free Parameters: <code>t_x = t_y = Δ = 1</code>, <code>μ = E_F</code> from Bridge D1)<br>First experimental test under [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md), built directly on the open-boundary Harper–Hofstadter cylinder of [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md) and [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../../D/D1/bridge_d1_analysis_page.md).
 
 ---
 
@@ -50,7 +50,7 @@ Left: Open-boundary Class D Hofstadter–BdG cylinder dispersion at <code>Φ = 1
 
 ---
 
-## 4. Script Source Code (<code>k3_bridge_e1_phs_majorana.py</code> — Complete Verbatim Source)
+## 4. Script Source Code (<code>k3_bridge_e1_phs_majorana.py</code>)
 
 Full source code: [`k3_bridge_e1_phs_majorana.py`](./k3_bridge_e1_phs_majorana.py) · Run log: [`bridge_e1_phs_majorana_run.txt`](./bridge_e1_phs_majorana_run.txt)
 
@@ -58,15 +58,15 @@ Full source code: [`k3_bridge_e1_phs_majorana.py`](./k3_bridge_e1_phs_majorana.p
 
 ## 5. Related Pages
 
-- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](bridge_e1_analysis_page.md)
-- [[044] Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)
-- [[044] Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../E2/bridge_e2_analysis_page.md)
-- [[044] Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E3/bridge_e3_page.md)
-- [[044] Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E3/bridge_e3_analysis_page.md)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md)
-- [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../../D/D1/bridge_d1_analysis_page.md)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
-- [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
+- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](bridge_e1_analysis_page.md)
+- [Bridge E2: Right-Edge Majorana Mode — Independent Self-Adjoint Operator](../E2/bridge_e2_page.md)
+- [Bridge E2 Analysis: Self-Adjointness and Edge Oscillation Origin](../E2/bridge_e2_analysis_page.md)
+- [Bridge E3 (E1 + E2): Majorana Braiding — Non-Abelian Sign from Mode Exchange](../E3/bridge_e3_page.md)
+- [Bridge E3 Analysis: Non-Abelian Statistics and Ivanov Matrix from Majorana Braiding](../E3/bridge_e3_analysis_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../bridge_e_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../../D/D1/bridge_d1_page.md)
+- [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../../D/D1/bridge_d1_analysis_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../../D/bridge_d_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
 
-- [[044] Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](bridge_e1_analysis_page.md)
+- [Bridge E1 Analysis: Majorana Fermion as Spatially Separated Pair](bridge_e1_analysis_page.md)

@@ -29,7 +29,7 @@ Zero-parameter tests implemented:
          symmetry properties against the U(1)_4 / 24-fiber expectation at the 6 F1/F2/F3
          moduli (including 0.3i and tau = exp(2*pi*i/3)).
 
-NOTE: Prepared for user review; do NOT execute until explicitly approved.
+NOTE: Prepared for review; do NOT execute until this script has been reviewed.
 """
 
 import cmath
@@ -39,6 +39,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 TAU_HEX = cmath.exp(2j * math.pi / 3.0)
@@ -253,7 +254,7 @@ def test_direct_c3_monodromy(alpha, sites, idx_map):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -321,7 +322,7 @@ def main():
     out("                                    no 24 parabolic Picard-Lefschetz matrices, and no 4-fold U(1)_4 level-4 splitting")
     out("                                    without additional structure (e.g., interactions / nu = 1/4 FCI / 24-defect fiber bundle).")
 
-    log_path = "/workspace/galois_k3/bridge_g3_monodromy_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_g3_monodromy_run.txt"
     with open(log_path, "w") as f:
         f.write("\n".join(log_lines) + "\n")
 
@@ -428,7 +429,7 @@ def main():
     ax.legend(loc="upper right", fontsize=8, framealpha=0.85)
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
-    plot_path = "/workspace/galois_k3/bridge_g3_monodromy_hamiltonian.png"
+    plot_path = Path(__file__).resolve().parent / "bridge_g3_monodromy_hamiltonian.png"
     plt.savefig(plot_path, dpi=160)
     plt.close(fig)
     out(f"\nSaved log -> {log_path}")

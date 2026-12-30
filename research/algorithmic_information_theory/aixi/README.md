@@ -6,4 +6,4 @@ Subsection dedicated to Marcus Hutter’s universal artificial intelligence mode
 
 - [`../lossless_compression/`](../lossless_compression/README.md) — lossless compression, asymmetric numeral systems (ANS), and Jarek Duda’s autocrystals.
 - [`../../low_dimensional_topology/casson_handles/casson_tower_exotic_r4.md`](../../low_dimensional_topology/casson_handles/casson_tower_exotic_r4.md) — remark on Dehn surgery and Kolmogorov complexity.
-- [`../../virtual_reflection_theory/virtual_reflection_conspectus.md`](../../virtual_reflection_theory/virtual_reflection_conspectus.md) — remarks on Kolmogorov suspension and reflection/synthesis.
+- [`../../virtual_reflection_theory/virtual_reflection_notes.md`](../../virtual_reflection_theory/virtual_reflection_notes.md) — remarks on Kolmogorov suspension and reflection/synthesis.

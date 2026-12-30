@@ -30,7 +30,7 @@ is imported from GG1-GG3.
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
 parameters. Numerical blocks execute only with the explicit --run flag, which
-must not be used before a green light from the user.
+must be invoked only when a numerical run is intended.
 """
 
 from __future__ import annotations
@@ -820,7 +820,7 @@ def describe_plan(cfg: GG4Config = GG4Config()) -> str:
         f"Block 2: RK4 null geodesics from r_0 = {cfg.r_launch} r_H, photon sphere, shadow bisection, "
         f"circularity over {cfg.n_azimuth} azimuths, deflection Delta phi(b); flat control r_H = 0.",
         f"Block 3: 3D balls R = {cfg.ball_radii}, area vs volume law, Delta S_3D, shell KMS beta_eff at R_ref={cfg.R_ref}.",
-        "Numerical blocks run only with --run (only after an explicit user green light).",
+        "Numerical blocks run only with --run.",
     ])
 
 
@@ -891,7 +891,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG4 skeleton (prepared, not run).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print the plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute the numerical blocks (only after a green light)")
+    group.add_argument("--run", action="store_true", help="execute the numerical blocks")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG4Config())

@@ -1,8 +1,8 @@
 # environment-cuda (NVIDIA CUDA GPU)
 
-NVIDIA CUDA variant of the bootstrap environment. Use it **in addition to** the CPU base environment in [`../environment/`](../environment/): set up `environment` first, then add `environment-cuda` for CUDA builds of PyTorch and JAX.
+NVIDIA CUDA variant of the bootstrap environment. Add it **on top of** the CPU base environment in [`../environment/`](../environment/): set up `environment` first, then add `environment-cuda` for CUDA builds of PyTorch and JAX.
 
-| Target hardware | Folders to use |
+| Target hardware | Required folders |
 | --- | --- |
 | CPU only | [`../environment/`](../environment/) |
 | NVIDIA CUDA GPU (Linux) | [`../environment/`](../environment/) **plus** `environment-cuda/` (this folder) |
@@ -47,4 +47,4 @@ The default command prints Python, PyTorch, and JAX versions and CUDA availabili
 
 ## CI
 
-GitHub Actions CI (`Bootstrap Validation`) runs on CPU-only runners and uses only [`../environment/`](../environment/). It runs `install-gpu-tools.sh` as a check (it exits `0` without a GPU) but does not create `environment-cuda` and does not build this Dockerfile.
+GitHub Actions CI (`Bootstrap Validation`) runs on CPU-only runners and installs only [`../environment/`](../environment/). It runs `install-gpu-tools.sh` as a check (it exits `0` without a GPU) but does not create `environment-cuda` and does not build this Dockerfile.

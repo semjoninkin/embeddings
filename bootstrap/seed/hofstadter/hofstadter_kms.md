@@ -14,7 +14,7 @@
 
 ## 2. Exact Band Spectrum, Flatness Ratios, and Chern Numbers
 
-Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) discrete Berry curvature on the periodic magnetic Brillouin zone [0, 2π) × [0, 2π):
+Computed with zero parameter fitting via the Fukui–Hatsugai–Suzuki (FHS) discrete Berry curvature on the periodic magnetic Brillouin zone [0, 2π) × [0, 2π):
 
 | Flux θ | K3 structural origin | Lowest band W₀ | First gap Δ₀ | Flatness Δ₀ / W₀ | Chern numbers C_n (middle Dirac pair grouped) | ∑ C_n |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -52,8 +52,8 @@ Computed with zero parameter fitting using the Fukui–Hatsugai–Suzuki (FHS) d
 ## 5. Related Pages
 
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../seed.md)
-- [\[040\] Monstrous Moonshine to Galois Representations](../../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
-- [\[039\] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md)
-- [\[038\] Frobenius Traces and Lefschetz Formula on K3](../../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
-- [\[036\] Ashtekar Variables and Self-Dual Connections](../../../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
-- [\[032\] K3 Surface Analysis](../../../research/minimal_surfaces/k3/k3_surface_analysis.md)
+- [Monstrous Moonshine to Galois Representations](../../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
+- [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../../research/kms_states/shimura_braid_groups_kms_states.md)
+- [Frobenius Traces and Lefschetz Formula on K3](../../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)
+- [Ashtekar Variables and Self-Dual Connections](../../../research/loop_quantum_gravity/self_dual_gravity/ashtekar_variables_self_dual_connections.md)
+- [K3 Surface Analysis](../../../research/minimal_surfaces/k3/k3_surface_analysis.md)

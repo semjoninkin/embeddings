@@ -2,8 +2,8 @@
 """Bridge GG6 - empirical benchmark against published EHT data (M87* and Sgr A*).
 
 Hypothesis (prepared, NOT run): the exact, already computed dimensionless
-outputs of Bridge GG4 (static Schwarzschild analogue, commit 29df95e) and
-Bridge GG5 (rotating Kerr analogue, commit 6f4a9da) are compared, with zero
+outputs of Bridge GG4 (static Schwarzschild analogue) and
+Bridge GG5 (rotating Kerr analogue) are compared, with zero
 fitted parameters, against the published Event Horizon Telescope (EHT)
 observational intervals for M87* and Sgr A*.
 
@@ -24,7 +24,7 @@ Block 3: linear-polarization azimuthal mode beta_2. Static GG4 radial monopole
 (angle(beta_2) = 2 gamma_hel) against the published EHT angle(beta_2) and
 |beta_2| ranges of M87* and Sgr A*.
 
-Inputs: ../GG4/bridge_gg4_run.txt and ../GG5/bridge_gg5_run.txt are parsed when
+Inputs: ../GG4_PARTIAL/bridge_gg4_run.txt and ../GG5_PARTIAL/bridge_gg5_run.txt are parsed when
 present; otherwise verified fallback constants from those logs are used.
 
 Autonomous: imports only the standard library, numpy and matplotlib. Nothing
@@ -33,7 +33,7 @@ is imported from GG1-GG5, GG7 or GG8.
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
 parameters. Numerical blocks execute only with the explicit --run flag, which
-must not be used before a green light from the user.
+must be invoked only when a numerical run is intended.
 """
 
 from __future__ import annotations
@@ -77,12 +77,12 @@ class EHTInterval:
 
 @dataclass(frozen=True)
 class GG6Config:
-    # Verified fallback constants from the GG4 log (commit 29df95e).
+    # Verified fallback constants from the GG4 log.
     gg4_d_over_rg: float = 10.39230
     gg4_r_ph_over_r_h: float = 1.5000000
     gg4_circularity: float = 1.00000000
     gg4_asymmetry: float = 0.0
-    # Verified fallback constants from the GG5 log (commit 6f4a9da).
+    # Verified fallback constants from the GG5 log.
     spins: Tuple[float, ...] = (0.0, 0.3, 0.6, 0.9, 0.95)
     inclinations_deg: Tuple[float, ...] = (17.0, 90.0)
     gg5_d_over_rg: Tuple[Tuple[float, Tuple[float, ...]], ...] = (
@@ -156,7 +156,7 @@ def _read(path: str) -> Optional[str]:
 def load_inputs(cfg: GG6Config) -> Dict[str, object]:
     out: Dict[str, object] = {}
     notes: List[str] = []
-    gg4 = _read(os.path.join(HERE, "..", "GG4", "bridge_gg4_run.txt"))
+    gg4 = _read(os.path.join(HERE, "..", "GG4_PARTIAL", "bridge_gg4_run.txt"))
     gg4_vals = {"d_over_rg": cfg.gg4_d_over_rg, "r_ph_over_r_h": cfg.gg4_r_ph_over_r_h,
                 "circularity": cfg.gg4_circularity, "asymmetry": cfg.gg4_asymmetry}
     if gg4 is not None:
@@ -170,7 +170,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
         if m:
             gg4_vals["circularity"] = float(m.group(1))
             gg4_vals["asymmetry"] = float(m.group(2))
-        notes.append("GG4 log parsed: ../GG4/bridge_gg4_run.txt")
+        notes.append("GG4 log parsed: ../GG4_PARTIAL/bridge_gg4_run.txt")
     else:
         notes.append("GG4 log not found: verified fallback constants used")
     out["gg4"] = gg4_vals
@@ -179,7 +179,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
     tables = {k: {inc: list(dict(getattr(cfg, k))[inc]) for inc in cfg.inclinations_deg}
               for k in ("gg5_d_over_rg", "gg5_asymmetry", "gg5_axis_ratio", "gg5_shift", "gg5_width")}
     beta2_abs = cfg.gg5_beta2_abs
-    gg5 = _read(os.path.join(HERE, "..", "GG5", "bridge_gg5_run.txt"))
+    gg5 = _read(os.path.join(HERE, "..", "GG5_PARTIAL", "bridge_gg5_run.txt"))
     if gg5 is not None:
         pat = re.compile(
             r"Block 2 shadow i = (\d+) deg, a_\* = ([0-9.]+): shift = ([+-][0-9.]+), width = ([0-9.]+), "
@@ -199,7 +199,7 @@ def load_inputs(cfg: GG6Config) -> Dict[str, object]:
         b = re.findall(r"\|beta_2\| = ([0-9.]+)", gg5)
         if b:
             beta2_abs = min(float(x) for x in b)
-        notes.append(f"GG5 log parsed: ../GG5/bridge_gg5_run.txt ({found} shadow rows)")
+        notes.append(f"GG5 log parsed: ../GG5_PARTIAL/bridge_gg5_run.txt ({found} shadow rows)")
     else:
         notes.append("GG5 log not found: verified fallback constants used")
     # Cross-check parsed values against the verified fallback constants.
@@ -530,7 +530,7 @@ def describe_plan(cfg: GG6Config) -> str:
     L.append(f"  M87* beta_2: |beta_2| in {cfg.m87_beta2_abs}, angle in {cfg.m87_beta2_angle} deg")
     L.append(f"  Sgr A* beta_2: |beta_2| in {cfg.sgra_beta2_abs}, observed {cfg.sgra_beta2_angle_observed} deg, RM derotated {cfg.sgra_beta2_angle_derotated} deg")
     L.append(f"Planned outputs (only with --run): {cfg.log_name}, {cfg.fig_main_name}, {cfg.fig_rainbow_name}")
-    L.append("Calculations run ONLY when invoked with --run after explicit user approval.")
+    L.append("Calculations run ONLY when invoked with --run.")
     return "\n".join(L)
 
 
@@ -587,7 +587,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG6 skeleton (EHT benchmark, prepared, not run).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print the plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute the benchmark (only after a green light)")
+    group.add_argument("--run", action="store_true", help="execute the benchmark")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG6Config())

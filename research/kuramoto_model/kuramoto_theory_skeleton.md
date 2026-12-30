@@ -1,7 +1,5 @@
 # Kuramoto: Theory Skeleton
 
-*Translated from `[029] Kuramoto: theory skeleton` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## 1. Winfree Reduction (1975)
 
 System of $N$ oscillators:
@@ -57,7 +55,7 @@ Fluctuations of order $1/\sqrt{N}$ smear the threshold. For $N = 100$ it is roug
 
 ## Cross-References
 
-- [Skyrmionic M-theory (draft and analysis)](../skyrmionic_string_theory/skyrmionic_m_theory.md) (`[033]` + `[034]`; see also [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md)): notes that the way spaces twist is dictated by the phase shift from the Kuramoto model.
+- [Skyrmionic M-theory (proposal and analysis)](../skyrmionic_string_theory/skyrmionic_m_theory.md) (see also [`../skyrmionic_string_theory/README.md`](../skyrmionic_string_theory/README.md)): notes that the way spaces twist is dictated by the phase shift from the Kuramoto model.
 - Follow-up note to discuss: **chimera states** and their relation to the phase shift.
-- [`./kuramoto_compilation.md`](./kuramoto_compilation.md) — full Kuramoto compilation and route to K-theory (`[001]`).
-- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (`[002] research`).
+- [`./kuramoto_compilation.md`](./kuramoto_compilation.md) — full Kuramoto compilation and route to K-theory.
+- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map.

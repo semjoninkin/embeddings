@@ -4,7 +4,7 @@ Bridge I1 (Zero Free Parameters):
 2D Multi-Defect Planar Configuration — Degenerate Subspace (Rank d > 1),
 Non-Abelian Berry-Wilczek-Zee Braiding, and Direct Level-4 U(1)_4 / KMS Test.
 
-Reused directly from Bridge G3 (k3_bridge_g3_monodromy_hamiltonian.py):
+See also Bridge G3 (k3_bridge_g3_monodromy_hamiltonian.py):
   - Chiral twisted bilayer Hamiltonian build_chiral_D & flat_band_state at alpha_1 = 0.58566356 (theta_1 = 1.06326 deg)
   - Real-space spinor evaluation eval_real_space_spinor & AB unit-defect monodromy measure_ab_loop_monodromy
   - N_y = 24 open cylinder spectrum builder
@@ -38,10 +38,11 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 # ======================================================================================
-# REUSED CONSTANTS & CHIRAL TBG HAMILTONIAN FROM BRIDGE G1 / G2 / G3 (ZERO FREE PARAMS)
+# CONSTANTS & CHIRAL TBG HAMILTONIAN OF BRIDGE G1 / G2 / G3 (ZERO FREE PARAMS)
 # ======================================================================================
 ALPHA_MAGIC_G1 = 0.58566356  # First chiral magic coupling (theta_1 = 1.06326 deg)
 MODULI_F1_F2 = [
@@ -67,7 +68,7 @@ A1, A2 = A_MAT[0], A_MAT[1]
 
 
 def build_lattice_sites(shell_radius=4):
-    """Reused verbatim from Bridge G3."""
+    """See also Bridge G3."""
     sites = []
     idx_map = {}
     for m in range(-shell_radius, shell_radius + 1):
@@ -80,7 +81,7 @@ def build_lattice_sites(shell_radius=4):
 
 
 def build_chiral_D(k_vec, alpha, sites, idx_map):
-    """Reused verbatim from Bridge G3: off-diagonal chiral TBG operator D(k) (dim D = 122)."""
+    """As in Bridge G3: off-diagonal chiral TBG operator D(k) (dim D = 122)."""
     N = len(sites)
     D = np.zeros((2 * N, 2 * N), dtype=np.complex128)
     shifts_2_to_1 = [(0, 0, 1.0), (-1, 0, OMEGA), (0, -1, OMEGA.conjugate())]
@@ -102,14 +103,14 @@ def build_chiral_D(k_vec, alpha, sites, idx_map):
 
 
 def flat_band_state(k_vec, alpha, sites, idx_map):
-    """Reused verbatim from Bridge G3: single-layer flat-band zero mode of D(k)."""
+    """As in Bridge G3: single-layer flat-band zero mode of D(k)."""
     D = build_chiral_D(k_vec, alpha, sites, idx_map)
     _, svals, Vh = np.linalg.svd(D)
     return Vh[-1].conj(), float(svals[-1]), float(svals[-2])
 
 
 def eval_real_space_spinor(vec, sites, r_vec):
-    """Reused verbatim from Bridge G3: real-space Bloch spinor (psi_1(r), psi_2(r))."""
+    """As in Bridge G3: real-space Bloch spinor (psi_1(r), psi_2(r))."""
     N = len(sites)
     psi1 = 0j
     psi2 = 0j
@@ -122,7 +123,7 @@ def eval_real_space_spinor(vec, sites, r_vec):
 
 
 def measure_ab_loop_monodromy(vec, sites, center_uv=(1.0 / 3.0, 2.0 / 3.0), radius_frac=0.05, n_pts=256):
-    """Reused verbatim from Bridge G3: direct phase winding around a defect core (AB = (1/3, 2/3))."""
+    """As in Bridge G3: direct phase winding around a defect core (AB = (1/3, 2/3))."""
     u0, v0 = center_uv
     angles = np.linspace(0.0, 2.0 * math.pi, n_pts, endpoint=False)
     p1_vals = []
@@ -147,7 +148,7 @@ def measure_ab_loop_monodromy(vec, sites, center_uv=(1.0 / 3.0, 2.0 / 3.0), radi
 
 
 def build_cylinder_ny24_spectrum(Ny=24, k_u=0.0):
-    """Reused from Bridge G2/G3: open N_y = 24 cylinder (C = +1) chiral edge spectrum."""
+    """As in Bridge G2/G3: open N_y = 24 cylinder (C = +1) chiral edge spectrum."""
     dim = 2 * Ny
     H = np.zeros((dim, dim), dtype=np.complex128)
     for y in range(Ny):
@@ -436,7 +437,7 @@ def test_direct_kms_and_level4(evals_conf, evecs_conf, T1, T2, moduli=MODULI_F1_
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(s=""):
@@ -448,7 +449,7 @@ def main():
     out("Zero free parameters (baseline: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, Ny = 24)")
     out("=" * 92)
 
-    # [0] Reused Bridge G3 Single-Defect Baseline Check
+    # [0] Bridge G3 Single-Defect Baseline Check
     sites, idx_map = build_lattice_sites(shell_radius=4)
     st_K, e0_K, delta_rem = flat_band_state(np.array([0.0, 0.0]), ALPHA_MAGIC_G1, sites, idx_map)
     w1_ab, w2_ab, _, min_p2 = measure_ab_loop_monodromy(st_K, sites, radius_frac=0.05)
@@ -506,7 +507,7 @@ def main():
     out("    CAVEAT:    Non-Abelian braiding (d = 2) and level-4 U(1)_4 (d = 4) arise ONLY from")
     out("               defect coupling / interactions — confirming Bridge I vs single-layer Bridge G3.")
 
-    log_path = "/workspace/galois_k3/bridge_i1_defect_configuration_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_i1_defect_configuration_run.txt"
     with open(log_path, "w") as f:
         f.write("\n".join(log_lines) + "\n")
 
@@ -595,7 +596,7 @@ def main():
     ax.grid(True, axis="y", alpha=0.3)
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
-    plot_path = "/workspace/galois_k3/bridge_i1_defect_configuration.png"
+    plot_path = Path(__file__).resolve().parent / "bridge_i1_defect_configuration.png"
     plt.savefig(plot_path, dpi=160)
     plt.close(fig)
     out(f"\nSaved log -> {log_path}")

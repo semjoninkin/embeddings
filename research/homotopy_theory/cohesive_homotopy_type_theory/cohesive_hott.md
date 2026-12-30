@@ -1,7 +1,5 @@
 # Cohesive Homotopy Type Theory (Cohesive HoTT)
 
-*Consolidated from `[000] Data References` (`3f690e85`) in the private `semjoninkin/Notion` archive. The original archive page remains there and was not modified.*
-
 ## Core References (Urs Schreiber & Michael Shulman)
 
 - [Quantum Gauge Field Theory in Cohesive Homotopy Type Theory](https://arxiv.org/abs/1408.0054) — `arXiv:1408.0054`, 1 Aug 2014. **Urs Schreiber, Michael Shulman.** Implements cohesion axioms in HoTT; cohesive HoTT as a formal foundation for central concepts of quantum gauge field theory. Survey of work developed in detail elsewhere. Published in *EPTCS* 158 (QPL 2012), pp. 109–126.
@@ -15,6 +13,6 @@
 
 ## Cross-References
 
-- [`../kuramoto_model/kuramoto_compilation.md`](../../kuramoto_model/kuramoto_compilation.md) — Section 5 lists Schreiber–Shulman cohesive HoTT (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) as an open hint toward a motive.
+- [`../../kuramoto_model/kuramoto_compilation.md`](../../kuramoto_model/kuramoto_compilation.md) — Section 5 lists Schreiber–Shulman cohesive HoTT (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) as an open hint toward a motive.
 - [`../motivic_homotopy_theory/k_theory_spectra_route.md`](../motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route.
 - [`../motivic_homotopy_theory/motive_as_process.md`](../motivic_homotopy_theory/motive_as_process.md) — motive as a process.

@@ -1,8 +1,8 @@
 # Bridge II — Emergent Landau Levels from Vacuum Symmetry Breaking
 
-- **Notion:** `[044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking`
-- **Status:** Working hypothesis page (unrun; no numerical Python scripts, run logs, or PNG diagrams in Notion or workspace).
+- **Bridge page:** [Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](bridge_ii_page.md)
+- **Status:** Working hypothesis page (unrun; no numerical Python scripts, run logs, or PNG diagrams in the workspace).
 
 ## Files
 
-- `bridge_ii_page.md` — full exported text of the Bridge II hypothesis page from Notion.
+- `bridge_ii_page.md` — full text of the Bridge II hypothesis page.

@@ -8,9 +8,9 @@
 # Not built or run by GitHub Actions CI (CPU-only runners); CI builds bootstrap/environment/environment/Dockerfile.
 FROM nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04
 
-LABEL org.opencontainers.image.title="semjoninkin/embeddings (environment-cuda)" \
+LABEL org.opencontainers.image.title="embeddings (environment-cuda)" \
       org.opencontainers.image.description="Reproducible NVIDIA CUDA scientific environment (Python 3.12.16, PyTorch 2.5.1 CUDA 12.4, JAX 0.4.35 CUDA 12)" \
-      org.opencontainers.image.licenses="MIT"
+      org.opencontainers.image.licenses="CC0-1.0"
 
 ENV DEBIAN_FRONTEND=noninteractive \
     MAMBA_ROOT_PREFIX=/opt/conda \
@@ -36,17 +36,21 @@ RUN apt-get update && \
 
 # 2. Install micromamba 2.10.0 (same toolchain version as the CPU image) and a non-root user
 COPY --from=mambaorg/micromamba:2.10.0-debian13-slim /bin/micromamba /usr/local/bin/micromamba
-RUN groupadd --gid 1000 mambauser && \
-    useradd --uid 1000 --gid 1000 --create-home --shell /bin/bash mambauser && \
-    mkdir -p "${MAMBA_ROOT_PREFIX}" /workspace && \
-    chown -R mambauser:mambauser "${MAMBA_ROOT_PREFIX}" /workspace
+ARG CONTAINER_WORKDIR=/workspace
+ENV CONTAINER_WORKDIR=${CONTAINER_WORKDIR}
+
+RUN groupadd --gid 1000 mamba && \
+    useradd --uid 1000 --gid 1000 --create-home --shell /bin/bash mamba && \
+    mkdir -p "${MAMBA_ROOT_PREFIX}" "${CONTAINER_WORKDIR}" && \
+    chown -R mamba:mamba "${MAMBA_ROOT_PREFIX}" "${CONTAINER_WORKDIR}"
 
 # 3. Create the environment-cuda Conda environment strictly from environment-cuda/environment.yml (cached layer)
-USER mambauser
-COPY --chown=mambauser:mambauser bootstrap/environment/environment-cuda/environment.yml /tmp/environment-cuda.yml
-RUN micromamba create -y -f /tmp/environment-cuda.yml && \
+USER mamba
+ARG BUILD_ENV_FILE=/tmp/environment-cuda.yml
+COPY --chown=mamba:mamba bootstrap/environment/environment-cuda/environment.yml ${BUILD_ENV_FILE}
+RUN micromamba create -y -f ${BUILD_ENV_FILE} && \
     micromamba clean --all --yes && \
-    rm -f /tmp/environment-cuda.yml
+    rm -f ${BUILD_ENV_FILE}
 
 # 4. Verify pinned runtime invariants inside the image (no GPU required at build time)
 RUN micromamba run -n environment-cuda python -c "\
@@ -58,8 +62,8 @@ assert jax.__version__ == '0.4.35'; \
 print('Verified container runtime:', sys.version.split()[0], 'torch', torch.__version__, 'cuda', torch.version.cuda, 'jax', jax.__version__)"
 
 # 5. Copy repository workspace
-WORKDIR /workspace
-COPY --chown=mambauser:mambauser . /workspace
+WORKDIR ${CONTAINER_WORKDIR}
+COPY --chown=mamba:mamba . ./
 
 # 6. Container healthcheck: Python version and torch/jax imports (does not require a GPU)
 HEALTHCHECK --interval=30s --timeout=20s --start-period=10s --retries=3 \

@@ -1,7 +1,5 @@
 # Modular Forms and Relational Thermodynamics
 
-*Translated from `[007] Modular forms and Relational Thermodynamics` (`40490e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 Modular forms are functions on the upper half-plane that obey a rigid transformation law under $\mathrm{SL}(2,\mathbb{Z})$. Take $\tau$, a complex number with positive imaginary part. Any matrix element $\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}(2,\mathbb{Z})$ acts by sending $\tau \mapsto \frac{a\tau + b}{c\tau + d}$, and the function $f$ must transform as
 
 $$f\!\left(\frac{a\tau + b}{c\tau + d}\right) = (c\tau + d)^k f(\tau).$$
@@ -10,7 +8,7 @@ Here $k$ is the weight — an integer telling how fast the form “grows” unde
 
 What is most striking is that almost everything follows from this law: analyticity on the upper half-plane, behavior at infinity via $q = e^{2\pi i \tau}$, and the fact that the coefficients of the $q$-expansion are integers. Ramanujan saw this and built an entire theory of identities that later turned out to be deeper than he had imagined.
 
-And here is the bridge to the authors’ framework: the authors’ $\theta$ — the holonomy angle — is precisely what a modular form encodes as its value at a point, and $D$, the defect counter, corresponds to the coefficients that tell how many excitations occur at each weight.
+And here is the bridge to the framework of this work: the angle $\theta$ — the holonomy angle of this work — is precisely what a modular form encodes as its value at a point, and $D$, the defect counter, corresponds to the coefficients that tell how many excitations occur at each weight.
 
 ## Cross-References
 

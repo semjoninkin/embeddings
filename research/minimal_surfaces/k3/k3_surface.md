@@ -1,9 +1,6 @@
 # K3 Surface
 
-`[030] K3 Surface` (`43b90e85`)
-
-*Translated from `[030] K3 Surface` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-English version of the original page: [K3 Surface — English version](https://app.notion.com/p/43c90e851bce81bc8838eaf17d28ceae) (`[031]`, kept only in the private `semjoninkin/Notion` archive and not migrated separately).
+K3 Surface
 
 ## Holomorphic 2-form and Ricci-flat metric on K3
 - **Geometry of K3:** a compact Calabi–Yau manifold of complex dimension $2$ (real dimension $4$) with holonomy group $\mathrm{SU}(2) = \mathrm{Sp}(1)$ (hyperkähler structure).
@@ -34,9 +31,9 @@ English version of the original page: [K3 Surface — English version](https://a
     - Angius, Giaccari et al., *K3 sigma models and Mathieu moonshine* ([arXiv:2508.03612](https://arxiv.org/pdf/2508.03612), August 2025) — a direct connection between the symmetries of the K3 sigma model and **topological defects in the Conway Moonshine module** $V^{f\natural}$ ($\mathrm{Co}_0$, $c = 12$).
 - **Ladder of central charges:** K3 ($c = 6$, $M_{24}$) → 24 fermions / Duncan superalgebra ($c = 12$, $\mathrm{Co}_0$) → bosonic Leech lattice / FLM ($c = 24$, Monster 𝕄).
 ## 3. Script: numerical verification of the Yau–Zaslow formula and the $M_{24}$ coefficients (30 digits)
-**Script.** The embedded Python script of the original page is kept as a separate file: [`k3_yau_zaslow_m24_check.py`](./k3_yau_zaslow_m24_check.py). It verifies, with `mpmath` (30 digits), the Yau–Zaslow generating function 1/Δ(τ) = 1/η(τ)²⁴ (the exact integer curve counts n_g for g = 0..10 from the Euler pentagonal inversion, and the modular S-transformation Δ(−1/τ) = τ¹² Δ(τ)), the elliptic genus of K3 Z_K3(τ, 0) = 24, and the extraction of the mock modular form H(τ) with the M₂₄ multiplicities A₁ = 90, A₂ = 462, A₃ = 1540, A₄ = 4554, A₅ = 11592.
+**Script.** Python script: [`k3_yau_zaslow_m24_check.py`](./k3_yau_zaslow_m24_check.py). It verifies, with `mpmath` (30 digits), the Yau–Zaslow generating function 1/Δ(τ) = 1/η(τ)²⁴ (the exact integer curve counts n_g for g = 0..10 from the Euler pentagonal inversion, and the modular S-transformation Δ(−1/τ) = τ¹² Δ(τ)), the elliptic genus of K3 Z_K3(τ, 0) = 24, and the extraction of the mock modular form H(τ) with the M₂₄ multiplicities A₁ = 90, A₂ = 462, A₃ = 1540, A₄ = 4554, A₅ = 11592.
 ## 4. Run result (Yau–Zaslow and $M_{24}$)
-*(Status:* ***CONFIRMED VERIFICATION****, December 19, 2026,* `mpmath`*, 40 internal / 30 printed digits,* `/workspace/k3_yau_zaslow_m24_check.py`*.)*
+*(Status:* ***CONFIRMED VERIFICATION****, December 19, 2026,* `mpmath`*, 40 internal / 30 printed digits,* [`k3_yau_zaslow_m24_check.py`](./k3_yau_zaslow_m24_check.py)*.)*
 - **Yau–Zaslow (**$1/\Delta(\tau) = 1/\eta(\tau)^{24}$**):** exact integer counts of rational curves on K3: $n_0 = 1$, $n_1 = 24$, $n_2 = 324$, $n_3 = 3200$, $n_4 = 25650$, $n_5 = 176256$, $n_6 = 1073720$, $n_7 = 5930496$, $n_8 = 30178575$, $n_9 = 143184000$, $n_{10} = 639249300$. The modular transformation $\Delta(-1/\tau) = \tau^{12}\Delta(\tau)$ is confirmed to a relative accuracy of `1.38 × 10⁻⁴⁰`.
 - **Elliptic genus of K3 and** $M_{24}$**:**
     - $Z_{\mathrm{K3}}(\tau, 0) = 24.0$ (the exact Euler characteristic of K3).
@@ -60,7 +57,7 @@ English version of the original page: [K3 Surface — English version](https://a
 ### Honest boundary: proven vs. working hypothesis
 - **Proven in the literature:** each level separately is mathematically rigorous — the $\mathrm{PSL}(2,\mathbb{R})$ geometry of Kuramoto on $\mathbb{H}^2$, 2D flat bands / Hofstadter butterfly and edge modes, $\mathrm{AdS}_3/\mathrm{CFT}_2$ holography and 3D Chern–Simons, the 4D topology of K3, and the D1–D5 system on $\mathrm{AdS}_3 \times S^3 \times \mathrm{K3}$.
 - **Working hypothesis (not yet formalized):** there is no rigorous holographic duality $\mathrm{AdS}_2/\mathrm{CFT}_1$ for the Kuramoto model in the literature (unlike the SYK model / JT gravity). The full connection of all four levels, 1D → 2D (flat bands / Kuramoto) → 3D ($\mathrm{AdS}_3/\mathrm{CFT}_2$) → 4D (K3 / exotic phenomena), through a single phase-winding, is recorded here as a working unifying hypothesis.
-## 7. Sources (arXiv / journals) and cross-links in Notion
+## 7. Sources (arXiv / journals) and cross-links
 ### Geometry of K3, the Kummer limit, and curve counting
 - J. Fu, Y. Xiao, S.-T. Yau, *Explicit Ricci-flat Metrics on Kummer K3 Surfaces* (2026) — [arXiv:2610.11077](https://arxiv.org/abs/2610.11077)
 - B. Shackleton, *A Calabi-Yau Metric on the Kummer Surface* (2026) — [arXiv:2605.02046](https://arxiv.org/abs/2605.02046)
@@ -82,15 +79,15 @@ English version of the original page: [K3 Surface — English version](https://a
 - S. Watanabe, S. H. Strogatz, *Constants of motion for superconducting Josephson arrays*, Physica D 74 (1994) 197–253 — [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/0167278994901961)
 - E. Ott, T. M. Antonsen, *Low Dimensional Behavior of Large Systems of Globally Coupled Oscillators*, Chaos 18 (2008) 037113 — [arXiv:0806.0004](https://arxiv.org/abs/0806.0004)
 - S. A. Marvel, R. E. Mirollo, S. H. Strogatz, *Identical phase oscillators with global sinusoidal coupling evolve by Möbius group action*, Chaos 19 (2009) 043104 — [arXiv:0904.1680](https://arxiv.org/abs/0904.1680)
-### Cross-links to related pages in Notion
-- [\[029\] Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_skeleton.md)
-- [\[023\] Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)
-- [\[022\] Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md)
-- [\[026\] Internal arithmetic of the K3 / Co₀ / E₈ chain](./k3_co0_e8_internal_arithmetic.md)
-- [\[027\] KMS states: Landau levels and Virasoro](../../../bootstrap/validation/kms_character_check.md)
-- [\[024\] Leech theta series: numerical check](../../number_theory/theta_series/leech_theta_series_numerical_check.md)
-- [\[025\] Exotic Phenomena dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md)
-- [\[028\] Second check: Euler versus Virasoro](../../../bootstrap/validation/euler_vs_virasoro_check.md)
+### Cross-links to related pages
+- [Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_skeleton.md)
+- [Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)
+- [Virasoro algebras](../../../bootstrap/validation/virasoro_algebras.md)
+- [Internal arithmetic of the K3 / Co₀ / E₈ chain](./k3_co0_e8_internal_arithmetic.md)
+- [KMS states: Landau levels and Virasoro](../../../bootstrap/validation/kms_character_check.md)
+- [Leech theta series: numerical check](../../number_theory/theta_series/leech_theta_series_numerical_check.md)
+- [Exotic Phenomena dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md)
+- [Second check: Euler versus Virasoro](../../../bootstrap/validation/euler_vs_virasoro_check.md)
 - [Elbow — winding and viewpoint](../../skyrmionic_string_theory/chiral_bobber/README.md)
 - [Winding chain](../../skyrmionic_string_theory/winding_chain.md)
 ## 8. Bridge between K3 and loop quantum gravity (LQG / Plebański–Ashtekar)
@@ -100,7 +97,7 @@ English version of the original page: [K3 Surface — English version](https://a
 - **Elliptic Plebański complex (Krasnov–Shaw 2025):** in K. Krasnov, A. Shaw, *Plebański complex* ([arXiv:2502.19027](https://arxiv.org/abs/2502.19027), February 2025), it is shown that linearizing the hyperkähler equations on a Riemannian 4-manifold directly produces the elliptic Plebański differential complex, which contains the full vacuum Einstein equations $\mathrm{Ric} = 0$ (and the Dirac operator, as in the Yang–Mills instanton complex).
 ### Side bridges and an honest limitation
 - **Boundary Chern–Simons theory with** $\mathrm{SU}(2)$**:** in LQG, the quantum geometry of isolated black hole horizons (where edges of spin networks puncture the 2D horizon sphere) is described by a boundary Chern–Simons theory with group $\mathrm{SU}(2)$ — the same group that gives the holonomy of K3.
-- **Exotic smoothness in 4D (research hypothesis):** the program of T. Asselmeyer-Maluga (see also [\[025\] Exotic Phenomena dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md)) studies the hypothesis of a connection between exotic smooth 4D structures and their embeddings (including building blocks of K3) and spin networks and quantum states of gravity. This is a separate research hypothesis, not part of the mainstream consensus.
+- **Exotic smoothness in 4D (research hypothesis):** the program of T. Asselmeyer-Maluga (see also [Exotic Phenomena dimension 4](../../low_dimensional_topology/exotic_phenomena_dimension_4.md)) studies the hypothesis of a connection between exotic smooth 4D structures and their embeddings (including building blocks of K3) and spin networks and quantum states of gravity. This is a separate research hypothesis, not part of the mainstream consensus.
 - **Honest boundary (strings vs. LQG):** standard LQG has no extra dimensions and no ten-dimensional compactification on K3, as in the string system $\mathrm{AdS}_3 \times S^3 \times \mathrm{K3}$. In the LQG context, the K3 surface is not a “hidden internal space” but a pure **4D Euclidean gravitational instanton** within the same formalism of self-dual Plebański–Ashtekar 2-forms.
 ### Verified sources (LQG / Plebański)
 - K. Krasnov, A. Shaw, *Plebański complex* (2025) — [arXiv:2502.19027](https://arxiv.org/abs/2502.19027)
@@ -139,7 +136,7 @@ English version of the original page: [K3 Surface — English version](https://a
     - D. Maulik, *Supersingular K3 surfaces for large primes*, Duke Math. J. 163 (2014) 2357–2425 — [arXiv:1203.2889](https://arxiv.org/abs/1203.2889)
     - K. Madapusi Pera, *The Tate conjecture for K3 surfaces in odd characteristic*, Invent. Math. (2015) — [arXiv:1301.6326](https://arxiv.org/abs/1301.6326)
 ### Cross-link to the note on homomorphisms and $p$-adic numbers
-- [\[021\] Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../../perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md)  — connection with injective endomorphisms (multiplication by $p$ in $\mathbb{Z}_p$, which becomes an automorphism in the field $\mathbb{Q}_p$) and the hierarchy of embeddings.
+- [Diagram of homomorphisms (Endo / Mono / Epi) and p-adic numbers](../../number_theory/perfectoid_spaces/homomorphism_diagram_p_adic_numbers.md)  — connection with injective endomorphisms (multiplication by $p$ in $\mathbb{Z}_p$, which becomes an automorphism in the field $\mathbb{Q}_p$) and the hierarchy of embeddings.
 ### Connection of K3 with the Bruhat–Tits tree (and building)
 - **1D Bruhat–Tits tree for** $\mathrm{PGL}(2, \mathbb{Q}_p)$ **and** $\mathrm{PGL}(2, \mathbb{Q}_{p^2})$ **(**$p$**-adic side of** $\mathrm{AdS}_3/\mathrm{CFT}_2$ **and of K3 fibers):** when passing from $\mathbb{R}/\mathbb{C}$ to $\mathbb{Q}_p$ (and the unramified quadratic extension $\mathbb{Q}_{p^2}$), the hyperbolic bulk $\mathrm{AdS}_2/\mathrm{AdS}_3$ becomes the Bruhat–Tits tree, and its quotients by Schottky groups $\Gamma \subset \mathrm{PGL}(2, \mathbb{Q}_p)$ give **Mumford curves** (the $p$-adic analogue of Riemann surfaces and BTZ black holes, [arXiv:1605.07639](https://arxiv.org/abs/1605.07639)). For an elliptically fibered K3, degenerate elliptic fibers (Tate curves) are similarly uniformized by a quotient of the Bruhat–Tits tree.
 - **Higher-dimensional generalization — the Bruhat–Tits building for** $O(2, n)(\mathbb{Q}_p)$**:** the moduli space of polarized K3 surfaces is governed by the orthogonal group $O(2, 19)$, so its exact $p$-adic geometric object is not a one-dimensional tree but the **orthogonal Bruhat–Tits building**. In characteristic $p$, the geometry of the moduli space of supersingular K3 surfaces (stratified by the Artin invariant $\sigma_0 \in \{1, \dots, 10\}$) is described directly through Deligne–Lusztig varieties associated with this building.
@@ -156,13 +153,13 @@ English version of the original page: [K3 Surface — English version](https://a
 
 ## Cross-References
 
-- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis (`[032]`): the heterotic spectrum on the Leech lattice, the Dirac index chirality from K3 geometry, monad bundles, and the model Galois comparison.
-- [`./frobenius_traces_lefschetz_k3.md`](./frobenius_traces_lefschetz_k3.md) — Frobenius traces and the Lefschetz formula on K3 (`[038]`).
-- [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈ (`[026]`).
+- [`./k3_surface_analysis.md`](./k3_surface_analysis.md) — K3 surface analysis: the heterotic spectrum on the Leech lattice, the Dirac index chirality from K3 geometry, monad bundles, and the model Galois comparison.
+- [`./frobenius_traces_lefschetz_k3.md`](./frobenius_traces_lefschetz_k3.md) — Frobenius traces and the Lefschetz formula on K3.
+- [`./k3_co0_e8_internal_arithmetic.md`](./k3_co0_e8_internal_arithmetic.md) — internal arithmetic of the chain K3 / Co₀ / E₈.
 - [`./README.md`](./README.md) — K3 surfaces.
-- [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4 (`[025]`).
-- [`../../kuramoto_model/kuramoto_theory_skeleton.md`](../../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton (`[029]`).
-- [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces (`[005]`).
+- [`../../low_dimensional_topology/exotic_phenomena_dimension_4.md`](../../low_dimensional_topology/exotic_phenomena_dimension_4.md) — exotic phenomena in dimension 4.
+- [`../../kuramoto_model/kuramoto_theory_skeleton.md`](../../kuramoto_model/kuramoto_theory_skeleton.md) — Kuramoto: theory skeleton.
+- [`../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md`](../../number_theory/quasi_modular_forms/eskin_okounkov_quasi_modular_counts.md) — Eskin–Okounkov quasi-modular counts of flat surfaces.
 - [`../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md`](../../number_theory/perfectoid_spaces/kms_states_p_adic_structures.md) — KMS states and p-adic structures: the Bost–Connes system and the Bruhat–Tits tree.
 - [`../../group_theory/schottky_two_bridges.md`](../../group_theory/schottky_two_bridges.md) — Schottky groups and Mumford-type quotients.
 - [`../../skyrmionic_string_theory/winding_chain.md`](../../skyrmionic_string_theory/winding_chain.md) — winding chain.

@@ -1,4 +1,4 @@
-# [044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3
+# Bridge A: Borcherds Products and Kudla-Millson Theta on K3
 
 > <b>Status: Unverified Working Hypotheses (Roadmap — No Scripts Executed Yet)</b><br />This page records three concrete, falsifiable next directions building on our verified experiments for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code> (discriminant <code>D(t) = 31 t²⁴ − 12 t¹⁶ + 12 t⁸ − 4</code>, non-symplectic order-8 automorphism <code>σ: (t, x, y) ↦ (ζ₈ t, −x, i y)</code>, infinite-order section <code>P(t) = (0, t⁶)</code>, orthogonal class <code>v = P − S − 2F</code> with <code>v² = −4</code>). No claim below is treated as proved until verified by a clean, zero-fitting script.
 
@@ -125,5 +125,5 @@ Full source code: [`k3_categorical_commutativity.py`](./k3_categorical_commutati
 
 ## Related Pages
 
-- [[044] Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md)
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- [Bridge H: Jacobi Identities and Theta Functions](../H/bridge_h_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)

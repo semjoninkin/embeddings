@@ -1,6 +1,6 @@
-# [044] Bridge B: V_odd Galois Motive and Automorphic Form
+# Bridge B: V_odd Galois Motive and Automorphic Form
 
-> Status: Unverified Working Hypothesis (Open Dashed Morphism — Bridge B, No New Scripts Executed Yet)<br>This page tracks the first open dashed arrow on our [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md):<br><code>Galois Motive V_odd (dim 8) —(Bridge B, open)→ Automorphic Form / Kuga–Satake Motive</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code> (bad primes <code>2, 3, 31</code>).
+> Status: Unverified Working Hypothesis (Open Dashed Morphism — Bridge B, No New Scripts Executed Yet)<br>This page tracks the first open dashed arrow on our [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md):<br><code>Galois Motive V_odd (dim 8) —(Bridge B, open)→ Automorphic Form / Kuga–Satake Motive</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code> (bad primes <code>2, 3, 31</code>).
 
 ---
 
@@ -92,7 +92,7 @@ Full source code: [`k3_bridge_b_kuga_satake_check.py`](./k3_bridge_b_kuga_satake
 
 ## 5. Related Pages
 
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
-- [[040] Monstrous Moonshine to Galois Representations](https://app.notion.com/p/43e90e851bce81029865e6d78240aa53)
-- [[039] Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](https://app.notion.com/p/43e90e851bce817aa6cbd574589de098)
-- [[038] Frobenius Traces and Lefschetz Formula on K3](https://app.notion.com/p/43e90e851bce81dca7dbc26f63eadb03)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
+- [Monstrous Moonshine to Galois Representations](../../research/group_theory/galois_representations/monstrous_moonshine_galois_representations.md)
+- [Shimura Varieties, Braid Groups, and KMS States — Working Hypothesis](../../research/kms_states/shimura_braid_groups_kms_states.md)
+- [Frobenius Traces and Lefschetz Formula on K3](../../research/minimal_surfaces/k3/frobenius_traces_lefschetz_k3.md)

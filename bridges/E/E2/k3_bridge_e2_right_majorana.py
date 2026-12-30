@@ -9,6 +9,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def bdg_hofstadter_cylinder(ky, phi=0.25, mu=-1.85, Lx=80, delta=1.0):
@@ -194,7 +195,7 @@ def main():
     axes[1].legend(loc="upper left", fontsize=8.2)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_e2_right_majorana.png"
+    out_png = Path(__file__).resolve().parent / "bridge_e2_right_majorana.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved Bridge E2 plot to {out_png}")
 

@@ -3,7 +3,7 @@
 Bridge I2 (Zero Free Parameters):
 2D Lattice of Unit (+1) Defects — Full-Plane Diffraction, Berry Braiding & Level-4 U(1)_4 Test
 
-Reused baseline (from Bridge G3 & Bridge I1):
+Baseline (see also Bridge G3 & Bridge I1):
   - Chiral TBG magic angle: alpha_1 = 0.58566356, theta_1 = 1.06326 deg, tau = exp(2*pi*i/3)
   - Single-layer AB vortex control: winding(psi_2) = +1.000000000000, N_y = 24 cylinder
   - Non-Abelian Wilczek-Zee Berry holonomy & U(1)_4 torus framework from Bridge I1
@@ -38,9 +38,10 @@ from k3_bridge_i1_defect_configuration import (
     build_nu_1_4_torus_hamiltonian,
     test_direct_kms_and_level4,
 )
+from pathlib import Path
 
 THETA_1_DEG = 1.06326
-OUT_DIR = "/workspace/galois_k3"
+OUT_DIR = Path(__file__).resolve().parent  # outputs go next to this script
 LOG_PATH = os.path.join(OUT_DIR, "bridge_i2_defect_lattice_run.txt")
 PNG_PATH = os.path.join(OUT_DIR, "bridge_i2_defect_lattice.png")
 
@@ -466,7 +467,7 @@ def main():
     log(f"Zero free parameters (baseline: alpha_1 = {ALPHA_MAGIC_G1}, theta_1 = {THETA_1_DEG:.5f} deg, Ny = 24)")
     log("=" * 94)
 
-    # [0] Reused Bridge G3 baseline
+    # [0] Bridge G3 baseline
     sites, idx_map = build_lattice_sites(shell_radius=6)
     psi_k, e0_k, gap_k = flat_band_state(np.array([0.0, 0.0]), ALPHA_MAGIC_G1, sites, idx_map)
     ab_wind = float(measure_ab_loop_monodromy(psi_k, sites)[1])

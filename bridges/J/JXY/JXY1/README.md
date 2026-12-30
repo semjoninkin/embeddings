@@ -6,10 +6,8 @@ Dependencies: imports `k3_bridge_i1_defect_configuration` and `k3_bridge_jx1_rea
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
-
 ## Files
-- `bridge_jxy1_page.md` — Notion page text
+- `bridge_jxy1_page.md` — page text
 - `bridge_jxy1_rainbow.png` — diagram
 - `bridge_jxy1_run.txt` — run log
 - `bridge_jxy1_topological_insulator.png` — diagram

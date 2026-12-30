@@ -120,7 +120,7 @@ Arf rule fixed before evaluation: bits b_i = 0 if xi_i = +1 and 1 if xi_i = -1; 
   C5 parities and Arf: NOT SATISFIED
   remote isolation issues: []
   VERDICT: FAIL
-Wrote /workspace/MassGap/bridges/J/JXP/JXP1/bridge_jxp1_pillowcase.png
-Wrote /workspace/MassGap/bridges/J/JXP/JXP1/bridge_jxp1_rainbow.png
+Wrote ./bridge_jxp1_pillowcase.png
+Wrote ./bridge_jxp1_rainbow.png
 Total wall time of --run: 978.66 s
 VERDICT: FAIL

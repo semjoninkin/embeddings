@@ -1,8 +1,6 @@
 # Fully Faithful Embedding
 
-*Translated from `[004] Fully faithful embedding` (`3fd90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
-*Attribution note: the concept of **fully faithful embedding** originates in Semjon Inkin’s 2021 notebook (closely connected to the Eskin–Okounkov pillowcase-cover framework). This document records the literature review checking whether an equivalent formalization already exists in category theory or homotopy type theory.*
+*The concept of **fully faithful embedding** is closely connected to the Eskin–Okounkov pillowcase-cover framework. This literature review examines whether an equivalent formalization exists in category theory or homotopy type theory.*
 
 ## Overview
 
@@ -10,7 +8,7 @@ There is no off-the-shelf language for a fully faithful embedding of an algorith
 
 ## 1. Shulman
 
-- **Mike Shulman**, *“Brouwer’s fixed-point theorem in real-cohesive homotopy type theory”*, [`arXiv:1509.07584`](https://arxiv.org/abs/1509.07584) (introduction and §§2–3 read directly). On Lawvere’s chain of four adjoint functors: *“$p^*$ (hence also $p^!$) is fully faithful. The idea is that $p_*$ finds the underlying set of a space, $p^*$ equips a set with the discrete topology, and $p^!$ equips it with the indiscrete topology.”* The shape modality $\int$ is only a reflector, not an embedding, and the paper proves $\int \mathbb{S}^1 = S^1$. Most relevant to the authors’ question: *“a theorem in synthetic homotopy theory is a different statement about different objects than a theorem of the same name in classical homotopy theory”*, and the words “path” and “circle” in HoTT *“have a priori nothing to do with their topological versions”*. The modalities $\flat$ and $\sharp$ *“‘reify’ judgments involving crisp hypotheses”* — Shulman uses the term *reify* himself.
+- **Mike Shulman**, *“Brouwer’s fixed-point theorem in real-cohesive homotopy type theory”*, [`arXiv:1509.07584`](https://arxiv.org/abs/1509.07584) (introduction and §§2–3 read directly). On Lawvere’s chain of four adjoint functors: *“$p^*$ (hence also $p^!$) is fully faithful. The idea is that $p_*$ finds the underlying set of a space, $p^*$ equips a set with the discrete topology, and $p^!$ equips it with the indiscrete topology.”* The shape modality $\int$ is only a reflector, not an embedding, and the paper proves $\int \mathbb{S}^1 = S^1$. Most relevant to the question examined in this work: *“a theorem in synthetic homotopy theory is a different statement about different objects than a theorem of the same name in classical homotopy theory”*, and the words “path” and “circle” in HoTT *“have a priori nothing to do with their topological versions”*. The modalities $\flat$ and $\sharp$ *“‘reify’ judgments involving crisp hypotheses”* — Shulman employs the term *reify* himself.
 - **Emily Riehl & Mike Shulman**, *“A type theory for synthetic $\infty$-categories”*, *Higher Structures* 1(1) (2017), [`arXiv:1705.07442`](https://arxiv.org/abs/1705.07442). Directed Yoneda lemma and the statement: *“simplicial sets can then be embedded in the categorical direction as discrete simplicial spaces or in the spatial direction as constant simplicial spaces”*.
 - **Egbert Rijke, Mike Shulman, Bas Spitters**, *“Modalities in homotopy type theory”*, *LMCS* 16(1) (2020), [`arXiv:1706.07526`](https://arxiv.org/abs/1706.07526): lex (left-exact) modalities *“correspond to subtoposes”*, i.e., to geometric embeddings.
 - **Mike Shulman**, *“All $(\infty,1)$-toposes have strict univalent universes”*, [`arXiv:1904.07004`](https://arxiv.org/abs/1904.07004). HoTT appears here as the internal language of $(\infty,1)$-toposes; there is no embedding theorem of the kind sought.
@@ -44,7 +42,7 @@ Long arXiv pages did not load completely during the review. Schreiber’s *Diffe
 
 ## Cross-References
 
-- [`../README.md`](../../README.md) — top-level `research/` index.
-- [`../number_theory/quasi_modular_forms/README.md`](../../number_theory/quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
-- [`../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), at the top level of `research/`.
+- [`../../README.md`](../../README.md) — top-level `research/` index.
+- [`../../number_theory/quasi_modular_forms/README.md`](../../number_theory/quasi_modular_forms/README.md) — Eskin–Okounkov pillowcase-cover framework, closely related to fully faithful embeddings.
+- [`../../skyrmionic_string_theory/README.md`](../../skyrmionic_string_theory/README.md) — skyrmionic string theory (elbow, windings and skyrmions), at the top level of `research/`.
 - [`../cohesive_homotopy_type_theory/cohesive_hott.md`](../cohesive_homotopy_type_theory/cohesive_hott.md) — Schreiber & Shulman references on cohesive HoTT cited in this literature review.

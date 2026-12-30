@@ -10,6 +10,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def hofstadter_normal(ky, phi, mu, Lx, periodic=False):
@@ -301,7 +302,7 @@ def main():
     axes[2].legend(loc="upper right", fontsize=8.0)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_e1_phs_majorana.png"
+    out_png = Path(__file__).resolve().parent / "bridge_e1_phs_majorana.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved Bridge E1 plot to {out_png}")
 

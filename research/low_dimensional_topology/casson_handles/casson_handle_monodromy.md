@@ -1,6 +1,6 @@
 # Monodromy of Casson handles
 
-*Marks: ✅ established; ❌ not found. October 31, 2026.*
+*Marks: ✅ established; ❌ not found.*
 
 ## SL(2,ℤ), surgery, and finite fields
 
@@ -32,17 +32,17 @@
 - ❌ No works linking modular categories with Veech groups were found.
 - ❌ There are no Casson handles in any of these works: SL(2,ℤ) there is the mapping class group of the torus, not from 4-dimensional surgery.
 
-## Search: topological trapping, SL(2,ℤ) surgery and exotic R⁴, FQHE (October 31, 2026)
+## Search: topological trapping, SL(2,ℤ) surgery and exotic R⁴, FQHE
 
 ### 1. “Topological trapping”
 
 - 🔶 The term occurs only in physics and applied mathematics (about 17 matches on arXiv): traps in opinion dynamics on the circle (arXiv 2603.19774, 2603.21838), vortices in a Bose–Einstein condensate (0810.4403), “topological traps” in ordering dynamics and evolutionary games (0705.2560, 2601.17821). In zbMATH there are 2 records, both on opinion dynamics.
-- ❌ Not found in the topology of 4-manifolds or in gauge theory; it is not an established notion. MathSciNet was not checked (subscription required).
+- ❌ Not found in the topology of 4-manifolds or in gauge theory; it is not an established concept. MathSciNet was not checked (subscription required).
 
 ### 2. SL(2,ℤ), surgery, and exotic R⁴
 
 - ✅ Casson handles can be exotic: Gompf 1984 (Zbl 0534.57007), Bižaca 1995 (Zbl 0845.57015).
-- ✅ Logarithmic transformations on elliptic surfaces are used to construct exotic R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, the Dolgachev surface (arXiv 1205.0714).
+- ✅ Logarithmic transformations on elliptic surfaces construct exotic R⁴: Bižaca–Gompf (Zbl 0868.57023); Akbulut, the Dolgachev surface (arXiv 1205.0714).
 - ✅ Fintushel–Stern knot surgery (dg-ga/9612014) produces exotic smooth structures.
 - ✅ Recent examples of exotic R⁴ from Casson handles: arXiv 2607.07936, 2601.08767.
 - ❌ The phrase “surgery on SL(2,ℤ)” is non-standard (0 matches on arXiv). No mechanism by which such surgery avoids exoticness was found; the known constructions, on the contrary, create it.
@@ -82,7 +82,7 @@ Sources: web search and arXiv. MathSciNet, Google Scholar and zbMATH not checked
 
 ## Cross-References
 
-- [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) — the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, extracted from this note.
-- [`../../majorana_particles/kitaev_and_the_braid_group.md`](../../majorana_particles/kitaev_and_the_braid_group.md) — the section “Kitaev and the braid group” with its subsection “Comparison with the authors’ chain”, extracted from this note.
-- [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md) — the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, extracted from this note.
+- [`../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md`](../../group_theory/galois_representations/exceptional_lie_algebras_and_theta_correspondence.md) — the sections “Clarifications on E₇½ and the theta correspondence”, “The symplectic group PGSp₆” and “Decomposition of 190: E7 + 56 + 1”, and the subsection “3. E7”, related to this note.
+- [`../../majorana_particles/kitaev_and_the_braid_group.md`](../../majorana_particles/kitaev_and_the_braid_group.md) — the section “Kitaev and the braid group” with its subsection “Comparison with the chain of this work”, related to this note.
+- [`../../kms_states/landau_levels/minimal_orbit_landau_levels.md`](../../kms_states/landau_levels/minimal_orbit_landau_levels.md) — the unverified hypothesis “minimal orbit → Landau levels” and the subsection “4. Landau levels”, related to this note.
 - [`./README.md`](./README.md) — `casson_handles/` overview.

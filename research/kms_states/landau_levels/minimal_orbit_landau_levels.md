@@ -1,6 +1,6 @@
 # Minimal orbit and Landau levels
 
-*Extracted verbatim from [`casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md), the Notion `[002] research` page “Monodromy of Casson handles and Galois representations” (`40a90e85`). The original note stays in [`../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md`](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
+*See also [Monodromy of Casson handles and Galois representations](../../low_dimensional_topology/casson_handles/casson_handle_monodromy.md).*
 
 ## Unverified hypothesis: minimal orbit → Landau levels
 
@@ -21,5 +21,5 @@
 ### 4. Landau levels
 
 - ✅ The lowest Landau level on the torus — holomorphic sections of a line bundle; basis — Jacobi theta functions; dimension via Riemann–Roch (quant-ph/0007055).
-- 🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word "Whitney" is not used there.
+- 🔶 Band crossings are stratified as a swallowtail, strata linked to Chern numbers (1807.05751); the word "Whitney" does not appear there.
 - ❌ No stratification selecting a particle's Landau level found.

@@ -1,4 +1,4 @@
-**Status:** Completed — Executed with Zero Free Parameters, `B_ext = 0` (`/workspace/k3_bridge_j_magic_angle.py`).  
+**Status:** Completed — Executed with Zero Free Parameters, `B_ext = 0` ([`k3_bridge_j_magic_angle.py`](./k3_bridge_j_magic_angle.py)).  
 **Format:** Clean Unicode math, no LaTeX.  
 **Cross-References:** [Bridge I4: 2D Multi-Defect Configuration — Landau Levels from Vacuum Symmetry Breaking](../../I/I4/bridge_i4_page.md) · [Bridge I4 Analysis: Emergent Zeroth Landau Level vs Missing Higher Ladder at B_ext = 0](../../I/I4/bridge_i4_analysis_page.md) · [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../I/bridge_i_page.md) · [Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking](../../I/II/bridge_ii_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md)
 
@@ -6,7 +6,7 @@
 
 ## 1. Thesis and experimental protocol of `Bridge J`
 
-A clean experiment with **zero free parameters**, **zero fitting**, and **zero external magnetic field (`B_ext = 0`)**: instead of setting the magic angle `α₁ = 0.58566356` as an input (as in `Bridge G3 / I1–I4`), we directly scan the dimensionless interlayer coupling `α ∈ [0.0, 4.2]` in the exact chiral Hamiltonian of the twisted bilayer `H(k) = [[0, D(k)†], [D(k), 0]]` (`build_chiral_D`, reused verbatim from `Bridge G3 / I1`).
+A clean experiment with **zero free parameters**, **zero fitting**, and **zero external magnetic field (`B_ext = 0`)**: instead of setting the magic angle `α₁ = 0.58566356` as an input (as in `Bridge G3 / I1–I4`), we directly scan the dimensionless interlayer coupling `α ∈ [0.0, 4.2]` in the exact chiral Hamiltonian of the twisted bilayer `H(k) = [[0, D(k)†], [D(k), 0]]` (`build_chiral_D`, as in `Bridge G3 / I1`).
 
 We extract the discrete sequence of magic angles `α₁, α₂, α₃` directly from the roots of the renormalized Dirac velocity `v*(α) = ⟨ψ_B | ψ_A⟩ = 0` (where `D(0) ψ_A = 0`, `D(0)† ψ_B = 0`, and `∂_k D = I`) and the simultaneous collapse of the central band `W₀(α) → 0`, check convergence with respect to the reciprocal-lattice shell radius (`N_shell = 6, 8, 9`), compare the extracted `α₁` with the baseline value `0.58566356`, and measure the vortex at the `AB` point, the Chern number `C(A)`, the uniformity of the Berry curvature `std(Ω) / |mean(Ω)|`, the remote gap `Δ₀(α_n)`, and the width of the first remote band `W₁(α_n)` at all three magic points.
 
@@ -61,6 +61,6 @@ We extract the discrete sequence of magic angles `α₁, α₂, α₃` directly 
 
 ---
 
-## 4. Full source code (`/workspace/k3_bridge_j_magic_angle.py`)
+## 4. Full source code ([`k3_bridge_j_magic_angle.py`](./k3_bridge_j_magic_angle.py))
 
 Full source code: [`k3_bridge_j_magic_angle.py`](./k3_bridge_j_magic_angle.py) · Run log: [`bridge_j_magic_angle_run.txt`](./bridge_j_magic_angle_run.txt)

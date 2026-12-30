@@ -1,8 +1,6 @@
 # Formal Statement: Jarek Duda
 
-`[015] Formal Statement: Jarek Duda` (`40e90e85`)
-
-*Translated from `[015]` (`40e90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments, embedded scripts or figures.*
+Formal Statement: Jarek Duda
 
 ## Context
 Jarek Duda, autocrystals v16. Two look-alike patterns: the same diffraction, the same 2×2 statistics, but one conducts and the other does not. One is extendable indefinitely; the other runs into a dead end that is invisible from the outside.

@@ -2,7 +2,7 @@
 """Bridge JXP1: 2D Pillowcase T^2/Z_2 (C_2 orbifold, 4 TRIM conical points) on J1 / JX1 / JXY1.
 
 Status: STUB / SVD symmetry check implemented. The full numerical calculation (--run) is locked
-until an explicit user green light.
+against execution.
 
 --svd-check runs ONLY the symmetry check:
   * matrix-free Lanczos SVD of the intertwiner map L(U) = [U A_j - sign * B_j U]_(j=1..3),
@@ -13,10 +13,10 @@ until an explicit user green light.
 Specification and results: bridge_jxp1_page.md (same folder).
 
 Usage (from the repository root):
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py              # dry check (default)
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --dry-check  # dry check
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --svd-check  # symmetry check only
-    python3 bridges/J/JXP/JXP1/k3_bridge_jxp1_pillowcase.py --run        # locked stub
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py              # dry check (default)
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --dry-check  # dry check
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --svd-check  # symmetry check only
+    python3 bridges/J/JXP/jxp_e1_r1_v0.0.1_s0.0.1/k3_bridge_jxp1_pillowcase.py --run        # locked stub
 """
 
 import argparse
@@ -34,7 +34,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # --------------------------------------------------------------------------------------
-# Fixed inputs (taken verbatim from J1 / JX1 / JXY1; zero fitting parameters, B_ext = 0)
+# Fixed inputs (as in J1 / JX1 / JXY1; zero fitting parameters, B_ext = 0)
 # --------------------------------------------------------------------------------------
 B_EXT_T = 0.0
 A_GRAPHENE_ANG = 2.46
@@ -130,18 +130,18 @@ def dry_check():
     for i, obs in enumerate(PLANNED_OBSERVABLES, 1):
         print(f"  {i}. {obs}")
     print()
-    print("Local helper modules (copied from ../../JXY/JXY1/, not imported in dry check):")
+    print("Local helper modules (see also ../../JXY/JXY1/; not imported in dry check):")
     for mod in HELPER_MODULES:
         state = "present" if os.path.isfile(os.path.join(HERE, mod)) else "MISSING"
         print(f"  {mod}: {state}")
     print()
     print("Symmetry check: --svd-check (matrix-free Lanczos SVD; does not run the full experiment).")
-    print("Numerical run: locked until an explicit user green light (--run raises NotImplementedError).")
+    print("Numerical run: locked stub (--run raises NotImplementedError).")
     return 0
 
 
 def run_experiment():
-    """Full numerical run, authorized by explicit user green light.
+    """Full numerical run, executed only via --run.
 
     Uses permutation-with-phase C_2 / C_2T operators only. No dense Kronecker SVD.
     """
@@ -470,7 +470,7 @@ def main(argv=None):
     group.add_argument("--svd-check", action="store_true",
                        help="matrix-free Lanczos SVD symmetry check for C_2 / C_2T / P / PT (does not run the experiment)")
     group.add_argument("--run", action="store_true",
-                       help="numerical run (locked stub: raises NotImplementedError until green light)")
+                       help="numerical run (locked stub: raises NotImplementedError)")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment()

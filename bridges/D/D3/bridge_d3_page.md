@@ -1,6 +1,6 @@
-# [044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting
+# Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting
 
-> Status: Completed — Experiment 15 (Bridge D3, Zero Free Parameters; Exact <code>1, 1, 2, 3, 5, 7, 11</code> Chiral Li–Haldane Counting & Honest 1-Sector vs. 4-Sector <code>U(1)₄</code> Distinction)<br>This page records Bridge D3 under [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md), computing the exact Peschel single-particle entanglement spectrum <code>ξ(k_y)</code> and many-body reduced density matrix entanglement tower on the half-cylinder cut of the Harper–Hofstadter cylinder (<code>Φ = 1/4</code> and <code>Φ = 1/8</code>) and comparing directly against the 4-sector <code>U(1)₄</code> (<code>ν = 1/4</code>) KMS characters <code>χ_a(q) = θ_a(q) / η(q)</code>.
+> Status: Completed — Experiment 15 (Bridge D3, Zero Free Parameters; Exact <code>1, 1, 2, 3, 5, 7, 11</code> Chiral Li–Haldane Counting & Honest 1-Sector vs. 4-Sector <code>U(1)₄</code> Distinction)<br>This page records Bridge D3 under [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md), computing the exact Peschel single-particle entanglement spectrum <code>ξ(k_y)</code> and many-body reduced density matrix entanglement tower on the half-cylinder cut of the Harper–Hofstadter cylinder (<code>Φ = 1/4</code> and <code>Φ = 1/8</code>) and comparing directly against the 4-sector <code>U(1)₄</code> (<code>ν = 1/4</code>) KMS characters <code>χ_a(q) = θ_a(q) / η(q)</code>.
 
 ---
 
@@ -37,11 +37,11 @@ Left: Exact Peschel single-particle entanglement spectrum <code>ξ(k_y) = ln((1 
 1. Exact Intra-Sector Li–Haldane Chiral Counting (<code>1, 1, 2, 3, 5, 7, 11</code>): Across the virtual bulk cut of the Hofstadter cylinder (<code>Φ = 1/4</code> and <code>Φ = 1/8</code>), the entanglement spectrum reproduces a single chiral mode crossing <code>ξ = 0</code> (<code>|chirality| = 1 = |C₀|</code>), and its many-body reduced density matrix reproduces the exact <code>c = 1</code> chiral oscillator partition sequence <code>1, 1, 2, 3, 5, 7, 11</code> (<code>1/η(q)</code>) for <code>ΔK = 0..6</code> — identical to the chiral descendant tower inside any single fixed-charge sector of <code>U(1)₄</code> (<code>ν = 1/4</code>).
 2. Honest 1-Sector vs. 4-Sector Distinction (Consistent with Bridge D2): The non-interacting Hofstadter cylinder has 1 topological ground-state sector (<code>U(1)₁</code>, <code>D = 1</code>, <code>γ = 0</code>), whereas the interacting <code>ν = 1/4</code> <code>U(1)₄</code> KMS theory (<code>|A_M| = 4</code>, <code>D = 2</code>, <code>γ = ln 2</code>) has 4 distinct topological ground-state sectors <code>a ∈ ℤ/4ℤ</code> (<code>h_a = 0, 1/8, 1/2, 1/8</code>), and in the vacuum sector <code>χ_0(q) = Θ_{⟨v⟩}(q) / η(q)</code> the jump from <code>2</code> to <code>4</code> at <code>ΔK = 2</code> comes directly from the <code>2 q²</code> charge-shift primaries of our K3 lattice theta series <code>Θ_{⟨v⟩}(q) = 1 + 2 q² + 2 q⁸ + …</code> (<code>v² = −4</code>).
 
-> Open-question analysis (unverified working hypothesis on passing from this lattice entanglement tower to continuum Landau levels via <code>U(1)₄</code> KMS) has been moved to: [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md).
+> Open-question analysis (unverified working hypothesis on passing from this lattice entanglement tower to continuum Landau levels via <code>U(1)₄</code> KMS) is available in: [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md).
 
 ---
 
-## 4. Script Source Code (<code>k3_bridge_d3_li_haldane_es.py</code> — Complete Verbatim Source)
+## 4. Script Source Code (<code>k3_bridge_d3_li_haldane_es.py</code>)
 
 Full source code: [`k3_bridge_d3_li_haldane_es.py`](./k3_bridge_d3_li_haldane_es.py) · Run log: [`bridge_d3_li_haldane_es_run.txt`](./bridge_d3_li_haldane_es_run.txt)
 
@@ -49,10 +49,10 @@ Full source code: [`k3_bridge_d3_li_haldane_es.py`](./k3_bridge_d3_li_haldane_es
 
 ## 5. Related Pages
 
-- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md)
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md)
-- [[044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](../D2/bridge_d2_page.md)
-- [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
+- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md)
+- [Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy](../D2/bridge_d2_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
 
-- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md)
+- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](bridge_d3_analysis_page.md)

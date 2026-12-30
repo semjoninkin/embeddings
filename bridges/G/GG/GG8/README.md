@@ -2,11 +2,11 @@
 
 **Status:** Stub / reserved, not run yet. No scripts or calculations exist.
 
-**Russian Notion page:** [[044] Bridge GG8](https://app.notion.com/p/44090e851bce81a489f3dae0af811e50)
+**Bridge page:** [Bridge GG8](bridge_gg8_page.md)
 
 ## Files
 
-- [bridge_gg8_page.md](./bridge_gg8_page.md) — English stub page (clean Unicode math, no LaTeX).
+- [bridge_gg8_page.md](./bridge_gg8_page.md) — stub page (clean Unicode math, no LaTeX).
 - [README.md](./README.md) — this overview.
 
 ## Related

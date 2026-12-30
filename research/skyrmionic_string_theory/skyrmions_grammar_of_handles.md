@@ -2,7 +2,7 @@
 
 *(unverified note)*
 
-**Working note. This is an unverified hypothesis of the authors, not proved mathematics.**
+**Working note. This is an unverified hypothesis of this work, not proved mathematics.**
 
 ## 1. The skyrmion is a topological defect
 
@@ -24,4 +24,4 @@
 
 - Does the grammar predict which skyrmion configurations (bobbers, coupling to a string) are realizable experimentally?
 
-The mentions of Kitaev codes and anyons above are kept here as part of the notes on skyrmions and the grammar of handles. Notes on Majorana particles, anyons and the Kitaev code are collected in [`../majorana_particles/`](../majorana_particles/README.md).
+Notes on Majorana particles, anyons and the Kitaev code are collected in [`../majorana_particles/`](../majorana_particles/README.md).

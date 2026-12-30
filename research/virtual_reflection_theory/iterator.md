@@ -1,7 +1,5 @@
 # Iterator
 
-*Translated from `[016]` Iterator (`41090e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
 ## What was found (existing physics, already working)
 - Resonant tunneling diode (RTD) with phase synchronization: injection locking of RTD oscillators is an existing field.
 - A PLL on a varactor near 600 GHz with a linewidth below one hertz.
@@ -11,7 +9,7 @@
 - No single work was found that combines an RTD with Chern numbers, the Berry phase, or a topological laser.
 - The closest: an RTD with a vortex beam, but this is the topological charge of the radiation, not Chern bands.
 - Conclusion: the combination “resonant tunneling + phase synchronization + topology” is a real gap; there is no single work on it.
-## Idea (the authors’ hypothesis, not verified)
+## Idea (the hypothesis of this work, not verified)
 - Iterator: the condition “tunneling frequency = shutter frequency” as a single object uniting the RTD, the PLL and the phased array.
 - Winding of the phase along the cusps, a dynamic lattice (a comb filter of harmonics), virtual Landau levels as supports of the winding.
 - Self-similarity: the spectrum is preserved as the energy is lowered, and the winding continues without going beyond the limits of the devices.
@@ -79,12 +77,12 @@
 3. **Status.** ❌ No works were found in which the zeros of ζ are read simultaneously through quasi-modular forms and a monodromy matrix. ❌ No “quasi-modular” behaviour of KMS states was found.
 4. **Open check.** Compare the Euler class of Funar–Sergiescu ([arXiv:0802.2996](https://arxiv.org/abs/0802.2996)) with the E2 cocycle of Connes–Moscovici ([math/0301089](https://arxiv.org/abs/math/0301089)). If they coincide — a bridge Thompson T → E2. ✅ Supports: T ≅ piecewise PSL(2,Z) via the Minkowski question-mark function ?(x) ([arXiv:1609.05086](https://arxiv.org/abs/1609.05086)); Alkauskas ([arXiv:1209.4588](https://arxiv.org/abs/1209.4588)) connects the Stieltjes transform of ?(x) with E2.
 
-**Script.** The embedded Python script of the original page is kept as a separate file: [`iterator_darboux_halphen_test.py`](./iterator_darboux_halphen_test.py). It tests the Darboux–Halphen flow of Petropoulos–Vanhove ([arXiv:1206.0571](https://arxiv.org/abs/1206.0571)): it integrates the flow, fits the late-time asymptotics Ω_i(T) ≈ A/T + B/T² + C/T³, and compares the next-order coefficient B with the Zagier E2\* anomaly term 3/(π Im τ). The script’s own notes record that the anomaly already gives the leading term 1/T (A = 1 for all solutions) and that B depends on the initial data, so the comparison of B with 3/(π Im τ) is an ill-posed test; the script is meant to show this numerically rather than to fit it.
+**Script.** Python script: [`iterator_darboux_halphen_test.py`](./iterator_darboux_halphen_test.py). It tests the Darboux–Halphen flow of Petropoulos–Vanhove ([arXiv:1206.0571](https://arxiv.org/abs/1206.0571)): it integrates the flow, fits the late-time asymptotics Ω_i(T) ≈ A/T + B/T² + C/T³, and compares the next-order coefficient B with the Zagier E2\* anomaly term 3/(π Im τ). The script’s own notes record that the anomaly already gives the leading term 1/T (A = 1 for all solutions) and that B depends on the initial data, so the comparison of B with 3/(π Im τ) is an ill-posed test; the script is meant to show this numerically rather than to fit it.
 
 ## Cross-References
 
 - [`./README.md`](./README.md) — `virtual_reflection_theory/` overview.
-- [`./virtual_reflection_conspectus.md`](./virtual_reflection_conspectus.md) — combined translation of the Virtual Reflection conspectus pages `[018]` and `[019]`.
+- [`./virtual_reflection_notes.md`](./virtual_reflection_notes.md) — the Virtual Reflection notes.
 - [`./relational_thermodynamics/README.md`](./relational_thermodynamics/README.md) — Relational Thermodynamics, nested inside `virtual_reflection_theory/`.
 - [`../group_theory/thompson_group/README.md`](../group_theory/thompson_group/README.md) — Thompson’s group, including Thompson’s group V and the Hofstadter butterfly, and the Minkowski question-mark function.
 - [`../skyrmionic_string_theory/chiral_bobber/README.md`](../skyrmionic_string_theory/chiral_bobber/README.md) — the chiral bobber.

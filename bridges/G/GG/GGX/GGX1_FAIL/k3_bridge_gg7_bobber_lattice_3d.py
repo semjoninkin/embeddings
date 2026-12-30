@@ -7,7 +7,7 @@ interacting chiral bobbers on an exact Lorentzian O(3, 1) Coxeter-reflection
 {7, 3, 3} hyperbolic honeycomb tests whether non-Abelian SU(2) monodromy and
 an emergent KMS state arise from multi-defect interaction in the 3D bulk.
 
-What this script fixes relative to Bridge GG1 (commit 22bd601):
+What this script fixes relative to Bridge GG1:
   1. GG1 ran a breadth-first search of depth 3 in the raw Coxeter generators
      {R_0, R_1, R_2, R_3}. Because R_1, R_2, R_3 stabilize v_0 and R_2, R_3
      commute with R_0, depth 3 yielded only 1 -> 2 -> 3 -> 5 vertices and did
@@ -29,8 +29,8 @@ What this script fixes relative to Bridge GG1 (commit 22bd601):
      information, and KMS modular-flow non-commutativity.
 
 Parent hypothesis: Bridge GG (G/GG/bridge_gg_page.md).
-Predecessor: Bridge GG1 (G/GG/GG1/bridge_gg1_page.md).
-Empirical input: Bridge GG6 (G/GG/GG6/bridge_gg6_run.txt, commit 99a971b), the
+Predecessor: Bridge GG1 (G/GG/GG1_PARTIAL/bridge_gg1_page.md).
+Empirical input: Bridge GG6 (G/GG/GG6_PARTIAL/bridge_gg6_run.txt), the
 completed EHT benchmark for M87* and Sgr A*. GG6 ruled out the static GG4
 polarization angle (angle(beta_2) = 0 deg, 85-127 deg away from every EHT band),
 found that the helical GG5 defect covers all EHT angle bands with implied
@@ -41,14 +41,12 @@ isolated helical defect versus the observed |beta_2| = 0.04-0.07 (M87*) and
 whether a 3D lattice of interacting chiral bobbers moves the collective beta_2
 amplitude from the bare value 1 toward those EHT bands.
 
-Numbering note: the GG chain was cyclically renumbered (former GG8 EHT benchmark
--> GG6, former GG6 3D bobber lattice -> GG7, former GG7 synthesis -> GG8).
 Reference: Zhao-Yan-Dong, arXiv:2607.04266 (chiral bobber).
 
 Status: SKELETON. Importing this module performs NO computation. Running the
 file without flags (or with --dry-check) only prints the configuration and plan.
 Numerical blocks execute ONLY with the explicit --run flag, which must NOT be
-used before a green light from the user.
+used unless a numerical run is intentionally started.
 
 All parameters are fixed geometric / minimal-model definitions (zero fitting).
 Self-contained: standard library, numpy, scipy, and matplotlib only.
@@ -112,8 +110,8 @@ class GG7Config:
     tol_commutator: float = 1e-6
     tol_kms_excess: float = 1e-4
     # Block 4b: EHT-linked collective beta_2 diagnostic (unfitted external input from GG6).
-    gg6_log_relpath: str = os.path.join("..", "GG6", "bridge_gg6_run.txt")
-    # Verified fallback constants transcribed from G/GG/GG6/bridge_gg6_run.txt (commit 99a971b).
+    gg6_log_relpath: str = os.path.join("..", "..", "GG6_PARTIAL", "bridge_gg6_run.txt")
+    # Verified fallback constants transcribed from G/GG/GG6_PARTIAL/bridge_gg6_run.txt.
     gg6_bare_beta2_abs: float = 1.0000000
     gg6_m87_gamma_window_deg: Tuple[float, float] = (-81.5, -63.5)
     gg6_sgra_derot_gamma_window_deg: Tuple[float, float] = (-84.0, -42.5)
@@ -1129,9 +1127,9 @@ def load_gg6_eht_inputs(cfg: GG7Config) -> Dict[str, object]:
     mism = 0
     text = _read_text(os.path.join(HERE, cfg.gg6_log_relpath))
     if text is None:
-        notes.append("GG6 log not found; verified fallback constants from GG6 (commit 99a971b) used")
+        notes.append("GG6 log not found; verified fallback constants from GG6 used")
     else:
-        notes.append("GG6 log parsed (read-only): ../GG6/bridge_gg6_run.txt")
+        notes.append("GG6 log parsed (read-only): ../../GG6_PARTIAL/bridge_gg6_run.txt")
         num = r"([-+]?\d+(?:\.\d+)?)"
         parsed: Dict[str, object] = {}
         m = re.search(r"bare GG5 \|beta_2\| = " + num, text)
@@ -1593,12 +1591,12 @@ def describe_plan(cfg: GG7Config = GG7Config()) -> str:
         "    4. Emergent KMS excess entropy dS_KMS, Peschel mutual info I_F(A:B), modular-flow commutator",
         "    4b. EHT-linked collective beta_2 diagnostic (unfitted external GG6 input: gamma_EHT = midpoint of the GG6 M87* helicity window; controls gamma = 0 and alternating +/- gamma_EHT patterns)",
         f"    5. Figures: {cfg.fig_main_name}, {cfg.fig_rainbow_name}, {cfg.fig_eht_name}; log: {cfg.log_name}",
-        "  Calculations run ONLY when invoked with --run after explicit user approval.",
+        "  Calculations run ONLY when invoked with --run.",
     ])
 
 
 def run_experiment(cfg: GG7Config = GG7Config()) -> None:
-    """Execute all numerical blocks (call ONLY after explicit green light)."""
+    """Execute all numerical blocks (call ONLY via --run)."""
     lines: List[str] = ["Bridge GG7 run"]
 
     lat = build_honeycomb_733_lattice(cfg)
@@ -1673,7 +1671,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG7 skeleton (reserved, not run yet).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute numerical blocks (only after green light)")
+    group.add_argument("--run", action="store_true", help="execute numerical blocks")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG7Config())

@@ -1,6 +1,6 @@
-# [044] Bridge jxp_e2 (v0.0.1, s0.0.1): Kummer Surface T⁴/ℤ₂ (16 Conical Nodes on Coupled 2D × 2D Tori) and the JXY2 ν = +3 vs ν = +1 Gap Asymmetry — Experiment Specification
+# Bridge jxp_e2 (v0.0.1, s0.0.1): Kummer Surface T⁴/ℤ₂ (16 Conical Nodes on Coupled 2D × 2D Tori) and the JXY2 ν = +3 vs ν = +1 Gap Asymmetry — Experiment Specification
 
-**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [[044] Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [[044] Bridge jxp_e1 (v0.0.1, s0.0.1, stub)](../jxp_e1_r1_v0.0.1_s0.0.1/bridge_jxp1_page.md) · [[044] Bridge jxp_e3 (v0.0.1, s0.0.1, stub)](../jxp_e3_v0.0.1_s0.0.1/bridge_jxp3_page.md) · [[044] Bridge jxp_e4 (v0.0.1, s0.0.1, stub)](../jxp_e4_v0.0.1_s0.0.1/bridge_jxp4_page.md) · [[044] Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [[044] Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
+**Status:** Stub / Not yet run (`B_ext = 0`, zero fitting parameters; no numerical calculation has been executed).<br>**Format:** clean Unicode, no LaTeX.<br>**Related pages:** [Bridge JXP: From Magic-Angle Graphene to Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds — Hypothesis](../bridge_jxp_page.md) · [Bridge jxp_e1 (v0.0.1, s0.0.1, stub)](../jxp_e1_r1_v0.0.1_s0.0.1/bridge_jxp1_page.md) · [Bridge jxp_e3 (v0.0.1, s0.0.1, stub)](../jxp_e3_v0.0.1_s0.0.1/bridge_jxp3_page.md) · [Bridge jxp_e4 (v0.0.1, s0.0.1, stub)](../jxp_e4_v0.0.1_s0.0.1/bridge_jxp4_page.md) · [Bridge JXY1](../../JXY/JXY1/bridge_jxy1_page.md) · [Bridge JXY2](../../JXY/JXY2/bridge_jxy2_page.md) · [K3 Surface (Kummer limit)](../../../../research/minimal_surfaces/k3/k3_surface.md)
 
 ---
 
@@ -67,5 +67,5 @@ The same coordinate caveat as in `jxp_e1 (v0.0.1, s0.0.1)` applies: inversion in
 
 ## 6. Files
 
-- [`k3_bridge_jxp2_kummer.py`](./k3_bridge_jxp2_kummer.py) — stub script. Default / `--dry-check` prints the 16 Kummer fixed points, the orbit decomposition and the planned observables and exits 0; `--run` is a locked stub (`NotImplementedError`) awaiting an explicit user green light.
-- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py`, `k3_bridge_jxy2_spin_valley_qahe.py` — local helper copies from [`../../JXY/JXY2/`](../../JXY/JXY2/) (stand-alone folder).
+- [`k3_bridge_jxp2_kummer.py`](./k3_bridge_jxp2_kummer.py) — stub script. Default / `--dry-check` prints the 16 Kummer fixed points, the orbit decomposition and the planned observables and exits 0; `--run` is a locked stub (`NotImplementedError`)
+- `k3_bridge_i1_defect_configuration.py`, `k3_bridge_jx1_real_graphene.py`, `k3_bridge_jxy1_topological_insulator.py`, `k3_bridge_jxy2_spin_valley_qahe.py` — local helper modules (stand-alone folder; see also [`../../JXY/JXY2/`](../../JXY/JXY2/)).

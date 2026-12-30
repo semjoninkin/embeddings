@@ -1,4 +1,4 @@
-# [044] Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking
+# Bridge II: Emergent Landau Levels from Vacuum Symmetry Breaking
 
 Status: hypothesis, not run, no scripts.<br>Format: clean Unicode, no LaTeX.<br>Cross-references: [Bridge I3: 2D Multi-Defect Configuration — KMS Dynamics](../I3/bridge_i3_page.md) · [Bridge G3: Direct Hamiltonian Monodromy — Testing B24 and U(1)4 Without Intermediate Theta Series](../../G/G3/bridge_g3_page.md) · [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../../G/GG/bridge_gg_page.md) · [Bridge I](../bridge_i_page.md) · [Bridge I4 (reserved)](../I4/bridge_i4_page.md)
 
@@ -16,7 +16,7 @@ Hypothesis: Landau levels (discrete flat spectral bands / quantized energy level
 
 Principles of the future check:
 
-- Clean experiment (zero free parameters): only the already fixed Hamiltonians and parameters from <code>Bridge G3</code> and the <code>Bridge I</code> series are used, without introducing an external magnetic field and without artificially fitting the spectra.
+- Clean experiment (zero free parameters): only the already fixed Hamiltonians and parameters from <code>Bridge G3</code> and the <code>Bridge I</code> series enter the calculation, without introducing an external magnetic field and without artificially fitting the spectra.
 - Direct spectral criterion: the energy spectrum itself is checked (flat segments, gaps <code>ΔE_n</code>, density of states, and the order parameter of vacuum symmetry breaking), with honest recording of any outcome — both confirmation and absence of Landau levels.
 
 ---

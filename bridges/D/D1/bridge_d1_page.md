@@ -1,6 +1,6 @@
-# [044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes
+# Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes
 
-> <b>Status: Bridge D — Experiment 13 (Test 1) Verified (Open-Boundary Hofstadter Cylinder </b><b><code>Φ = 1/4, 1/8</code></b><b>, Exact Bulk–Edge Chirality </b><b><code>±1 = |C₀|</code></b><b>, and IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> </b><b><code>S</code></b><b>-Duality to </b><b><code>10⁻¹⁵</code></b><b>; Zero Free Parameters)</b><br />This page deepens [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md) into the physical mechanism of <b>bulk–edge correspondence</b>: how the exact <code>SL(2, ℤ)</code> modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.
+> <b>Status: Bridge D — Experiment 13 (Test 1) Verified (Open-Boundary Hofstadter Cylinder </b><b><code>Φ = 1/4, 1/8</code></b><b>, Exact Bulk–Edge Chirality </b><b><code>±1 = |C₀|</code></b><b>, and IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> </b><b><code>S</code></b><b>-Duality to </b><b><code>10⁻¹⁵</code></b><b>; Zero Free Parameters)</b><br />This page deepens [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md) into the physical mechanism of <b>bulk–edge correspondence</b>: how the exact <code>SL(2, ℤ)</code> modular KMS duality living strictly on the gapless 1D chiral edge meets the gapped 2D Hofstadter bulk Chern zones.
 
 ---
 
@@ -26,7 +26,7 @@ From our verified, parameter-free calculations across the bridge spine:
 
 ---
 
-## 3. Planned Clean Verification Tests (Zero Free Parameters, Awaiting Go-Ahead)
+## 3. Planned Clean Verification Tests (Zero Free Parameters, Not Yet Run)
 
 1. <b>Test 1 — Open-Boundary Hofstadter Cylinder (</b><b><code>Φ = 1/4</code></b><b> and </b><b><code>Φ = 1/8</code></b><b>):</b><br />Diagonalize the exact cylinder Hamiltonian <code>H_cyl(k_y)</code> (<code>t_x = t_y = 1</code>, zero free parameters), explicitly separate bulk states from localized left/right edge states by boundary weight, verify exact bulk–edge mode counting <code>N_R − N_L = ∑ C_n</code>, and extract the chiral edge Fermi velocity <code>v_F</code>.
 2. <b>Test 2 — Edge Thermal Entropy vs. Chiral </b><b><code>SL(2, ℤ)</code></b><b> KMS (</b><b><code>c = 1</code></b><b>):</b><br />Compute the canonical thermal entropy and free energy of the isolated chiral edge branch on the cylinder vs. the exact <code>U(1)₄</code> <code>SL(2, ℤ)</code> KMS character <code>χ_0(i β / 2π)</code>, mapping the exact temperature window where Cardy <code>c = 1</code> scaling holds and where the bulk gap / UV cutoff breaks it.
@@ -51,9 +51,9 @@ From our verified, parameter-free calculations across the bridge spine:
 ### Key Physical Findings
 
 1. <b>Exact Bulk–Edge Mode Counting:</b> At both <code>Φ = 1/4</code> and <code>Φ = 1/8</code>, the first bulk Chern gap contains <b>zero bulk states</b> and exactly <b>one left-edge chiral mode (</b><b><code>v_F > 0</code></b><b>)</b> paired with <b>one right-edge chiral mode (</b><b><code>v_F < 0</code></b><b>)</b>, localized to <code>> 99.98%</code> (<code>100.00%</code> at <code>Φ = 1/8</code>) within the boundary strip — exactly matching <code>|C₀| = 1</code>.
-2. <b>Exact IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> KMS Duality:</b> Using the cylinder's own measured Fermi velocity <code>|v_F|</code> (zero fitting) to set the dimensionless thermal modular parameter <code>τ = i β_eff / (2π)</code> (<code>β_eff = (2π |v_F| / L_y) β_phys</code>), the gapless <code>U(1)₄</code> chiral edge KMS characters <code>χ_a(τ) = θ_a(τ) / η(τ)</code> obey exact <code>SL(2, ℤ)</code> <code>S</code>-duality <code>χ_a(τ) = ∑_b S_{ab} χ_b(−1/τ)</code> across <code>β_phys ∈ [0.5, 5.0]</code> to <b><code>5.57 × 10⁻¹⁶</code></b> (<code>Φ = 1/4</code>) and <b><code>1.59 × 10⁻¹⁵</code></b> (<code>Φ = 1/8</code>).
+2. <b>Exact IR Chiral Edge </b><b><code>SL(2, ℤ)</code></b><b> KMS Duality:</b> Taking the cylinder's own measured Fermi velocity <code>|v_F|</code> (zero fitting) to set the dimensionless thermal modular parameter <code>τ = i β_eff / (2π)</code> (<code>β_eff = (2π |v_F| / L_y) β_phys</code>), the gapless <code>U(1)₄</code> chiral edge KMS characters <code>χ_a(τ) = θ_a(τ) / η(τ)</code> obey exact <code>SL(2, ℤ)</code> <code>S</code>-duality <code>χ_a(τ) = ∑_b S_{ab} χ_b(−1/τ)</code> across <code>β_phys ∈ [0.5, 5.0]</code> to <b><code>5.57 × 10⁻¹⁶</code></b> (<code>Φ = 1/4</code>) and <b><code>1.59 × 10⁻¹⁵</code></b> (<code>Φ = 1/8</code>).
 3. <b>Honest UV Lattice Boundary:</b> On the finite lattice cylinder itself, exact <code>SL(2, ℤ)</code> <code>S</code>-duality is an <b>infrared (continuum edge) symmetry</b>; once temperature reaches the bulk Chern gap <code>T ~ Δ_gap</code> (<code>β_phys ≲ 0.71</code> at <code>Φ = 1/4</code>, <code>β_phys ≲ 0.83</code> at <code>Φ = 1/8</code>), the lattice UV cutoff breaks modular duality and merges the edge into the bounded bulk Hofstadter bands.
 
-### Script Source Code (<code>k3_bridge_d_cylinder_edge.py</code> — Complete Verbatim Source)
+### Script Source Code (<code>k3_bridge_d_cylinder_edge.py</code>)
 
 Full source code: [`k3_bridge_d_cylinder_edge.py`](./k3_bridge_d_cylinder_edge.py) · Run log: [`bridge_d_cylinder_edge_run.txt`](./bridge_d_cylinder_edge_run.txt)

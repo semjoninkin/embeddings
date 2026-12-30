@@ -1,6 +1,6 @@
-# [044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary
+# Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary
 
-> Status: Bridge C — Experiment 12 Verified (<code>SL(2, ℤ)</code> Modular KMS Duality, Kitaev–Preskill TEE <code>γ = ln(2)</code>, Connes–Marcolli <code>GL₂</code> Pole at <code>β_c = 2</code>, and Honest Bulk Hofstadter Boundary)<br>This page tracks Bridge C (the second dashed arrow on our [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)):<br><code>K3 Picard / Hasse–Weil KMS —(Bridge C: SL(2, ℤ) → KMS / spectral boundary)→ Hofstadter Flat Bands & FQH</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code>.
+> Status: Bridge C — Experiment 12 Verified (<code>SL(2, ℤ)</code> Modular KMS Duality, Kitaev–Preskill TEE <code>γ = ln(2)</code>, Connes–Marcolli <code>GL₂</code> Pole at <code>β_c = 2</code>, and Honest Bulk Hofstadter Boundary)<br>This page tracks Bridge C (the second dashed arrow on our [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)):<br><code>K3 Picard / Hasse–Weil KMS —(Bridge C: SL(2, ℤ) → KMS / spectral boundary)→ Hofstadter Flat Bands & FQH</code><br>for the elliptic K3 surface <code>X: y² = x³ + (t⁸ − 1)x + t¹²</code>.
 
 ---
 
@@ -32,7 +32,7 @@ Status: Verified (zero free parameters; exit code 0).
 ### What Matches Exactly (Machine Precision)
 
 1. Exact <code>SL(2, ℤ)</code> Modular <code>S</code>-Duality of the <code>U(1)₄</code> Chiral Edge KMS State:
-   - Using the exact Borcherds Weil <code>S</code>-matrix <code>S_{ab} = (1/2) e^{−2π i ab / 4}</code> proved in Bridge A (<code>|A_M| = 4</code>), the 4-component chiral KMS characters <code>χ_a(τ) = θ_a(τ) / η(τ)</code> on the thermal axis <code>τ = i β / (2π)</code> satisfy the exact high-temperature / low-temperature KMS duality<br><code>χ_a(i β / 2π) = ∑_b S_{ab} χ_b(i · 2π / β)</code><br>across <code>β ∈ [0.4, 8.0]</code> (including the self-dual point <code>β = 2π ≈ 6.283</code>) with maximum relative error <code>1.02 × 10⁻¹⁵</code> (<code>1.13 × 10⁻¹⁶</code> at <code>β = 2π</code>).
+   - With the exact Borcherds Weil <code>S</code>-matrix <code>S_{ab} = (1/2) e^{−2π i ab / 4}</code> proved in Bridge A (<code>|A_M| = 4</code>), the 4-component chiral KMS characters <code>χ_a(τ) = θ_a(τ) / η(τ)</code> on the thermal axis <code>τ = i β / (2π)</code> satisfy the exact high-temperature / low-temperature KMS duality<br><code>χ_a(i β / 2π) = ∑_b S_{ab} χ_b(i · 2π / β)</code><br>across <code>β ∈ [0.4, 8.0]</code> (including the self-dual point <code>β = 2π ≈ 6.283</code>) with maximum relative error <code>1.02 × 10⁻¹⁵</code> (<code>1.13 × 10⁻¹⁶</code> at <code>β = 2π</code>).
 2. Cardy High-Temperature KMS Entropy & Kitaev–Preskill Topological Entanglement Entropy (<code>γ = ln 2</code>):
    - For the thermal KMS entropy <code>S_0(β) = ln χ_0(β) − β ∂_β ln χ_0(β)</code>, the Cardy high-temperature expansion <code>π² / (3β) − S_0(β)</code> converges directly to the Kitaev–Preskill / Levin–Wen Topological Entanglement Entropy:<br><code>γ = (1/2) ln(|A_M|) = ln(√4) = ln(2) = 0.6931471806...</code><br>(<code>0.6931669</code> at <code>β = 0.35</code>, error <code>1.97 × 10⁻⁵</code>).
    - Thus the K3 Picard Gram determinant <code>|A_M| = det(⟨F, S, P⟩) = 4</code> directly fixes the quantum dimension <code>D = √|A_M| = 2</code> and the physical FQH topological entanglement entropy <code>γ = ln(2)</code> with zero free parameters.
@@ -62,14 +62,14 @@ Full source code: [`k3_bridge_c_sl2z_kms.py`](./k3_bridge_c_sl2z_kms.py) · Run 
 
 ## 4. Related Pages
 
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
-- [[044] Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../D/D3/bridge_d3_analysis_page.md)
-- [[044] Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)
-- [[044] Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
-- [[044] Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md)
-- [[044] Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../D/bridge_d_page.md)
+- [Bridge D3 Analysis: Lee-Haldane Tower and Landau Levels via KMS](../D/D3/bridge_d3_analysis_page.md)
+- [Bridge D1 Analysis: Wilson Loops and Majorana Modes from Chern Edge States](../D/D1/bridge_d1_analysis_page.md)
+- [Bridge F: KMS States as Generators of Non-Abelian Statistics and Theta Series](../F/bridge_f_page.md)
+- [Bridge E: Majorana Zero Modes from Chern Edge States via Particle-Hole Symmetry](../E/bridge_e_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D/D1/bridge_d1_page.md)
+- [Bridge B: V_odd Galois Motive and Automorphic Form](../B/bridge_b_page.md)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../A/bridge_a_page.md)
 - [FQH Modular SL(2, Z) Representation and K3 Monodromy](../../bootstrap/seed/monodromy/k3_monodromy.md)
 - [Hofstadter Butterfly, Chern Flat Bands, and KMS Comparison](../../bootstrap/seed/hofstadter/hofstadter_kms.md)
 - [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../bootstrap/seed/seed.md)

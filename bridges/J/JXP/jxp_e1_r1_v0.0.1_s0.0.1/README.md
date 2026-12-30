@@ -4,7 +4,7 @@ Pure 2D foundation of the [`Bridge JXP`](../bridge_jxp_page.md) ladder, on the v
 
 - **Status:** FAIL. Full `--run` executed. Folder tagged `jxp_e1_r1_v0.0.1_s0.0.1`.
 
-Dependencies: the helper modules `k3_bridge_i1_defect_configuration`, `k3_bridge_jx1_real_graphene` and `k3_bridge_jxy1_topological_insulator` are copied locally from [`../../JXY/JXY1/`](../../JXY/JXY1/), so jxp_e1 (v0.0.1, s0.0.1) is self-contained. The stub does not import them during `--dry-check`.
+Dependencies: the helper modules `k3_bridge_i1_defect_configuration`, `k3_bridge_jx1_real_graphene` and `k3_bridge_jxy1_topological_insulator` are included locally (see also [`../../JXY/JXY1/`](../../JXY/JXY1/)), so jxp_e1 (v0.0.1, s0.0.1) is self-contained. The stub does not import them during `--dry-check`.
 
 Dry check from the repository root:
 
@@ -18,9 +18,9 @@ Parent folder: [`../`](../).
 - [`bridge_jxp1_page.md`](./bridge_jxp1_page.md) — experiment specification (stub)
 - [`k3_bridge_jxp1_pillowcase.py`](./k3_bridge_jxp1_pillowcase.py) — stub script (`--help`, `--dry-check`, `--svd-check`, locked `--run`)
 - [`bridge_jxp1_svd_check.txt`](./bridge_jxp1_svd_check.txt) — full stdout of the matrix-free Lanczos symmetry check
-- `k3_bridge_i1_defect_configuration.py` — local helper copy
-- `k3_bridge_jx1_real_graphene.py` — local helper copy
-- `k3_bridge_jxy1_topological_insulator.py` — local helper copy
+- `k3_bridge_i1_defect_configuration.py` — local helper module
+- `k3_bridge_jx1_real_graphene.py` — local helper module
+- `k3_bridge_jxy1_topological_insulator.py` — local helper module
 
 ## Dense Kronecker SVD Bottleneck & Matrix-Free Lanczos Resolution
 

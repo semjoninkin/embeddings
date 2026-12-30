@@ -1,6 +1,6 @@
-# [044] Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy
+# Bridge D2: Edge Entropy vs SL(2, Z) KMS — Kitaev-Preskill Topological Entropy
 
-> Status: Completed — Experiment 14 (Bridge D2, Zero Free Parameters; Honest Separation of Free <code>U(1)₁</code> <code>γ = 0</code> vs. Fractional <code>U(1)₄</code> <code>γ = ln 2</code>)<br>This page records Bridge D2 under [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md), comparing the exact Peschel von Neumann entanglement entropy and chiral edge thermal entropy of the non-interacting Hofstadter cylinder against the <code>U(1)₁</code> (<code>γ = 0</code>) and <code>U(1)₄</code> (<code>|A_M| = 4</code>, <code>γ = ln 2</code>) <code>SL(2, ℤ)</code> KMS states built with the cylinder's measured Fermi velocity <code>|v_F|</code> from [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md).
+> Status: Completed — Experiment 14 (Bridge D2, Zero Free Parameters; Honest Separation of Free <code>U(1)₁</code> <code>γ = 0</code> vs. Fractional <code>U(1)₄</code> <code>γ = ln 2</code>)<br>This page records Bridge D2 under [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md), comparing the exact Peschel von Neumann entanglement entropy and chiral edge thermal entropy of the non-interacting Hofstadter cylinder against the <code>U(1)₁</code> (<code>γ = 0</code>) and <code>U(1)₄</code> (<code>|A_M| = 4</code>, <code>γ = ln 2</code>) <code>SL(2, ℤ)</code> KMS states built with the cylinder's measured Fermi velocity <code>|v_F|</code> from [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md).
 
 ---
 
@@ -44,7 +44,7 @@ Direct Cardy intercept at <code>β_eff = 0.35</code>: <code>U(1)₁</code> gives
 
 ---
 
-## 4. Script Source Code (<code>k3_bridge_d2_edge_entropy_kms.py</code> — Complete Verbatim Source)
+## 4. Script Source Code (<code>k3_bridge_d2_edge_entropy_kms.py</code>)
 
 Full source code: [`k3_bridge_d2_edge_entropy_kms.py`](./k3_bridge_d2_edge_entropy_kms.py) · Run log: [`bridge_d2_edge_entropy_kms_run.txt`](./bridge_d2_edge_entropy_kms_run.txt)
 
@@ -52,8 +52,8 @@ Full source code: [`k3_bridge_d2_edge_entropy_kms.py`](./k3_bridge_d2_edge_entro
 
 ## 5. Related Pages
 
-- [[044] Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md)
-- [[044] Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md)
-- [[044] Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](../D3/bridge_d3_page.md)
-- [[044] Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
-- [[044] Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)
+- [Bridge D: Bulk-Edge Correspondence — SL(2, Z) Duality Meets Hofstadter Bulk Zones](../bridge_d_page.md)
+- [Bridge D1: Cylinder Edge Test — SL(2, Z) Duality and Chern Edge Modes](../D1/bridge_d1_page.md)
+- [Bridge D3: Lee-Haldane Entanglement Spectrum — Fractional Quantum Hall Counting](../D3/bridge_d3_page.md)
+- [Bridge C: KMS Poles vs. Hofstadter Flat Bands — Spectral Boundary](../../C/bridge_c_page.md)
+- [Bridge A: Borcherds Products and Kudla-Millson Theta on K3](../../A/bridge_a_page.md)

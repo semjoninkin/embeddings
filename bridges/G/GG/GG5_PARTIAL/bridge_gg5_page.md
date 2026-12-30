@@ -1,6 +1,6 @@
-# [044] Bridge GG5: Topological Defect as a Rotating Kerr Black Hole
+# Bridge GG5: Topological Defect as a Rotating Kerr Black Hole
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [[044] Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Earlier experiments:** [[044] Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) · [[044] Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) · [[044] Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Defect lattice:** [[044] Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Comparison with EHT observations:** [[044] Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)<br>**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
+**Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) · [README.md](./README.md)<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Static counterpart:** [Bridge GG4](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Earlier experiments:** [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) · [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) · [Bridge GG3](../GG3_PARTIAL/bridge_gg3_page.md)<br>**Defect lattice:** [Bridge GG7](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [Bridge GG8](../GG8/bridge_gg8_page.md)<br>**Comparison with EHT observations:** [Bridge GG6](../GG6_PARTIAL/bridge_gg6_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### Honest caveats fixed before any run
 
-- Units: `M = 1.0`, so `r_g = M = 1` and the Schwarzschild horizon is `r_+ = 2M = 2`. GG4 used `r_H = 1.0 = 2M` with `M = 0.5`, hence `κ = 0.5`; in GG5 units the same limit is `κ = 1 / (4M) = 0.25`, `T_H = 1 / (8π) ≈ 0.039789`. The dimensionless ratios (`r_ph / r_+ = 1.5`, `d / r_g = 6√3`) are directly comparable.
+- Units: `M = 1.0`, so `r_g = M = 1` and the Schwarzschild horizon is `r_+ = 2M = 2`. GG4 set `r_H = 1.0 = 2M` with `M = 0.5`, hence `κ = 0.5`; in GG5 units the same limit is `κ = 1 / (4M) = 0.25`, `T_H = 1 / (8π) ≈ 0.039789`. The dimensionless ratios (`r_ph / r_+ = 1.5`, `d / r_g = 6√3`) are directly comparable.
 - The helicity `γ_hel` and the dimensionless spin `a_*` are independent fixed inputs; the skeleton does not derive a map `γ_hel → a_*`. The Kerr quantities are properties of the canonical Kerr geometry at the listed spins; the defect enters through the topological charge, the helical texture (polarization) and the lattice model.
 - The Bardeen contour at `a_* = 0` is the Schwarzschild circle whose radius `b = r_ph / √(1 − 2M / r_ph)` is computed from the numerically found photon orbit.
 - The effective shadow diameter is the area-equivalent diameter `d = 2 √(Area / π)`; the horizontal width / `r_g` is logged as a diagnostic.
@@ -50,7 +50,7 @@
 
 ## 3. Zero-Fitting Clean Controls and Explicit PASS/FAIL Criteria
 
-Fixed parameters: `M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`. No parameter is adjusted after seeing results; all thresholds are fixed in the script before any run. Exact analytic identities use `10⁻⁹`; discrete topological charges use `10⁻⁴` / `10⁻⁶`.
+Fixed parameters: `M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`. No parameter is adjusted after seeing results; all thresholds are fixed in the script before any run. Exact analytic identities have a threshold of `10⁻⁹`; discrete topological charges have thresholds of `10⁻⁴` / `10⁻⁶`.
 
 | Block | Check | PASS condition |
 | --- | --- | --- |
@@ -79,13 +79,13 @@ Block verdict: `PASS` if all checks of the block pass, `FAIL` if none passes, ot
 
 ## 5. Status
 
-Run completed after the user's explicit green light (exit code 0, single run, script unchanged, stderr empty). Overall verdict: **PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS). GG1–GG4 and GG6–GG8 were not modified.
+Run completed (exit code 0, single run, script unchanged, stderr empty). Overall verdict: **PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS). GG1–GG4 and GG6–GG8 were not modified.
 
 ---
 
 ## 6. Results
 
-**Run:** `python3 G/GG/GG5_PARTIAL/k3_bridge_gg5_kerr.py --run`, executed once after the user's explicit green light, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
+**Run:** `python3 G/GG/GG5_PARTIAL/k3_bridge_gg5_kerr.py --run`, executed once, exit code 0, stderr empty, script not modified (SHA-256 identical before and after the run). Fixed parameters as in section 3 (`M = 1.0`, `a_* ∈ {0.0, 0.3, 0.6, 0.9, 0.95}`, `i ∈ {90°, 17°}`, `γ_hel ∈ {0, π/6, π/3, π/2}`; `L_3d = 8`, `t = 1.0`, `J_H = 2.0`, `μ = 0`, `γ_hel = π/3`, `Φ_drag = 0.25`, `r_0 = 1.0`). The script writes the log itself.
 
 **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS); all 13 pre-registered checks are `True`.
 

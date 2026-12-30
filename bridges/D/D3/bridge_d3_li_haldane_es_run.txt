@@ -36,4 +36,4 @@ Zero Free Parameters: t_x = t_y = 1, L_x = 40 Half-Cylinder Cut
        topological ground-state sectors a in Z/4Z (h_a = 0, 1/8, 1/2, 1/8; plus primary
        charge-shift states entering chi_0 at Delta_K = 2, giving 4 vs. 2 in sector a = 0).
 
-Saved Bridge D3 Li-Haldane entanglement spectrum plot to /workspace/galois_k3/bridge_d3_li_haldane_es.png
+Saved Bridge D3 Li-Haldane entanglement spectrum plot to ./bridge_d3_li_haldane_es.png

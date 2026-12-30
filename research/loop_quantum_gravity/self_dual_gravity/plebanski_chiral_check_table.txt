@@ -152,6 +152,6 @@ Result: non-chiral
 === Summary ===
 Without the addition of the hidden class: non-chiral
 With the addition eps = 0.5: non-chiral
-Plot: /workspace/plebanski_chiral_check.png
+Plot: ./plebanski_chiral_check.png
 The names "left" and "right" are fixed by the sign of the imaginary part of the eigenvalue.
 This is a model calculation: the script does not solve the Plebanski equations.

@@ -1,11 +1,11 @@
 # Leech theta series: numerical check
 
-`[024] Leech theta series: numerical check` (`43b90e85`)
+Leech theta series: numerical check
 
-*Translated from `[024]` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no attachments or figures. The embedded Python script (“Full Python code (`mpmath`, 30 digits)”) is kept as a separate file, [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py), with its three Russian comments translated into English without altering the code; the page refers to the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)” (`[023]`).*
+*The Python script (“Full Python code (`mpmath`, 30 digits)”) is [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py); see also [Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md).*
 
 ## Context
-A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (separate from the page “[Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md)”, devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).
+A separate computational line on the Leech lattice $\Lambda_{24}$ and its coefficients (distinct from [Hofstadter butterfly](../../kms_states/landau_levels/hofstadter_butterfly.md), devoted to the invariants of the zeros of zeta and the Hofstadter butterfly).
 - **Goal:** to generate the theta series of the Leech lattice $\Theta_{\Lambda_{24}}(\tau) = \sum_{n=0}^{\infty} N_{2n} q^n$ from its coefficients and to compare it with the expansion through the Eisenstein series of weight 12 and the Ramanujan cusp form $\Delta$:
 $$\Theta_{\Lambda_{24}}(\tau) = E_{12}(\tau) - \frac{65520}{691}\,\Delta(\tau).$$
 - **Physical and geometric context:**
@@ -47,7 +47,7 @@ $$L(\Theta_{\Lambda_{24}}, s) = \frac{65520}{691}\bigl(\zeta(s)\,\zeta(s-11) - L
 ### Conclusion
 The bridge through the Mellin transform and the Ramanujan $L$-function $L(\Delta, s)$ is confirmed numerically.
 ### Full Python code (`mpmath`, 30 digits)
-The embedded Python script is kept as a separate file: [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py).
+Python script: [`leech_theta_series_numerical_check.py`](./leech_theta_series_numerical_check.py).
 ## Unverified hypothesis: $N_4$ and exotic spheres
 *Status: an open question for further work.*
 The coefficient $N_4 = 196\,560$ of the theta series of the Leech lattice coincides by index with dimension 4, with which the question of exotic spheres is associated (Milnor, the group of exotic spheres $\Theta_n$).

@@ -4,10 +4,8 @@ The edge KMS partition function coincides with the even vacuum character (Experi
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
-
 ## Files
 - `bridge_g2_edge_theta3.png` — diagram
 - `bridge_g2_edge_theta3_run.txt` — run log
-- `bridge_g2_page.md` — Notion page text
+- `bridge_g2_page.md` — page text
 - `k3_bridge_g2_edge_theta3.py` — script

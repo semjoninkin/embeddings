@@ -1,15 +1,13 @@
 # Kuramoto thread map
 
-*Translated from the “[002] research” hub page of the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
-Project: spectral physics, topology, and synchronization. Code link: [https://github.com/kairiarvusepp/research](https://github.com/kairiarvusepp/research)
+Project: spectral physics, topology, and synchronization.
 
 ## Thread map
 
 ### Spectral (Research Runner #1)
 
 - Zeta zeros, Kuramoto
-- The EP detector findings (including `g\* = 0.350`, minimum score `0.2`) have been moved to [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
+- The EP detector findings (including `g\* = 0.350`, minimum score `0.2`) are in [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
 - Kuramoto threshold K\_c = 11.89
 - Script: `zeta_runner.py`
 
@@ -33,13 +31,13 @@ Project: spectral physics, topology, and synchronization. Code link: [https://gi
 
 ## Honest caveats
 
-- Commits 06650ef, c6e4f31, 9c2e62c, 7e0d56c did not exist — they were fabricated. The real push: 90bfe93.
+- Four reported commits did not exist — they were fabricated. One separate push was real.
 - The analytic Kuramoto threshold is a thermodynamic limit; on finite lattices it is not an exact predictor.
-- The caveat on the EP and the synchronization threshold living on different scales has been moved to [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
+- The caveat on the EP and the synchronization threshold living on different scales is in [`../knot_theory/topological_braiding/ep_detector_and_scales.md`](../knot_theory/topological_braiding/ep_detector_and_scales.md).
 
 ## Orchestration
 
-- Research Runner #1 (formerly Zeta Function Runner) — spectral experiments
+- Research Runner #1 (Zeta Function Runner) — spectral experiments
 - Research Worker #2 — finite-size, EP/Kuramoto scales, cork+braid
 - Janitor (dc77ee3c) — consolidation, README, PR
 

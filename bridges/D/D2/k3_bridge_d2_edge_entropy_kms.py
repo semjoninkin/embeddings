@@ -14,7 +14,7 @@ Hofstadter Cylinder vs. U(1)_1 & U(1)_4 SL(2, Z) KMS Entropy and Kitaev-Preskill
 3. Performs an honest scientific test: verifies whether the non-interacting Hofstadter
    cylinder yields gamma_free = 0 (invertible C = 1 Chern insulator) vs. gamma = ln(2)
    (fractional U(1)_4 / K3 Picard discriminant |A_M| = 4 topological order).
-4. Saves publication-grade comparison plot to /workspace/galois_k3/bridge_d2_edge_entropy_kms.png.
+4. Saves publication-grade comparison plot to the folder of this script: bridge_d2_edge_entropy_kms.png.
 """
 
 import math
@@ -23,6 +23,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 def cylinder_hamiltonian(ky, phi, Lx=40):
@@ -235,7 +236,7 @@ def main():
     ax2.legend(loc="upper right", fontsize=8.5, framealpha=0.92)
 
     plt.tight_layout()
-    out_png = "/workspace/galois_k3/bridge_d2_edge_entropy_kms.png"
+    out_png = Path(__file__).resolve().parent / "bridge_d2_edge_entropy_kms.png"
     plt.savefig(out_png, dpi=160)
     print(f"\nSaved Bridge D2 comparison plot to {out_png}")
 

@@ -17,6 +17,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 
 # Standard physical graphene constants (zero fitting; theta is the sole external parameter)
@@ -120,7 +121,7 @@ def theta1_hex(z, N=60):
 
 
 def main():
-    os.makedirs("/workspace/galois_k3", exist_ok=True)
+    os.makedirs(Path(__file__).resolve().parent, exist_ok=True)
     log_lines = []
 
     def out(msg=""):
@@ -353,12 +354,12 @@ def main():
     ax.grid(alpha=0.25)
 
     plt.tight_layout()
-    png_path = "/workspace/galois_k3/bridge_g_twisted_bilayer.png"
+    png_path = Path(__file__).resolve().parent / "bridge_g_twisted_bilayer.png"
     plt.savefig(png_path, dpi=160)
     plt.close()
     out(f"\nSaved figure: {png_path}")
 
-    log_path = "/workspace/galois_k3/bridge_g_twisted_bilayer_run.txt"
+    log_path = Path(__file__).resolve().parent / "bridge_g_twisted_bilayer_run.txt"
     with open(log_path, "w", encoding="utf-8") as f:
         f.write("\n".join(log_lines) + "\n")
     out(f"Saved log: {log_path}")

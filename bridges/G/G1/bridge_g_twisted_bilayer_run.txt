@@ -31,4 +31,4 @@ Reciprocal moire shell cutoff R = 4 -> 61 moire G-vectors (dim D = 122, dim H = 
   NOT a theta_3 modular form by itself. Jacobi theta_1 lives in the C = +-1 flat-band Bloch
   wavefunction on tau = exp(2*pi*i/3), while theta_3 = (theta_3+theta_4)/2 lives on the 1D chiral edge.
 
-Saved figure: /workspace/galois_k3/bridge_g_twisted_bilayer.png
+Saved figure: ./bridge_g_twisted_bilayer.png

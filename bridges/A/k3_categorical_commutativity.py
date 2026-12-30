@@ -16,6 +16,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
+from pathlib import Path
 
 
 def main():
@@ -211,7 +212,7 @@ def main():
     arrow(4.25, 1.28, 5.25, 1.28, "Bridge B\n(open)", color="#B45309", dashed=True, ly_off=0.32)
     arrow(11.9, 3.05, 11.9, 2.15, "KMS / spectral\nboundary", color="#B45309", dashed=True, lx_off=0.95)
 
-    out_png = "/workspace/galois_k3/k3_categorical_diagram.png"
+    out_png = Path(__file__).resolve().parent / "k3_categorical_diagram.png"
     plt.tight_layout()
     plt.savefig(out_png, dpi=200, bbox_inches="tight", facecolor=fig.get_facecolor())
     print(f"\nSaved honest categorical diagram PNG to: {out_png}")

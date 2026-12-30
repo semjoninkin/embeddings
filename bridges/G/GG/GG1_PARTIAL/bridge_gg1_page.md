@@ -1,6 +1,6 @@
-# [044] Bridge GG1: 3D Chiral Bobber in \{7, 3, 3\} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy
+# Bridge GG1: 3D Chiral Bobber in \{7, 3, 3\} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy
 
-**Status:** Run completed (exit code 0). Verdict: partial / null — the single bobber (`Q_BP = −0.999910`, `Q_sk(z)` jump `−1 → 0`) and the 2D projection (`W = +1`, Abelian `U(1)`) pass, but the `{7, 3, 3}` patch was not built correctly (5 vertices, 2 edges, 1 face), the 3-defect case was not computed, and `‖[U_1, U_2]‖_F ≈ 10⁻¹⁶` for 1 and 2 defects (Abelian / null). See section 8.<br>**Format:** clean Unicode, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.<br>**Russian Notion page:** [[044] Bridge GG1](https://app.notion.com/p/44090e851bce816ab2f0d2dbadcee19c)
+**Status:** Run completed (exit code 0). Verdict: partial / null — the single bobber (`Q_BP = −0.999910`, `Q_sk(z)` jump `−1 → 0`) and the 2D projection (`W = +1`, Abelian `U(1)`) pass, but the `{7, 3, 3}` patch was not built correctly (5 vertices, 2 edges, 1 face), the 3-defect case was not computed, and `‖[U_1, U_2]‖_F ≈ 10⁻¹⁶` for 1 and 2 defects (Abelian / null). See section 8.<br>**Format:** clean Unicode, no LaTeX.<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, \{7, 3, 3\} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Chiral bobber reference:** Zhao–Yan–Dong, `arXiv:2607.04266`.
 
 ---
 
@@ -53,13 +53,13 @@ All parameters are fixed geometric or minimal-model definitions, **with zero par
 - If `|Q_BP| ≠ 1` or there is no jump in `Q_sk(z)`, the constructed field is not a bobber.
 - No parameters are changed in order to obtain a desired result.
 
-**Planned figures (only after a green light to run):**
+**Planned figures (generated when the experiment is run):**
 - Main four-panel `bridge_gg1_bobber_3d.png`: (a) `{7, 3, 3}` patch in the Poincaré ball; (b) 3D bobber field with the Bloch point; (c) `Q_sk(z)` and `Q_BP` together with the winding of the 2D projection; (d) `‖[U_1, U_2]‖_F` for 1, 2 and 3 defects and the `ρ(β)` diagnostic.
 - Diagnostic four-panel `bridge_gg1_rainbow.png`: 2D/3D "rainbow" of the direction `n` (hue — azimuth `φ`, brightness — `n_z`) in slices around the Bloch point and in the 2D projection.
 
 ---
 
-## 6. Files in GitHub (`semjoninkin/embeddings`, `G/GG/GG1_PARTIAL/`)
+## 6. Files in GitHub (`G/GG/GG1_PARTIAL/`)
 
 - Script: [k3_bridge_gg1_bobber_3d.py](./k3_bridge_gg1_bobber_3d.py)
 - Run log: [bridge_gg1_run.txt](./bridge_gg1_run.txt)
@@ -109,5 +109,4 @@ The constructed field is a bobber (`|Q_BP| = 1`, skyrmion jump), and its 2D proj
 - [Bridge G2: Theta 3 on 1D Boundary of Twisted Bilayer — Bulk-Edge KMS Correspondence](../../G2/bridge_g2_page.md)
 - [Bridge F2: Odd Sector Theta 2 and Theta 1 — Boundary and Defect Behaviour (Unit Defect)](../../../F/F2/bridge_f2_page.md)
 - [Bridge I: 2D Multi-Defect Planar Configuration — Braiding, Level-4 and Non-Abelian KMS Statistics](../../../I/bridge_i_page.md)
-- [Root for Bridges: Flat Bands and Fractional Hall States via KMS (Notion)](../../../../bootstrap/seed/seed.md)
-- [[044] Bridge GG1 (Notion, Russian)](https://app.notion.com/p/44090e851bce816ab2f0d2dbadcee19c)
+- [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)

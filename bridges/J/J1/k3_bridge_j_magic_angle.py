@@ -6,7 +6,7 @@ Magic Angle — Emergent alpha_n Sequence from Zero-Band Collapse
 Thesis:
   Direct, zero-free-parameter scan across the dimensionless interlayer coupling alpha
   in the exact chiral twisted bilayer graphene (TBG) Hamiltonian H(k) = [[0, D(k)^dag], [D(k), 0]]
-  reused verbatim from Bridge G3 / I1-I4 at B_ext = 0. Extract the emergent magic-angle
+  as in Bridge G3 / I1-I4 at B_ext = 0. Extract the emergent magic-angle
   sequence alpha_1, alpha_2, alpha_3 directly from the exact renormalized Dirac velocity
   zero crossings v*(alpha) = 0 and simultaneous n = 0 flat-band collapse W_0(alpha) -> 0,
   verify reciprocal-lattice shell-cutoff convergence (N_shell = 6 vs 8 vs 9), compare
@@ -24,7 +24,7 @@ Implemented blocks (zero free parameters, zero fitting):
   [3] test_vortex_and_berry_at_magic_angles — at alpha_1, alpha_2, alpha_3: W_0, Delta_0, W_0/Delta_0,
                                            AB winding(psi_2), Chern C(A), Berry uniformity std/|mean|,
                                            min/max Omega, and remote band W_1(alpha_n)
-  [4] plot_bridge_j_diagnostics          — 4-panel diagnostic PNG at /workspace/galois_k3/bridge_j_magic_angle.png
+  [4] plot_bridge_j_diagnostics          — 4-panel diagnostic PNG at the folder of this script: bridge_j_magic_angle.png
 """
 
 import io
@@ -39,7 +39,7 @@ import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # local helper modules in this folder
 
-# Reused verbatim from Bridge G3 / I1-I4 (zero free parameters):
+# As in Bridge G3 / I1-I4 (zero free parameters):
 from k3_bridge_i1_defect_configuration import (
     ALPHA_MAGIC_G1,
     A1,
@@ -52,8 +52,9 @@ from k3_bridge_i1_defect_configuration import (
     flat_band_state,
     measure_ab_loop_monodromy,
 )
+from pathlib import Path
 
-# Exact graphene physical constants reused verbatim from Bridge G1 (for optional theta_n conversion ONLY;
+# Exact graphene physical constants as in Bridge G1 (for optional theta_n conversion ONLY;
 # the dimensionless magic-angle sequence alpha_n is a pure Hamiltonian invariant with zero parameters)
 A_GRAPHENE_ANG = 2.46          # graphene lattice constant (Angstrom)
 HVF_EV_ANG = 5.944             # hbar * v_F (eV * Angstrom)
@@ -375,7 +376,7 @@ def test_vortex_and_berry_at_magic_angles(roots_by_shell, shell_bz=8, nk_bz=18):
         uniformity = std_om / abs(mean_om) if abs(mean_om) > 1e-12 else float("inf")
         sign_frac = float(np.mean(np.sign(omega_grid) == np.sign(mean_om)))
 
-        # AB-point vortex winding of psi_2 at k = 0 (reused verbatim from Bridge G3/I1)
+        # AB-point vortex winding of psi_2 at k = 0 (as in Bridge G3/I1)
         psi_k0, _, _ = flat_band_state(np.array([0.0, 0.0]), alpha_n, sites, idx_map)
         w1_ab, w2_ab, min_p1, min_p2 = measure_ab_loop_monodromy(
             psi_k0, sites, center_uv=(1.0 / 3.0, 2.0 / 3.0), radius_frac=0.05, n_pts=256
@@ -416,7 +417,7 @@ def test_vortex_and_berry_at_magic_angles(roots_by_shell, shell_bz=8, nk_bz=18):
 # ======================================================================================
 def plot_bridge_j_diagnostics(scan_res, root_res, berry_res, out_path=PNG_PATH):
     """
-    Generate 4-panel diagnostic figure at /workspace/galois_k3/bridge_j_magic_angle.png:
+    Generate 4-panel diagnostic figure at the folder of this script: bridge_j_magic_angle.png:
       Panel 1: Signed renormalized Dirac velocity v*(alpha) & log W_0(alpha) over alpha in [0, 4.2]
       Panel 2: High-resolution zoom around alpha_1 showing >10^7x W_0 collapse at 0.58566356
       Panel 3: Emergent magic-angle ladder alpha_n (n=1,2,3), spacings Delta_alpha vs ~1.5, & theta_n
@@ -610,7 +611,7 @@ def plot_bridge_j1_rainbow(
     n_k_seg=10,
 ):
     """
-    Generate 4-panel 2D Rainbow diagnostic figure at /workspace/galois_k3/bridge_j1_rainbow.png:
+    Generate 4-panel 2D Rainbow diagnostic figure at the folder of this script: bridge_j1_rainbow.png:
       Panel 1: 2D HSV Rainbow phase portrait arg(psi_B(r)) at alpha_1 = 0.585664 (2x2 moire cells)
       Panel 2: 2D HSV Rainbow phase portrait arg(psi_B(r)) at alpha_2 = 2.221182 (2x2 moire cells)
       Panel 3: 2D HSV Rainbow phase portrait arg(psi_B(r)) at alpha_3 = 3.751406 (2x2 moire cells)

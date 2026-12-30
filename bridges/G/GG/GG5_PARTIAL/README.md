@@ -1,13 +1,13 @@
 # Bridge GG5 — Topological Defect as a Rotating Kerr Black Hole
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS).
+**Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PASS** (Block 1 PASS, Block 2 PASS, Block 3 PASS).
 
-**Russian Notion page:** [[044] Bridge GG5](https://app.notion.com/p/44090e851bce810192c7e1d7a35444c9)
+**Bridge page:** [Bridge GG5](bridge_gg5_page.md)
 
 ## Files
 
 - [k3_bridge_gg5_kerr.py](./k3_bridge_gg5_kerr.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
-- [bridge_gg5_page.md](./bridge_gg5_page.md) — English hypothesis page (clean Unicode math, no LaTeX).
+- [bridge_gg5_page.md](./bridge_gg5_page.md) — hypothesis page (clean Unicode math, no LaTeX).
 - [README.md](./README.md) — this overview.
 - [bridge_gg5_run.txt](./bridge_gg5_run.txt) — full run log.
 - [bridge_gg5_kerr.png](./bridge_gg5_kerr.png) — (1) `r_±`, `r_erg`, `r_ph^±` vs `a_*`, (2) `κ` and `T_H`, (3) Bardeen shadows at `i = 90°`, (4) `S_ent(R)` with `J_φ` inset.

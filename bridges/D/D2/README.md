@@ -4,10 +4,8 @@ von Neumann entanglement entropy (Experiment 14): γ_free ≈ 0 (free U(1)₁), 
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
-
 ## Files
 - `bridge_d2_edge_entropy_kms.png` — diagram
 - `bridge_d2_edge_entropy_kms_run.txt` — run log
-- `bridge_d2_page.md` — Notion page text
+- `bridge_d2_page.md` — page text
 - `k3_bridge_d2_edge_entropy_kms.py` — script

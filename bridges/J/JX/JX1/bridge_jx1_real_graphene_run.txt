@@ -52,5 +52,5 @@ Note on theta_v* vs theta_minW (at kappa > 0, exact zero-velocity angle and mini
     kappa=0.00: theta_2(v*=0) = 0.28036 deg, v*/vF = 4.727e-05, W_0 = 0.0032 meV, Delta_0 = 12.0459 meV
     kappa=0.75: theta_2(v*=0) = 0.44026 deg, v*/vF = 2.350e-05, W_0 = 13.7592 meV, Delta_0 = -2.9667 meV
 
-[BLOCK 4] Saved 4-panel diagnostic PNG to: /workspace/galois_k3/bridge_jx1_real_graphene.png
+[BLOCK 4] Saved 4-panel diagnostic PNG to: ./bridge_jx1_real_graphene.png
 Total runtime: 544.69 s

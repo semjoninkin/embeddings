@@ -15,7 +15,7 @@ Reference: Zhao–Yan–Dong, arXiv:2607.04266 (chiral bobber).
 Status: SKELETON. Importing this module performs no computation. Running the
 file without flags (or with --dry-check) only prints the plan and the fixed
 parameters. Numerical blocks execute only with the explicit --run flag, which
-must not be used before a green light from the user.
+must be invoked only when a numerical run is intended.
 
 All parameters are fixed geometric / minimal-model definitions (zero fitting).
 The script is self-contained: standard library, numpy, scipy and matplotlib.
@@ -594,13 +594,13 @@ def describe_plan(cfg: GG1Config = GG1Config()) -> str:
             "Block 2: single bobber, Q_BP, Q_sk(z), 2D projection winding W = +1 (null control).",
             "Block 3: 1/2/3 defects, holonomies U_1, U_2, ‖[U_1, U_2]‖_F, KMS state ρ(β).",
             "Block 4: honest criteria and figures.",
-            "No calculation executed. Use --run only after a green light.",
+            "No calculation executed. Use --run to execute the calculation.",
         ]
     )
 
 
 def run_experiment(cfg: GG1Config = GG1Config()) -> None:
-    """Execute all blocks (only via --run, and only after a green light)."""
+    """Execute all blocks (only via --run)."""
     lines: List[str] = ["Bridge GG1 run"]
     patch = build_honeycomb_733_patch(cfg)
     diag = honeycomb_diagnostics(patch, cfg)
@@ -642,7 +642,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Bridge GG1 skeleton (reserved, not run).")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--dry-check", action="store_true", help="print the plan and fixed parameters only (default)")
-    group.add_argument("--run", action="store_true", help="execute the numerical blocks (only after a green light)")
+    group.add_argument("--run", action="store_true", help="execute the numerical blocks")
     args = parser.parse_args(argv)
     if args.run:
         run_experiment(GG1Config())

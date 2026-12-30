@@ -1,8 +1,6 @@
 # Virasoro algebras
 
-`[022] Virasoro algebras` (`43b90e85`)
-
-*Translated from `[022] Virasoro algebras` (`43b90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
+Virasoro algebras
 
 ## The central charge c as a topological charge
 

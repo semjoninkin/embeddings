@@ -2,8 +2,8 @@
 
 The second stage of the chain **J/ → JX/ → JXY/**. Full Bistritzer–MacDonald model, B_ext = 0, no fitting.
 
-Files of stage JX1 (now in the subfolder `JX1/`):
-- `k3_bridge_jx1_real_graphene.py` — script of stage JX1. Imports from the local folder. Differences from the source: only the repo-relative `sys.path` and output to this folder.
+Files of stage JX1 (in the subfolder `JX1/`):
+- `k3_bridge_jx1_real_graphene.py` — script of stage JX1. Imports from the local folder.
 - `bridge_jx1_real_graphene_run.txt` — run log (repeated run 2026-12-24).
 - `bridge_jx1_real_graphene.png` — main 4-panel diagnostics.
 - `bridge_jx1_rainbow.png` — 4-panel 2D rainbow diagnostics.
@@ -19,17 +19,15 @@ python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py
 python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
-Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) uses a local copy of this module.
+Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) imports a separate copy of the module.
 
-## Addendum: Notion pages of the JX branch
+## Addendum: Bridge pages of the JX branch
 
-- [\[044\] Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](bridge_jx_page.md) — thesis page of the hypothesis: `bridge_jx_page.md`
-- [\[044\] Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) — experiment page: `bridge_jx1_page.md`
-
-The previously verified files of this folder were not modified; only these two page texts were added.
+- [Bridge JX: Magic Angles in Real 2D Graphene — Hypothesis (Pablo Jarillo-Herrero)](bridge_jx_page.md) — thesis page of the hypothesis: `bridge_jx_page.md`
+- [Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Pablo Jarillo-Herrero (2018)](JX1/bridge_jx1_page.md) — experiment page: `bridge_jx1_page.md`
 
 ## Subfolders
 
 - [`JX1/`](JX1/) — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are copied locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

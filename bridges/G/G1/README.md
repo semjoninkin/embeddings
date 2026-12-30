@@ -4,11 +4,9 @@
 
 Parent folder: [`../`](../).
 
-No calculations were rerun during the transfer; Notion was not modified.
-
 ## Files
-- `bridge_g1_analysis_page.md` — Notion page text
-- `bridge_g1_page.md` — Notion page text
+- `bridge_g1_analysis_page.md` — page text
+- `bridge_g1_page.md` — page text
 - `bridge_g_twisted_bilayer.png` — diagram
 - `bridge_g_twisted_bilayer_run.txt` — run log
 - `k3_bridge_g_twisted_bilayer.py` — script

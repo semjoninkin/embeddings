@@ -1,8 +1,8 @@
 # Bridge GG3 — Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H)
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PASS, Block 2 PARTIAL, Block 3 PASS.
+**Status:** Run completed (exit code 0, single run). **Overall verdict: PARTIAL** — Block 1 PASS, Block 2 PARTIAL, Block 3 PASS.
 
-**Russian Notion page:** [[044] Bridge GG3](https://app.notion.com/p/44090e851bce81bab5f0f4ca79c03b74)
+**Bridge page:** [Bridge GG3](bridge_gg3_page.md)
 
 ## Idea
 
@@ -10,7 +10,7 @@ Building on the verified GG2 results (area law `R² = 0.98948`, modular-vs-ring 
 
 ## Files
 
-- [bridge_gg3_page.md](./bridge_gg3_page.md) — full English hypothesis page (clean Unicode math, no LaTeX).
+- [bridge_gg3_page.md](./bridge_gg3_page.md) — full hypothesis page (clean Unicode math, no LaTeX).
 - [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) — autonomous script (numpy, matplotlib with Agg). Without flags it only prints the plan; the numerical blocks run only with `--run`.
 - [bridge_gg3_run.txt](./bridge_gg3_run.txt) — full run log.
 - [bridge_gg3_hawking_metric.png](./bridge_gg3_hawking_metric.png) — redshift `f(r; z)`, `κ` vs `1 / R_H`, `T_KMS` vs `T_H^(geom)`, ring occupations.

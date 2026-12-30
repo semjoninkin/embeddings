@@ -115,5 +115,5 @@ Check of the sign of u(1):
 === Summary ===
 Over the grid of parameters: non-chiral
 Over the random directions: non-chiral
-Plot: /workspace/plebanski_chiral_check_su3_su2_u1.png
+Plot: ./plebanski_chiral_check_su3_su2_u1.png
 This is a model calculation: the script does not solve the Plebanski equations.

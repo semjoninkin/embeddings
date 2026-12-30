@@ -1,13 +1,13 @@
-# [044] Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H)
+# Bridge GG3: Effective Metric, Surface Gravity, and Hawking Radiation (KMS Temperature T_H)
 
-**Status:** Run completed after the user's explicit green light (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) · [README.md](./README.md)<br>**Parent hypothesis:** [[044] Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (2D horizon and holographic entropy, run `f9d42f2`):** [[044] Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy](../GG2_PARTIAL/bridge_gg2_page.md)<br>**Earlier experiment:** [[044] Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1_PARTIAL/bridge_gg1_page.md)<br>**Next step (static Schwarzschild analogue):** [[044] Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Rotating extension:** [[044] Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5_PARTIAL/bridge_gg5_page.md)<br>**Defect lattice:** [[044] Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [[044] Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Russian Notion page:** [[044] Bridge GG3](https://app.notion.com/p/44090e851bce81bab5f0f4ca79c03b74)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
+**Status:** Run completed (exit code 0, single run, script unchanged). **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS); see [Results](#6-results).<br>**Format:** Clean Unicode math, no LaTeX.<br>**Skeleton script:** [k3_bridge_gg3_hawking_metric.py](./k3_bridge_gg3_hawking_metric.py) · [README.md](./README.md)<br>**Parent hypothesis:** [Bridge GG: 3D Bulk Defect Geometry — Chiral Bobber, {7, 3, 3} Honeycomb and Non-Abelian Monodromy](../bridge_gg_page.md)<br>**Predecessor (2D horizon and holographic entropy):** [Bridge GG2: Topological Defect as a 2D Horizon and Holographic Entropy](../GG2_PARTIAL/bridge_gg2_page.md)<br>**Earlier experiment:** [Bridge GG1: 3D Chiral Bobber in {7, 3, 3} Honeycomb — 2D Vortex Projection and Multi-Defect Non-Abelian Monodromy](../GG1_PARTIAL/bridge_gg1_page.md)<br>**Next step (static Schwarzschild analogue):** [Bridge GG4: Topological Defect as a Microscopic Static Schwarzschild Black Hole — Stub](../GG4_PARTIAL/bridge_gg4_page.md)<br>**Rotating extension:** [Bridge GG5: Rotating Topological Defect as a Microscopic Kerr Black Hole — Stub](../GG5_PARTIAL/bridge_gg5_page.md)<br>**Defect lattice:** [Bridge GG7: 3D Lattice of Interacting Chiral Bobbers in {7, 3, 3} Honeycomb — Non-Abelian Monodromy and Emergent KMS State](../GGX/GGX1_FAIL/bridge_ggx1_page.md)<br>**Synthesis:** [Bridge GG8: Synthesis — 3D Chiral Bobber in {7, 3, 3} Incorporating GG2–GG7 — Stub](../GG8/bridge_gg8_page.md)<br>**Root:** [Root for Bridges: Flat Bands and Fractional Hall States via KMS](../../../../bootstrap/seed/seed.md)
 
 ---
 
 ## 1. Place in the GG1–GG8 Chain and Continuity from GG2
 
 - [Bridge GG1](../GG1_PARTIAL/bridge_gg1_page.md) verified a single 3D chiral bobber with a Bloch point.
-- [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) (commit `f9d42f2`) treated the Bloch point as the tip of a 2D horizon, the surface `n_z = 0`, cut by every slice `z < z_BP` in a ring of radius `R_H(z)`. Its verified findings, which GG3 builds on directly:
+- [Bridge GG2](../GG2_PARTIAL/bridge_gg2_page.md) treated the Bloch point as the tip of a 2D horizon, the surface `n_z = 0`, cut by every slice `z < z_BP` in a ring of radius `R_H(z)`. Its verified findings, which GG3 builds on directly:
   - the holographic area (boundary) law passed on the skyrmion slice `z = −6.0`: `R² = 0.98948` for the boundary law `2π R` against `0.97048` for the volume law `π R²`; null controls `z ≥ z_BP` gave `ΔS_H = 0`;
   - the modular entanglement spectrum and the 1D horizon-ring spectrum agreed in shape with correlation `0.9846`;
   - the horizon entanglement entropy `S_ent(R_H) = 19.8193` did **not** match the ring KMS entropy at `β = 1` (`S_KMS(β = 1) = 63.73`), but matched it at a non-trivial effective inverse temperature `β_eff ∈ (2, 4)` (between `S_KMS(β = 2) = 33.92` and `S_KMS(β = 4) = 16.98`).
@@ -25,7 +25,7 @@ As in GG2, the verified GG1 parametrization is a skyrmion only for `z < z_BP` an
 
 ### 2.1 Block 1 — effective metric and surface gravity `κ(z)`
 
-Bobber profile (GG1, reproduced verbatim): for `z < z_BP`, `θ(r; z) = π · exp(−(r / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `R_b = 6.0`; horizon `R_H(z) = s(z) · √(ln 2)`.
+Bobber profile (GG1, reproduced exactly): for `z < z_BP`, `θ(r; z) = π · exp(−(r / s(z))²)`, `s(z) = R_b · clip((z_BP − z) / R_b, 0, 1)`, `R_b = 6.0`; horizon `R_H(z) = s(z) · √(ln 2)`.
 
 Effective radial metric (Painlevé–Gullstrand form), with fixed `c_eff = 2 t = 2.0`:
 
@@ -96,13 +96,13 @@ Block verdict: PASS if all checks of the block hold, FAIL if none holds, otherwi
 
 ## 5. Status
 
-Run completed after the user's explicit green light (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS). GG1, GG2 and GG4–GG7 were not modified.
+Run completed (exit code 0, single run, script unchanged). Overall verdict: **PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS). GG1, GG2 and GG4–GG7 were not modified.
 
 ---
 
 ## 6. Results
 
-**Run:** `python3 G/GG/GG3_PARTIAL/k3_bridge_gg3_hawking_metric.py --run`, executed once after the user's explicit green light, exit code 0, about 5 s, script not modified. Fixed parameters as in section 3 (`L = 20`, `t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `c_eff = 2.0`).
+**Run:** `python3 G/GG/GG3_PARTIAL/k3_bridge_gg3_hawking_metric.py --run`, executed once, exit code 0, about 5 s, script not modified. Fixed parameters as in section 3 (`L = 20`, `t = 1.0`, `J_H = 2.0`, `λ_SO = 0.5`, `μ = 0`, `c_eff = 2.0`).
 
 **Overall verdict: PARTIAL** (Block 1 PASS, Block 2 PARTIAL, Block 3 PASS).
 

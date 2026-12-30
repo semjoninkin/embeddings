@@ -1,17 +1,16 @@
 # Flag Configurations
 
-`[035] Flag Configurations` (`43c90e85`)
+Flag Configurations
 
-*Translated from `[035] Flag Configurations` (`43c90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified. The page has no figures. The embedded SageMath script is kept as a separate file, [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage), with its Russian comments and printed strings translated into English without altering the mathematics; the embedded code matched the attached file `sage_k3_mask_check.sage.txt`, so it was not a truncated excerpt. The same translated script is also kept in [`../loop_quantum_gravity/self_dual_gravity/`](README.md).*
+*The SageMath script is [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage).*
 
-A thought expressed on the call of December 20, 2026.
 A local flag configuration approximates the descent, but it cannot be computed whether the minimum found is the limit, because to do so one would have to compare it with all possible configurations from other complex spaces — and that is an infinite enumeration.
 Knowing a more global picture of the flag configuration, one can always create a configuration that will not fall all the way down to the absolute minimum inside the local configuration.
-This is connected with the notion of negative temperature: in systems with spectrally bounded energy, the upper levels can be populated more densely than the lower ones, and the temperature formally goes negative.
-Question: who said that absolute zero is an absolute quantity rather than an extrapolation?
+This is connected with the concept of negative temperature: in systems with spectrally bounded energy, the upper levels can be populated more densely than the lower ones, and the temperature formally goes negative.
+Question: what is the source of the claim that absolute zero is an absolute quantity rather than an extrapolation?
 Negative temperature may be a mask for the existence of further levels that are not yet known.
 Idea: the hierarchy of flag configurations may be infinite rather than closed.
-Related page: [\[033\] Skyrmionic M-theory — draft](../skyrmionic_string_theory/skyrmionic_m_theory.md)
+Related page: [Skyrmionic M-theory — proposal](../../skyrmionic_string_theory/skyrmionic_m_theory.md)
 ## Working hypothesis: sequences of flag configurations, OEIS and Monstrous Moonshine
 **Status: working hypothesis, awaiting verification.**
 Each flag configuration is essentially a sequence, and all such sequences should be recorded on the OEIS website (The On-Line Encyclopedia of Integer Sequences).
@@ -26,10 +25,10 @@ Related page: [Kuramoto: theory skeleton](../../kuramoto_model/kuramoto_theory_s
 ## Working hypothesis: a Fourier expansion without overshoot, substitution of the configuration and the mask
 **Status: working hypothesis, awaiting verification.**
 For the Fourier expansion to be without overshoot, one needs a more global picture of the local minimum.
-If one possesses a larger part of the information, one can substitute the configuration so that the difference between the configurations will not be visible, and the overshoot will be visible only to the one who possesses the larger part of the information, but not to those who work inside the space that has already been substituted by the mask.
+If one possesses a larger part of the information, one can substitute the configuration so that the difference between the configurations will not be visible, and the overshoot will be visible only to the one who possesses the larger part of the information, but not to those inside the space that has already been substituted by the mask.
 This continues the theme of negative temperature and the infinite hierarchy of flag configurations recorded at the beginning of this page.
-**Remark.** All of this bears on the question of the leakage of energy discussed earlier: the energy that the authors do not know where it goes, yet it goes somewhere, and one cannot even speak about this, because the authors do not even know whether anything goes anywhere or not.
-Taking this remark into account, one can suppose that negative temperature is not negative temperature, but an even more global minimum than what the authors can see from their local frame.
+**Remark.** All of this bears on the question of the leakage of energy discussed earlier: the energy whose destination is unknown in this work, yet it goes somewhere, and one cannot even speak about this, because it is not even known in this work whether anything goes anywhere or not.
+Taking this remark into account, one can suppose that negative temperature is not negative temperature, but an even more global minimum than what this study can see from its local frame.
 ## Working hypothesis: substitution of the configuration, the mask and relational thermodynamics
 **Status: working hypothesis, awaiting verification.**
 The substitution of the configuration must preserve the framework of descents (gradient descent); otherwise the gradient itself will give it away, but the semantics inside may be completely different.
@@ -71,5 +70,5 @@ The script [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage) builds the ellip
 **Note.** SageMath is required to run it: `sage sage_k3_mask_check.sage`. At the time of addition, the script had not been run in SageMath. The Python version [`k3_mask_check.py`](k3_mask_check.py), which performs the same computations without SageMath, was run.
 **SageMath file:** [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)
 
-Sage script file `sage_k3_mask_check.sage` (Notion saved it with an added `.txt` extension; before running it in SageMath it can be renamed back to `.sage`):
+Sage script file `sage_k3_mask_check.sage`:
 [`sage_k3_mask_check.sage`](sage_k3_mask_check.sage)

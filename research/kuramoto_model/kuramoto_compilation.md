@@ -1,8 +1,6 @@
 # Kuramoto: Compilation
 
-*Translated from `[001] Kuramoto: compilation` (`3fa90e85`) in the private `semjoninkin/Notion` archive. The original Russian page remains archived there and was not modified.*
-
-Theory skeleton + route to K-theory. 15 October 2026.
+Theory skeleton + route to K-theory.
 
 ---
 
@@ -46,13 +44,13 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 
 - There are no direct papers on “Kuramoto → K-groups”. The bridge goes through topology, not directly through K-groups.
 - Motivic homotopy theory — a speculative line via $\mathbb{F}_1$ and tropical geometry. Voevodsky built it for algebraic geometry; there is no direct bridge to synchronization.
-- Cohesive HoTT by Schreiber–Shulman (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) — already in `[000] Data References`. This is a hint toward a motive, not a theorem.
+- Cohesive HoTT by Schreiber–Shulman (`arXiv:1408.0054`, `1311.1172`, `1310.7930`) — listed in [Cohesive Homotopy Type Theory](../homotopy_theory/cohesive_homotopy_type_theory/cohesive_hott.md). This is a hint toward a motive, not a theorem.
 
 ## 6. References
 
-*Additional Kuramoto review and synchronization-topology references consolidated from `[000] Data References` (`3f690e85`); papers already cited in Sections 2–5 are not duplicated here.*
+*Additional Kuramoto review and synchronization-topology references; papers already cited in Sections 2–5 are not duplicated here.*
 
-- [Synchronization of Heterogeneous Kuramoto Oscillators with Arbitrary Topology](https://arxiv.org/abs/1410.7448) — `arXiv:1410.7448`, Gushchin, Mallada, Tang. Positively invariant sets; computational-analytical bounds exploiting topology.
+- [Synchronization of Heterogeneous Kuramoto Oscillators with Arbitrary Topology](https://arxiv.org/abs/1410.7448) — `arXiv:1410.7448`, Gushchin, Mallada, Tang. Positively invariant sets; computational-analytical bounds based on topology.
 - [Sufficiently dense Kuramoto networks are globally synchronizing](https://arxiv.org/abs/2105.11406) — `arXiv:2105.11406`, Kassabov, Strogatz, Townsend. Connectivity threshold $\mu_c \le 0.75$; global synchronization regardless of wiring.
 - [Synchronisation Properties of Trees in the Kuramoto Model](https://arxiv.org/abs/1210.1273) — `arXiv:1210.1273`, Dekker, Taylor. Closed-form critical coupling for trees.
 - [Synchronization of Kuramoto Oscillators via Cutset Projections](https://arxiv.org/abs/1711.03711) — `arXiv:1711.03711`. Kuramoto map; nodal/edge balance; cutset projection theorem.
@@ -65,7 +63,7 @@ A spectrum compresses homotopies into a single structure — as an automaton com
 
 ## 7. Cross-References
 
-- [`./kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) — standalone equations and numerical test checklist (`[029]`).
-- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map (`[002] research`).
-- [`../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md`](../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route from `[002] research`.
-- [`[000] Data References`](../cohesive_homotopy_type_theory/cohesive_hott.md) (`3f690e85`) — consolidated in `../cohesive_homotopy_type_theory/cohesive_hott.md`.
+- [`./kuramoto_theory_skeleton.md`](./kuramoto_theory_skeleton.md) — standalone equations and numerical test checklist.
+- [`./kuramoto_thread_map.md`](./kuramoto_thread_map.md) — Kuramoto thread map.
+- [`../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md`](../homotopy_theory/motivic_homotopy_theory/k_theory_spectra_route.md) — K-theory and spectra route.
+- [Cohesive Homotopy Type Theory](../homotopy_theory/cohesive_homotopy_type_theory/cohesive_hott.md) — related references.

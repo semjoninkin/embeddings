@@ -61,4 +61,4 @@ Zero Free Parameters: t_x = t_y = 1, canonical p-wave Delta = 1 (control Delta =
       beta =  8.0: f_FD(E0) = 0.375664, f_FD(E_next) = 0.357472, ratio = 0.9516, S0 = 0.661902 (ln2=0.693147)
       beta = 16.0: f_FD(E0) = 0.265810, f_FD(E_next) = 0.236365, ratio = 0.8892, S0 = 0.579047 (ln2=0.693147)
 
-Saved Bridge E1 plot to /workspace/galois_k3/bridge_e1_phs_majorana.png
+Saved Bridge E1 plot to ./bridge_e1_phs_majorana.png
