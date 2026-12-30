@@ -189,7 +189,7 @@ mamba env create -f bootstrap/environment/environment/environment.yml
 # or: conda env create -f bootstrap/environment/environment/environment.yml
 ```
 
-`bootstrap/environment/environment/` is the CPU base environment and is always required. Choose the variant by hardware:
+`bootstrap/environment/environment/` is the CPU base environment and is always required. The variant depends on the hardware:
 
 | Target hardware | Required folders |
 | --- | --- |

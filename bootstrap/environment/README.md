@@ -24,7 +24,7 @@ bootstrap/environment/
     └── tests/                                 # placeholder for Metal-specific tests
 ```
 
-## Which environment to choose
+## Which environment fits
 
 `bootstrap/environment/environment/` is the base CPU environment and is always required. GPU variants are added **on top of** it; they never replace it.
 
