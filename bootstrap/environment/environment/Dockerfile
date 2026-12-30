@@ -26,7 +26,15 @@ RUN apt-get update && \
       ca-certificates && \
     rm -rf /var/lib/apt/lists/*
 
-# 2. Create Conda environment strictly from environment/environment.yml (cached layer)
+# 2. Rename the default micromamba account to a neutral name
+#    (supported method from the micromamba-docker documentation; user and group ids unchanged)
+ARG NEW_MAMBA_USER=mamba
+RUN usermod "--login=${NEW_MAMBA_USER}" "--home=/home/${NEW_MAMBA_USER}" --move-home "${MAMBA_USER}" && \
+    groupmod "--new-name=${NEW_MAMBA_USER}" "${MAMBA_USER}" && \
+    echo "${NEW_MAMBA_USER}" > /etc/arg_mamba_user
+ENV MAMBA_USER=${NEW_MAMBA_USER}
+
+# 3. Create Conda environment strictly from environment/environment.yml (cached layer)
 USER $MAMBA_USER
 ARG BUILD_ENV_FILE=/tmp/environment.yml
 COPY --chown=$MAMBA_USER:$MAMBA_USER bootstrap/environment/environment/environment.yml ${BUILD_ENV_FILE}
@@ -34,7 +42,7 @@ RUN micromamba create -y -f ${BUILD_ENV_FILE} && \
     micromamba clean --all --yes && \
     rm -f ${BUILD_ENV_FILE}
 
-# 3. Verify pinned runtime invariants inside the image
+# 4. Verify pinned runtime invariants inside the image
 RUN micromamba run -n environment python -c "\
 import sys, PIL, mpmath, sage.version; \
 assert sys.version.split()[0] == '3.12.16'; \
@@ -43,14 +51,14 @@ assert PIL.__version__ == '12.3.0'; \
 assert sage.version.version == '10.10'; \
 print('Verified container runtime:', sys.version.split()[0], mpmath.libmp.BACKEND, PIL.__version__, sage.version.version)"
 
-# 4. Copy repository workspace
+# 5. Copy repository workspace
 ARG CONTAINER_WORKDIR=/workspace
 ENV CONTAINER_WORKDIR=${CONTAINER_WORKDIR}
 
 WORKDIR ${CONTAINER_WORKDIR}
 COPY --chown=$MAMBA_USER:$MAMBA_USER . ./
 
-# 5. Container healthcheck (foundation for blue-green deployment)
+# 6. Container healthcheck (foundation for blue-green deployment)
 HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \
     CMD micromamba run -n environment python -c "import mpmath, sage.version; assert mpmath.libmp.BACKEND == 'gmpy'; assert sage.version.version.startswith('10.')"
 

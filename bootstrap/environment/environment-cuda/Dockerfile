@@ -39,15 +39,15 @@ COPY --from=mambaorg/micromamba:2.10.0-debian13-slim /bin/micromamba /usr/local/
 ARG CONTAINER_WORKDIR=/workspace
 ENV CONTAINER_WORKDIR=${CONTAINER_WORKDIR}
 
-RUN groupadd --gid 1000 mambauser && \
-    useradd --uid 1000 --gid 1000 --create-home --shell /bin/bash mambauser && \
+RUN groupadd --gid 1000 mamba && \
+    useradd --uid 1000 --gid 1000 --create-home --shell /bin/bash mamba && \
     mkdir -p "${MAMBA_ROOT_PREFIX}" "${CONTAINER_WORKDIR}" && \
-    chown -R mambauser:mambauser "${MAMBA_ROOT_PREFIX}" "${CONTAINER_WORKDIR}"
+    chown -R mamba:mamba "${MAMBA_ROOT_PREFIX}" "${CONTAINER_WORKDIR}"
 
 # 3. Create the environment-cuda Conda environment strictly from environment-cuda/environment.yml (cached layer)
-USER mambauser
+USER mamba
 ARG BUILD_ENV_FILE=/tmp/environment-cuda.yml
-COPY --chown=mambauser:mambauser bootstrap/environment/environment-cuda/environment.yml ${BUILD_ENV_FILE}
+COPY --chown=mamba:mamba bootstrap/environment/environment-cuda/environment.yml ${BUILD_ENV_FILE}
 RUN micromamba create -y -f ${BUILD_ENV_FILE} && \
     micromamba clean --all --yes && \
     rm -f ${BUILD_ENV_FILE}
@@ -63,7 +63,7 @@ print('Verified container runtime:', sys.version.split()[0], 'torch', torch.__ve
 
 # 5. Copy repository workspace
 WORKDIR ${CONTAINER_WORKDIR}
-COPY --chown=mambauser:mambauser . ./
+COPY --chown=mamba:mamba . ./
 
 # 6. Container healthcheck: Python version and torch/jax imports (does not require a GPU)
 HEALTHCHECK --interval=30s --timeout=20s --start-period=10s --retries=3 \

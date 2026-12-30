@@ -200,7 +200,7 @@ All packages in `environment-cuda` come from Conda channels (`conda-forge`, `pyt
 [`environment-cuda/Dockerfile`](./environment-cuda/Dockerfile) builds a GPU container image:
 
 - **Base image:** `nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04` (official NVIDIA CUDA 12.4.1 runtime with cuDNN, matching `pytorch-cuda=12.4` and the cuDNN 9.1 PyTorch build).
-- **Package manager:** `micromamba` 2.10.0, copied from `mambaorg/micromamba:2.10.0-debian13-slim` (same version as the CPU image), running as the non-root user `mambauser`.
+- **Package manager:** `micromamba` 2.10.0, copied from `mambaorg/micromamba:2.10.0-debian13-slim` (same version as the CPU image), running as the non-root account `mamba`.
 - **Environment:** created strictly from `bootstrap/environment/environment-cuda/environment.yml` with `CONDA_OVERRIDE_CUDA="12.4"`, so the CUDA builds are selected even when the build host has no GPU.
 - **Build-time check:** asserts Python `3.12.16`, PyTorch `2.5.1`, `torch.version.cuda == "12.4"`, and JAX `0.4.35`; no GPU is required to build.
 - **Healthcheck:** checks Python `3.12.16` and imports `torch` and `jax` (does not require a GPU).
