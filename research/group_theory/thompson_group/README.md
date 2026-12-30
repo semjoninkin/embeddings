@@ -6,6 +6,8 @@ The folder holds the open check on the trace of the Euler class of the central e
 
 Through group theory, Thompson’s group is connected with **hexagonal numbers** and **Galois representations**: Thompson’s group works as a **generator** for the hexagonal numbers and their Galois representations. The Galois representations themselves, with the exceptional Lie algebras and the theta correspondence, are collected in [`../galois_representations/`](../galois_representations/README.md).
 
+The Dehn function of Thompson’s group `F` is quadratic: V. S. Guba, “The Dehn function of Richard Thompson’s group F is quadratic”, *Inventiones Mathematicae* 163 (2006), 313–342, [doi:10.1007/s00222-005-0462-z](https://doi.org/10.1007/s00222-005-0462-z), [arXiv:math/0211395](https://arxiv.org/abs/math/0211395).
+
 ## Files
 
 | File | Title | Description |
