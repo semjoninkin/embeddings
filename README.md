@@ -37,7 +37,7 @@ Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat 
 
 **bridges/J/J1/ (Bridge J1) → bridges/J/JX/JX1/ (Bridge JX1) → bridges/J/JXY/JXY1/ (Bridge JXY1)**
 
-- Each of the folders `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/` contains its own module `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
+- Each of the folders `bridges/J/J1/`, `bridges/J/JX/JX1/`, `bridges/J/JXY/JXY1/` contains a separate copy of the module `k3_bridge_i1_defect_configuration.py` — the helper for lattice geometry and vortex monodromy (Bridge I1).
 - `bridges/J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
 - `bridges/J/JXY/JXY1/` (JXY1) imports the local module `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
 - `bridges/J/JXP/` (JXP) is a parallel branch on top of `bridges/J/JX/JX1/`, alongside `bridges/J/JXY/` and `bridges/J/JXZ_FAIL/`.
