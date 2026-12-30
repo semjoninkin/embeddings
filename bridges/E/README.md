@@ -23,4 +23,4 @@ Output paths inside the scripts are resolved relative to the folder of the scrip
 - [`E2/`](E2/) — Bridge E2: Right-Edge Majorana Mode (+E2 Analysis).
 - [`E3/`](E3/) — Bridge E3: Majorana Braiding (+E3 Analysis).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

@@ -32,4 +32,4 @@ Next stage: [`JX/JX1/`](JX/JX1/) (Bridge JX1) takes α₁ of this stage as the c
 - [`JXZ_FAIL/`](JXZ_FAIL/) — Bridge JXZ [Failed] (with the subfolder [`JXZ1_FAIL/`](JXZ_FAIL/JXZ1_FAIL/)): Spectral Zeta & Riemann-Zero Tests.
 - [`JXP/`](JXP/) — Bridge JXP (hypothesis): Pillowcase (T²/ℤ₂) and Kummer (T⁴/ℤ₂) Orbifolds.
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

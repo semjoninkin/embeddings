@@ -23,4 +23,4 @@ Output paths inside the scripts are resolved relative to the folder of the scrip
 
 - [`JXZ1_FAIL/`](JXZ1_FAIL/) — Bridge JXZ1 [Failed] (+JXZ1 Analysis): Spectral Zeta Function, Connes–Marcolli KMS Measure, and Riemann-Zero Tests.
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

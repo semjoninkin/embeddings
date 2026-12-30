@@ -23,4 +23,4 @@ Output paths inside the scripts are resolved relative to the folder of the scrip
 - [`F2/`](F2/) — Bridge F2: Odd Sector Theta 2 and Theta 1.
 - [`F3/`](F3/) — Bridge F3: KMS Lift on Shimura Varieties and K3.
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

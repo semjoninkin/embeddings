@@ -23,4 +23,4 @@ Output paths inside the scripts are resolved relative to the folder of the scrip
 - [`D2/`](D2/) — Bridge D2: Edge Entropy vs SL(2, Z) KMS.
 - [`D3/`](D3/) — Bridge D3: Lee-Haldane Entanglement Spectrum (+D3 Analysis).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

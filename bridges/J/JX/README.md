@@ -30,4 +30,4 @@ Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) relies on a separate co
 
 - [`JX1/`](JX1/) — Bridge JX1: Realistic Twisted Bilayer Graphene — Comparison with Jarillo-Herrero (2018).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).

@@ -24,4 +24,4 @@ Output paths inside the scripts are resolved relative to the folder of the scrip
 - [`G3/`](G3/) — Bridge G3: Direct Hamiltonian Monodromy.
 - [`GG/`](GG/) — Bridge GG: 3D Bulk Defect Geometry (hypothesis page).
 
-Structure: each numbered sub-bridge lies in its own subfolder; each subfolder is self-contained (the required helper modules are included locally).
+Structure: each numbered sub-bridge is placed in a separate subfolder; each subfolder is self-contained (the required helper modules are included locally).
