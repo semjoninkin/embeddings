@@ -25,7 +25,7 @@ In the clean test [Bridge G1: Twisted Bilayer Hexagonal Lattice — Flat Zone an
 
 > Status: unverified working hypothesis.
 
-- <code>ϑ₁</code> (in the 2D bulk of the flat band) and <code>ϑ₃</code> (on the 1D chiral boundary) are not two independent objects, but two different sections of one and the same modular Jacobi structure (in [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md) it was already verified to <code>10⁻¹⁶</code> that <code>ϑ₃</code> turns into <code>ϑ₁</code> by shifting the argument by the torus half-period <code>(1 + τ)/2</code>, while <code>∂_z ϑ₁(0 | τ) = 2π η(τ)³</code> rigidly connects <code>ϑ₁</code> with the denominator of the character <code>χ₀ = Θ_{⟨v⟩} / η</code>).
+- <code>ϑ₁</code> (in the 2D bulk of the flat band) and <code>ϑ₃</code> (on the 1D chiral boundary) are not two independent entities, but two different sections of one and the same modular Jacobi structure (in [Bridge F1: Theta Series from Jacobi Identities — Vacuum Character Decomposition](../../F/F1/bridge_f1_page.md) it was already verified to <code>10⁻¹⁶</code> that <code>ϑ₃</code> turns into <code>ϑ₁</code> by shifting the argument by the torus half-period <code>(1 + τ)/2</code>, while <code>∂_z ϑ₁(0 | τ) = 2π η(τ)³</code> rigidly connects <code>ϑ₁</code> with the denominator of the character <code>χ₀ = Θ_{⟨v⟩} / η</code>).
 - The 2D flat band (with <code>ϑ₁</code> vortex zeros and entropy <code>ln 2</code>) and the 1D chiral boundary (with the vacuum character <code>ϑ₃ / η</code>) may be connected through one and the same KMS state by means of the bulk–boundary correspondence (<code>Bridge D</code> + <code>Bridge F</code>).
 
 ---

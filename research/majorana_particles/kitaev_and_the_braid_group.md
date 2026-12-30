@@ -15,6 +15,6 @@
 ### Comparison with the chain of this work
 
 - In common: representations of braid groups and mapping class groups, monodromy, finite groups.
-- Differences: Kitaev has no arithmetic (the word “Galois” does not occur in the 2006 paper), no Casson handles as an object, no Donaldson/Seiberg–Witten gauge theories. Kitaev’s goal is computation in BQP; the goal of this work is the non-computable domain. FKW even deliberately exclude TQFTs with non-computable numbers.
+- Differences: Kitaev has no arithmetic (the word “Galois” does not occur in the 2006 paper), no Casson handles as an entity, no Donaldson/Seiberg–Witten gauge theories. Kitaev’s goal is computation in BQP; the goal of this work is the non-computable domain. FKW even deliberately exclude TQFTs with non-computable numbers.
 - ❌ The term “topological post-computation” is not found in mathematics; no works by Kitaev/Freedman on hypercomputation on TQFTs were found.
 - 🌀 A possible bridge to the literature: finite images of representations of SL(2,ℤ) and braid groups + the Galois action on modular data (not Kitaev).

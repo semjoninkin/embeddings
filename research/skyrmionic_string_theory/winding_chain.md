@@ -5,7 +5,7 @@ All of this is one and the same winding, seen in different materials.
 ## 1. Fractional quantum Hall effect — an infinite turn
 - Electrons in a strong magnetic field wind into cyclotron orbits.
 - Fractional charge = fractional angle (as for a skyrmion).
-- The anyons there are the same objects as in the Kitaev code, only in a magnetic field instead of qubits.
+- The anyons there are the same entities as in the Kitaev code, only in a magnetic field instead of qubits.
 ## 2. Skyrmions
 - The same winding in magnetic materials (Zhao bobbers, hopfions).
 ## 3. Kitaev code

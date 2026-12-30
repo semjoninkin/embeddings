@@ -23,7 +23,7 @@ The notes on the elbow also mention handles, but only as “a sphere with handle
 
 ## Bubble counter and defect configurations
 
-`bubble_counter.md` and defect configurations describe the same underlying object: a **weaved-together lattice of defects**. The bubble counter counts the shapes of this lattice of defects.
+`bubble_counter.md` and defect configurations describe the same underlying entity: a **weaved-together lattice of defects**. The bubble counter counts the shapes of this lattice of defects.
 
 ## Connection to the soliton and semantic tension
 
