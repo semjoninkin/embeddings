@@ -16,7 +16,7 @@ The section “Connection to Thompson’s group V” is in [`../../group_theory/
 ## Quadratic modulation and self-synchronization
 Quadratic modulation: the signal is multiplied by itself, and new harmonics are born from this — the pattern synchronizes itself, without an external blueprint. This is self-synchronization at a single scale.
 But quadratic modulation is not enough: the Hofstadter butterfly is a fractal pattern, self-similar at every scale. What is needed is not a single multiplication step, but a fractal structure that recognizes itself at a new level — like a self-referential analysis function that does not count harmonics but recognizes them.
-🌀 Working hypothesis, not verified. The butterfly as a recognized pattern, not a constructed entity. A system with self-similarity as an axiom at some point sees: “this is the same structure at another scale” — and the butterfly arises as recognition.
+🌀 Working hypothesis, not verified. The butterfly as a recognized pattern, not a spawned entity. A system with self-similarity as an axiom at some point sees: “this is the same structure at another scale” — and the butterfly arises as recognition.
 Open question: how to build a mechanism in which quadratic modulation generates the fractal spectrum of the butterfly, and not only new harmonics.
 ## Exceptional points and fractal awareness
 The section “Exceptional points and fractal awareness” is in [`../../knot_theory/topological_braiding/exceptional_points_fractal_awareness.md`](../../knot_theory/topological_braiding/exceptional_points_fractal_awareness.md).
