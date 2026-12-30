@@ -41,7 +41,7 @@ Embeddings is the laboratory of the **Bridges** series ([Root for Bridges: Flat 
 - `bridges/J/JX/JX1/` (JX1) builds on the result of J1: the chiral-limit benchmark α₁ = 0.5856635584 (θ₁ = 1.06326°), which JX1 reproduces at κ = 0 with an accuracy of 1.023 × 10⁻¹¹ meV.
 - `bridges/J/JXY/JXY1/` (JXY1) imports the local module `k3_bridge_jx1_real_graphene.py` from its own folder and takes the fixed parameters κ = 0.75, θ₁ = 1.07647° from JX1.
 - `bridges/J/JXP/` (JXP) is a parallel branch on top of `bridges/J/JX/JX1/`, alongside `bridges/J/JXY/` and `bridges/J/JXZ_FAIL/`.
-- `bridges/J/JXZ_FAIL/JXZ1_FAIL/` (JXZ1, [Failed]) relies on the same JX1 and I1 from the local modules inside `bridges/J/JXZ_FAIL/JXZ1_FAIL/`.
+- `bridges/J/JXZ_FAIL/JXZ1_FAIL/` (JXZ1, [Failed]) imports the same JX1 and I1 modules from local copies inside `bridges/J/JXZ_FAIL/JXZ1_FAIL/`.
 
 ### bridges/J/J1/ — Bridge J1
 - α₁ = 0.5856635584 (θ₁ = 1.06326°), α₂ = 2.2211821738 (θ₂ = 0.28035°), α₃ = 3.7514055591 (θ₃ = 0.16599°)

@@ -19,7 +19,7 @@ python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py
 python3 bridges/J/JX/JX1/k3_bridge_jx1_real_graphene.py --rainbow-only
 ```
 
-Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) relies on a separate copy of the module.
+Next stage: [`../JXY/JXY1/`](../JXY/JXY1/) (Bridge JXY1) imports a separate copy of the module.
 
 ## Addendum: Bridge pages of the JX branch
 
